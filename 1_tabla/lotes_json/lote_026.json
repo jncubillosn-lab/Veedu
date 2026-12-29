@@ -1,0 +1,66 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C1825", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del proyecto curricular de Ingeniería Agrícola", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agrícola"], "datos_adicionales": []}]},
+    {"numero": "2026-C1824", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Ingeniería Química, Ciencias Agrarias o áreas afines.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Química"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ciencias Agrarias o áreas afines", "texto_original": "Ciencias Agrarias o áreas afines."}]}]},
+    {"numero": "2026-C1823", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de pregrado con disponibilidad para realizar actividades presenciales semanales en la Sede Bogotá.", "abierto_a_todos": "Estudiantes de pregrado", "sedes": ["Bogotá"], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "con disponibilidad para realizar actividades presenciales semanales", "texto_original": "con disponibilidad para realizar actividades presenciales semanales"}]}]},
+    {"numero": "2026-C1822", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas (1 de Español y Filología Clásica, 1 de Geografía).", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humanas"], "carreras": ["Español y Filología Clásica", "Geografía"], "datos_adicionales": []}]},
+    {"numero": "2026-C1821", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de: Biología, Farmacia, Medicina, Veterinaria o Enfermería", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Biología", "Farmacia", "Medicina", "Veterinaria", "Enfermería"], "datos_adicionales": []}]},
+    {"numero": "2026-C1820", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante Biologia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Biologia"], "datos_adicionales": []}]},
+    {"numero": "2026-C1819", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de pregrado de la Universidad Nacional de Colombia. Se admiten estudiantes de diversas carreras.", "abierto_a_todos": "Ser estudiante activo de pregrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Se admiten estudiantes de diversas carreras", "texto_original": "Se admiten estudiantes de diversas carreras."}]}]},
+    {"numero": "2026-C1818", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa curricular Diseño gráfico o Diseño industrial", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Diseño gráfico", "Diseño industrial"], "datos_adicionales": []}]},
+    {"numero": "2026-C1817", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del programa de Diseño Gráfico", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Diseño Gráfico"], "datos_adicionales": []}]},
+    {"numero": "2026-C1816", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa de Diseño industrial", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Diseño industrial"], "datos_adicionales": []}]},
+    {"numero": "2026-C1815", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo/a de pregrado perteneciente a los programas de Estudios Literarios o Español y Filología Clásica.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Estudios Literarios", "Español y Filología Clásica"], "datos_adicionales": []}]},
+    {"numero": "2026-C1814", "perfiles": [
+      {"orden": 1, "texto_original": "Maestría o doctorado en filosofía", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filosofía"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Maestría o doctorado", "texto_original": "Maestría o doctorado"}]}]},
+    {"numero": "2026-C1813", "perfiles": [
+      {"orden": 1, "texto_original": "Maestría o doctorado en filosofía", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filosofía"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Maestría o doctorado", "texto_original": "Maestría o doctorado"}]}]},
+    {"numero": "2026-C1812", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de ingeniería química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Química"], "datos_adicionales": []}]},
+    {"numero": "2026-C1811", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de ingeniería química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Química"], "datos_adicionales": []}]},
+    {"numero": "2026-C1810", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado del programa de Ingeniería Civil.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Civil"], "datos_adicionales": []}]},
+    {"numero": "2026-C1809", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado del programa curricular de Ingeniería Agroindustrial, de la sede Palmira de 5-10 semestre.", "abierto_a_todos": null, "sedes": ["Palmira"], "facultades": [], "carreras": ["Ingeniería Agroindustrial"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "de 5-10 semestre", "texto_original": "de 5-10 semestre."}]}]},
+    {"numero": "2026-C1808", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de los posgrados en Psicología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Psicología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1807", "perfiles": [
+      {"orden": 1, "texto_original": "Debe ser estudiante de pregrado de Antropología.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Antropología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1806", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante PEAMA de la sede Tumaco que se encuentre en su etapa de movilidad en la sede Palmira o Medellín con porcentaje de avance igual o mayor a 60%", "abierto_a_todos": null, "sedes": ["Tumaco"], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "PEAMA", "texto_original": "PEAMA"},
+        {"tipo": "avance", "valor": "porcentaje de avance igual o mayor a 60%", "texto_original": "con porcentaje de avance igual o mayor a 60%"}]}]},
+    {"numero": "2026-C1805", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de ingeniería agronómica de la sede Bogotá", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": []}]},
+    {"numero": "2026-C1804", "perfiles": [
+      {"orden": 1, "texto_original": "Perfil 1. Estudiante activo de Ingeniería Agronómica de la sede Bogotá con un avance de carrera entre el 40 y el 60%", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance de carrera entre el 40 y el 60%", "texto_original": "con un avance de carrera entre el 40 y el 60%"}]}]},
+    {"numero": "2026-C1803", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Matemáticas con al menos 7 semestres cursados.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Matemáticas"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "con al menos 7 semestres cursados", "texto_original": "con al menos 7 semestres cursados."}]}]},
+    {"numero": "2026-C1802", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Ciencias de la Computación con al menos 8 semestres cursados.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencias de la Computación"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "con al menos 8 semestres cursados", "texto_original": "con al menos 8 semestres cursados."}]}]},
+    {"numero": "2026-C1801", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante admitido o matriculado en un programa de Maestría o Doctorado en Ingeniería Civil de la Facultad de Ingeniería de la Universidad Nacional de Colombia, Sede Bogotá.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": ["Ingeniería"], "carreras": ["Maestría en Ingeniería Civil", "Doctorado en Ingeniería Civil"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "admitido o matriculado", "texto_original": "admitido o matriculado"}]}]}
+  ]
+}
