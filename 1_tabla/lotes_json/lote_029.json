@@ -1,0 +1,65 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C1750", "perfiles": [
+      {"orden": 1, "texto_original": "Tener la calidad de estudiante de pregrado en Geología de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geología"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Tener la calidad de estudiante", "texto_original": "Tener la calidad de estudiante"}]}]},
+    {"numero": "2026-C1749", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de Ingeniería Mecatrónica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Mecatrónica"], "datos_adicionales": []}]},
+    {"numero": "2026-C1748", "perfiles": [
+      {"orden": 1, "texto_original": "Formación académica: estudiante activo/a de la Maestría en Ciencias Agrarias área de Fitopatología.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ciencias Agrarias"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "área de Fitopatología", "texto_original": "área de Fitopatología"}]}]},
+    {"numero": "2026-C1747", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la maestría en Facultad de Ciencias Agrarias", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Agrarias"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1746", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en economía, con porcentaje de avance del 80% o superior", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Economía"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "porcentaje de avance del 80% o superior", "texto_original": "con porcentaje de avance del 80% o superior"}]}]},
+    {"numero": "2026-C1745", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en estadística de la sede Bogotá", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Estadística"], "datos_adicionales": []}]},
+    {"numero": "2026-C1744", "perfiles": [
+      {"orden": 1, "texto_original": "El estudiante debe estar cursando la carrera de psicología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Psicología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1743", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Maestría en Ciencias Agrarias", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ciencias Agrarias"], "datos_adicionales": []}]},
+    {"numero": "2026-C1742", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de posgrado de cualquier programa curricular.", "abierto_a_todos": "cualquier programa curricular", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1741", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de cualquier programa curricular.", "abierto_a_todos": "cualquier programa curricular", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1740", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del pregrado de Filosofía con un avance cursado de 83%", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filosofía"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance cursado de 83%", "texto_original": "con un avance cursado de 83%"}]}]},
+    {"numero": "2026-C1739", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del pregrado de Filosofía con un avance cursado de 85%", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filosofía"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance cursado de 85%", "texto_original": "con un avance cursado de 85%"}]}]},
+    {"numero": "2026-C1738", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa de Cine y Televisión", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Cine y Televisión"], "datos_adicionales": []}]},
+    {"numero": "2026-C1737", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa de Cine y Televisión", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Cine y Televisión"], "datos_adicionales": []}]},
+    {"numero": "2026-C1736", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Posgrado de la Sede Bogotá de la Facultad de Medicina.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": ["Medicina"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1735", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa de Cine y Televisión, que haya cursado y aprobado los cinco talleres de producción y realización y las asignaturas Sonido 1 y Sonido 2", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Cine y Televisión"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "que haya cursado y aprobado los cinco talleres de producción y realización y las asignaturas Sonido 1 y Sonido 2", "texto_original": "que haya cursado y aprobado los cinco talleres de producción y realización y las asignaturas Sonido 1 y Sonido 2"}]}]},
+    {"numero": "2026-C1734", "perfiles": [
+      {"orden": 1, "texto_original": "INGENIERO QUÍMICO", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "INGENIERO QUÍMICO", "texto_original": "INGENIERO QUÍMICO"}]}]},
+    {"numero": "2026-C1733", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante de ingeniería química activo", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Química"], "datos_adicionales": []}]},
+    {"numero": "2026-C1732", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado del programa curricular de Psicología.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Psicología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1731", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia activo/a en el periodo académico 2026-2S", "abierto_a_todos": "Estudiante de pregrado de la Universidad Nacional de Colombia", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "activo/a en el periodo académico 2026-2S", "texto_original": "activo/a en el periodo académico 2026-2S"},
+        {"tipo": "otro", "valor": "No estar cursando la cátedra en el semestre en curso", "texto_original": "No estar cursando la cátedra en el semestre en curso"}]}]},
+    {"numero": "2026-C1730", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de diseño gráfico", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Diseño Gráfico"], "datos_adicionales": []}]},
+    {"numero": "2026-C1729", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante del programa de Ingenieria de sistemas y computacion de la facultad de ingeniería de la Sede Bogotá", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": ["ingeniería"], "carreras": ["Ingenieria de sistemas y computacion"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "porcentaje de avance igual o supeior al 70%", "texto_original": "porcentaje de avance igual o supeior al 70%"}]}]},
+    {"numero": "2026-C1728", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa de Arquitectura", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Arquitectura"], "datos_adicionales": []}]},
+    {"numero": "2026-C1727", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Facultad de Artes artes plásticas", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes"], "carreras": ["artes plásticas"], "datos_adicionales": []}]},
+    {"numero": "2026-C1726", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas de Admisión PEAMA.", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humanas"], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "de Admisión PEAMA", "texto_original": "de Admisión PEAMA."}]}]}
+  ]
+}
