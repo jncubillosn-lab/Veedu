@@ -1,0 +1,62 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C2300", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de posgrado en Ciencias Agrarias, énfasis en fitopatología,", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ciencias Agrarias", "texto_original": "en Ciencias Agrarias"},
+        {"tipo": "otro", "valor": "énfasis en fitopatología", "texto_original": "énfasis en fitopatología"}]}]},
+    {"numero": "2026-C2299", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa académico de Maestría en Ingeniería", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ingeniería"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "programa académico", "texto_original": "programa académico"}]}]},
+    {"numero": "2026-C2298", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de ingeniería de Sistemas de la sede Bogotá de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Ingeniería de Sistemas"], "datos_adicionales": []}]},
+    {"numero": "2026-C2297", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de Ingeniería Mecatrónica de la sede Bogotá de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Ingeniería Mecatrónica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2296", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa de Ingeniería Mecánica de la universidad Nacional de Colombia - Sede Bogotá", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Ingeniería Mecánica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2295", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Diseño Industrial de la Facultad de Artes", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes"], "carreras": ["Diseño Industrial"], "datos_adicionales": []}]},
+    {"numero": "2026-C2294", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Ingeniería Agronómica sede Medellín", "abierto_a_todos": null, "sedes": ["Medellín"], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2293", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Ingeniería Agronómica sede Medellín", "abierto_a_todos": null, "sedes": ["Medellín"], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2292", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Ingeniería Ambiental sede Medellín", "abierto_a_todos": null, "sedes": ["Medellín"], "facultades": [], "carreras": ["Ingeniería Ambiental"], "datos_adicionales": []}]},
+    {"numero": "2026-C2291", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Ingeniería Agronómica sede Medellín", "abierto_a_todos": null, "sedes": ["Medellín"], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2290", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Ingeniería Agrícola sede Medellín", "abierto_a_todos": null, "sedes": ["Medellín"], "facultades": [], "carreras": ["Ingeniería Agrícola"], "datos_adicionales": []}]},
+    {"numero": "2026-C2289", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Ingeniería Física, sede Medellín.", "abierto_a_todos": null, "sedes": ["Medellín"], "facultades": [], "carreras": ["Ingeniería Física"], "datos_adicionales": []}]},
+    {"numero": "2026-C2288", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de cine y televisión de la sede Bogotá de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Cine y Televisión"], "datos_adicionales": []}]},
+    {"numero": "2026-C2287", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado del programa curricular de Diseño Gráfico", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Diseño Gráfico"], "datos_adicionales": []}]},
+    {"numero": "2026-C2286", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado del programa de Historia de la universidad Nacional de Colombia - Sede Bogotá", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Historia"], "datos_adicionales": []}]},
+    {"numero": "2026-C2285", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de ingeniería agronómica con avance de carrera entre 65% y el 90%", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance de carrera entre 65% y el 90%", "texto_original": "con avance de carrera entre 65% y el 90%"}]}]},
+    {"numero": "2026-C2284", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de ingeniería agronómica con avance de carrera entre 45% y el 64%", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance de carrera entre 45% y el 64%", "texto_original": "con avance de carrera entre 45% y el 64%"}]}]},
+    {"numero": "2026-C2283", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado del programa Ciencias de la Computación o Ingeniería de sistemas de la Universidad Nacional de Colombia, sede Bogotá.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Ciencias de la Computación", "Ingeniería de Sistemas"], "datos_adicionales": []}]},
+    {"numero": "2026-C2282", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de posgrados de Ingeniería o Ciencias Económicas", "abierto_a_todos": null, "sedes": [], "facultades": ["Ingeniería", "Ciencias Económicas"], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "posgrados", "texto_original": "posgrados"}]}]},
+    {"numero": "2026-C2281", "perfiles": [
+      {"orden": 1, "texto_original": "Tener la calidad de Estudiante de Medicina Veterinaria de la Universidad Nacional de Colombia- Sede Bogotá", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Medicina Veterinaria"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Tener la calidad de Estudiante", "texto_original": "Tener la calidad de Estudiante"}]}]},
+    {"numero": "2026-C2280", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de Ingeniería eléctrica o electrónica de la Universidad Nacional de Colombia, sede Bogotá.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Ingeniería Eléctrica", "Ingeniería Electrónica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2279", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de física, ingeniería electrónica o ingeniería eléctrica de la Universidad Nacional de Colombia, sede Bogotá.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Física", "Ingeniería Electrónica", "Ingeniería Eléctrica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2278", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de alguno de los siguientes programas académicos: Maestría en Psicología o Maestría en Sociología o Maestría en Educación de la Facultad de Ciencias Humanas o Maestría en Administración o Maestría en Ciencias Económicas de la Facultad de Ciencias Económicas.", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humanas", "Ciencias Económicas"], "carreras": ["Maestría en Psicología", "Maestría en Sociología", "Maestría en Educación", "Maestría en Administración", "Maestría en Ciencias Económicas"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "alguno de los siguientes programas académicos", "texto_original": "alguno de los siguientes programas académicos"}]}]},
+    {"numero": "2026-C2277", "perfiles": [
+      {"orden": 1, "texto_original": "ESTUDIANTE DE POSGRADO DE DOCTORADO EN DERECHO", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Doctorado en Derecho"], "datos_adicionales": []}]},
+    {"numero": "2026-C2276", "perfiles": [
+      {"orden": 1, "texto_original": "Pregrado en química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Química"], "datos_adicionales": []}]}
+  ]
+}
