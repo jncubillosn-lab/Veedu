@@ -1,0 +1,58 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C1975", "perfiles": [
+      {"orden": 1, "texto_original": "Pregrado en Geografía", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geografía"], "datos_adicionales": []}]},
+    {"numero": "2026-C1974", "perfiles": [
+      {"orden": 1, "texto_original": "Pregrado en Geografía", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geografía"], "datos_adicionales": []}]},
+    {"numero": "2026-C1973", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante regular del programa curricular de Filología e idiomas, de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filología e idiomas"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ser estudiante regular", "texto_original": "Ser estudiante regular"}]}]},
+    {"numero": "2026-C1972", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Ingeniería eléctrica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Eléctrica"], "datos_adicionales": []}]},
+    {"numero": "2026-C1971", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de Ingeniería eléctrica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Eléctrica"], "datos_adicionales": []}]},
+    {"numero": "2026-C1970", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia que pertenezcan a alguno de los programas de pregrado de las facultades de Ciencias Humanas o Artes", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humanas", "Artes"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1969", "perfiles": [
+      {"orden": 1, "texto_original": "Pregrado en Antropología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Antropología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1968", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del pregrado de Odontología de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Odontología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1967", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa de Ingeniería Mecánica o Ingeniería Mecatrónica.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Mecánica", "Ingeniería Mecatrónica"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "o", "texto_original": "o"}]}]},
+    {"numero": "2026-C1966", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Diseño Gráfico, o Artes Plásticas o Cine y Televisión de la Facultad de Artes", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes"], "carreras": ["Diseño Gráfico", "Artes Plásticas", "Cine y Televisión"], "datos_adicionales": []}]},
+    {"numero": "2026-C1965", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas.", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humanas"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1964", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales.", "abierto_a_todos": null, "sedes": [], "facultades": ["Derecho, Ciencias Políticas y Sociales"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1963", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes del pregrado en Artes Plásticas y Diseño Gráfico.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Artes Plásticas", "Diseño Gráfico"], "datos_adicionales": []}]},
+    {"numero": "2026-C1962", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo(a) del pregrado en Ingeniería Mecánica.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Mecánica"], "datos_adicionales": []}]},
+    {"numero": "2026-C1961", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo(a) del pregrado en Ingeniería Mecánica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Mecánica"], "datos_adicionales": []}]},
+    {"numero": "2026-C1960", "perfiles": [
+      {"orden": 1, "texto_original": "Sociología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Sociología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1959", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de posgrado, en áreas relacionadas con las ciencias humanas.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "en áreas relacionadas con las ciencias humanas", "texto_original": "en áreas relacionadas con las ciencias humanas."}]}]},
+    {"numero": "2026-C1958", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia - Facultad de Ciencias Humanas de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humanas"], "carreras": ["Historia"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ser estudiante regular", "texto_original": "Ser estudiante regular"}]}]},
+    {"numero": "2026-C1957", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Facultad de Ciencias Humana,", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humana"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1956", "perfiles": [
+      {"orden": 1, "texto_original": "Programa de maestría en biotecnología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Biotecnología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1955", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas o de la Facultad de Derecho, Ciencias Política y Sociales", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humanas", "Derecho, Ciencias Política y Sociales"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1954", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá,", "abierto_a_todos": "cualquier programa curricular de pregrado", "sedes": ["Bogotá"], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1953", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá,", "abierto_a_todos": "cualquier programa curricular de pregrado", "sedes": ["Bogotá"], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1952", "perfiles": [
+      {"orden": 1, "texto_original": "Medicina Veterinaria", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Medicina Veterinaria"], "datos_adicionales": []}]},
+    {"numero": "2026-C1951", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del pregrado en Derecho", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho"], "datos_adicionales": []}]}
+  ]
+}
