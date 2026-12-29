@@ -1,0 +1,62 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C2225", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Antropología de 7° semestre", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Antropología"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "7° semestre", "texto_original": "de 7° semestre"}]}]},
+    {"numero": "2026-C2224", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del Departamento de Trabajo Social.la", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Departamento de Trabajo Social.la", "texto_original": "Departamento de Trabajo Social.la"}]}]},
+    {"numero": "2026-C2223", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Facultad de Medicina Veterinaria y de Zootecnia de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": ["Medicina Veterinaria y de Zootecnia"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2222", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Facultad de Medicina Veterinaria y de Zootecnia de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": ["Medicina Veterinaria y de Zootecnia"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2221", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de alguno de los siguientes programas: 1. Estudios Literarios 2. Lingüística 3. Español y filología clásica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Estudios Literarios", "Lingüística", "Español y Filología Clásica"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "alguno de los siguientes programas", "texto_original": "alguno de los siguientes programas"}]}]},
+    {"numero": "2026-C2220", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, sede Bogotá.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Ingeniería de Sistemas y Computación"], "datos_adicionales": []}]},
+    {"numero": "2026-C2219", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante de pregrado de Estudios Literarios, Lingüística y español y Filología Clásica de la Universidad Nacional de Colombia, sede Bogotá.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Estudios Literarios", "Lingüística", "Español y Filología Clásica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2218", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de Ingeniería en Sistemas y Computación de la Universidad Nacional de Colombia, sede Bogotá.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Ingeniería en Sistemas y Computación"], "datos_adicionales": []}]},
+    {"numero": "2026-C2217", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de maestría en Ingeniería eléctrica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ingeniería Eléctrica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2216", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Ingeniería electrónica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Electrónica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2215", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del Programa académico: Ingeniería Agrícola o Ingeniería Civil", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agrícola", "Ingeniería Civil"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Programa académico", "texto_original": "Programa académico"}]}]},
+    {"numero": "2026-C2214", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Maestría en Geomatica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Geomática"], "datos_adicionales": []}]},
+    {"numero": "2026-C2213", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Maestría de Automatización Industrial", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría de Automatización Industrial"], "datos_adicionales": []}]},
+    {"numero": "2026-C2212", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del Programa de Terapia Ocupacional", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Terapia Ocupacional"], "datos_adicionales": []}]},
+    {"numero": "2026-C2211", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de pregrado de la Universidad Nacional de Colombia", "abierto_a_todos": "Estudiante activo de pregrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2210", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de posgrado en Humanidades o Ciencias Sociales", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Humanidades o Ciencias Sociales", "texto_original": "en Humanidades o Ciencias Sociales"}]}]},
+    {"numero": "2026-C2209", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Facultad de Medicina Veterinaria y de Zootecnia de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": ["Medicina Veterinaria y de Zootecnia"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2208", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Geología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2207", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Geología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2206", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante de primera matricula del programa Maestría en Interpretación y Pedagogía Instrumental.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Interpretación y Pedagogía Instrumental"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "primera matricula", "texto_original": "de primera matricula"}]}]},
+    {"numero": "2026-C2205", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de posgrado de la Facultad de Ciencias Agrarias.", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Agrarias"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2204", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante Activo del Departamento de Psicología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Departamento de Psicología", "texto_original": "Departamento de Psicología"}]}]},
+    {"numero": "2026-C2203", "perfiles": [
+      {"orden": 1, "texto_original": "Ingeniería Mecánica o Mecatrónica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Mecánica", "Ingeniería Mecatrónica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2202", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de posgrado en Estadística, Economía o Ingeniería.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Estadística", "Economía"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "o Ingeniería", "texto_original": "o Ingeniería"}]}]},
+    {"numero": "2026-C2201", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado programa de Ingeniería Mecatrónica de la Universidad Nacional de Colombia -Sede de La Paz", "abierto_a_todos": null, "sedes": ["La Paz"], "facultades": [], "carreras": ["Ingeniería Mecatrónica"], "datos_adicionales": []}]}
+  ]
+}
