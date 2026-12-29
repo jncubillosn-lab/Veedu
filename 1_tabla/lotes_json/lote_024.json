@@ -1,0 +1,71 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C1875", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del pregrado en Psicología de preferencia con un avance igual o superior al 40% y un P.A.P.A. igual o superior a 3.0.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Psicología"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "de preferencia", "texto_original": "de preferencia"},
+        {"tipo": "avance", "valor": "avance igual o superior al 40%", "texto_original": "con un avance igual o superior al 40%"},
+        {"tipo": "otro", "valor": "P.A.P.A. igual o superior a 3.0", "texto_original": "un P.A.P.A. igual o superior a 3.0."}]}]},
+    {"numero": "2026-C1874", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del pregrado en Psicología de preferencia con un avance igual o superior al 40% y un P.A.P.A. igual o superior a 3.0.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Psicología"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "de preferencia", "texto_original": "de preferencia"},
+        {"tipo": "avance", "valor": "avance igual o superior al 40%", "texto_original": "con un avance igual o superior al 40%"},
+        {"tipo": "otro", "valor": "P.A.P.A. igual o superior a 3.0", "texto_original": "un P.A.P.A. igual o superior a 3.0."}]}]},
+    {"numero": "2026-C1873", "perfiles": [
+      {"orden": 1, "texto_original": "Haber cursado mínimo el 75% de la carrera, preferiblemente de Sociología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Sociología"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "Haber cursado mínimo el 75% de la carrera", "texto_original": "Haber cursado mínimo el 75% de la carrera"},
+        {"tipo": "otro", "valor": "preferiblemente", "texto_original": "preferiblemente"}]}]},
+    {"numero": "2026-C1872", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado del Programas de pregrado de la Facultad de Ingeniería Mecátronica, con un avance inferior al 80% de su programa académico.", "abierto_a_todos": null, "sedes": [], "facultades": ["Ingeniería"], "carreras": ["Ingeniería Mecátronica"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance inferior al 80% de su programa académico", "texto_original": "con un avance inferior al 80% de su programa académico."}]}]},
+    {"numero": "2026-C1871", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de cualquier carrera de la Universidad Nacional sede Bogotá", "abierto_a_todos": "cualquier carrera", "sedes": ["Bogotá"], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1870", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de cualquier carrera de pregrado de la Universidad Nacional de Colombia sede Bogotá", "abierto_a_todos": "cualquier carrera de pregrado", "sedes": ["Bogotá"], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1869", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del programa de Ciencia Política", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencia Política"], "datos_adicionales": []}]},
+    {"numero": "2026-C1868", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del programa de Ciencia Política", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencia Política"], "datos_adicionales": []}]},
+    {"numero": "2026-C1867", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del programa de Ciencia Política", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencia Política"], "datos_adicionales": []}]},
+    {"numero": "2026-C1866", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del programa de Ciencia Política", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencia Política"], "datos_adicionales": []}]},
+    {"numero": "2026-C1865", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de los programas de Ciencia Política o Derecho", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencia Política", "Derecho"], "datos_adicionales": []}]},
+    {"numero": "2026-C1864", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del programa de Ciencia Política", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencia Política"], "datos_adicionales": []}]},
+    {"numero": "2026-C1863", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de diseño gráfico", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Diseño Gráfico"], "datos_adicionales": []}]},
+    {"numero": "2026-C1862", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Ingeniería Electrónica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Electrónica"], "datos_adicionales": []}]},
+    {"numero": "2026-C1861", "perfiles": [
+      {"orden": 1, "texto_original": "Admitido/a a la Especialización en Fotografía 2026-2S", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Especialización en Fotografía"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Admitido/a", "texto_original": "Admitido/a"},
+        {"tipo": "otro", "valor": "2026-2S", "texto_original": "2026-2S"}]}]},
+    {"numero": "2026-C1860", "perfiles": [
+      {"orden": 1, "texto_original": "Tener calidad de estudiante de pregrado en el programa curricular de Derecho sede Bogotá.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Derecho"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Tener calidad de estudiante", "texto_original": "Tener calidad de estudiante"}]}]},
+    {"numero": "2026-C1859", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante matriculado en la Maestrías en Ordenamiento Urbano Regional.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestrías en Ordenamiento Urbano Regional"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ser estudiante matriculado", "texto_original": "Ser estudiante matriculado"}]}]},
+    {"numero": "2026-C1858", "perfiles": [
+      {"orden": 1, "texto_original": "Demostrar formación académica en áreas relacionadas con el curso.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Demostrar formación académica en áreas relacionadas con el curso", "texto_original": "Demostrar formación académica en áreas relacionadas con el curso."}]}]},
+    {"numero": "2026-C1857", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de la Facultad de Artes", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1856", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la carrera de Derecho de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho"], "datos_adicionales": []}]},
+    {"numero": "2026-C1855", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Diseño Gráfico", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Diseño Gráfico"], "datos_adicionales": []}]},
+    {"numero": "2026-C1854", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia, Sede Bogotá, de cualquier programa académico, con un avance del plan de estudios mínimo del 70%.", "abierto_a_todos": "cualquier programa académico", "sedes": ["Bogotá"], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance del plan de estudios mínimo del 70%", "texto_original": "con un avance del plan de estudios mínimo del 70%."}]}]},
+    {"numero": "2026-C1853", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia, Sede Bogotá, de alguno de los siguientes programas: Cine y Televisión, Diseño Gráfico, Artes Plásticas, Artes Visuales o programas afines, con un avance del plan de estudios mínimo del 70%.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Cine y Televisión", "Diseño Gráfico", "Artes Plásticas", "Artes Visuales"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "o programas afines", "texto_original": "o programas afines"},
+        {"tipo": "avance", "valor": "avance del plan de estudios mínimo del 70%", "texto_original": "con un avance del plan de estudios mínimo del 70%."}]}]},
+    {"numero": "2026-C1852", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa académico de Maestría en Ingeniería – Ingeniería de Biosistemas", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ingeniería – Ingeniería de Biosistemas"], "datos_adicionales": []}]},
+    {"numero": "2026-C1851", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa académico de Maestría en Ingeniería – Recursos Hidráulicos o Doctorado en Ingeniería – Ingeniería Civil.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ingeniería – Recursos Hidráulicos", "Doctorado en Ingeniería – Ingeniería Civil"], "datos_adicionales": []}]}
+  ]
+}
