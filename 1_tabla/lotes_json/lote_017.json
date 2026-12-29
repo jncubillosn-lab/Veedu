@@ -1,0 +1,67 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C2050", "perfiles": [
+      {"orden": 1, "texto_original": "Profesional en Comunicación social y periodismo", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Profesional en Comunicación social y periodismo", "texto_original": "Profesional en Comunicación social y periodismo"}]}]},
+    {"numero": "2026-C2049", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado del programa de Arquitectura", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Arquitectura"], "datos_adicionales": []}]},
+    {"numero": "2026-C2048", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante Pregrado de Psicología con un avance superior o igual al 90% y P.A.P.A superior o igual a 4.0.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Psicología"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance superior o igual al 90%", "texto_original": "con un avance superior o igual al 90%"},
+        {"tipo": "otro", "valor": "P.A.P.A superior o igual a 4.0", "texto_original": "y P.A.P.A superior o igual a 4.0."}]}]},
+    {"numero": "2026-C2047", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de la Facultad de Artes", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2046", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de la Facultad de Artes", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2045", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de la Facultad de Artes", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2044", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de la Facultad de Artes", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2043", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Posgrados de la Facultad de Artes", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2042", "perfiles": [
+      {"orden": 1, "texto_original": "Ingeniería civil-agronomía- biología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Civil", "Agronomía", "Biología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2041", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa académico de Ingeniería Electrónica.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Electrónica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2040", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado del programa de Ingeniería Mecatrónica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Mecatrónica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2039", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa académico de Ingeniería Agrícola.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agrícola"], "datos_adicionales": []}]},
+    {"numero": "2026-C2038", "perfiles": [
+      {"orden": 1, "texto_original": "Haber cursado y aprobado la asignatura de la electiva Gramsci (Curso de Contexto «Antonio Gramsci: Subalternidad, hegemonía y autonomía»)", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Haber cursado y aprobado la asignatura de la electiva Gramsci", "texto_original": "Haber cursado y aprobado la asignatura de la electiva Gramsci"},
+        {"tipo": "otro", "valor": "Curso de Contexto «Antonio Gramsci: Subalternidad, hegemonía y autonomía»", "texto_original": "Curso de Contexto «Antonio Gramsci: Subalternidad, hegemonía y autonomía»"}]}]},
+    {"numero": "2026-C2037", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de la Maestría en Estudios Literarios", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Estudios Literarios"], "datos_adicionales": []}]},
+    {"numero": "2026-C2036", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante Activo del Departamento de Psicología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Psicología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2035", "perfiles": [
+      {"orden": 1, "texto_original": "Ciencias humanas, ingenierías o artes", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ciencias humanas, ingenierías o artes", "texto_original": "Ciencias humanas, ingenierías o artes"}]}]},
+    {"numero": "2026-C2034", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en ingeniería eléctrica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Eléctrica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2033", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Ingeniería Eléctrica y/o Electrónica.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Eléctrica", "Ingeniería Electrónica"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "y/o", "texto_original": "y/o"}]}]},
+    {"numero": "2026-C2032", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Ingeniería Eléctrica y/o Electrónica.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Eléctrica", "Ingeniería Electrónica"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "y/o", "texto_original": "y/o"}]}]},
+    {"numero": "2026-C2031", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Ingeniería Eléctrica y/o electrónica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Eléctrica", "Ingeniería Electrónica"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "y/o", "texto_original": "y/o"}]}]},
+    {"numero": "2026-C2030", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo Pregrado en Estudios Literarios", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Estudios Literarios"], "datos_adicionales": []}]},
+    {"numero": "2026-C2029", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante Maestría en psicología preferiblemente de profundización en psicología clínica o línea investigación psicología de la salud.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Psicología"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "preferiblemente de profundización en psicología clínica o línea investigación psicología de la salud", "texto_original": "preferiblemente de profundización en psicología clínica o línea investigación psicología de la salud."}]}]},
+    {"numero": "2026-C2028", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia, preferiblemente vinculado/a a programas de Artes o Diseño Gráfico", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "preferiblemente vinculado/a a programas de Artes o Diseño Gráfico", "texto_original": "preferiblemente vinculado/a a programas de Artes o Diseño Gráfico"}]}]},
+    {"numero": "2026-C2027", "perfiles": [
+      {"orden": 1, "texto_original": "SER ESTUDIANTE DEL PREGRADO DE TRABAJO SOCIAL Y HABER CURSADO EL 70% DE LA CARRERA DE TRABAJO SOCIAL", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Trabajo Social"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "HABER CURSADO EL 70% DE LA CARRERA", "texto_original": "HABER CURSADO EL 70% DE LA CARRERA"}]}]},
+    {"numero": "2026-C2026", "perfiles": [
+      {"orden": 1, "texto_original": "SER ESTUDIANTE DEL PREGRADO DE TRABAJO SOCIAL Y ESTAR EN EL 70% DE AVANCE DEL PLAN DE ESTUDIOS", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Trabajo Social"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "ESTAR EN EL 70% DE AVANCE DEL PLAN DE ESTUDIOS", "texto_original": "ESTAR EN EL 70% DE AVANCE DEL PLAN DE ESTUDIOS"}]}]}
+  ]
+}
