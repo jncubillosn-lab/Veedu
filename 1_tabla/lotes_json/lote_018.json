@@ -1,0 +1,67 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C2025", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de un programa de la facultad de medicina", "abierto_a_todos": null, "sedes": [], "facultades": ["Medicina"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2024", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Facultad de Medicina", "abierto_a_todos": null, "sedes": [], "facultades": ["Medicina"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2023", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de Cine y Televisión que haya cursado y aprobado el 60% de las asignaturas de su plan de estudios.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Cine y Televisión"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "haya cursado y aprobado el 60% de las asignaturas de su plan de estudios", "texto_original": "que haya cursado y aprobado el 60% de las asignaturas de su plan de estudios."}]}]},
+    {"numero": "2026-C2022", "perfiles": [
+      {"orden": 1, "texto_original": "Haber cursado el 70% del programa académico de Diseño Gráfico", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Diseño Gráfico"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "Haber cursado el 70% del programa académico", "texto_original": "Haber cursado el 70% del programa académico"}]}]},
+    {"numero": "2026-C2021", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en fisioterapia, medicina o terapia ocupacional", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Fisioterapia", "Medicina", "Terapia Ocupacional"], "datos_adicionales": []}]},
+    {"numero": "2026-C2020", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de cualquier programa academico de la Facultad de Medicina", "abierto_a_todos": "cualquier programa academico de la Facultad de Medicina", "sedes": [], "facultades": ["Medicina"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2019", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Contaduría Pública de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Contaduría Pública"], "datos_adicionales": []}]},
+    {"numero": "2026-C2018", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de Ingeniería de Sistemas o afines de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería de Sistemas"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "o afines", "texto_original": "o afines"}]}]},
+    {"numero": "2026-C2017", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de Ingeniería de industrial o administración de empresas o afines de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Industrial", "Administración de Empresas"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "o afines", "texto_original": "o afines"}]}]},
+    {"numero": "2026-C2016", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa de Pregrado en Psicología con un porcentaje de avance igual o superior al 85%.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Psicología"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "porcentaje de avance igual o superior al 85%", "texto_original": "con un porcentaje de avance igual o superior al 85%"}]}]},
+    {"numero": "2026-C2015", "perfiles": [
+      {"orden": 1, "texto_original": "Pregrado en Antropología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Antropología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2014", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas con avance de carrera superior al 70%. Séptimo semestre en adelante.", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humanas"], "carreras": [], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance de carrera superior al 70%", "texto_original": "con avance de carrera superior al 70%."},
+        {"tipo": "otro", "valor": "Séptimo semestre en adelante", "texto_original": "Séptimo semestre en adelante."}]}]},
+    {"numero": "2026-C2013", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Doctorado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Doctorado en Ingeniería de Sistemas y Computación"], "datos_adicionales": []}]},
+    {"numero": "2026-C2012", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante regular de cualquier carrera de la Facultad de Ciencias Humanas, de la Universidad Nacional de Colombia.", "abierto_a_todos": "cualquier carrera de la Facultad de Ciencias Humanas", "sedes": [], "facultades": ["Ciencias Humanas"], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ser estudiante regular", "texto_original": "Ser estudiante regular"}]}]},
+    {"numero": "2026-C2011", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de pregrado.", "abierto_a_todos": "Ser estudiante activo de pregrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2010", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa de Ingeniería Eletrónica.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Eletrónica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2009", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Pregrado de Biología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Biología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2008", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Farmacia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Farmacia"], "datos_adicionales": []}]},
+    {"numero": "2026-C2007", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Maestría en Estadística", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Estadística"], "datos_adicionales": []}]},
+    {"numero": "2026-C2006", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Ingeniería Mecatrónica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Mecatrónica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2005", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado activo en Física con un porcentaje de avance de al menos el 55%", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Física"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "porcentaje de avance de al menos el 55%", "texto_original": "con un porcentaje de avance de al menos el 55%"}]}]},
+    {"numero": "2026-C2004", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de posgrado activo en la Maestría en Ciencias - Física", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ciencias - Física"], "datos_adicionales": []}]},
+    {"numero": "2026-C2003", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de cualquier programa de pregrado de la Sede Bogotá", "abierto_a_todos": "cualquier programa de pregrado", "sedes": ["Bogotá"], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2002", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de Pregrado, preferiblemente con experiencia en acompañamiento estudiantil y espacios de asesoría y guía en el proceso de admisión.", "abierto_a_todos": "Estudiantes de Pregrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "preferiblemente con experiencia en acompañamiento estudiantil y espacios de asesoría y guía en el proceso de admisión", "texto_original": "preferiblemente con experiencia en acompañamiento estudiantil y espacios de asesoría y guía en el proceso de admisión."}]}]},
+    {"numero": "2026-C2001", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Ingeniería Agrícola (PEAMA o PAET), oriundo de la sede Tumaco que esté cursando materias en la Sede Palmira.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agrícola"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "(PEAMA o PAET)", "texto_original": "(PEAMA o PAET)"},
+        {"tipo": "otro", "valor": "oriundo de la sede Tumaco", "texto_original": "oriundo de la sede Tumaco"},
+        {"tipo": "otro", "valor": "que esté cursando materias en la Sede Palmira", "texto_original": "que esté cursando materias en la Sede Palmira."}]}]}
+  ]
+}
