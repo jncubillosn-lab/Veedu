@@ -1,0 +1,36 @@
+name: Integridad de la base (1_tabla)
+
+on:
+  push:
+    paths:
+      - "1_tabla/**"
+      - ".github/workflows/integridad.yml"
+  pull_request:
+    paths:
+      - "1_tabla/**"
+      - ".github/workflows/integridad.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  integridad:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Obtener el repositorio
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pruebas de integridad de la base
+        run: python3 1_tabla/db/integridad.py
+
+      - name: Controles de calidad (estructura y textos literales)
+        run: python3 1_tabla/db/validar.py
