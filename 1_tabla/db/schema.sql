@@ -32,7 +32,7 @@ CREATE TABLE IF NOT EXISTS carreras (
 -- Sede por defecto de todos los registros: Bogotá.
 INSERT OR IGNORE INTO sedes (nombre) VALUES ('Bogotá');
 
--- Lotes de hasta 25 convocatorias. Quedan 'abierto' al cargar y 'cerrado' cuando todas tienen sus perfiles.
+-- Lotes de hasta 25 convocatorias. Quedan 'abierto' al cargar y 'cerrado' cuando todas tienen sus perfiles, completos o etiquetados.
 CREATE TABLE IF NOT EXISTS lotes (
     id                    INTEGER PRIMARY KEY,
     numero_lote           INTEGER NOT NULL UNIQUE,
@@ -44,9 +44,9 @@ CREATE TABLE IF NOT EXISTS lotes (
 
 -- Una fila por número de convocatoria (ID).
 CREATE TABLE IF NOT EXISTS convocatorias (
-    numero                    TEXT PRIMARY KEY,        -- p. ej. 2026-C2451
-    anio                      INTEGER NOT NULL,        -- derivado del número
-    consecutivo               INTEGER NOT NULL,        -- derivado del número
+    numero                    TEXT PRIMARY KEY,        -- p. ej. 2026-C2451; si está mal escrito, tal como aparece
+    anio                      INTEGER,                 -- derivado del número; vacío si el número no es válido
+    consecutivo               INTEGER,                 -- derivado del número; vacío si el número no es válido
     tipo                      TEXT,                    -- Pregrado / Posgrado
     estado                    TEXT,                    -- Abierta / Cerrada
     correo_responsable        TEXT,
@@ -66,11 +66,23 @@ CREATE TABLE IF NOT EXISTS convocatorias (
 
 CREATE INDEX IF NOT EXISTS idx_convocatorias_orden ON convocatorias (anio DESC, consecutivo DESC);
 
+-- Etiquetas. Ninguna convocatoria se rechaza: se carga lo disponible y se dice qué falta.
+--   informacion_incompleta:   a la tabla le falta un dato básico, o el número está mal escrito.
+--   transcripcion_incompleta: el dato está escrito en la tabla, pero la lectura no lo recogió.
+CREATE TABLE IF NOT EXISTS etiquetas (
+    id                    INTEGER PRIMARY KEY,
+    convocatoria_numero   TEXT NOT NULL REFERENCES convocatorias(numero) ON DELETE CASCADE,
+    etiqueta              TEXT NOT NULL CHECK (etiqueta IN ('informacion_incompleta', 'transcripcion_incompleta')),
+    detalle               TEXT NOT NULL,
+    UNIQUE (convocatoria_numero, etiqueta, detalle)
+);
+
 -- Perfiles buscados. Una convocatoria puede tener varios perfiles (Perfil 1º, 2º, ...).
 CREATE TABLE IF NOT EXISTS perfiles (
     id                    INTEGER PRIMARY KEY,
     convocatoria_numero   TEXT NOT NULL REFERENCES convocatorias(numero) ON DELETE CASCADE,
     orden                 INTEGER NOT NULL DEFAULT 1,
+    abierto_a_todos       INTEGER NOT NULL DEFAULT 0 CHECK (abierto_a_todos IN (0, 1)),  -- no exige una carrera
     UNIQUE (convocatoria_numero, orden)
 );
 
@@ -111,7 +123,7 @@ CREATE TABLE IF NOT EXISTS adendas (
     fila_origen           INTEGER NOT NULL
 );
 
--- Anomalías. Sin llave foránea: también registra filas sin número válido.
+-- Anomalías. Sin llave foránea: también registra filas que no son una convocatoria.
 CREATE TABLE IF NOT EXISTS anomalias (
     id                    INTEGER PRIMARY KEY,
     convocatoria_numero   TEXT NOT NULL DEFAULT '',

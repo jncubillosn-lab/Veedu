@@ -34,7 +34,7 @@ Los encabezados de la hoja se renombran en la base. Cada copia en `respaldo` usa
 
 | Encabezado en la hoja | Campo en `respaldo` | Tratamiento en la capa principal |
 |---|---|---|
-| Número de convocatoria | `numero` | ID; se derivan `anio` y `consecutivo` |
+| Número de convocatoria | `numero` | ID; se derivan `anio` y `consecutivo` (vacíos si está mal escrito) |
 | "Coordinacion Pregrado de Diseno Grafico" (Abiertas, contiene el número y el enlace) | `numero` | igual que el anterior |
 | Número de convocatoria (última columna de Abiertas) | `numero_columna_final` | se compara con el número; si difiere, anomalía |
 | Tipo de convocatoria / Programa | `tipo` | Pregrado o Posgrado ("Pregado" y "Postgrado" se ajustan). Otro texto: vacío y anomalía |
@@ -56,12 +56,18 @@ Los enlaces se copian además como `<campo>_enlace`.
 2. **Nivel:** "Nivel central Sede Bogotá" y "Nivel Nacional" van en `nivel_gasto`, no como sede ni facultad.
 3. **Número repetido** (en ambas hojas o dos veces en una): una sola convocatoria. Principal: la fila de Cerradas; si ambas están en la misma hoja, la primera. Se guardan las copias de todas las filas y una anomalía con los campos que difieren.
 4. **Orden:** de la convocatoria más reciente a la más antigua.
-5. **Lotes de 25:** un lote queda `abierto` al cargarse y `cerrado` cuando sus convocatorias tienen perfiles. No se carga otro mientras haya uno abierto.
+5. **Lotes de 25:** un lote queda `abierto` al cargarse y `cerrado` cuando sus convocatorias tienen perfiles, completos o etiquetados. No se carga otro mientras haya uno abierto.
 6. **Sin juicios:** se registra lo escrito.
 7. **Fechas:** una fecha inexistente, sin año, o a más de un año del año del número queda vacía, con anomalía.
 8. **Departamentos y unidades** que ordenan gasto sin nombrar una facultad: van en `nivel_gasto`.
-9. **Todo se recoge:** no se acepta un perfil sin datos ni una celda con partes sin recoger. Lo que falte se corrige antes de cerrar el lote.
-10. **Filas sin número válido:** no se cargan como convocatoria. Su texto y sus enlaces quedan en la anomalía `numero_invalido`.
+9. **Ninguna convocatoria se rechaza.** Si está publicada en la tabla, está en la base, con todo lo disponible y validado.
+   - Un dato que el texto no respalda no se carga; queda en la anomalía `dato_descartado`.
+   - `informacion_incompleta`: falta un dato básico en la tabla, o el número está mal escrito.
+   - `transcripcion_incompleta`: el dato está escrito, pero la lectura no lo recogió o no lo pudo normalizar. Incluye el texto.
+   - Las etiquetas no impiden cerrar el lote. Al cerrarlo se informa cuántas hay y cuáles son.
+10. **Información básica:** número, tipo (pregrado o posgrado), dependencia responsable, estado, correo del responsable, fecha de publicación y fecha de cierre.
+11. **Número mal escrito:** se conserva tal como está, sin corregirlo. Sin número, la convocatoria se identifica por su hoja y fila. Una fila que solo tiene el estado no es una convocatoria: queda en la anomalía `fila_sin_convocatoria`.
+12. **Abierta a todos los estudiantes:** si el texto no exige una carrera, el perfil lleva `abierto_a_todos`. No es información incompleta.
 
 ## 5. Inferencia de facultad y sede
 

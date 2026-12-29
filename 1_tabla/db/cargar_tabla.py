@@ -12,6 +12,7 @@ Uso:
 Comportamiento:
 - Toma las convocatorias que aún no están en la base, de la más reciente a la más antigua.
 - No crea un lote nuevo mientras haya uno 'abierto' (sin perfiles ingeridos).
+- Ninguna convocatoria se rechaza: si le falta información básica, se carga con una etiqueta.
 - Un número repetido queda en una sola convocatoria; se guardan las copias de todas sus filas.
 """
 
@@ -65,6 +66,11 @@ FACULTADES = (
     "Facultad de Medicina Veterinaria y de Zootecnia",
     "Facultad de Odontología",
 )
+
+# Información básica de una convocatoria, además del número: nombre -> columna de la tabla.
+BASICOS = {"tipo": "tipo", "dependencia responsable": "facultad_gasto", "estado": "estado",
+           "correo del responsable": "correo_responsable", "fecha de publicación": "fecha_publicacion",
+           "fecha de cierre": "fecha_cierre"}
 
 RE_NUMERO = re.compile(r"^(\d{4})-C(\d+)$")
 RE_OTRA_SEDE = re.compile(r"\bsede\s+(de\s+)?(la paz|medellin|manizales|palmira|orinoquia|amazonia|caribe|tumaco)\b")
@@ -213,14 +219,19 @@ def leer_fuentes(rutas: list[pathlib.Path]) -> list[tuple[str, int, list[Celda]]
 @dataclass
 class Registro:
     numero: str
-    anio: int
-    consecutivo: int
+    anio: int | None                # None si el número no es válido
+    consecutivo: int | None
     hoja: str
     fila: int
     celdas: dict[str, Celda]
     datos: dict[str, str | None] = field(default_factory=dict)
     anomalias: list[tuple[str, str]] = field(default_factory=list)   # (tipo, descripción)
+    etiquetas: list[tuple[str, str]] = field(default_factory=list)   # (etiqueta, detalle)
     otras_filas: list["Registro"] = field(default_factory=list)
+
+    def orden(self) -> tuple[int, int]:
+        """Para ordenar por fecha. Sin número válido se usa el año de publicación."""
+        return self.anio or int((self.datos.get("fecha_publicacion") or "0")[:4]), self.consecutivo or 0
 
     def copias(self) -> list[tuple[str, str, str, int]]:
         """(campo, texto, hoja, fila) de todas las celdas y enlaces de todas sus filas."""
@@ -233,18 +244,23 @@ class Registro:
 
 
 def construir_registro(hoja: str, fila: int, celdas_fila: list[Celda]) -> Registro | str:
-    """Devuelve el Registro, o el texto de la anomalía si no tiene número válido."""
+    """Devuelve el Registro, o el texto de la anomalía si la fila no es una convocatoria.
+
+    Un número mal escrito se conserva tal como está. Sin número, se identifica por hoja y fila.
+    """
     celdas = {campo: (celdas_fila[i] if i < len(celdas_fila) else Celda())
               for campo, i in COLUMNAS[hoja].items()}
     numero = limpiar(celdas["numero"].texto)
     m = RE_NUMERO.match(numero)
-    if not m:
-        contenido = " | ".join(limpiar(c.texto) for c in celdas_fila)
-        enlaces = " | ".join(e for c in celdas_fila for e in c.enlaces) or "ninguno"
-        return (f"Número de convocatoria no reconocido: '{numero}'. Copia de la fila: {contenido}. "
-                f"Enlaces: {enlaces}")
+    if not numero and not any(limpiar(c.texto) for campo, c in celdas.items() if campo != "estado"):
+        return f"Fila sin convocatoria. Contenido: '{limpiar(celdas['estado'].texto)}'"
 
-    r = Registro(numero, int(m.group(1)), int(m.group(2)), hoja, fila, celdas)
+    r = Registro(numero or f"Sin número ({hoja}, fila {fila})", int(m.group(1)) if m else None,
+                 int(m.group(2)) if m else None, hoja, fila, celdas)
+    if not m:
+        detalle = f"número de convocatoria: escrito '{numero}'" if numero else "número de convocatoria: vacío en la tabla"
+        r.anomalias.append(("numero_invalido", detalle))
+        r.etiquetas.append(("informacion_incompleta", detalle))
     texto = {campo: c.texto for campo, c in celdas.items()}
 
     final = limpiar(texto.get("numero_columna_final", numero))
@@ -262,7 +278,7 @@ def construir_registro(hoja: str, fila: int, celdas_fila: list[Celda]) -> Regist
         celda = celdas[campo]
         valor = (fecha_de_serial(celda.numero, con_hora) if celda.numero is not None
                  else normalizar_fecha(celda.texto))
-        if valor and abs(int(valor[:4]) - r.anio) > 1:
+        if valor and r.anio and abs(int(valor[:4]) - r.anio) > 1:
             r.anomalias.append(("fecha_fuera_de_rango", f"{campo}: '{limpiar(celda.texto)}'"))
             valor = None
         elif valor is None and limpiar(celda.texto):
@@ -273,6 +289,13 @@ def construir_registro(hoja: str, fila: int, celdas_fila: list[Celda]) -> Regist
         r.anomalias.append(("cierre_antes_de_publicacion", f"publicación {publicacion}, cierre {cierre}"))
 
     r.datos["facultad_gasto"], r.datos["nivel_gasto"] = clasificar_gasto(texto["facultad_gasto"])
+
+    for nombre, campo in BASICOS.items():
+        escrito = limpiar(texto[campo])
+        if not escrito:
+            r.etiquetas.append(("informacion_incompleta", f"{nombre}: vacío en la tabla"))
+        elif not (r.datos.get(campo) or campo == "facultad_gasto"):
+            r.etiquetas.append(("transcripcion_incompleta", f"{nombre}: escrito '{escrito}', no se pudo normalizar"))
 
     for campo in ("facultad_gasto", "programa_curricular"):
         if RE_OTRA_SEDE.search(clave(texto[campo])):
@@ -314,12 +337,12 @@ def combinar(registros: list[Registro]) -> list[Registro]:
             principal.anomalias.append((tipo, f"Filas: {filas}. Campos que difieren: "
                                               f"{', '.join(distintos) or 'ninguno'}"))
         finales.append(principal)
-    finales.sort(key=lambda r: (r.anio, r.consecutivo), reverse=True)
+    finales.sort(key=Registro.orden, reverse=True)
     return finales
 
 
 def preparar(rutas: list[pathlib.Path]) -> tuple[list[Registro], list[tuple[str, str, int]]]:
-    """Lee la fuente y devuelve (convocatorias únicas ordenadas, filas sin número válido)."""
+    """Lee la fuente y devuelve (convocatorias únicas ordenadas, filas que no son convocatoria)."""
     registros, invalidas = [], []
     for hoja, fila, celdas in leer_fuentes(rutas):
         r = construir_registro(hoja, fila, celdas)
@@ -368,6 +391,11 @@ def anotar(con: sqlite3.Connection, numero: str, tipo: str, descripcion: str,
                 "VALUES (?, ?, ?, ?, ?)", (numero, tipo, descripcion, hoja, fila))
 
 
+def etiquetar(con: sqlite3.Connection, numero: str, etiqueta: str, detalle: str) -> None:
+    con.execute("INSERT OR IGNORE INTO etiquetas (convocatoria_numero, etiqueta, detalle) VALUES (?, ?, ?)",
+                (numero, etiqueta, detalle))
+
+
 def insertar(con: sqlite3.Connection, r: Registro, lote_id: int) -> None:
     sede = id_sede(con, SEDE_DEFECTO)
     d = r.datos
@@ -391,6 +419,8 @@ def insertar(con: sqlite3.Connection, r: Registro, lote_id: int) -> None:
                     (r.numero, texto, hoja, fila))
     for tipo, descripcion in r.anomalias:
         anotar(con, r.numero, tipo, descripcion, r.hoja, r.fila)
+    for etiqueta, detalle in r.etiquetas:
+        etiquetar(con, r.numero, etiqueta, detalle)
 
 
 def cargar(rutas: list[pathlib.Path], ruta_db: pathlib.Path, cantidad_lotes: int) -> None:
@@ -403,7 +433,7 @@ def cargar(rutas: list[pathlib.Path], ruta_db: pathlib.Path, cantidad_lotes: int
     pendientes = [r for r in finales if r.numero not in cargadas]
     with con:
         for descripcion, hoja, fila in invalidas:
-            anotar(con, "", "numero_invalido", descripcion, hoja, fila)
+            anotar(con, "", "fila_sin_convocatoria", descripcion, hoja, fila)
     print(f"En la fuente: {len(finales)} convocatorias. Pendientes de cargar: {len(pendientes)}.")
 
     for _ in range(cantidad_lotes):
