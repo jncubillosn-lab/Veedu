@@ -1,0 +1,76 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C1950", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del programa de pregrado en Derecho.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho"], "datos_adicionales": []}]},
+    {"numero": "2026-C1949", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del pregrado en Derecho.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho"], "datos_adicionales": []}]},
+    {"numero": "2026-C1948", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante matriculado en el pregrado en Derecho en el semestre 2026-2S", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "en el semestre 2026-2S", "texto_original": "en el semestre 2026-2S"},
+        {"tipo": "otro", "valor": "Haber cursado y aprobado las siguientes asignaturas: teoría constitucional, teoría y filosofía del derecho, derecho constitucional colombiano.", "texto_original": "Haber cursado y aprobado las siguientes asignaturas: teoría constitucional, teoría y filosofía del derecho, derecho constitucional colombiano."}]}]},
+    {"numero": "2026-C1947", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del pregrado en Derecho en el semestre 2026-2S", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "en el semestre 2026-2S", "texto_original": "en el semestre 2026-2S"}]}]},
+    {"numero": "2026-C1946", "perfiles": [
+      {"orden": 1, "texto_original": "Medicina Veterinaria, estudiante de que haya cursado y aprobado medicina interna de rumiantes", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Medicina Veterinaria"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "que haya cursado y aprobado medicina interna de rumiantes", "texto_original": "que haya cursado y aprobado medicina interna de rumiantes"}]}]},
+    {"numero": "2026-C1945", "perfiles": [
+      {"orden": 1, "texto_original": "Un o una estudiante de pregrado del programa de Derecho que tenga interés en afianzar sus conocimientos en Derecho de Familia e Infancia y Adolescencia, con disposición para el trabajo en equipo, alto grado de responsabilidad, seriedad y honestidad.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Haber cursado con una nota final igual o superior a 3.5 el curso de Políticas Públicas de Familia con la profesora Paola Marcela Gómez Molina, Teoría General del Proceso, Derecho Procesal Civil, Contratos y Derechos Reales", "texto_original": "Haber cursado con una nota final igual o superior a 3.5 el curso de Políticas Públicas de Familia con la profesora Paola Marcela Gómez Molina, Teoría General del Proceso, Derecho Procesal Civil, Contratos y Derechos Reales."},
+        {"tipo": "otro", "valor": "El o la estudiante cuente con disponibilidad en su horario para asistir a todas las clases del semestre, los días jueves y viernes de 7:00 a 9:00 a.m.", "texto_original": "El o la estudiante cuente con disponibilidad en su horario para asistir a todas las clases del semestre, los días jueves y viernes de 7:00 a 9:00 a.m."}]}]},
+    {"numero": "2026-C1944", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del pregrado en Derecho en el semestre 2026-2S", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "en el semestre 2026-2S", "texto_original": "en el semestre 2026-2S"},
+        {"tipo": "otro", "valor": "Preferiblemente haber cursado y aprobado las siguientes asignaturas", "texto_original": "Preferiblemente haber cursado y aprobado las siguientes asignaturas"},
+        {"tipo": "otro", "valor": "Teoría constitucional", "texto_original": "Teoría constitucional"},
+        {"tipo": "otro", "valor": "Teoría y filosofía del derecho", "texto_original": "Teoría y filosofía del derecho"},
+        {"tipo": "otro", "valor": "Derecho constitucional colombiano", "texto_original": "Derecho constitucional colombiano"}]}]},
+    {"numero": "2026-C1943", "perfiles": [
+      {"orden": 1, "texto_original": "Tener la calidad de Estudiante de Medicina Veterinaria de la Universidad Nacional de Colombia- Sede Bogotá", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Medicina Veterinaria"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Tener la calidad de Estudiante", "texto_original": "Tener la calidad de Estudiante"}]}]},
+    {"numero": "2026-C1942", "perfiles": [
+      {"orden": 1, "texto_original": "Programa de Antropología con 60% de avance en el plan de estudios", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Antropología"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "60% de avance en el plan de estudios", "texto_original": "con 60% de avance en el plan de estudios"}]}]},
+    {"numero": "2026-C1941", "perfiles": [
+      {"orden": 1, "texto_original": "estudiante de medicina veterinaria", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Medicina Veterinaria"], "datos_adicionales": []}]},
+    {"numero": "2026-C1940", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa de pregrado en Filosofía", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filosofía"], "datos_adicionales": []}]},
+    {"numero": "2026-C1939", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Maestría en Ciencia y Tecnología de los Alimentos", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ciencia y Tecnología de los Alimentos"], "datos_adicionales": []}]},
+    {"numero": "2026-C1938", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de posgrado en Derecho de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho"], "datos_adicionales": []}]},
+    {"numero": "2026-C1937", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Derecho de la Universidad Nacional de Colombia, preferiblemente con un porcentaje de avance del 70% o superior.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "preferiblemente con un porcentaje de avance del 70% o superior", "texto_original": "preferiblemente con un porcentaje de avance del 70% o superior."}]}]},
+    {"numero": "2026-C1936", "perfiles": [
+      {"orden": 1, "texto_original": "Tener la calidad de estudiante de pregrado en Derecho de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Tener la calidad de estudiante", "texto_original": "Tener la calidad de estudiante"}]}]},
+    {"numero": "2026-C1935", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de Pregrado de la carrera de Estudios Literarios de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Estudios Literarios"], "datos_adicionales": []}]},
+    {"numero": "2026-C1934", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de Pregrado de la Universidad Nacional de Colombia - sede de La Paz", "abierto_a_todos": "Estudiantes de Pregrado", "sedes": ["La Paz"], "facultades": [], "carreras": [], "datos_adicionales": []},
+      {"orden": 2, "texto_original": "Tener un P.A.P.A igual o superior a 3.0", "abierto_a_todos": null, "sedes": ["La Paz"], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Tener un P.A.P.A igual o superior a 3.0", "texto_original": "Tener un P.A.P.A igual o superior a 3.0"}]}]},
+    {"numero": "2026-C1933", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de Pregrado de la Universidad Nacional de Colombia - sede de La Paz", "abierto_a_todos": "Estudiantes de Pregrado", "sedes": ["La Paz"], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1932", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de pregrado de la sede Bogotá con el 80% de avance en su plan de estudios.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "avance", "valor": "con el 80% de avance en su plan de estudios", "texto_original": "con el 80% de avance en su plan de estudios."}]}]},
+    {"numero": "2026-C1931", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de pregrado de la sede Bogotá con el 70% de avance en su plan de estudios.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "avance", "valor": "con el 70% de avance en su plan de estudios", "texto_original": "con el 70% de avance en su plan de estudios."}]}]},
+    {"numero": "2026-C1930", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo(a) de la Maestría en Museología y Gestión del Patrimonio de la Universidad Nacional de Colombia, con P.A.P.A. igual o superior a 4.0", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Museología y Gestión del Patrimonio"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "con P.A.P.A. igual o superior a 4.0", "texto_original": "con P.A.P.A. igual o superior a 4.0"}]}]},
+    {"numero": "2026-C1929", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante matriculado en Pregrado en Derecho 2026-2S", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "2026-2S", "texto_original": "2026-2S"}]}]},
+    {"numero": "2026-C1928", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de posgrado de la sede Bogotá de la Facultad de Medicina o Ciencias o Enfermería, con el 25% de avance en su plan de estudios.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": ["Medicina", "Ciencias", "Enfermería"], "carreras": [], "datos_adicionales": [
+        {"tipo": "avance", "valor": "con el 25% de avance en su plan de estudios", "texto_original": "con el 25% de avance en su plan de estudios."}]}]},
+    {"numero": "2026-C1927", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Psicología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Psicología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1926", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Pregrado de la Facultad de Ciencias Humanas", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humanas"], "carreras": [], "datos_adicionales": []}]}
+  ]
+}
