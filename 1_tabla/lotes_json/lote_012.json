@@ -1,0 +1,80 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C2175", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa de Biología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Biología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2174", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del pregrado en arquitectura", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Arquitectura"], "datos_adicionales": []}]},
+    {"numero": "2026-C2173", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del pregrado en arquitectura", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Arquitectura"], "datos_adicionales": []}]},
+    {"numero": "2026-C2172", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Pregrado en Ingeniería de Sistemas y Computación.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería de Sistemas y Computación"], "datos_adicionales": []}]},
+    {"numero": "2026-C2171", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Pregrado de la Facultad de Ingeniería.", "abierto_a_todos": null, "sedes": [], "facultades": ["Ingeniería"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2170", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Facultad de Ciencias, con porcentaje de avance de carrera entre 85% y 99%, con certificado de nivel de inglés mínimo B2 (se aceptará la aprobación de los programas Explora UN Mundo e Intensive English Program). Experiencia certificada en actividades de internacionalización. Excelente manejo del paquete Office, y conocimientos en lenguajes de programación.", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias"], "carreras": [], "datos_adicionales": [
+        {"tipo": "avance", "valor": "porcentaje de avance de carrera entre 85% y 99%", "texto_original": "con porcentaje de avance de carrera entre 85% y 99%"},
+        {"tipo": "otro", "valor": "certificado de nivel de inglés mínimo B2", "texto_original": "con certificado de nivel de inglés mínimo B2"},
+        {"tipo": "otro", "valor": "se aceptará la aprobación de los programas Explora UN Mundo e Intensive English Program", "texto_original": "se aceptará la aprobación de los programas Explora UN Mundo e Intensive English Program"},
+        {"tipo": "otro", "valor": "Experiencia certificada en actividades de internacionalización", "texto_original": "Experiencia certificada en actividades de internacionalización."},
+        {"tipo": "habilidad", "valor": "manejo del paquete Office", "texto_original": "Excelente manejo del paquete Office"},
+        {"tipo": "habilidad", "valor": "conocimientos en lenguajes de programación", "texto_original": "conocimientos en lenguajes de programación."}]}]},
+    {"numero": "2026-C2169", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de química con avance superior al 60% con experiencia en procesos de compras y trámites administrativos.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Química"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance superior al 60%", "texto_original": "con avance superior al 60%"},
+        {"tipo": "otro", "valor": "experiencia en procesos de compras y trámites administrativos", "texto_original": "con experiencia en procesos de compras y trámites administrativos."}]}]},
+    {"numero": "2026-C2168", "perfiles": [
+      {"orden": 1, "texto_original": "QUÍMICO, ESTUDIANTE DE MAESTRÍA EN QUÍMICA O AFINES", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Química"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "QUÍMICO", "texto_original": "QUÍMICO"},
+        {"tipo": "otro", "valor": "afines", "texto_original": "O AFINES"}]}]},
+    {"numero": "2026-C2167", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante fonoaudiología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Fonoaudiología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2166", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de pregrado de la Facultad de Artes", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2165", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado con porcentaje de avance de carrera entre 85% y 99%,", "abierto_a_todos": "Estudiante de pregrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "avance", "valor": "porcentaje de avance de carrera entre 85% y 99%", "texto_original": "con porcentaje de avance de carrera entre 85% y 99%"}]}]},
+    {"numero": "2026-C2164", "perfiles": [
+      {"orden": 1, "texto_original": "Ciencias Humanas y Sociales, incluyendo programas académicos de Sociología, Antropología, Trabajo Social, Historia, Filosofía, Estudios Políticos, Geografía, Lingüística, Estudios Culturales y demás disciplinas afines", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Sociología", "Antropología", "Trabajo Social", "Historia", "Filosofía", "Estudios Políticos", "Geografía", "Lingüística", "Estudios Culturales"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ciencias Humanas y Sociales", "texto_original": "Ciencias Humanas y Sociales"},
+        {"tipo": "otro", "valor": "incluyendo programas académicos", "texto_original": "incluyendo programas académicos de"},
+        {"tipo": "otro", "valor": "y demás disciplinas afines", "texto_original": "y demás disciplinas afines"}]}]},
+    {"numero": "2026-C2163", "perfiles": [
+      {"orden": 1, "texto_original": "Ciencias Humanas y Socialesy demás disciplinas afines, orientadas al análisis de las dinámicas sociales, políticas, culturales y territoriales, la investigación interdisciplinaria y la comprensión crítica de las problemáticas contemporáneas.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ciencias Humanas y Socialesy demás disciplinas afines", "texto_original": "Ciencias Humanas y Socialesy demás disciplinas afines"},
+        {"tipo": "otro", "valor": "orientadas al análisis de las dinámicas sociales, políticas, culturales y territoriales", "texto_original": "orientadas al análisis de las dinámicas sociales, políticas, culturales y territoriales"},
+        {"tipo": "otro", "valor": "la investigación interdisciplinaria y la comprensión crítica de las problemáticas contemporáneas", "texto_original": "la investigación interdisciplinaria y la comprensión crítica de las problemáticas contemporáneas."}]}]},
+    {"numero": "2026-C2162", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de biología matriculado en el semestre II de 2026", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Biología"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "matriculado en el semestre II de 2026", "texto_original": "matriculado en el semestre II de 2026"}]}]},
+    {"numero": "2026-C2161", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de ingeniería electrónica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Electrónica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2160", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de ingeniería eléctrica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Eléctrica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2159", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de ingenieria agronomica conun avance de carrera mayor al 75%", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance de carrera mayor al 75%", "texto_original": "conun avance de carrera mayor al 75%"}]}]},
+    {"numero": "2026-C2158", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante Posgrado de Psicología con un avance superior o igual al 20% y P.A.P.A superior o igual a 4.5.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Psicología"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance superior o igual al 20%", "texto_original": "con un avance superior o igual al 20%"},
+        {"tipo": "otro", "valor": "P.A.P.A superior o igual a 4.5", "texto_original": "y P.A.P.A superior o igual a 4.5."}]}]},
+    {"numero": "2026-C2157", "perfiles": [
+      {"orden": 1, "texto_original": "Área de Matemáticas", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Área de Matemáticas", "texto_original": "Área de Matemáticas"}]}]},
+    {"numero": "2026-C2156", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería de Sistemas y Computación"], "datos_adicionales": []}]},
+    {"numero": "2026-C2155", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Maestría en Psicología con un porcentaje de avance igual o superior al 20%.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Psicología"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "porcentaje de avance igual o superior al 20%", "texto_original": "con un porcentaje de avance igual o superior al 20%"}]}]},
+    {"numero": "2026-C2154", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de postgrado en: Especialización en Análisis Espacial o Especialización en Turismo, Ambiente y Territorio, Maestría en Geografía o Doctorado en Geografía", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Especialización en Análisis Espacial", "Especialización en Turismo, Ambiente y Territorio", "Maestría en Geografía", "Doctorado en Geografía"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "postgrado", "texto_original": "postgrado"}]}]},
+    {"numero": "2026-C2153", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de Administración de Empresas, Contaduría Pública, Economía o Trabajo Social de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Administración de Empresas", "Contaduría Pública", "Economía", "Trabajo Social"], "datos_adicionales": []}]},
+    {"numero": "2026-C2152", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia con un avance igual o superior al 80 % en su plan de estudios", "abierto_a_todos": "Estudiante de pregrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance igual o superior al 80 % en su plan de estudios", "texto_original": "con un avance igual o superior al 80 % en su plan de estudios"}]}]},
+    {"numero": "2026-C2151", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de Pregrado, preferiblemente con experiencia en eventos de divulgación, manejo de grupos, actividades de recorridos guiados, Feria Internacional del Libro, Evento Open Campus.", "abierto_a_todos": "Estudiantes de Pregrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "preferiblemente con experiencia en eventos de divulgación, manejo de grupos, actividades de recorridos guiados, Feria Internacional del Libro, Evento Open Campus", "texto_original": "preferiblemente con experiencia en eventos de divulgación, manejo de grupos, actividades de recorridos guiados, Feria Internacional del Libro, Evento Open Campus."}]}]}
+  ]
+}
