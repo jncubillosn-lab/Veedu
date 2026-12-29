@@ -64,6 +64,7 @@ Campos:
 - **Copiar, no reescribir.** Todo `texto_original` debe aparecer en la celda, y las carreras, facultades, sedes y valores deben usar palabras del texto. Lo que no cumpla se descarta y queda anotado; el resto de la convocatoria se carga. El script comprueba las palabras, no la interpretación.
 - **Recoger todo.** Cada parte de la celda debe quedar en algún campo. Lo que no sea carrera, facultad, sede, avance, cupos o habilidad va en `otro`. Si falta algo, la convocatoria se carga con la etiqueta `transcripcion_incompleta` y el trozo que falta.
 - **Ninguna convocatoria se omite.** Todas las del lote deben estar en el JSON, aunque la lectura sea parcial.
+- **Posgrado.** Si el texto nombra un programa específico ("Maestría en Geología", "Doctorado en Ciencias - Biología"), se copia completo en `carreras`; `ingerir_perfiles.py` lo guarda como carrera de posgrado y la reutiliza por nombre. Si solo dice "posgrado", "maestría o doctorado" o "matriculado" sin programa, `carreras` queda vacío: el nivel general lo da la columna de tipo (pregrado o posgrado).
 - **Haiku no infiere.** Si el texto no dice la sede, la facultad o un dato, el campo queda vacío. La facultad de cada carrera de pregrado la infiere `ingerir_perfiles.py` con `db/referencia_pregrado.csv`.
 - **No evaluar.** Se registra lo escrito. No se juzga a aspirantes ni se destacan casos.
 - **Sede por defecto.** Todo registro queda en Bogotá, salvo que el texto diga otra sede explícitamente.

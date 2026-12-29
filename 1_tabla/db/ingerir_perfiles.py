@@ -45,10 +45,12 @@ TIPOS_DATO = {"avance", "cupos", "habilidad", "otro"}
 PALABRAS_VACIAS = {"de", "del", "la", "las", "el", "los", "y", "e", "o", "u", "en", "facultad", "facultades",
                    "sede", "programa", "carrera"}
 # Palabras que no aportan un dato: no hace falta recogerlas.
+# El nivel general (pregrado o posgrado) lo da la columna de tipo, así que sus palabras no hace falta recogerlas.
 RELLENO = {"a", "al", "con", "para", "por", "que", "un", "una", "uno", "se", "su", "sus", "ser",
-           "estudiante", "estudiantes", "activo", "activa", "activos", "activas", "pregrado", "alguno", "alguna",
-           "algunos", "algunas", "programas", "curricular", "curriculares", "carreras", "sedes", "siguientes",
-           "universidad", "nacional", "colombia", "unal"}
+           "estudiante", "estudiantes", "activo", "activa", "activos", "activas", "pregrado", "posgrado",
+           "alguno", "alguna", "algun", "algunos", "algunas", "programas", "curricular", "curriculares", "carreras",
+           "sedes", "siguientes", "matriculado", "matriculada", "matriculados", "matriculadas",
+           "maestria", "doctorado", "universidad", "nacional", "colombia", "unal"}
 SEDES = ("Bogotá", "Medellín", "Manizales", "Palmira", "La Paz", "Amazonía", "Caribe", "Orinoquía", "Tumaco")
 RE_POSGRADO = re.compile(r"^(maestria|magister|doctorado|especializacion|especialidad)\b")
 

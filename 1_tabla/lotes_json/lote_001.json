@@ -1,0 +1,380 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C2451",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de posgrado (maestría o doctorado) en Química o Ingeniería Química de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": ["Química", "Ingeniería Química"],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2450",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de diseño gráfico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": ["Diseño gráfico"],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2449",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": ["Ingeniería de Sistemas"],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2448",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": ["Ingeniería de Sistemas"],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2447",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado matriculado en alguno de los programas curriculares de la Universidad Nacional de Colombia – Sede Bogotá.",
+          "abierto_a_todos": "alguno de los programas curriculares",
+          "sedes": ["Bogotá"],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2446",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado matriculado en algún programa de las facultades de Ciencias Humanas, Ciencias e Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": ["Ciencias Humanas", "Ciencias", "Ingeniería"],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2445",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado matriculado/a en Maestría en Comunicación, Maestría en Escrituras Creativas, Maestría en Artes Plásticas y Visuales, Maestría en Diseño o programas afines de las facultades de Ciencias Humanas o Artes de la Universidad Nacional de Colombia Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": ["Bogotá"],
+          "facultades": ["Ciencias Humanas", "Artes"],
+          "carreras": ["Maestría en Comunicación", "Maestría en Escrituras Creativas", "Maestría en Artes Plásticas y Visuales", "Maestría en Diseño"],
+          "datos_adicionales": [
+            {"tipo": "otro", "valor": "programas afines", "texto_original": "Maestría en Diseño o programas afines"}
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2443",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de cualquier programa de pregrado de la Sede Bogotá",
+          "abierto_a_todos": "cualquier programa de pregrado",
+          "sedes": ["Bogotá"],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2442",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de las facultades de Ingeniería, Ciencias y Ciencias Económicas o afines con capacidad para analizar tecnologías emergentes y proponer su uso práctico en el ámbito educativo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": ["Ingeniería", "Ciencias", "Ciencias Económicas"],
+          "carreras": [],
+          "datos_adicionales": [
+            {"tipo": "otro", "valor": "o afines", "texto_original": "Ciencias Económicas o afines"},
+            {"tipo": "otro", "valor": "capacidad para analizar tecnologías emergentes y proponer su uso práctico en el ámbito educativo", "texto_original": "con capacidad para analizar tecnologías emergentes y proponer su uso práctico en el ámbito educativo."}
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2441",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de una maestría del área de Ciencias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {"tipo": "otro", "valor": "maestría del área de Ciencias", "texto_original": "una maestría del área de Ciencias"}
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2440",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado matriculado en programas curriculares de Diseño Gráfico, Diseño Industrial, Artes Plásticas u otros programas de pregrado afines a la creación visual y Conocimiento.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": ["Diseño Gráfico", "Diseño Industrial", "Artes Plásticas"],
+          "datos_adicionales": [
+            {"tipo": "otro", "valor": "otros programas de pregrado afines a la creación visual y Conocimiento", "texto_original": "u otros programas de pregrado afines a la creación visual y Conocimiento"},
+            {"tipo": "otro", "valor": "Con experiencia en el desarrollo de propuestas divulgativas para proyectos de la Universidad", "texto_original": "Con experiencia en el desarrollo de propuestas divulgativas para proyectos de la Universidad."}
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2439",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la maestría en Ingeniería de Sistemas y Computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": ["Maestría en Ingeniería de Sistemas y Computación"],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2438",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": ["Ciencias Económicas", "Ciencias"],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2437",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": ["Ingeniería de Sistemas y Computación"],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2436",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes de la Universidad Nacional de Colombia, preferiblemente diseño.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": ["Artes"],
+          "carreras": [],
+          "datos_adicionales": [
+            {"tipo": "otro", "valor": "preferiblemente diseño", "texto_original": "preferiblemente diseño."}
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2435",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": ["Ingeniería de Sistemas y Computación"],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2434",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": ["Ciencias Económicas", "Ciencias"],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2433",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": ["Ingeniería de Sistemas y Computación"],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2432",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": ["Contaduría Pública"],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2431",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": ["Biología"],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2430",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Ciencias - Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": ["Doctorado en Ciencias - Biología"],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2429",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de maestría de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {"tipo": "otro", "valor": "Tener la calidad de estudiante de maestría", "texto_original": "Tener la calidad de estudiante de maestría de la Universidad Nacional de Colombia."},
+            {"tipo": "otro", "valor": "Promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 4.0", "texto_original": "Promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 4.0"},
+            {"tipo": "otro", "valor": "Estar desarrollando o tener aprobado el desarrollo de su tesis de maestría en articulación con el Proyecto PLOCO", "texto_original": "Estar desarrollando o tener aprobado el desarrollo de su tesis de maestría en articulación con el Proyecto PLOCO."},
+            {"tipo": "otro", "valor": "Contar con formación y experiencia en investigación científica relacionada con el área de estudio del proyecto", "texto_original": "Contar con formación y experiencia en investigación científica relacionada con el área de estudio del proyecto."},
+            {"tipo": "otro", "valor": "Interés por la investigación científica y la geología", "texto_original": "Interés por la investigación científica y la geología."},
+            {"tipo": "otro", "valor": "Contar con disponibilidad para participar en las actividades de investigación y demás actividades asociadas al proyecto", "texto_original": "Contar con disponibilidad para participar en las actividades de investigación y demás actividades asociadas al proyecto."}
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2428",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de maestría en Geología de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": ["Maestría en Geología"],
+          "datos_adicionales": [
+            {"tipo": "otro", "valor": "Tener la calidad de estudiante de maestría", "texto_original": "Tener la calidad de estudiante de maestría en Geología de la Universidad Nacional de Colombia."},
+            {"tipo": "otro", "valor": "Promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 4.0", "texto_original": "Promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 4.0"},
+            {"tipo": "otro", "valor": "Estar desarrollando o tener aprobado el desarrollo de su tesis de maestría en articulación con el Proyecto PLOCO", "texto_original": "Estar desarrollando o tener aprobado el desarrollo de su tesis de maestría en articulación con el Proyecto PLOCO."},
+            {"tipo": "otro", "valor": "Contar con formación y experiencia en investigación científica relacionada con el área de estudio del proyecto", "texto_original": "Contar con formación y experiencia en investigación científica relacionada con el área de estudio del proyecto."},
+            {"tipo": "otro", "valor": "Interés por la investigación científica y la geología", "texto_original": "Interés por la investigación científica y la geología."},
+            {"tipo": "otro", "valor": "Contar con disponibilidad para participar en las actividades de investigación y demás actividades asociadas al proyecto", "texto_original": "Contar con disponibilidad para participar en las actividades de investigación y demás actividades asociadas al proyecto."}
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2427",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de las Facultades de: Ciencias Humanas; Derecho, Ciencias Políticas y Sociales, Ingeniería o artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": ["Ciencias Humanas", "Derecho, Ciencias Políticas y Sociales", "Ingeniería", "artes"],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2426",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de las Facultad de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": ["Artes"],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
