@@ -6,15 +6,16 @@ Hojas "Convocatorias Abiertas" y "Convocatorias Cerradas" de la tabla general.
 
 ## Salida
 
-Base de datos SQLite de este espacio, con la información extraída de la tabla y su copia original.
+Base de datos SQLite de este espacio, con la información extraída de la tabla y su copia original: `db/convocatorias.sqlite`. Se sube al repositorio para que la usen los demás procesos.
 
 ## Contenido
 
 - `db/schema.sql`: esquema de la base.
 - `db/init_db.py`: crea la base vacía a partir del esquema.
+- `db/referencia_pregrado.csv`: carreras de pregrado de todas las sedes, con facultad, fuente oficial y fecha de consulta.
 - `db/cargar_tabla.py`: carga la tabla general en lotes de 25, con copia de cada celda y enlace.
-- `db/ingerir_perfiles.py`: ingiere los perfiles que Haiku extrae de cada lote (`lotes_json/`).
-- `db/validar.py`: controles de calidad, opcionalmente contra el CSV de origen.
+- `db/ingerir_perfiles.py`: ingiere los perfiles que Haiku extrae de cada lote (`lotes_json/`) e infiere la facultad de cada carrera de pregrado con la referencia.
+- `db/validar.py`: controles de calidad, opcionalmente contra el JSON de origen.
 - `docs/especificacion.md`: reglas de normalización, respaldo, jerarquía y lotes.
 - `docs/instrucciones_extraccion.md`: formato de salida de Haiku y orden de trabajo por lote.
 - `lotes_json/`: salida de Haiku por lote, un archivo JSON por lote.

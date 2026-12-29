@@ -43,6 +43,10 @@ def revisar(con: sqlite3.Connection) -> list[str]:
              "en lote cerrado y sin perfiles")
     por_cada("SELECT id FROM perfiles p WHERE NOT EXISTS (SELECT 1 FROM respaldo r WHERE "
              "r.tabla_destino = 'perfiles' AND r.registro_id = CAST(p.id AS TEXT))", "perfil sin copia original")
+    por_cada("SELECT id FROM perfiles p WHERE NOT EXISTS (SELECT 1 FROM perfil_sedes s WHERE s.perfil_id = p.id)",
+             "perfil sin sede")
+    por_cada("SELECT c.id FROM carreras c JOIN facultades f ON f.id = c.facultad_id "
+             "WHERE c.sede_id IS NOT f.sede_id", "carrera y facultad de sedes distintas")
 
     for numero, publicacion, cierre in con.execute(
             "SELECT numero, fecha_publicacion, fecha_cierre FROM convocatorias"):

@@ -35,9 +35,9 @@ Un JSON con esta forma, en `1_tabla/lotes_json/lote_NNN.json`:
         {
           "orden": 1,
           "texto_original": "<fragmento copiado literalmente de la celda>",
-          "sede": null,
+          "sedes": [],
           "facultades": [],
-          "carreras": ["<nombre de carrera tal como aparece>"],
+          "carreras": ["<nombre completo de la carrera>"],
           "datos_adicionales": [
             {"tipo": "cupos", "valor": "9", "texto_original": "<fragmento literal>"}
           ]
@@ -52,15 +52,16 @@ Campos:
 
 - `orden`: número del perfil dentro de la convocatoria (Perfil 1º = 1, Perfil 2º = 2...). Si la celda no tiene perfiles numerados, usar 1.
 - `texto_original`: el fragmento de la celda que describe ese perfil, copiado sin cambios. Debe aparecer literalmente en la celda.
-- `sede`: solo si el texto la nombra explícitamente. Si no, `null`.
+- `sedes`: las sedes que el texto nombra explícitamente. Si no nombra ninguna, lista vacía.
 - `facultades`: las facultades que el texto nombra. Si no nombra ninguna, lista vacía.
-- `carreras`: los nombres de carrera que el texto menciona, tal como aparecen.
+- `carreras`: las carreras que el texto menciona, con su **nombre completo**. Si una enumeración comparte la primera palabra, se repite en cada una: "ingeniería agrícola, civil, química" se escribe `["Ingeniería agrícola", "Ingeniería civil", "Ingeniería química"]`. Escribir solo "química" sería otra carrera. En posgrado, incluir "Maestría en" o "Doctorado en" cuando el texto lo diga.
 - `datos_adicionales`: avance mínimo, número de estudiantes (`cupos`), habilidades (`habilidad`), y cualquier otro dato del texto (`otro`). Cada uno con su `texto_original`, y con un `valor` formado por palabras de ese texto. No hay otros tipos.
 
 ## 3. Reglas
 
-- **Copiar, no reescribir.** Todo `texto_original` debe aparecer en la celda, y las carreras, facultades, sede y valores deben usar palabras del texto. Si no, la convocatoria se rechaza. El script comprueba las palabras, no la interpretación.
-- **No inferir.** Si el texto no dice la sede, la facultad o un dato, el campo va en `null` o no se agrega.
+- **Copiar, no reescribir.** Todo `texto_original` debe aparecer en la celda, y las carreras, facultades, sedes y valores deben usar palabras del texto. Si no, la convocatoria se rechaza. El script comprueba las palabras, no la interpretación.
+- **Recoger todo.** Cada parte de la celda debe quedar en algún campo. Lo que no sea carrera, facultad, sede, avance, cupos o habilidad va en `otro`. Si falta algo, el script rechaza la convocatoria y muestra el trozo que falta.
+- **Haiku no infiere.** Si el texto no dice la sede, la facultad o un dato, el campo queda vacío. La facultad de cada carrera de pregrado la infiere `ingerir_perfiles.py` con `db/referencia_pregrado.csv`.
 - **No evaluar.** Se registra lo escrito. No se juzga a aspirantes ni se destacan casos.
 - **Sede por defecto.** Todo registro queda en Bogotá, salvo que el texto diga otra sede explícitamente.
 - **Un solo modelo.** Solo Haiku.

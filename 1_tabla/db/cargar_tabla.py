@@ -13,12 +13,12 @@ Comportamiento:
 - Toma las convocatorias que aún no están en la base, de la más reciente a la más antigua.
 - No crea un lote nuevo mientras haya uno 'abierto' (sin perfiles ingeridos).
 - Un número repetido queda en una sola convocatoria; se guardan las copias de todas sus filas.
-- No modifica lo ya cargado: si la fuente cambió, lo registra como anomalía.
 """
 
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import pathlib
 import re
@@ -31,6 +31,7 @@ from zoneinfo import ZoneInfo
 
 RAIZ = pathlib.Path(__file__).resolve().parent
 ESQUEMA = RAIZ / "schema.sql"
+REFERENCIA = RAIZ / "referencia_pregrado.csv"
 RUTA_DB_DEFECTO = RAIZ / "convocatorias.sqlite"
 ZONA = ZoneInfo("America/Bogota")
 
@@ -239,7 +240,9 @@ def construir_registro(hoja: str, fila: int, celdas_fila: list[Celda]) -> Regist
     m = RE_NUMERO.match(numero)
     if not m:
         contenido = " | ".join(limpiar(c.texto) for c in celdas_fila)
-        return f"Número de convocatoria no reconocido: '{numero}'. Copia de la fila: {contenido}"
+        enlaces = " | ".join(e for c in celdas_fila for e in c.enlaces) or "ninguno"
+        return (f"Número de convocatoria no reconocido: '{numero}'. Copia de la fila: {contenido}. "
+                f"Enlaces: {enlaces}")
 
     r = Registro(numero, int(m.group(1)), int(m.group(2)), hoja, fila, celdas)
     texto = {campo: c.texto for campo, c in celdas.items()}
@@ -333,8 +336,19 @@ def conectar(ruta_db: pathlib.Path) -> sqlite3.Connection:
     con = sqlite3.connect(ruta_db)
     con.executescript(ESQUEMA.read_text(encoding="utf-8"))
     con.execute("PRAGMA foreign_keys = ON")
+    cargar_referencia(con)
     con.commit()
     return con
+
+
+def cargar_referencia(con: sqlite3.Connection) -> None:
+    """Carreras de pregrado con su sede y facultad. Repetirlo no duplica nada."""
+    with REFERENCIA.open(encoding="utf-8", newline="") as archivo:
+        for fila in csv.DictReader(archivo):
+            sede = id_sede(con, fila["sede"])
+            facultad = id_facultad(con, fila["facultad"], sede) if fila["facultad"] else None
+            con.execute("INSERT OR IGNORE INTO carreras (nombre, nivel, sede_id, facultad_id) "
+                        "VALUES (?, 'Pregrado', ?, ?)", (fila["carrera"], sede, facultad))
 
 
 def id_sede(con: sqlite3.Connection, nombre: str) -> int:
@@ -379,18 +393,6 @@ def insertar(con: sqlite3.Connection, r: Registro, lote_id: int) -> None:
         anotar(con, r.numero, tipo, descripcion, r.hoja, r.fila)
 
 
-def revisar_cambios(con: sqlite3.Connection, r: Registro) -> None:
-    """Registra como anomalía que la fuente ya no coincide con lo cargado. No sobrescribe nada."""
-    guardado = set(con.execute(
-        "SELECT campo, texto_original, hoja_origen FROM respaldo "
-        "WHERE tabla_destino = 'convocatorias' AND registro_id = ?", (r.numero,)).fetchall())
-    nuevo = {(campo, texto, hoja) for campo, texto, hoja, _ in r.copias()}
-    cambiados = sorted({c[0] for c in nuevo - guardado})
-    if cambiados:
-        anotar(con, r.numero, "cambio_en_fuente",
-               f"Campos con contenido nuevo (hoja {r.hoja}): {', '.join(cambiados)}", r.hoja, r.fila)
-
-
 def cargar(rutas: list[pathlib.Path], ruta_db: pathlib.Path, cantidad_lotes: int) -> None:
     finales, invalidas = preparar(rutas)
     if not finales:
@@ -402,9 +404,6 @@ def cargar(rutas: list[pathlib.Path], ruta_db: pathlib.Path, cantidad_lotes: int
     with con:
         for descripcion, hoja, fila in invalidas:
             anotar(con, "", "numero_invalido", descripcion, hoja, fila)
-        for r in finales:
-            if r.numero in cargadas:
-                revisar_cambios(con, r)
     print(f"En la fuente: {len(finales)} convocatorias. Pendientes de cargar: {len(pendientes)}.")
 
     for _ in range(cantidad_lotes):

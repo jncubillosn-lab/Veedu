@@ -26,7 +26,7 @@ sede  ──<  facultad  ──<  carrera
 - Una carrera nunca se guarda como facultad, ni al revés.
 - Los valores de nivel ("Nivel central Sede Bogotá", "Nivel Nacional") no son facultades. Se guardan en `convocatorias.nivel_gasto`, separados de la sede y de la facultad.
 - Sede por defecto de todos los registros: **Bogotá**.
-- Si un texto menciona otra sede, se registra como dato aparte, sin reasignar la sede del registro.
+- La sede de la convocatoria es siempre Bogotá. Si el texto del perfil dice otra sede, esa es la sede del perfil.
 
 ## 3. Campos de la tabla general
 
@@ -58,12 +58,24 @@ Los enlaces se copian además como `<campo>_enlace`.
 4. **Orden:** de la convocatoria más reciente a la más antigua.
 5. **Lotes de 25:** un lote queda `abierto` al cargarse y `cerrado` cuando sus convocatorias tienen perfiles. No se carga otro mientras haya uno abierto.
 6. **Sin juicios:** se registra lo escrito.
-7. **Lo cargado no se sobrescribe:** si la hoja cambia, queda la anomalía `cambio_en_fuente`.
-8. **Fechas:** una fecha inexistente, sin año, o a más de un año del año del número queda vacía, con anomalía.
+7. **Fechas:** una fecha inexistente, sin año, o a más de un año del año del número queda vacía, con anomalía.
+8. **Departamentos y unidades** que ordenan gasto sin nombrar una facultad: van en `nivel_gasto`.
+9. **Todo se recoge:** no se acepta un perfil sin datos ni una celda con partes sin recoger. Lo que falte se corrige antes de cerrar el lote.
+10. **Filas sin número válido:** no se cargan como convocatoria. Su texto y sus enlaces quedan en la anomalía `numero_invalido`.
 
-## 5. Pendiente de decisión
+## 5. Inferencia de facultad y sede
 
-- Aplicar o no los cambios de la hoja sobre lo ya cargado (hoy solo se registran).
-- Qué hacer con los valores de facultad que son departamentos, áreas o unidades (hoy quedan en `nivel_gasto`).
-- Asignar facultad a cada carrera (hoy `carreras.facultad_id` queda vacío).
-- Cómo reciben la base los demás procesos: los `.sqlite` no se suben al repositorio.
+Fuente: `db/referencia_pregrado.csv`, con las carreras de pregrado de todas las sedes, su facultad y la página oficial de donde sale cada dato.
+
+1. **Sede:** la que diga el texto; si no dice ninguna, Bogotá. Un perfil puede tener varias sedes (`perfil_sedes`).
+2. **Carrera:** se busca en cada sede del perfil. Vale la que tenga las mismas palabras, o la única que contenga las escritas ("Mecatrónica", "Ingeniería de Sistemas").
+3. **Facultad:** la que la referencia le asigna a esa carrera en esa sede. Queda en `carreras.facultad_id`; las facultades que el texto nombra van aparte, en `perfil_facultades`.
+4. **Sin coincidencia o con duda:** la carrera se guarda como está escrita, sin sede ni facultad.
+5. **Sedes sin facultades** (La Paz, Amazonía, Caribe, Orinoquía y Tumaco): la carrera queda con su sede y sin facultad.
+6. **Posgrado:** no se infiere facultad.
+
+El nombre escrito en la tabla se conserva en `respaldo`.
+
+## 6. Pendiente
+
+- Farmacia de la Sede Palmira: sin fuente oficial que diga su facultad. Queda vacía.

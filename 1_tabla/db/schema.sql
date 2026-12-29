@@ -14,14 +14,19 @@ CREATE TABLE IF NOT EXISTS sedes (
 CREATE TABLE IF NOT EXISTS facultades (
     id         INTEGER PRIMARY KEY,
     nombre     TEXT NOT NULL,
-    sede_id    INTEGER NOT NULL REFERENCES sedes(id),
+    sede_id    INTEGER REFERENCES sedes(id),         -- NULL: escrita en la tabla pero no reconocida en la sede
     UNIQUE (nombre, sede_id)
 );
 
+-- Las de pregrado salen de referencia_pregrado.csv, con su sede y su facultad.
+-- Una carrera que no está en la referencia (o de posgrado) queda sin sede y sin facultad.
 CREATE TABLE IF NOT EXISTS carreras (
     id           INTEGER PRIMARY KEY,
-    nombre       TEXT NOT NULL UNIQUE,
-    facultad_id  INTEGER REFERENCES facultades(id)   -- NULL mientras la facultad de la carrera no esté asignada
+    nombre       TEXT NOT NULL,
+    nivel        TEXT NOT NULL CHECK (nivel IN ('Pregrado', 'Posgrado', 'Sin definir')),
+    sede_id      INTEGER REFERENCES sedes(id),
+    facultad_id  INTEGER REFERENCES facultades(id),  -- NULL si la sede no tiene facultades o no hay dato
+    UNIQUE (nombre, nivel, sede_id)
 );
 
 -- Sede por defecto de todos los registros: Bogotá.
@@ -66,10 +71,17 @@ CREATE TABLE IF NOT EXISTS perfiles (
     id                    INTEGER PRIMARY KEY,
     convocatoria_numero   TEXT NOT NULL REFERENCES convocatorias(numero) ON DELETE CASCADE,
     orden                 INTEGER NOT NULL DEFAULT 1,
-    sede_id               INTEGER NOT NULL REFERENCES sedes(id),   -- Bogotá salvo que el texto diga otra
     UNIQUE (convocatoria_numero, orden)
 );
 
+-- Sedes del perfil: Bogotá, salvo que el texto diga otra u otras.
+CREATE TABLE IF NOT EXISTS perfil_sedes (
+    perfil_id  INTEGER NOT NULL REFERENCES perfiles(id) ON DELETE CASCADE,
+    sede_id    INTEGER NOT NULL REFERENCES sedes(id),
+    PRIMARY KEY (perfil_id, sede_id)
+);
+
+-- Facultades que el texto nombra. La inferida de una carrera está en carreras.facultad_id.
 CREATE TABLE IF NOT EXISTS perfil_facultades (
     perfil_id    INTEGER NOT NULL REFERENCES perfiles(id) ON DELETE CASCADE,
     facultad_id  INTEGER NOT NULL REFERENCES facultades(id),
@@ -107,7 +119,7 @@ CREATE TABLE IF NOT EXISTS anomalias (
     descripcion           TEXT NOT NULL,
     hoja_origen           TEXT,
     fila_origen           INTEGER,
-    UNIQUE (convocatoria_numero, tipo, descripcion)    -- recargar no repite anomalías
+    UNIQUE (convocatoria_numero, tipo, descripcion)    -- cargar lote por lote no repite anomalías
 );
 
 -- Copias originales de cada celda y de cada enlace. Solo para auditoría.
