@@ -1,0 +1,505 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C1800",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Eléctrica o Electrónica con un avance en el plan de estudios superior al 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un avance en el plan de estudios superior al 80%",
+              "texto_original": "con un avance en el plan de estudios superior al 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1799",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Nutrición y Dietética perteneciente al PEAMA que haya cursado y aprobado mínimo el 80% y máximo el 90% de las asignaturas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "perteneciente al PEAMA",
+              "texto_original": "perteneciente al PEAMA"
+            },
+            {
+              "tipo": "avance",
+              "valor": "haya cursado y aprobado mínimo el 80% y máximo el 90% de las asignaturas",
+              "texto_original": "que haya cursado y aprobado mínimo el 80% y máximo el 90% de las asignaturas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1798",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de terapia ocupacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Terapia Ocupacional"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1797",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1796",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) de Zootecnia de la sede Palmira, con matrícula vigente, estar cursando octava matrícula o superior.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Palmira"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con matrícula vigente",
+              "texto_original": "con matrícula vigente"
+            },
+            {
+              "tipo": "otro",
+              "valor": "estar cursando octava matrícula o superior",
+              "texto_original": "estar cursando octava matrícula o superior."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1795",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa Curricular - Pregrado en Historia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular",
+              "texto_original": "Ser estudiante regular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1794",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1793",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) de Medicina Veterinaria de la sede palmira, con matrícula vigente, cursando tercera matrícula o superior.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Palmira"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con matrícula vigente",
+              "texto_original": "con matrícula vigente"
+            },
+            {
+              "tipo": "otro",
+              "valor": "cursando tercera matrícula o superior",
+              "texto_original": "cursando tercera matrícula o superior."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1792",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado perteneciente a los programas de Español y Filología Clásica, Lingüística o Filología e Idiomas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Español y Filología Clásica",
+            "Lingüística",
+            "Filología e Idiomas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1791",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Are curricular de Biologia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biologia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Are curricular de",
+              "texto_original": "Are curricular de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1790",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Maestría en Estudios de Género",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Estudios de Género"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1789",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de la Maestría en Ciencias Agrarias de la Facultad de Ciencias Agrarias – Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Ciencias Agrarias"
+          ],
+          "carreras": [
+            "Maestría en Ciencias Agrarias"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1788",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de las facultades de Ingeniería, Ciencias y Ciencias Económicas o afines con capacidad para analizar tecnologías emergentes y proponer su uso práctico en el ámbito educativo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Ingeniería",
+            "Ciencias",
+            "Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "o afines",
+              "texto_original": "o afines"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "capacidad para analizar tecnologías emergentes y proponer su uso práctico en el ámbito educativo",
+              "texto_original": "con capacidad para analizar tecnologías emergentes y proponer su uso práctico en el ámbito educativo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1787",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de los siguientes programas de pregrado: Matemáticas, Ciencias de la Computación, Estadística o Física,",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas",
+            "Ciencias de la Computación",
+            "Estadística",
+            "Física"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1786",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Maestría en psicología preferiblemente de profundización en psicología clínica o línea investigación psicología de la salud",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente de profundización en psicología clínica o línea investigación psicología de la salud",
+              "texto_original": "preferiblemente de profundización en psicología clínica o línea investigación psicología de la salud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1785",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Civil o Ingeniería Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil",
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1784",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas con formación académica o conocimientos en el área de la salud, preferiblemente relacionados con Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con formación académica o conocimientos en el área de la salud, preferiblemente relacionados con Enfermería",
+              "texto_original": "con formación académica o conocimientos en el área de la salud, preferiblemente  relacionados con Enfermería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1783",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1782",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1781",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado activo en la Maestría en Ciencias - Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias - Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1780",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Física",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1779",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa de arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1778",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Antropología, línea de Arqueología y Bioarqueología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "línea de Arqueología y Bioarqueología",
+              "texto_original": "línea de Arqueología y Bioarqueología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1777",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1776",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Agronómica de la sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
