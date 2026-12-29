@@ -1,37 +1,21 @@
 #!/usr/bin/env python3
 """Ingiere los perfiles extraídos por Haiku desde 1_tabla/lotes_json/*.json.
 
-Formato esperado de cada archivo (ver ../docs/instrucciones_extraccion.md):
+El formato está en ../docs/instrucciones_extraccion.md.
 
-{
-  "convocatorias": [
-    {
-      "numero": "2026-C2417",
-      "perfiles": [
-        {
-          "orden": 1,
-          "texto_original": "Perfil 1º: 9 (NUEVE) estudiantes de ...",
-          "sede": null,
-          "facultad": null,
-          "carreras": ["Matemáticas", "Física"],
-          "datos_adicionales": [
-            {"tipo": "cupos", "valor": "9", "texto_original": "9 (NUEVE) estudiantes"}
-          ]
-        }
-      ]
-    }
-  ]
-}
+Antes de guardar se comprueba contra la celda "Programa curricular":
+- cada `texto_original` aparece literalmente en la celda;
+- las palabras de cada carrera y facultad aparecen en el fragmento del perfil,
+  y las de la sede en la celda;
+- las palabras de cada valor adicional aparecen en su `texto_original`.
+Si algo no cumple, se rechaza la convocatoria completa.
+Esto comprueba que las palabras existen en la tabla, no que la interpretación sea correcta.
 
-Antes de guardar, cada `texto_original` debe aparecer en la copia original del
-programa curricular de esa convocatoria. Si no aparece, la convocatoria completa
-se rechaza y se informa. Así no entra texto que no esté en la tabla.
+Un lote pasa a 'cerrado' cuando todas sus convocatorias tienen perfiles
+(salvo las que tienen la celda vacía).
 
 Uso:
-    python 1_tabla/db/ingerir_perfiles.py                    # procesa 1_tabla/lotes_json/*.json
-    python 1_tabla/db/ingerir_perfiles.py --carpeta X --ruta-db Y
-
-Es idempotente: una convocatoria que ya tiene perfiles se omite.
+    python 1_tabla/db/ingerir_perfiles.py [--carpeta X] [--ruta-db Y]
 """
 
 from __future__ import annotations
@@ -39,115 +23,141 @@ from __future__ import annotations
 import argparse
 import json
 import pathlib
+import re
 import sqlite3
 import sys
+from datetime import datetime
 
-from cargar_tabla import SEDE_DEFECTO, limpiar, obtener_o_crear
+from cargar_tabla import (RE_OTRA_SEDE, SEDE_DEFECTO, ZONA, anotar, clave, conectar, facultad_canonica,
+                          id_facultad, id_sede, limpiar)
 
 RAIZ = pathlib.Path(__file__).resolve().parent
 RUTA_DB_DEFECTO = RAIZ / "convocatorias.sqlite"
 CARPETA_DEFECTO = RAIZ.parent / "lotes_json"
 
+TIPOS_DATO = {"avance", "cupos", "habilidad", "otro"}
+PALABRAS_VACIAS = {"de", "del", "la", "las", "el", "los", "y", "e", "o", "u", "en", "facultad", "facultades",
+                   "sede", "programa", "carrera"}
 
-def texto_programa(con: sqlite3.Connection, numero: str) -> str | None:
-    filas = con.execute(
-        "SELECT texto_original FROM respaldo "
-        "WHERE tabla_destino = 'convocatorias' AND registro_id = ? AND campo = 'programa_curricular'",
-        (numero,)).fetchall()
-    if not filas:
-        return None
-    return " ".join(limpiar(f[0]) for f in filas)
+
+def palabras(texto: str | None) -> set[str]:
+    return set(re.findall(r"\w+(?:[.,]\w+)*", clave(texto)))
+
+
+def respaldada(valor: str, texto: str) -> bool:
+    propias = palabras(valor) - PALABRAS_VACIAS
+    return bool(propias) and propias <= palabras(texto)
+
+
+def celdas_programa(con: sqlite3.Connection, numero: str) -> list[str]:
+    """Texto de la celda en cada fila de la convocatoria (hay varias si el número se repite)."""
+    return [limpiar(t) for (t,) in con.execute(
+        "SELECT texto_original FROM respaldo WHERE tabla_destino = 'convocatorias' "
+        "AND registro_id = ? AND campo = 'programa_curricular'", (numero,)) if limpiar(t)]
 
 
 def validar_convocatoria(con: sqlite3.Connection, conv: dict) -> list[str]:
-    errores = []
     numero = conv.get("numero")
-    existe = con.execute("SELECT 1 FROM convocatorias WHERE numero = ?", (numero,)).fetchone()
-    if not existe:
+    if not con.execute("SELECT 1 FROM convocatorias WHERE numero = ?", (numero,)).fetchone():
         return [f"{numero}: la convocatoria no está en la base"]
-
-    programa = texto_programa(con, numero) or ""
+    celdas = celdas_programa(con, numero)
+    todo = " ".join(celdas)
     perfiles = conv.get("perfiles")
-    if not isinstance(perfiles, list) or not perfiles:
+    if not perfiles:
         return [f"{numero}: sin perfiles"]
 
+    errores, ordenes = [], set()
     for p in perfiles:
         orden = p.get("orden")
-        if not isinstance(orden, int):
-            errores.append(f"{numero}: 'orden' debe ser entero")
+        if not isinstance(orden, int) or orden in ordenes:
+            errores.append(f"{numero}: 'orden' debe ser un entero sin repetir")
             continue
+        ordenes.add(orden)
+        donde = f"{numero} perfil {orden}"
         fragmento = limpiar(p.get("texto_original"))
-        if not fragmento:
-            errores.append(f"{numero} perfil {orden}: falta texto_original")
-        elif fragmento not in programa:
-            errores.append(f"{numero} perfil {orden}: el texto_original no aparece en la tabla")
-        for d in p.get("datos_adicionales", []) or []:
-            frag = limpiar(d.get("texto_original"))
-            if frag and frag not in programa:
-                errores.append(f"{numero} perfil {orden}: dato adicional no aparece en la tabla: '{frag}'")
-            if not limpiar(d.get("tipo")) or not limpiar(d.get("valor")):
-                errores.append(f"{numero} perfil {orden}: dato adicional sin tipo o valor")
+        if not fragmento or not any(fragmento in c for c in celdas):
+            errores.append(f"{donde}: el texto_original no aparece en la tabla")
+            continue
+        for carrera in p.get("carreras") or []:
+            if clave(carrera).startswith("facultad") or not respaldada(carrera, fragmento):
+                errores.append(f"{donde}: carrera sin respaldo en el texto: '{carrera}'")
+        for facultad in p.get("facultades") or []:
+            if not respaldada(facultad, fragmento):
+                errores.append(f"{donde}: facultad sin respaldo en el texto: '{facultad}'")
+        if p.get("sede") and not respaldada(p["sede"], todo):
+            errores.append(f"{donde}: sede sin respaldo en el texto: '{p['sede']}'")
+        for d in p.get("datos_adicionales") or []:
+            origen = limpiar(d.get("texto_original"))
+            if d.get("tipo") not in TIPOS_DATO:
+                errores.append(f"{donde}: tipo de dato no permitido: '{d.get('tipo')}'")
+            if not origen or not any(origen in c for c in celdas):
+                errores.append(f"{donde}: dato adicional sin texto_original de la tabla")
+            elif not (palabras(d.get("valor")) and palabras(d.get("valor")) <= palabras(origen)):
+                errores.append(f"{donde}: valor sin respaldo en el texto: '{d.get('valor')}'")
     return errores
+
+
+def copiar(con: sqlite3.Connection, tabla: str, registro: str, campo: str, texto: str, numero: str) -> None:
+    con.execute(
+        "INSERT INTO respaldo (tabla_destino, registro_id, campo, texto_original, hoja_origen, fila_origen) "
+        "SELECT ?, ?, ?, ?, hoja_origen, fila_origen FROM convocatorias WHERE numero = ?",
+        (tabla, registro, campo, texto, numero))
 
 
 def ingerir_convocatoria(con: sqlite3.Connection, conv: dict) -> None:
     numero = conv["numero"]
-    sede_defecto = obtener_o_crear(con, "sedes", SEDE_DEFECTO)
-
+    sede_defecto = id_sede(con, SEDE_DEFECTO)
     for p in conv["perfiles"]:
-        sede_id = obtener_o_crear(con, "sedes", p["sede"]) if p.get("sede") else None
-        facultad_id = None
-        if p.get("facultad"):
-            facultad_id = obtener_o_crear(con, "facultades", p["facultad"], "sede_id", sede_id or sede_defecto)
+        sede = limpiar(p.get("sede"))
+        sede_id = id_sede(con, sede) if sede and clave(sede) != clave(SEDE_DEFECTO) else sede_defecto
+        if sede_id != sede_defecto or RE_OTRA_SEDE.search(clave(p["texto_original"])):
+            anotar(con, numero, "otra_sede", f"Perfil {p['orden']}: '{limpiar(p['texto_original'])}'", None, None)
+        perfil_id = con.execute(
+            "INSERT INTO perfiles (convocatoria_numero, orden, sede_id) VALUES (?, ?, ?)",
+            (numero, p["orden"], sede_id)).lastrowid
+        copiar(con, "perfiles", str(perfil_id), "texto_original", p["texto_original"], numero)
 
-        cur = con.execute(
-            "INSERT INTO perfiles (convocatoria_numero, orden, sede_id, facultad_id) VALUES (?, ?, ?, ?)",
-            (numero, p["orden"], sede_id, facultad_id))
-        perfil_id = cur.lastrowid
+        for nombre in p.get("facultades") or []:
+            canonica = facultad_canonica(nombre) or limpiar(nombre)
+            con.execute("INSERT OR IGNORE INTO perfil_facultades (perfil_id, facultad_id) VALUES (?, ?)",
+                        (perfil_id, id_facultad(con, canonica, sede_id)))
 
-        con.execute(
-            """INSERT INTO respaldo (tabla_destino, registro_id, campo, texto_original, hoja_origen, fila_origen)
-               SELECT 'perfiles', ?, 'texto_original', ?, hoja_origen, fila_origen
-               FROM convocatorias WHERE numero = ?""",
-            (str(perfil_id), p["texto_original"], numero))
-
-        for nombre in p.get("carreras", []) or []:
-            nombre = limpiar(nombre)
-            if not nombre:
-                continue
-            fila = con.execute("SELECT id FROM carreras WHERE nombre = ?", (nombre,)).fetchone()
-            carrera_id = fila[0] if fila else con.execute(
-                "INSERT INTO carreras (nombre, facultad_id) VALUES (?, NULL)", (nombre,)).lastrowid
+        for nombre in p.get("carreras") or []:
+            existentes = {clave(n): i for i, n in con.execute("SELECT id, nombre FROM carreras")}
+            carrera_id = existentes.get(clave(nombre)) or con.execute(
+                "INSERT INTO carreras (nombre) VALUES (?)", (limpiar(nombre),)).lastrowid
             con.execute("INSERT OR IGNORE INTO perfil_carreras (perfil_id, carrera_id) VALUES (?, ?)",
                         (perfil_id, carrera_id))
 
-        for d in p.get("datos_adicionales", []) or []:
-            cur = con.execute(
+        for d in p.get("datos_adicionales") or []:
+            dato_id = con.execute(
                 "INSERT INTO perfil_datos_adicionales (perfil_id, tipo, valor) VALUES (?, ?, ?)",
-                (perfil_id, limpiar(d["tipo"]), limpiar(d["valor"])))
-            con.execute(
-                """INSERT INTO respaldo (tabla_destino, registro_id, campo, texto_original, hoja_origen, fila_origen)
-                   SELECT 'perfil_datos_adicionales', ?, ?, ?, hoja_origen, fila_origen
-                   FROM convocatorias WHERE numero = ?""",
-                (str(cur.lastrowid), limpiar(d["tipo"]), d.get("texto_original"), numero))
+                (perfil_id, d["tipo"], limpiar(d["valor"]))).lastrowid
+            copiar(con, "perfil_datos_adicionales", str(dato_id), d["tipo"], d["texto_original"], numero)
+
+
+def cerrar_lotes(con: sqlite3.Connection) -> None:
+    for lote_id, numero_lote in con.execute("SELECT id, numero_lote FROM lotes WHERE estado = 'abierto'").fetchall():
+        faltan = [n for (n,) in con.execute(
+            "SELECT numero FROM convocatorias c WHERE lote_id = ? AND NOT EXISTS "
+            "(SELECT 1 FROM perfiles p WHERE p.convocatoria_numero = c.numero)", (lote_id,)).fetchall()
+            if celdas_programa(con, n)]
+        if faltan:
+            print(f"Lote {numero_lote} sigue abierto: faltan perfiles de {len(faltan)}: {', '.join(faltan)}")
+            continue
+        with con:
+            con.execute("UPDATE lotes SET estado = 'cerrado', cerrado_en = ? WHERE id = ?",
+                        (datetime.now(ZONA).isoformat(timespec="seconds"), lote_id))
+        print(f"Lote {numero_lote} cerrado.")
 
 
 def ingerir(carpeta: pathlib.Path, ruta_db: pathlib.Path) -> None:
-    archivos = sorted(carpeta.glob("*.json"))
-    if not archivos:
-        print(f"No hay archivos JSON en {carpeta}.")
-        return
-
-    con = sqlite3.connect(ruta_db)
-    con.execute("PRAGMA foreign_keys = ON")
+    con = conectar(ruta_db)
     ingeridas = omitidas = rechazadas = 0
-
-    for archivo in archivos:
-        datos = json.loads(archivo.read_text(encoding="utf-8"))
-        for conv in datos.get("convocatorias", []):
+    for archivo in sorted(carpeta.glob("*.json")):
+        for conv in json.loads(archivo.read_text(encoding="utf-8")).get("convocatorias", []):
             numero = conv.get("numero")
-            ya = con.execute("SELECT 1 FROM perfiles WHERE convocatoria_numero = ? LIMIT 1", (numero,)).fetchone()
-            if ya:
+            if con.execute("SELECT 1 FROM perfiles WHERE convocatoria_numero = ?", (numero,)).fetchone():
                 omitidas += 1
                 continue
             errores = validar_convocatoria(con, conv)
@@ -159,10 +169,9 @@ def ingerir(carpeta: pathlib.Path, ruta_db: pathlib.Path) -> None:
             with con:
                 ingerir_convocatoria(con, conv)
             ingeridas += 1
-        print(f"Procesado {archivo.name}")
-
+    print(f"Ingeridas: {ingeridas}. Ya existentes: {omitidas}. Rechazadas: {rechazadas}.")
+    cerrar_lotes(con)
     con.close()
-    print(f"Ingeridas: {ingeridas}. Ya existentes (omitidas): {omitidas}. Rechazadas: {rechazadas}.")
 
 
 def main() -> None:

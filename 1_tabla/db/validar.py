@@ -1,18 +1,10 @@
 #!/usr/bin/env python3
 """Controles de calidad de la base del espacio 1_tabla.
 
-Revisa:
-- que todos los lotes estén cerrados y sumen el total de convocatorias;
-- que cada convocatoria tenga copia original de número y de programa curricular;
-- que no haya fechas normalizadas sin copia original;
-- que todas las sedes sean Bogotá por defecto (o tengan sede explícita);
-- que cada perfil tenga su fragmento original registrado;
-- opcional: que el total coincida con los números únicos del CSV de origen.
-
 Uso:
-    python 1_tabla/db/validar.py
-    python 1_tabla/db/validar.py --ruta-db X --csv RUTA_CSV
+    python 1_tabla/db/validar.py [--ruta-db X] [--fuente FUENTE.json ...]
 
+Con --fuente compara lo cargado (enlaces y copias de cada celda) contra la tabla.
 Sale con código 1 si encuentra errores.
 """
 
@@ -22,8 +14,9 @@ import argparse
 import pathlib
 import sqlite3
 import sys
+from datetime import datetime
 
-from cargar_tabla import RE_NUMERO, combinar, construir_registro, filas_de_hoja, leer_hojas, HOJA_ABIERTAS, HOJA_CERRADAS, Anomalia
+from cargar_tabla import preparar
 
 RAIZ = pathlib.Path(__file__).resolve().parent
 RUTA_DB_DEFECTO = RAIZ / "convocatorias.sqlite"
@@ -32,92 +25,80 @@ RUTA_DB_DEFECTO = RAIZ / "convocatorias.sqlite"
 def revisar(con: sqlite3.Connection) -> list[str]:
     errores: list[str] = []
 
-    total = con.execute("SELECT COUNT(*) FROM convocatorias").fetchone()[0]
-    lotes = con.execute("SELECT COUNT(*), SUM(cantidad_registros), "
-                        "SUM(CASE WHEN estado='cerrado' THEN 1 ELSE 0 END) FROM lotes").fetchone()
-    n_lotes, suma, cerrados = lotes[0] or 0, lotes[1] or 0, lotes[2] or 0
-    if n_lotes == 0:
-        errores.append("No hay lotes registrados.")
-    if cerrados != n_lotes:
-        errores.append(f"Hay lotes sin cerrar: {n_lotes - cerrados} de {n_lotes}.")
-    if suma != total:
-        errores.append(f"La suma de lotes ({suma}) no coincide con las convocatorias ({total}).")
+    def por_cada(consulta: str, mensaje: str) -> None:
+        errores.extend(f"{fila[0]}: {mensaje}" for fila in con.execute(consulta))
 
-    sin_numero = con.execute(
-        "SELECT c.numero FROM convocatorias c WHERE NOT EXISTS (SELECT 1 FROM respaldo r "
-        "WHERE r.tabla_destino='convocatorias' AND r.registro_id=c.numero AND r.campo='numero')").fetchall()
-    for (n,) in sin_numero:
-        errores.append(f"{n}: sin copia original del número.")
+    por_cada("SELECT l.numero_lote FROM lotes l WHERE l.cantidad_registros <> "
+             "(SELECT COUNT(*) FROM convocatorias c WHERE c.lote_id = l.id)", "el lote no cuadra en cantidad")
+    por_cada("SELECT numero_lote FROM lotes WHERE cantidad_registros > 25", "lote de más de 25")
+    por_cada("SELECT numero FROM convocatorias c WHERE NOT EXISTS (SELECT 1 FROM respaldo r WHERE "
+             "r.tabla_destino = 'convocatorias' AND r.registro_id = c.numero AND r.campo = 'programa_curricular')",
+             "sin copia del programa curricular")
+    por_cada("SELECT numero FROM convocatorias WHERE estado NOT IN ('Abierta', 'Cerrada')", "estado no permitido")
+    por_cada("SELECT numero FROM convocatorias WHERE tipo NOT IN ('Pregrado', 'Posgrado')", "tipo no permitido")
+    por_cada("SELECT c.numero FROM convocatorias c JOIN lotes l ON l.id = c.lote_id WHERE l.estado = 'cerrado' "
+             "AND NOT EXISTS (SELECT 1 FROM perfiles p WHERE p.convocatoria_numero = c.numero) "
+             "AND EXISTS (SELECT 1 FROM respaldo r WHERE r.tabla_destino = 'convocatorias' AND "
+             "r.registro_id = c.numero AND r.campo = 'programa_curricular' AND TRIM(r.texto_original) <> '')",
+             "en lote cerrado y sin perfiles")
+    por_cada("SELECT id FROM perfiles p WHERE NOT EXISTS (SELECT 1 FROM respaldo r WHERE "
+             "r.tabla_destino = 'perfiles' AND r.registro_id = CAST(p.id AS TEXT))", "perfil sin copia original")
 
-    sin_programa = con.execute(
-        "SELECT c.numero FROM convocatorias c WHERE NOT EXISTS (SELECT 1 FROM respaldo r "
-        "WHERE r.tabla_destino='convocatorias' AND r.registro_id=c.numero AND r.campo='programa_curricular')").fetchall()
-    for (n,) in sin_programa:
-        errores.append(f"{n}: sin copia original del programa curricular.")
-
-    fechas_sin_copia = con.execute(
-        """SELECT c.numero FROM convocatorias c
-           WHERE (c.fecha_cierre IS NOT NULL AND NOT EXISTS (SELECT 1 FROM respaldo r
-                  WHERE r.tabla_destino='convocatorias' AND r.registro_id=c.numero AND r.campo='fecha_cierre'))""").fetchall()
-    for (n,) in fechas_sin_copia:
-        errores.append(f"{n}: fecha de cierre sin copia original.")
-
-    sedes_no_bogota = con.execute(
-        "SELECT c.numero FROM convocatorias c JOIN sedes s ON s.id = c.sede_id WHERE s.nombre <> 'Bogotá'").fetchall()
-    for (n,) in sedes_no_bogota:
-        errores.append(f"{n}: sede distinta de Bogotá. Revisar que el texto lo indique.")
-
-    perfiles_sin_copia = con.execute(
-        """SELECT p.id FROM perfiles p WHERE NOT EXISTS (SELECT 1 FROM respaldo r
-           WHERE r.tabla_destino='perfiles' AND r.registro_id = CAST(p.id AS TEXT))""").fetchall()
-    for (i,) in perfiles_sin_copia:
-        errores.append(f"Perfil {i}: sin copia original.")
-
+    for numero, publicacion, cierre in con.execute(
+            "SELECT numero, fecha_publicacion, fecha_cierre FROM convocatorias"):
+        for valor in (publicacion, cierre):
+            if valor:
+                try:
+                    datetime.fromisoformat(valor)
+                except ValueError:
+                    errores.append(f"{numero}: fecha inválida '{valor}'")
     return errores
 
 
-def revisar_contra_csv(con: sqlite3.Connection, ruta_csv: pathlib.Path) -> list[str]:
-    hojas = leer_hojas(ruta_csv)
-    sin_registro: list[Anomalia] = []
-    registros = []
-    for hoja in (HOJA_ABIERTAS, HOJA_CERRADAS):
-        if hoja not in hojas:
-            continue
-        for fila_num, fila in filas_de_hoja(hojas[hoja]):
-            r = construir_registro(hoja, fila_num, fila, sin_registro)
-            if r is not None:
-                registros.append(r)
-    esperados = {r.numero for r in combinar(registros)}
-    en_base = {n for (n,) in con.execute("SELECT numero FROM convocatorias")}
-
+def revisar_contra_fuente(con: sqlite3.Connection, rutas: list[pathlib.Path]) -> list[str]:
+    finales, _ = preparar(rutas)
+    esperadas = {r.numero: r for r in finales}
     errores = []
-    if len(esperados) != len(en_base):
-        errores.append(f"El CSV tiene {len(esperados)} convocatorias únicas y la base {len(en_base)}.")
-    for n in sorted(esperados - en_base):
-        errores.append(f"{n}: está en el CSV y no en la base.")
-    for n in sorted(en_base - esperados):
-        errores.append(f"{n}: está en la base y no en el CSV.")
+    for numero, pdf, resultados in con.execute(
+            "SELECT numero, pdf_convocatoria_enlace, resultados_enlace FROM convocatorias").fetchall():
+        r = esperadas.get(numero)
+        if r is None:
+            errores.append(f"{numero}: está en la base y no en la fuente")
+            continue
+        if pdf != r.datos.get("pdf_convocatoria_enlace"):
+            errores.append(f"{numero}: el enlace de la convocatoria no coincide con la fuente")
+        if resultados != r.datos.get("resultados_enlace"):
+            errores.append(f"{numero}: el enlace de resultados no coincide con la fuente")
+        guardado = sorted(con.execute(
+            "SELECT campo, texto_original, hoja_origen FROM respaldo "
+            "WHERE tabla_destino = 'convocatorias' AND registro_id = ?", (numero,)).fetchall())
+        if guardado != sorted((campo, texto, hoja) for campo, texto, hoja, _ in r.copias()):
+            errores.append(f"{numero}: las copias originales no coinciden con la fuente")
     return errores
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--ruta-db", type=pathlib.Path, default=RUTA_DB_DEFECTO)
-    parser.add_argument("--csv", type=pathlib.Path, default=None)
+    parser.add_argument("--fuente", type=pathlib.Path, nargs="+", default=None)
     args = parser.parse_args()
+    if not args.ruta_db.exists():
+        sys.exit(f"No existe la base {args.ruta_db}.")
 
     con = sqlite3.connect(args.ruta_db)
     errores = revisar(con)
-    if args.csv:
-        errores += revisar_contra_csv(con, args.csv)
+    if args.fuente:
+        errores += revisar_contra_fuente(con, args.fuente)
+    abiertos = [n for (n,) in con.execute("SELECT numero_lote FROM lotes WHERE estado = 'abierto'")]
     con.close()
 
+    for e in errores:
+        print(f"ERROR: {e}")
+    if abiertos:
+        print(f"Pendiente: lotes abiertos {abiertos}.")
     if errores:
-        for e in errores:
-            print(f"ERROR: {e}")
-        print(f"{len(errores)} controles fallidos.")
         sys.exit(1)
-    print("Todos los controles pasaron.")
+    print("Controles sin errores.")
 
 
 if __name__ == "__main__":

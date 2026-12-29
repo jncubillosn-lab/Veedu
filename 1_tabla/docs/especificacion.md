@@ -30,30 +30,40 @@ sede  ──<  facultad  ──<  carrera
 
 ## 3. Campos de la tabla general
 
-| Campo de origen | Tipo | Tratamiento |
+Los encabezados de la hoja se renombran en la base. Cada copia en `respaldo` usa el nombre de la segunda columna.
+
+| Encabezado en la hoja | Campo en `respaldo` | Tratamiento en la capa principal |
 |---|---|---|
-| Número de convocatoria | limpio | `numero` (ID). De él se derivan `anio` y `consecutivo` |
-| Tipo (Pregrado / Posgrado) | limpio | `tipo` + copia en `respaldo` |
-| Estado | limpio | `estado` + copia |
-| Correo del responsable | limpio | `correo_responsable` + copia |
-| Fecha de publicación | limpio | `fecha_publicacion` (ISO) + copia |
-| Fecha y hora de cierre | limpio | `fecha_cierre` (ISO, zona America/Bogota) + copia |
-| Facultad (ordena el gasto) | limpio | `facultad_gasto_id` si es facultad; si es nivel, `nivel_gasto` + copia |
-| Programa curricular (perfil buscado) | sucio | copia completa en `respaldo`. Cada perfil en `perfiles`, sus carreras en `perfil_carreras`, sus datos extra en `perfil_datos_adicionales`. Cada fragmento con su copia |
-| Nombre de la convocatoria | sucio | solo copia en `respaldo` |
-| Adendas | sucio | tabla `adendas`, texto tal cual |
-| Archivo PDF de la convocatoria | enlace | `pdf_convocatoria_nombre`, `pdf_convocatoria_enlace` + copia de la celda |
-| Resultados | enlace o texto | `resultados_nombre`, `resultados_enlace` + copia de la celda |
+| Número de convocatoria | `numero` | ID; se derivan `anio` y `consecutivo` |
+| "Coordinacion Pregrado de Diseno Grafico" (Abiertas, contiene el número y el enlace) | `numero` | igual que el anterior |
+| Número de convocatoria (última columna de Abiertas) | `numero_columna_final` | se compara con el número; si difiere, anomalía |
+| Tipo de convocatoria / Programa | `tipo` | Pregrado o Posgrado ("Pregado" y "Postgrado" se ajustan). Otro texto: vacío y anomalía |
+| Estado de la convocatoria | `estado` | Abierta o Cerrada ("Cerrada (30 Agosto)" queda Cerrada) |
+| Correo del responsable | `correo_responsable` | sin espacios sobrantes |
+| Fecha de publicación | `fecha_publicacion` | ISO. Se usa el valor de fecha de la hoja; si es texto, se interpreta |
+| Fecha y hora de cierre | `fecha_cierre` | ISO, zona America/Bogota |
+| Facultad (ordena el gasto) | `facultad_gasto` | facultad conocida (nombre único), o `nivel_gasto` con el texto |
+| Programa curricular | `programa_curricular` | perfiles, facultades, carreras y datos adicionales |
+| Nombre de la convocatoria | `nombre_convocatoria` | solo copia |
+| Archivo PDF de la convocatoria (Cerradas) | `columna_pdf` | enlace y texto visible |
+| Resultados | `resultados` | enlace y texto visible |
+
+Los enlaces se copian además como `<campo>_enlace`.
 
 ## 4. Reglas fijadas
 
-1. **Sede por defecto:** Bogotá en todos los registros.
-2. **Nivel:** "Nivel central Sede Bogotá" y "Nivel Nacional" se guardan como nivel separado (`nivel_gasto`), no como sede ni como facultad.
-3. **Convocatoria en ambas hojas:** una sola fila, con `estado` = Cerrada y `hoja_origen` = "Convocatorias Cerradas". Además se registra una fila en `anomalias` con tipo `aparece_en_ambas_hojas`, indicando las dos filas de origen.
-4. **Orden de procesamiento:** de la convocatoria más reciente a la más antigua.
-5. **Lotes de 25:** cada lote se registra en `lotes` y se cierra (`estado` = cerrado) antes de iniciar el siguiente.
-6. **Sin juicios:** se registra lo escrito. No se evalúa a aspirantes ni se destacan casos.
+1. **Sede por defecto:** Bogotá en todos los registros. Un perfil lleva otra sede solo si el texto la dice.
+2. **Nivel:** "Nivel central Sede Bogotá" y "Nivel Nacional" van en `nivel_gasto`, no como sede ni facultad.
+3. **Número repetido** (en ambas hojas o dos veces en una): una sola convocatoria. Principal: la fila de Cerradas; si ambas están en la misma hoja, la primera. Se guardan las copias de todas las filas y una anomalía con los campos que difieren.
+4. **Orden:** de la convocatoria más reciente a la más antigua.
+5. **Lotes de 25:** un lote queda `abierto` al cargarse y `cerrado` cuando sus convocatorias tienen perfiles. No se carga otro mientras haya uno abierto.
+6. **Sin juicios:** se registra lo escrito.
+7. **Lo cargado no se sobrescribe:** si la hoja cambia, queda la anomalía `cambio_en_fuente`.
+8. **Fechas:** una fecha inexistente, sin año, o a más de un año del año del número queda vacía, con anomalía.
 
-## 5. Pendiente
+## 5. Pendiente de decisión
 
-- Dónde vivirá la copia original en el futuro (esta base o el espacio 4). Por ahora queda en `respaldo` de esta base.
+- Aplicar o no los cambios de la hoja sobre lo ya cargado (hoy solo se registran).
+- Qué hacer con los valores de facultad que son departamentos, áreas o unidades (hoy quedan en `nivel_gasto`).
+- Asignar facultad a cada carrera (hoy `carreras.facultad_id` queda vacío).
+- Cómo reciben la base los demás procesos: los `.sqlite` no se suben al repositorio.

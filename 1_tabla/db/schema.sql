@@ -20,33 +20,43 @@ CREATE TABLE IF NOT EXISTS facultades (
 
 CREATE TABLE IF NOT EXISTS carreras (
     id           INTEGER PRIMARY KEY,
-    nombre       TEXT NOT NULL,
-    facultad_id  INTEGER REFERENCES facultades(id),   -- NULL mientras la facultad de la carrera no esté asignada
-    UNIQUE (nombre, facultad_id)
+    nombre       TEXT NOT NULL UNIQUE,
+    facultad_id  INTEGER REFERENCES facultades(id)   -- NULL mientras la facultad de la carrera no esté asignada
 );
 
 -- Sede por defecto de todos los registros: Bogotá.
 INSERT OR IGNORE INTO sedes (nombre) VALUES ('Bogotá');
+
+-- Lotes de hasta 25 convocatorias. Quedan 'abierto' al cargar y 'cerrado' cuando todas tienen sus perfiles.
+CREATE TABLE IF NOT EXISTS lotes (
+    id                    INTEGER PRIMARY KEY,
+    numero_lote           INTEGER NOT NULL UNIQUE,
+    cantidad_registros    INTEGER NOT NULL,
+    estado                TEXT NOT NULL CHECK (estado IN ('abierto', 'cerrado')),
+    creado_en             TEXT NOT NULL,           -- ISO 8601 con zona America/Bogota
+    cerrado_en            TEXT
+);
 
 -- Una fila por número de convocatoria (ID).
 CREATE TABLE IF NOT EXISTS convocatorias (
     numero                    TEXT PRIMARY KEY,        -- p. ej. 2026-C2451
     anio                      INTEGER NOT NULL,        -- derivado del número
     consecutivo               INTEGER NOT NULL,        -- derivado del número
-    tipo                      TEXT,                    -- Pregrado / Posgrado (tal como aparece)
+    tipo                      TEXT,                    -- Pregrado / Posgrado
     estado                    TEXT,                    -- Abierta / Cerrada
     correo_responsable        TEXT,
     fecha_publicacion         TEXT,                    -- ISO 8601: YYYY-MM-DD
     fecha_cierre              TEXT,                    -- ISO 8601: YYYY-MM-DDTHH:MM, zona America/Bogota
     sede_id                   INTEGER NOT NULL REFERENCES sedes(id),   -- Bogotá por defecto
     facultad_gasto_id         INTEGER REFERENCES facultades(id),       -- facultad que ordena el gasto
-    nivel_gasto               TEXT,                    -- nivel separado (p. ej. 'Nivel central', 'Nivel Nacional'); NULL si es facultad
-    pdf_convocatoria_nombre   TEXT,                    -- nombre del archivo enlazado (sin abrirlo)
-    pdf_convocatoria_enlace   TEXT,                    -- URL del archivo enlazado
+    nivel_gasto               TEXT,                    -- quien ordena el gasto cuando no es una facultad
+    pdf_convocatoria_nombre   TEXT,                    -- texto visible de la celda enlazada
+    pdf_convocatoria_enlace   TEXT,
     resultados_nombre         TEXT,
     resultados_enlace         TEXT,
-    hoja_origen               TEXT NOT NULL,           -- 'Convocatorias Abiertas' / 'Convocatorias Cerradas'
-    fila_origen               INTEGER NOT NULL         -- fila en la hoja de origen
+    hoja_origen               TEXT NOT NULL,
+    fila_origen               INTEGER NOT NULL,        -- fila en la hoja al momento de la carga
+    lote_id                   INTEGER NOT NULL REFERENCES lotes(id)
 );
 
 CREATE INDEX IF NOT EXISTS idx_convocatorias_orden ON convocatorias (anio DESC, consecutivo DESC);
@@ -55,28 +65,32 @@ CREATE INDEX IF NOT EXISTS idx_convocatorias_orden ON convocatorias (anio DESC, 
 CREATE TABLE IF NOT EXISTS perfiles (
     id                    INTEGER PRIMARY KEY,
     convocatoria_numero   TEXT NOT NULL REFERENCES convocatorias(numero) ON DELETE CASCADE,
-    orden                 INTEGER NOT NULL DEFAULT 1,   -- número de perfil dentro de la convocatoria
-    sede_id               INTEGER REFERENCES sedes(id),
-    facultad_id           INTEGER REFERENCES facultades(id),
+    orden                 INTEGER NOT NULL DEFAULT 1,
+    sede_id               INTEGER NOT NULL REFERENCES sedes(id),   -- Bogotá salvo que el texto diga otra
     UNIQUE (convocatoria_numero, orden)
 );
 
--- Carreras referidas por cada perfil (relación N:N).
+CREATE TABLE IF NOT EXISTS perfil_facultades (
+    perfil_id    INTEGER NOT NULL REFERENCES perfiles(id) ON DELETE CASCADE,
+    facultad_id  INTEGER NOT NULL REFERENCES facultades(id),
+    PRIMARY KEY (perfil_id, facultad_id)
+);
+
 CREATE TABLE IF NOT EXISTS perfil_carreras (
     perfil_id   INTEGER NOT NULL REFERENCES perfiles(id) ON DELETE CASCADE,
     carrera_id  INTEGER NOT NULL REFERENCES carreras(id),
     PRIMARY KEY (perfil_id, carrera_id)
 );
 
--- Datos adicionales de cada perfil (avance, cupos, habilidades, otros).
+-- Datos adicionales de cada perfil.
 CREATE TABLE IF NOT EXISTS perfil_datos_adicionales (
     id          INTEGER PRIMARY KEY,
     perfil_id   INTEGER NOT NULL REFERENCES perfiles(id) ON DELETE CASCADE,
-    tipo        TEXT NOT NULL,                 -- avance / cupos / habilidad / otro / sugerencia
-    valor       TEXT NOT NULL                  -- valor normalizado
+    tipo        TEXT NOT NULL CHECK (tipo IN ('avance', 'cupos', 'habilidad', 'otro')),
+    valor       TEXT NOT NULL
 );
 
--- Adendas: texto propio, sin normalizar, tal como está escrito.
+-- Adendas: texto tal como está escrito.
 CREATE TABLE IF NOT EXISTS adendas (
     id                    INTEGER PRIMARY KEY,
     convocatoria_numero   TEXT NOT NULL REFERENCES convocatorias(numero) ON DELETE CASCADE,
@@ -85,35 +99,24 @@ CREATE TABLE IF NOT EXISTS adendas (
     fila_origen           INTEGER NOT NULL
 );
 
--- Anomalías registradas durante la carga. Ejemplo: una convocatoria que aparece en ambas hojas.
+-- Anomalías. Sin llave foránea: también registra filas sin número válido.
 CREATE TABLE IF NOT EXISTS anomalias (
     id                    INTEGER PRIMARY KEY,
-    convocatoria_numero   TEXT REFERENCES convocatorias(numero) ON DELETE CASCADE,
-    tipo                  TEXT NOT NULL,           -- p. ej. 'aparece_en_ambas_hojas'
+    convocatoria_numero   TEXT NOT NULL DEFAULT '',
+    tipo                  TEXT NOT NULL,
     descripcion           TEXT NOT NULL,
     hoja_origen           TEXT,
-    fila_origen           INTEGER
+    fila_origen           INTEGER,
+    UNIQUE (convocatoria_numero, tipo, descripcion)    -- recargar no repite anomalías
 );
 
--- Control de lotes de 25. Cada lote se cierra antes de iniciar el siguiente.
-CREATE TABLE IF NOT EXISTS lotes (
-    id                    INTEGER PRIMARY KEY,
-    numero_lote           INTEGER NOT NULL UNIQUE,
-    hoja_origen           TEXT NOT NULL,
-    fila_desde            INTEGER NOT NULL,
-    fila_hasta            INTEGER NOT NULL,
-    cantidad_registros    INTEGER NOT NULL,
-    estado                TEXT NOT NULL CHECK (estado IN ('abierto', 'cerrado')),
-    cerrado_en            TEXT                     -- ISO 8601 con zona America/Bogota
-);
-
--- Copias originales de la celda. Separadas de la capa principal; solo para auditoría.
+-- Copias originales de cada celda y de cada enlace. Solo para auditoría.
 CREATE TABLE IF NOT EXISTS respaldo (
     id              INTEGER PRIMARY KEY,
-    tabla_destino   TEXT NOT NULL,               -- p. ej. 'convocatorias', 'perfiles'
-    registro_id     TEXT NOT NULL,               -- clave del registro en la tabla destino, como texto
-    campo           TEXT NOT NULL,               -- p. ej. 'programa_curricular', 'nombre_convocatoria', 'fecha_cierre'
-    texto_original  TEXT,                        -- copia literal de la celda
+    tabla_destino   TEXT NOT NULL,
+    registro_id     TEXT NOT NULL,
+    campo           TEXT NOT NULL,
+    texto_original  TEXT,
     hoja_origen     TEXT NOT NULL,
     fila_origen     INTEGER NOT NULL
 );
