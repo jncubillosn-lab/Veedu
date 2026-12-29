@@ -1,0 +1,71 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C2400", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante de posgrado", "abierto_a_todos": "Ser estudiante de posgrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2399", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de último semestre de la Maestría en Medio Ambiente y Desarrollo.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Medio Ambiente y Desarrollo"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "último semestre", "texto_original": "Estudiante de último semestre"}]}]},
+    {"numero": "2026-C2398", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de pregrado pertenecientes a la Facultad de Artes con avance igual o superior a 50% de carrera.", "abierto_a_todos": "Estudiantes de pregrado", "sedes": [], "facultades": ["Artes"], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "pertenecientes", "texto_original": "pertenecientes a la Facultad de Artes"},
+        {"tipo": "avance", "valor": "avance igual o superior a 50% de carrera", "texto_original": "con avance igual o superior a 50% de carrera."}]}]},
+    {"numero": "2026-C2397", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa de psicología con un avance igual o superior al 60% de carrera.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Psicología"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance igual o superior al 60% de carrera", "texto_original": "con un avance igual o superior al 60% de carrera."}]}]},
+    {"numero": "2026-C2396", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante de pregrado de Ingeniería de Sistemas y Computación con avance mayor a 70%", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería de Sistemas y Computación"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance mayor a 70%", "texto_original": "con avance mayor a 70%"}]}]},
+    {"numero": "2026-C2395", "perfiles": [
+      {"orden": 1, "texto_original": "ESTUDIANTE PREGRADO FACULTAD DE ARTES- MUSICA INSTRUMENTAL", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes"], "carreras": ["Música Instrumental"], "datos_adicionales": []}]},
+    {"numero": "2026-C2394", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de pregrado con disponibilidad para realizar actividades presenciales semanales en la Sede Bogotá.", "abierto_a_todos": "Estudiantes de pregrado", "sedes": ["Bogotá"], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "disponibilidad para realizar actividades presenciales semanales", "texto_original": "con disponibilidad para realizar actividades presenciales semanales en la Sede Bogotá"}]}]},
+    {"numero": "2026-C2393", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de pregrado con disponibilidad para realizar actividades presenciales semanales en la Sede Bogotá.", "abierto_a_todos": "Estudiantes de pregrado", "sedes": ["Bogotá"], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "disponibilidad para realizar actividades presenciales semanales", "texto_original": "con disponibilidad para realizar actividades presenciales semanales en la Sede Bogotá"}]}]},
+    {"numero": "2026-C2392", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de pregrado, con un avance en su plan de estudios mínimo del 70% o de doble titulación que ya hayan completado el 100% de avance en uno de sus planes de estudio.", "abierto_a_todos": "Estudiantes de pregrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance en su plan de estudios mínimo del 70%", "texto_original": "con un avance en su plan de estudios mínimo del 70%"},
+        {"tipo": "otro", "valor": "doble titulación", "texto_original": "o de doble titulación que ya hayan completado el 100% de avance en uno de sus planes de estudio."}]}]},
+    {"numero": "2026-C2391", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa de Estudios Literarios.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Estudios Literarios"], "datos_adicionales": []}]},
+    {"numero": "2026-C2390", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en matemáticas de la Facultad de Ciencias sede Bogotá, con un avance igual o superior al 75% de su carrera.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": ["Ciencias"], "carreras": ["Matemáticas"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance igual o superior al 75% de su carrera", "texto_original": "con un avance igual o superior al 75% de su carrera."}]}]},
+    {"numero": "2026-C2389", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de doctorado en psicología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Doctorado en Psicología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2388", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa de Economía", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Economía"], "datos_adicionales": []}]},
+    {"numero": "2026-C2387", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de posgrado de Ciencias Agrarias línea Agrobiodiversidad con interés en investigación aplicada y trabajo en territorio.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ciencias Agrarias", "texto_original": "de Ciencias Agrarias"},
+        {"tipo": "otro", "valor": "línea Agrobiodiversidad", "texto_original": "línea Agrobiodiversidad"},
+        {"tipo": "otro", "valor": "interés en investigación aplicada y trabajo en territorio", "texto_original": "con interés en investigación aplicada y trabajo en territorio."}]}]},
+    {"numero": "2026-C2386", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante de pregrado en ingeniería agronómica con interés en investigación aplicada y trabajo en territorio.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería agronómica"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "interés en investigación aplicada y trabajo en territorio", "texto_original": "con interés en investigación aplicada y trabajo en territorio."}]}]},
+    {"numero": "2026-C2385", "perfiles": [
+      {"orden": 1, "texto_original": "Programa Curricular de Química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Química"], "datos_adicionales": []}]},
+    {"numero": "2026-C2384", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Maestría en administración", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Administración"], "datos_adicionales": []}]},
+    {"numero": "2026-C2383", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del Programa académico: Contaduría Pública", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Contaduría Pública"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Programa académico", "texto_original": "Programa académico"}]}]},
+    {"numero": "2026-C2382", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería, del programa Ingeniería Eléctrica con un avance mayor o igual al 40% de su programa académico.", "abierto_a_todos": null, "sedes": [], "facultades": ["Ingeniería"], "carreras": ["Ingeniería Eléctrica"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance mayor o igual al 40% de su programa académico", "texto_original": "con un avance mayor o igual al 40% de su programa académico."}]}]},
+    {"numero": "2026-C2381", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de posgrado en Química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Química"], "datos_adicionales": []}]},
+    {"numero": "2026-C2380", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Arquitectura", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Arquitectura"], "datos_adicionales": []}]},
+    {"numero": "2026-C2379", "perfiles": [
+      {"orden": 1, "texto_original": "Medicina Veterinaria Clínica de la Reproducción", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Medicina Veterinaria Clínica de la Reproducción"], "datos_adicionales": []}]},
+    {"numero": "2026-C2378", "perfiles": [
+      {"orden": 1, "texto_original": "Programa Curricular de Física", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Física"], "datos_adicionales": []}]},
+    {"numero": "2026-C2377", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante postgrado en Química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Química"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "postgrado", "texto_original": "postgrado"}]}]},
+    {"numero": "2026-C2376", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante de Ingeniería Mecánica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Mecánica"], "datos_adicionales": []}]}
+  ]
+}
