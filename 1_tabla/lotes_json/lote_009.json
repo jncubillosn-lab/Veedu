@@ -1,0 +1,65 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C2250", "perfiles": [
+      {"orden": 1, "texto_original": "medicina veterinaria", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Medicina Veterinaria"], "datos_adicionales": []}]},
+    {"numero": "2026-C2249", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante de maestría en Ciencias -Biología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ciencias - Biología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2248", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de alguno de los programas curriculares definidos como pertinentes para la convocatoria de la Sede Orinoquía: Administración de Empresas, Administración de Sistemas Informáticos, Antropología, Arquitectura, Construcción, Derecho, Diseño Industrial, Estadística, Gestión Cultural y Comunicativa, Ingeniería Administrativa, Ingeniería Ambiental, Ingeniería Civil, Ingeniería de Control, Ingeniería de Sistemas e Informática, Ingeniería Eléctrica, Ingeniería Industrial, Ciencia Política, Ciencias de la Computación, Geografía y Sociología.", "abierto_a_todos": null, "sedes": ["Orinoquía"], "facultades": [], "carreras": ["Administración de Empresas", "Administración de Sistemas Informáticos", "Antropología", "Arquitectura", "Construcción", "Derecho", "Diseño Industrial", "Estadística", "Gestión Cultural y Comunicativa", "Ingeniería Administrativa", "Ingeniería Ambiental", "Ingeniería Civil", "Ingeniería de Control", "Ingeniería de Sistemas e Informática", "Ingeniería Eléctrica", "Ingeniería Industrial", "Ciencia Política", "Ciencias de la Computación", "Geografía", "Sociología"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "definidos como pertinentes para la convocatoria", "texto_original": "definidos como pertinentes para la convocatoria de la Sede Orinoquía"}]}]},
+    {"numero": "2026-C2247", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de alguno de los programas curriculares definidos como pertinentes para la convocatoria de la Sede Palmira: Administración de Empresas, Diseño Industrial e Ingeniería Ambiental", "abierto_a_todos": null, "sedes": ["Palmira"], "facultades": [], "carreras": ["Administración de Empresas", "Diseño Industrial", "Ingeniería Ambiental"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "definidos como pertinentes para la convocatoria", "texto_original": "definidos como pertinentes para la convocatoria de la Sede Palmira"}]}]},
+    {"numero": "2026-C2246", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de alguno de los programas curriculares definidos como pertinentes para la convocatoria de la Sede Medellín: Arquitectura, Ciencia Política, Ciencias de la Computación, Construcción, Estadística, Ingeniería Administrativa, Ingeniería Ambiental, Ingeniería Civil, Ingeniería de Sistemas e Informática, Ingeniería Eléctrica, Ingeniería Física e Ingeniería Industrial", "abierto_a_todos": null, "sedes": ["Medellín"], "facultades": [], "carreras": ["Arquitectura", "Ciencia Política", "Ciencias de la Computación", "Construcción", "Estadística", "Ingeniería Administrativa", "Ingeniería Ambiental", "Ingeniería Civil", "Ingeniería de Sistemas e Informática", "Ingeniería Eléctrica", "Ingeniería Física", "Ingeniería Industrial"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "definidos como pertinentes para la convocatoria", "texto_original": "definidos como pertinentes para la convocatoria de la Sede Medellín"}]}]},
+    {"numero": "2026-C2245", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de Ingeniería Civil", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Civil"], "datos_adicionales": []}]},
+    {"numero": "2026-C2244", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de alguno de los programas curriculares definidos como pertinentes para la convocatoria de la Sede de La Paz: Estadística, Geografía, y Gestión Cultural y Comunicativa.", "abierto_a_todos": null, "sedes": ["La Paz"], "facultades": [], "carreras": ["Estadística", "Geografía", "Gestión Cultural y Comunicativa"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "definidos como pertinentes para la convocatoria", "texto_original": "definidos como pertinentes para la convocatoria de la Sede de La Paz"}]}]},
+    {"numero": "2026-C2243", "perfiles": [
+      {"orden": 1, "texto_original": "Apoyo en desarrollo de sitios web y sistemas de software.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Apoyo en desarrollo de sitios web y sistemas de software", "texto_original": "Apoyo en desarrollo de sitios web y sistemas de software."}]}]},
+    {"numero": "2026-C2242", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de alguno de los siguientes programas académicos: Maestría en Psicología o Maestría en Socicología o Maestría en Educación de la Facultad de Ciencias Humanas o Maestría en Administración o Maestría en Ciencias Económicas de la Facultad de Ciencia Económicas.", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humanas", "Ciencia Económicas"], "carreras": ["Maestría en Psicología", "Maestría en Socicología", "Maestría en Educación", "Maestría en Administración", "Maestría en Ciencias Económicas"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "alguno de los siguientes programas académicos", "texto_original": "alguno de los siguientes programas académicos"}]}]},
+    {"numero": "2026-C2241", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de posgrado en Maestría en Ingeniería eléctrica o electrónica.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ingeniería Eléctrica", "Maestría en Ingeniería Electrónica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2240", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Ingeniería de Sistemas con un porcentaje de avance inferior al 70 % del plan de estudios.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería de Sistemas"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "porcentaje de avance inferior al 70 % del plan de estudios", "texto_original": "con un porcentaje de avance inferior al 70 % del plan de estudios"}]}]},
+    {"numero": "2026-C2239", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de Geología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2238", "perfiles": [
+      {"orden": 1, "texto_original": "ESTUDIANTE DE POSGRADO DE DOCTORADO EN DERECHO", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Doctorado en Derecho"], "datos_adicionales": []}]},
+    {"numero": "2026-C2237", "perfiles": [
+      {"orden": 1, "texto_original": "estudiante de química con avance superior al 60% con conocimientos en bioquímica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Química"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance superior al 60%", "texto_original": "con avance superior al 60%"},
+        {"tipo": "otro", "valor": "conocimientos en bioquímica", "texto_original": "con conocimientos en bioquímica"}]}]},
+    {"numero": "2026-C2236", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de pregrado de la Universidad Nacional de Colombia", "abierto_a_todos": "Estudiante activo de pregrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2235", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de la Maestría en Ciencias Agrarias de la Facultad de Ciencias Agrarias – Sede Bogotá", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": ["Ciencias Agrarias"], "carreras": ["Maestría en Ciencias Agrarias"], "datos_adicionales": []}]},
+    {"numero": "2026-C2234", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de posgrado de Ciencia y Tecnologia de Alimentos", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencia y Tecnología de Alimentos"], "datos_adicionales": []}]},
+    {"numero": "2026-C2233", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Maestría en Museología y Gestión del Patrimonio", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Museología y Gestión del Patrimonio"], "datos_adicionales": []}]},
+    {"numero": "2026-C2232", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Posgrado en Ciencias Humanas y Sociales", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ciencias Humanas y Sociales", "texto_original": "en Ciencias Humanas y Sociales"}]}]},
+    {"numero": "2026-C2231", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de posgrado de Ciencia y Tecnologia de alimentos", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencia y Tecnología de Alimentos"], "datos_adicionales": []}]},
+    {"numero": "2026-C2230", "perfiles": [
+      {"orden": 1, "texto_original": "ESTUDIANTE - MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Epidemiología Clínica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2229", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del Programa de Ingeniería química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Química"], "datos_adicionales": []}]},
+    {"numero": "2026-C2228", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Doctorado en Ingeniería - Industrial y Organizaciones de la Facultad de Ingeniería.", "abierto_a_todos": null, "sedes": [], "facultades": ["Ingeniería"], "carreras": ["Doctorado en Ingeniería - Industrial y Organizaciones"], "datos_adicionales": []}]},
+    {"numero": "2026-C2227", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado del Programas de pregrado de la Facultad de Ingeniería de Sistemas y Computación,", "abierto_a_todos": null, "sedes": [], "facultades": ["Ingeniería"], "carreras": ["Ingeniería de Sistemas y Computación"], "datos_adicionales": []}]},
+    {"numero": "2026-C2226", "perfiles": [
+      {"orden": 1, "texto_original": "Tener la calidad de estudiante en el programa de Ingeniería Química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Química"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Tener la calidad de estudiante", "texto_original": "Tener la calidad de estudiante"}]}]}
+  ]
+}
