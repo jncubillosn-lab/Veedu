@@ -1,0 +1,209 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C2425",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Estudiante del programa de pregrado de Psicología.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Psicología"], "datos_adicionales": []}
+      ]
+    },
+    {
+      "numero": "2026-C2424",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Estudiante de pregrado de Ciencia Política", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencia Política"], "datos_adicionales": []}
+      ]
+    },
+    {
+      "numero": "2026-C2423",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": ["Derecho, Ciencias Políticas y Sociales"],
+          "carreras": [],
+          "datos_adicionales": [
+            {"tipo": "otro", "valor": "o de otras Facultades", "texto_original": "o de otras Facultades de la Universidad Nacional de Colombia"},
+            {"tipo": "otro", "valor": "haya cursado y aprobado un programa curricular de pregrado", "texto_original": "que haya cursado y aprobado un Programa Curricular de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales"}
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C2422",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales", "abierto_a_todos": null, "sedes": [], "facultades": ["Derecho, Ciencias Políticas y Sociales"], "carreras": [], "datos_adicionales": []}
+      ]
+    },
+    {
+      "numero": "2026-C2421",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Estudiante de pregrado.", "abierto_a_todos": "Estudiante de pregrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": []}
+      ]
+    },
+    {
+      "numero": "2026-C2420",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Perfil INGLÉS (2 estudiantes)", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+          {"tipo": "otro", "valor": "INGLÉS", "texto_original": "INGLÉS"},
+          {"tipo": "cupos", "valor": "2", "texto_original": "2 estudiantes"}]},
+        {"orden": 2, "texto_original": "Perfil ITALIANO (1 estudiante)", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+          {"tipo": "otro", "valor": "ITALIANO", "texto_original": "ITALIANO"},
+          {"tipo": "cupos", "valor": "1", "texto_original": "1 estudiante"}]},
+        {"orden": 3, "texto_original": "Perfil PORTUGUÉS (1 estudiantes)", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+          {"tipo": "otro", "valor": "PORTUGUÉS", "texto_original": "PORTUGUÉS"},
+          {"tipo": "cupos", "valor": "1", "texto_original": "1 estudiantes"}]},
+        {"orden": 4, "texto_original": "Perfil FRANCÉS (1 estudiantes)", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+          {"tipo": "otro", "valor": "FRANCÉS", "texto_original": "FRANCÉS"},
+          {"tipo": "cupos", "valor": "1", "texto_original": "1 estudiantes"}]},
+        {"orden": 5, "texto_original": "Perfil ALEMÁN (1 estudiante)", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+          {"tipo": "otro", "valor": "ALEMÁN", "texto_original": "ALEMÁN"},
+          {"tipo": "cupos", "valor": "1", "texto_original": "1 estudiante"}]},
+        {"orden": 6, "texto_original": "Perfil CHINO (1 estudiante)", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+          {"tipo": "otro", "valor": "CHINO", "texto_original": "CHINO"},
+          {"tipo": "cupos", "valor": "1", "texto_original": "1 estudiante"}]}
+      ]
+    },
+    {
+      "numero": "2026-C2419",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Ser estudiante activo de pregrado de la Licenciatura en Filología e Idiomas – inglés", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Licenciatura en Filología e Idiomas – inglés"], "datos_adicionales": []}
+      ]
+    },
+    {
+      "numero": "2026-C2418",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Estudiante del programa de Química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Química"], "datos_adicionales": []}
+      ]
+    },
+    {
+      "numero": "2026-C2414",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Estudiante de pregrado Ingeniería de Sistemas con 50% o más de avance en plan de estudios", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería de Sistemas"], "datos_adicionales": [
+          {"tipo": "avance", "valor": "50% o más de avance en plan de estudios", "texto_original": "con 50% o más de avance en plan de estudios"}]}
+      ]
+    },
+    {
+      "numero": "2026-C2413",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Estudiante de Pregrado de la Facultad de Enfermería sede Bogotá.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": ["Enfermería"], "carreras": [], "datos_adicionales": []}
+      ]
+    },
+    {
+      "numero": "2026-C2412",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Estudiantes de pregrado del programa de Medicina de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Medicina"], "datos_adicionales": []}
+      ]
+    },
+    {
+      "numero": "2026-C2411",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Estudiante de pregrado de los programas de Terapia Ocupacional, Fonoaudiología, Fisioterapia, Nutrición y Dietética de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Terapia Ocupacional", "Fonoaudiología", "Fisioterapia", "Nutrición y Dietética"], "datos_adicionales": []}
+      ]
+    },
+    {
+      "numero": "2026-C2410",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Estudiante de posgrado (preferiblemente de áreas afines al Diseño Gráfico, Arquitectura, Artes, Comunicación o disciplinas con énfasis en comunicación visual, diseño gráfico y diagramación).", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+          {"tipo": "otro", "valor": "preferiblemente de áreas afines al Diseño Gráfico, Arquitectura, Artes, Comunicación o disciplinas con énfasis en comunicación visual, diseño gráfico y diagramación", "texto_original": "preferiblemente de áreas afines al Diseño Gráfico, Arquitectura, Artes, Comunicación o disciplinas con énfasis en comunicación visual, diseño gráfico y diagramación"}]}
+      ]
+    },
+    {
+      "numero": "2026-C2409",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Estudiante de Cine y Televisión de pregrado de Sede Bogotá", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Cine y Televisión"], "datos_adicionales": [
+          {"tipo": "otro", "valor": "Primer perfi l", "texto_original": "Primer perfi l"},
+          {"tipo": "otro", "valor": "se seleccionara un/a estudiante", "texto_original": "(se seleccionara un/a estudiante):"}]},
+        {"orden": 2, "texto_original": "Estudiante de uno de los siguientes programas curriculares: Psicología, Ciencias Políticas, Trabajo Social o Terapia Ocupacional.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Psicología", "Ciencias Políticas", "Trabajo Social", "Terapia Ocupacional"], "datos_adicionales": [
+          {"tipo": "otro", "valor": "Segundo perfi l", "texto_original": "Segundo perfi l"},
+          {"tipo": "otro", "valor": "se seleccionara un/a estudiante", "texto_original": "(se seleccionara un/a estudiante):"}]}
+      ]
+    },
+    {
+      "numero": "2026-C2417",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Perfil 1º: 9 (NUEVE) estudiantes de los programas curriculares de Matemáticas, Física, Ciencias de la Computación o cualquier programa de la Facultad de Ingeniería", "abierto_a_todos": null, "sedes": [], "facultades": ["Ingeniería"], "carreras": ["Matemáticas", "Física", "Ciencias de la Computación"], "datos_adicionales": [
+          {"tipo": "cupos", "valor": "9 (NUEVE)", "texto_original": "9 (NUEVE) estudiantes"},
+          {"tipo": "otro", "valor": "cualquier programa", "texto_original": "cualquier programa de la Facultad de Ingeniería"}]},
+        {"orden": 2, "texto_original": "Perfil 2º: 6 (SEIS) estudiantes de los programas curriculares de Química, Farmacia o Ingeniería Química,", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Química", "Farmacia", "Ingeniería Química"], "datos_adicionales": [
+          {"tipo": "cupos", "valor": "6 (SEIS)", "texto_original": "6 (SEIS) estudiantes"}]},
+        {"orden": 3, "texto_original": "Perfil 3º: 4 (CUATRO) estudiantes de los programas curriculares de Física;", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Física"], "datos_adicionales": [
+          {"tipo": "cupos", "valor": "4 (CUATRO)", "texto_original": "4 (CUATRO) estudiantes"}]},
+        {"orden": 4, "texto_original": "Perfil 4º: 3 (TRES) estudiantes del programa curricular de Estadística;", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Estadística"], "datos_adicionales": [
+          {"tipo": "cupos", "valor": "3 (TRES)", "texto_original": "3 (TRES) estudiantes"}]},
+        {"orden": 5, "texto_original": "Perfil 5º: 4 (CUATRO) estudiantes de los programas curriculares de la Facultad de Ciencias Económicas,", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Económicas"], "carreras": [], "datos_adicionales": [
+          {"tipo": "cupos", "valor": "4 (CUATRO)", "texto_original": "4 (CUATRO) estudiantes"}]}
+      ]
+    },
+    {
+      "numero": "2026-C2408",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Estudiante de posgrado en Ciencias Agrarias", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+          {"tipo": "otro", "valor": "Ciencias Agrarias", "texto_original": "en Ciencias Agrarias"}]}
+      ]
+    },
+    {
+      "numero": "2026-C2407",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Estudiante de pregrado en Ingenierìa Agrìcola", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agrícola"], "datos_adicionales": []}
+      ]
+    },
+    {
+      "numero": "2026-C2416",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Perfil 1º: 3 (TRES) estudiantes de los programas curriculares de Derecho, Ciencia Política o Filosofía;", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho", "Ciencia Política", "Filosofía"], "datos_adicionales": [
+          {"tipo": "cupos", "valor": "3 (TRES)", "texto_original": "3 (TRES) estudiantes"}]},
+        {"orden": 2, "texto_original": "Perfil 2º: 3 (TRES) estudiantes de los programas curriculares de Español y Filología Clásica, Estudios Literarios o Lingüística;", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Español y Filología Clásica", "Estudios Literarios", "Lingüística"], "datos_adicionales": [
+          {"tipo": "cupos", "valor": "3 (TRES)", "texto_original": "3 (TRES) estudiantes"}]},
+        {"orden": 3, "texto_original": "Perfil 3º: 6 (SEIS) estudiantes de los programas curriculares de Diseño Gráfico y Diseño Industrial;", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Diseño Gráfico", "Diseño Industrial"], "datos_adicionales": [
+          {"tipo": "cupos", "valor": "6 (SEIS)", "texto_original": "6 (SEIS) estudiantes"}]},
+        {"orden": 4, "texto_original": "Perfil 4º: 3 (TRES) estudiantes de los programas curriculares de Psicologia, Sociológia, Trabajo Social, Antropológia o Ciencia Política;", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Psicología", "Sociología", "Trabajo Social", "Antropología", "Ciencia Política"], "datos_adicionales": [
+          {"tipo": "cupos", "valor": "3 (TRES)", "texto_original": "3 (TRES) estudiantes"}]}
+      ]
+    },
+    {
+      "numero": "2026-C2415",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Estudiantes de pregrado de la Facultad de Artes, Facultad de Ciencia, Facultad de Ciencias Agrarias, Facultad de Ciencias Humanas, Facultad de Ciencias Económicas, Facultad de Ingeniería, Facultad de Medicina, Facultad de Odontología, Facultad de Enfermería, Facultad de Medicina Veterinaria y de Zootecnia, Facultad de Derecho, Ciencias Políticas y Sociales, con mínimo el 40% de avance en su plan de estudios", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes", "Ciencia", "Ciencias Agrarias", "Ciencias Humanas", "Ciencias Económicas", "Ingeniería", "Medicina", "Odontología", "Enfermería", "Medicina Veterinaria y de Zootecnia", "Derecho, Ciencias Políticas y Sociales"], "carreras": [], "datos_adicionales": [
+          {"tipo": "avance", "valor": "mínimo el 40% de avance en su plan de estudios", "texto_original": "con mínimo el 40% de avance en su plan de estudios"}]}
+      ]
+    },
+    {
+      "numero": "2026-C2406",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Estudiante de pregrado en Artes Plasticas", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Artes Plásticas"], "datos_adicionales": []}
+      ]
+    },
+    {
+      "numero": "2026-C2405",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Estudiante del Programa académico: Derecho", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho"], "datos_adicionales": [
+          {"tipo": "otro", "valor": "Programa académico", "texto_original": "Programa académico"}]}
+      ]
+    },
+    {
+      "numero": "2026-C2404",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Estudiante del Programa de Doctorado en Ciencias - Química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Doctorado en Ciencias - Química"], "datos_adicionales": []}
+      ]
+    },
+    {
+      "numero": "2026-C2403",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Estudiante de pregrado en diseño gráfico o industrial", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Diseño gráfico", "Diseño industrial"], "datos_adicionales": []}
+      ]
+    },
+    {
+      "numero": "2026-C2402",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Estudiante del Programa de Doctorado en Ciencias - Bioquímica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Doctorado en Ciencias - Bioquímica"], "datos_adicionales": []}
+      ]
+    },
+    {
+      "numero": "2026-C2401",
+      "perfiles": [
+        {"orden": 1, "texto_original": "Estudiante de pregrado de Ingeniería Química o Biología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Química", "Biología"], "datos_adicionales": []}
+      ]
+    }
+  ]
+}
