@@ -1,0 +1,67 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C2125", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de doctorado en psicología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Doctorado en Psicología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2124", "perfiles": [
+      {"orden": 1, "texto_original": "ESTUDIANTE - MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Epidemiología Clínica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2123", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa curricular de Ingeniería Agronómica de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2122", "perfiles": [
+      {"orden": 1, "texto_original": "Ingeniería agronómica o ingeniería Industrial", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agronómica", "Ingeniería Industrial"], "datos_adicionales": []}]},
+    {"numero": "2026-C2121", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Filología e idiomas - Inglés", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filología e idiomas - Inglés"], "datos_adicionales": []}]},
+    {"numero": "2026-C2120", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo/a de un programa de posgrado (especialización, maestría o doctorado) de la Universidad Nacional de Colombia adscrito a la Facultad de Artes (Sede Bogotá), la Facultad de Arquitectura (Sede Medellín) o la Facultad de Ingeniería y Administración (Sede Palmira), con formación en diseño (gráfico, visual, industrial u otras áreas del diseño) o en artes visuales.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Facultad de Artes (Sede Bogotá)", "texto_original": "adscrito a la Facultad de Artes (Sede Bogotá)"},
+        {"tipo": "otro", "valor": "Facultad de Arquitectura (Sede Medellín)", "texto_original": "la Facultad de Arquitectura (Sede Medellín)"},
+        {"tipo": "otro", "valor": "Facultad de Ingeniería y Administración (Sede Palmira)", "texto_original": "la Facultad de Ingeniería y Administración (Sede Palmira)"},
+        {"tipo": "otro", "valor": "formación en diseño (gráfico, visual, industrial u otras áreas del diseño) o en artes visuales", "texto_original": "con formación en diseño (gráfico, visual, industrial u otras áreas del diseño) o en artes visuales."}]}]},
+    {"numero": "2026-C2119", "perfiles": [
+      {"orden": 1, "texto_original": "Geología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2118", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Cine y Televisión", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Cine y Televisión"], "datos_adicionales": []}]},
+    {"numero": "2026-C2117", "perfiles": [
+      {"orden": 1, "texto_original": "Ingeniería Química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Química"], "datos_adicionales": []}]},
+    {"numero": "2026-C2116", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de segundo semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Medio Ambiente y Desarrollo"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "de segundo semestre en adelante", "texto_original": "de segundo semestre en adelante"}]}]},
+    {"numero": "2026-C2115", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa curricular de Cine y Televisión", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Cine y Televisión"], "datos_adicionales": []}]},
+    {"numero": "2026-C2114", "perfiles": [
+      {"orden": 1, "texto_original": "Egresado del programa de Economía, que actualmente está cursando la Maestría en Medio Ambiente y Desarrollo", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Medio Ambiente y Desarrollo"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Egresado del programa de Economía", "texto_original": "Egresado del programa de Economía"}]}]},
+    {"numero": "2026-C2113", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo(a) del pregrado en Ingeniería Química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Química"], "datos_adicionales": []}]},
+    {"numero": "2026-C2112", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa de Ingeniería Eletrónica - Promedio acumulado 3.8 o superior.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Eletrónica"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Promedio acumulado 3.8 o superior", "texto_original": "Promedio acumulado 3.8 o superior"}]}]},
+    {"numero": "2026-C2111", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la carrera de Administración de empresas, Contaduría Pública, Economía o Diseño Industrial", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Administración de Empresas", "Contaduría Pública", "Economía", "Diseño Industrial"], "datos_adicionales": []}]},
+    {"numero": "2026-C2110", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Posgrado de la Facultad de Medicina Veterinaria y de Zootecnia debe contar con conocimientos y experiencia en histología y patología veterinaria, especialmente enfocado en tejido glandular mamario.(Lectura e interpretación).", "abierto_a_todos": null, "sedes": [], "facultades": ["Medicina Veterinaria y de Zootecnia"], "carreras": [], "datos_adicionales": [
+        {"tipo": "habilidad", "valor": "conocimientos y experiencia en histología y patología veterinaria, especialmente enfocado en tejido glandular mamario", "texto_original": "debe contar con conocimientos y experiencia en histología y patología veterinaria, especialmente enfocado en tejido glandular mamario."},
+        {"tipo": "otro", "valor": "Lectura e interpretación", "texto_original": "(Lectura e interpretación)."}]}]},
+    {"numero": "2026-C2109", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de la facultad de Artes", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2108", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de pregrado de la Facultad de Artes", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2107", "perfiles": [
+      {"orden": 1, "texto_original": "Se estudiante activo de los programas de pregrado Ciencia Política o Derecho", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencia Política", "Derecho"], "datos_adicionales": []}]},
+    {"numero": "2026-C2106", "perfiles": [
+      {"orden": 1, "texto_original": "ZOOTECNIA", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Zootecnia"], "datos_adicionales": []}]},
+    {"numero": "2026-C2105", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la carrera de Derecho de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho"], "datos_adicionales": []}]},
+    {"numero": "2026-C2104", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del pregrado de Odontología de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Odontología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2103", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Nutrición y Dietética que haya cursado y aprobado la asignatura Práctica en servicios de alimentación y nutrición.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Nutrición y Dietética"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "haya cursado y aprobado la asignatura Práctica en servicios de alimentación y nutrición", "texto_original": "que haya cursado y aprobado la asignatura Práctica en servicios de alimentación y nutrición."}]}]},
+    {"numero": "2026-C2102", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Química de últimos semestres", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Química"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "de últimos semestres", "texto_original": "de últimos semestres"}]}]},
+    {"numero": "2026-C2101", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante sordo de pregrado de la Universidad Nacional de Colombia, Sede Bogotá, con matrícula activa.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "estudiante sordo", "texto_original": "Ser estudiante sordo"},
+        {"tipo": "otro", "valor": "con matrícula activa", "texto_original": "con matrícula activa."}]}]}
+  ]
+}
