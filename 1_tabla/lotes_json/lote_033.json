@@ -1,59 +1,473 @@
 {
   "convocatorias": [
-    {"numero": "2026-C1650", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de pregrado del Departamento de Ingeniería Civil y Agrícola o Ingeniería Mecánica y Mecatrónica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Civil", "Ingeniería Agrícola", "Ingeniería Mecánica", "Ingeniería Mecatrónica"], "datos_adicionales": []}]},
-    {"numero": "2026-C1649", "perfiles": [
-      {"orden": 1, "texto_original": "Ciencias, estudiante del programa de Estadística", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias"], "carreras": ["Estadística"], "datos_adicionales": []}]},
-    {"numero": "2026-C1648", "perfiles": [
-      {"orden": 1, "texto_original": "Ingeniero Agrónomo", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
-        {"tipo": "otro", "valor": "Ingeniero Agrónomo", "texto_original": "Ingeniero Agrónomo"}]}]},
-    {"numero": "2026-C1647", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de Química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Química"], "datos_adicionales": []}]},
-    {"numero": "2026-C1646", "perfiles": [
-      {"orden": 1, "texto_original": "Perfil 1º: 2 (DOS) estudiantes de los programas curriculares de Matemáticas, Física, Ciencias de la Computación o cualquier programa de la Facultad de Ingeniería; con mínimo el 50% de avance en su plan de estudios", "abierto_a_todos": null, "sedes": [], "facultades": ["Ingeniería"], "carreras": ["Matemáticas", "Física", "Ciencias de la Computación"], "datos_adicionales": []}]},
-    {"numero": "2026-C1645", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante del Doctorado en Salud Pública", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Doctorado en Salud Pública"], "datos_adicionales": []}]},
-    {"numero": "2026-C1644", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de alguno de los programas de pregrado de la Facultad de Ciencias Económicas (Administración de Empresas, Economía o Contaduría Pública)", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Económicas"], "carreras": ["Administración de Empresas", "Economía", "Contaduría Pública"], "datos_adicionales": []}]},
-    {"numero": "2026-C1643", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de alguno de los programas de pregrado de la Facultad de Ciencias Económicas (Administración de Empresas, Economía o Contaduría Pública)", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Económicas"], "carreras": ["Administración de Empresas", "Economía", "Contaduría Pública"], "datos_adicionales": []}]},
-    {"numero": "2026-C1642", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia", "abierto_a_todos": "Estudiante de pregrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": []}]},
-    {"numero": "2026-C1641", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de Química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Química"], "datos_adicionales": []}]},
-    {"numero": "2026-C1640", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de pregrado del programa de Zootecnia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Zootecnia"], "datos_adicionales": []}]},
-    {"numero": "2026-C1639", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de pregrado en Trabajo Social", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Trabajo Social"], "datos_adicionales": []}]},
-    {"numero": "2026-C1638", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de Posgrado de la Facultad de Medicina Veterinaria y de Zootecnia que se encuentre matriculado en el periodo 2026-2", "abierto_a_todos": null, "sedes": [], "facultades": ["Medicina Veterinaria y de Zootecnia"], "carreras": [], "datos_adicionales": [
-        {"tipo": "otro", "valor": "que se encuentre matriculado en el periodo 2026-2", "texto_original": "que se encuentre matriculado en el periodo 2026-2"}]}]},
-    {"numero": "2026-C1637", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante activo de pregrado de un programa académico de la Sede Bogotá con el 60% de avance en su plan de estudios", "abierto_a_todos": "Estudiante activo de pregrado de un programa académico", "sedes": ["Bogotá"], "facultades": [], "carreras": [], "datos_adicionales": [
-        {"tipo": "avance", "valor": "con el 60% de avance en su plan de estudios", "texto_original": "con el 60% de avance en su plan de estudios"}]}]},
-    {"numero": "2026-C1636", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante activo de pregrado del programa de Ingeniería Agronómica de la Facultad de Ciencias Agrarias.", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Agrarias"], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": []}]},
-    {"numero": "2026-C1635", "perfiles": [
-      {"orden": 1, "texto_original": "Administración de Empresas, Contaduría Pública o Economía", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Administración de Empresas", "Contaduría Pública", "Economía"], "datos_adicionales": []}]},
-    {"numero": "2026-C1634", "perfiles": [
-      {"orden": 1, "texto_original": "Administración de Empresas, Contaduría Pública o Economía", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Administración de Empresas", "Contaduría Pública", "Economía"], "datos_adicionales": []}]},
-    {"numero": "2026-C1633", "perfiles": [
-      {"orden": 1, "texto_original": "Ser estudiante de pregrado de Ingeniera de Sistemas y Computación", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniera de Sistemas y Computación"], "datos_adicionales": []}]},
-    {"numero": "2026-C1632", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante activo de pregrado en ingeniería agronómica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": []}]},
-    {"numero": "2026-C1631", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de pregrado en ingeniería agronómica.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": []}]},
-    {"numero": "2026-C1630", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de pregrado en ingeniería agronómica.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": []}]},
-    {"numero": "2026-C1629", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de posgrado en Ciencias Agrarias (Maestría) Geomática (Maestría) Desarrollo Rural (Maestría) que se encuentre mínimo en segunda matrícula (anexar reporte de SIA).", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ciencias Agrarias", "Maestría en Geomática", "Maestría en Desarrollo Rural"], "datos_adicionales": [
-        {"tipo": "otro", "valor": "que se encuentre mínimo en segunda matrícula (anexar reporte de SIA)", "texto_original": "que se encuentre mínimo en segunda matrícula (anexar reporte de SIA)."}]}]},
-    {"numero": "2026-C1628", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante activo de pregrado de un programa académico de la Facultad de Artes de la Sede Bogotá con el 50% de avance en su plan de estudios", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": ["Artes"], "carreras": [], "datos_adicionales": [
-        {"tipo": "avance", "valor": "con el 50% de avance en su plan de estudios", "texto_original": "con el 50% de avance en su plan de estudios"}]}]},
-    {"numero": "2026-C1627", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de cualquier programa de Maestría o de Doctorado de la Sede Bogotá", "abierto_a_todos": "cualquier programa de Maestría o de Doctorado", "sedes": ["Bogotá"], "facultades": [], "carreras": [], "datos_adicionales": []}]},
-    {"numero": "2026-C1626", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de posgrado en Química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Química"], "datos_adicionales": []}]}
+    {
+      "numero": "2026-C1650",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del Departamento de Ingeniería Civil y Agrícola o Ingeniería Mecánica y Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil",
+            "Ingeniería Agrícola",
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1649",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ciencias, estudiante del programa de Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Ciencias"
+          ],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1648",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero Agrónomo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero Agrónomo",
+              "texto_original": "Ingeniero Agrónomo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1647",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1646",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 1º: 2 (DOS) estudiantes de los programas curriculares de Matemáticas, Física, Ciencias de la Computación o cualquier programa de la Facultad de Ingeniería; con mínimo el 50% de avance en su plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Ingeniería"
+          ],
+          "carreras": [
+            "Matemáticas",
+            "Física",
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con mínimo el 50% de avance en su plan de estudios",
+              "texto_original": "con mínimo el 50% de avance en su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que hayan cursado y aprobado satisfactoriamente las asignaturas a apoyar, Cálculo Diferencial, Cálculo Integral y Álgebra Lineal",
+              "texto_original": "que hayan cursado y aprobado satisfactoriamente las asignaturas a apoyar, Cálculo Diferencial, Cálculo Integral y Álgebra Lineal"
+            },
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad para el horario de martes de 9 de la mañana a 12 del mediodía y de 4 a 7 de la tarde",
+              "texto_original": "se solicita disponibilidad para el horario de martes de 9 de la mañana a 12 del mediodía y de 4 a 7 de la tarde"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1645",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Doctorado en Salud Pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Salud Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1644",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de alguno de los programas de pregrado de la Facultad de Ciencias Económicas (Administración de Empresas, Economía o Contaduría Pública)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Ciencias Económicas"
+          ],
+          "carreras": [
+            "Administración de Empresas",
+            "Economía",
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1643",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de alguno de los programas de pregrado de la Facultad de Ciencias Económicas (Administración de Empresas, Economía o Contaduría Pública)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Ciencias Económicas"
+          ],
+          "carreras": [
+            "Administración de Empresas",
+            "Economía",
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1642",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1641",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1640",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1639",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Trabajo Social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1638",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Facultad de Medicina Veterinaria y de Zootecnia que se encuentre matriculado en el periodo 2026-2",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Medicina Veterinaria y de Zootecnia"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que se encuentre matriculado en el periodo 2026-2",
+              "texto_original": "que se encuentre matriculado en el periodo 2026-2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1637",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de un programa académico de la Sede Bogotá con el 60% de avance en su plan de estudios",
+          "abierto_a_todos": "Estudiante activo de pregrado de un programa académico",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con el 60% de avance en su plan de estudios",
+              "texto_original": "con el 60% de avance en su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1636",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado del programa de Ingeniería Agronómica de la Facultad de Ciencias Agrarias.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Ciencias Agrarias"
+          ],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1635",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Administración de Empresas, Contaduría Pública o Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1634",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Administración de Empresas, Contaduría Pública o Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1633",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de Ingeniera de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniera de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1632",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en ingeniería agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1631",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería agronómica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1630",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería agronómica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1629",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ciencias Agrarias (Maestría) Geomática (Maestría) Desarrollo Rural (Maestría) que se encuentre mínimo en segunda matrícula (anexar reporte de SIA).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias Agrarias",
+            "Maestría en Geomática",
+            "Maestría en Desarrollo Rural"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que se encuentre mínimo en segunda matrícula (anexar reporte de SIA)",
+              "texto_original": "que se encuentre mínimo en segunda matrícula (anexar reporte de SIA)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1628",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de un programa académico de la Facultad de Artes de la Sede Bogotá con el 50% de avance en su plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con el 50% de avance en su plan de estudios",
+              "texto_original": "con el 50% de avance en su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1627",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de cualquier programa de Maestría o de Doctorado de la Sede Bogotá",
+          "abierto_a_todos": "cualquier programa de Maestría o de Doctorado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1626",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
   ]
 }

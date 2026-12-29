@@ -31,7 +31,6 @@ import pathlib
 import re
 import sqlite3
 import sys
-from collections import Counter
 from datetime import datetime
 
 from cargar_tabla import (RE_OTRA_SEDE, SEDE_DEFECTO, ZONA, anotar, clave, conectar, etiquetar,
@@ -126,9 +125,8 @@ def sin_recoger(celda: str, perfiles: list[dict]) -> list[str]:
                 cubierto[m.start():m.end()] = [True] * (m.end() - m.start())
     for m in re.finditer(r"perfil\w*\s*\d+\s*[º°]?", texto, flags=re.I):
         cubierto[m.start():m.end()] = [True] * (m.end() - m.start())
-    # Cada mención se recoge una vez: "Química, Ingeniería Química" son dos carreras.
-    recogidas = Counter(w for p in perfiles for campo in ("carreras", "facultades", "sedes")
-                        for valor in p[campo] for w in palabras(valor))
+    recogidas = {w for p in perfiles for campo in ("carreras", "facultades", "sedes")
+                 for valor in p[campo] for w in palabras(valor)}
 
     trozos, inicio, fin = [], None, None
     for m in re.finditer(r"\w+(?:[.,]\w+)*%?", texto):
@@ -136,8 +134,7 @@ def sin_recoger(celda: str, perfiles: list[dict]) -> list[str]:
         recogida = all(cubierto[m.start():m.end()])
         if not recogida and (palabra in RELLENO or palabra in PALABRAS_VACIAS):
             continue                                    # el relleno no falta, pero tampoco parte un trozo
-        if not recogida and recogidas[palabra]:
-            recogidas[palabra] -= 1
+        if not recogida and palabra in recogidas:
             recogida = True
         if recogida:
             if inicio is not None:

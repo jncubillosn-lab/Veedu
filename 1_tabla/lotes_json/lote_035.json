@@ -1,0 +1,60 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C1600", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de segundo semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Medio Ambiente y Desarrollo"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "de segundo semestre en adelante", "texto_original": "de segundo semestre en adelante"}]}]},
+    {"numero": "2026-C1599", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de diseño gráfico de la sede Bogotá de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Diseño Gráfico"], "datos_adicionales": []}]},
+    {"numero": "2026-C1598", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Maestría en Medio Ambiente y Desarrollo de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Medio Ambiente y Desarrollo"], "datos_adicionales": []}]},
+    {"numero": "2026-C1597", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de arquitectura", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Arquitectura"], "datos_adicionales": []}]},
+    {"numero": "2026-C1596", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo(a) del pregrado de Antropología de la Facultad de Ciencias Humanas de la Universidad Nacional de Colombia - Sede Bogotá", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": ["Ciencias Humanas"], "carreras": ["Antropología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1595", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la carrera de Derecho con avance de carrera igual o superior a 70%", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "con avance de carrera igual o superior a 70%", "texto_original": "con avance de carrera igual o superior a 70%"}]}]},
+    {"numero": "2026-C1594", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia", "abierto_a_todos": "Estudiante de pregrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1593", "perfiles": [
+      {"orden": 1, "texto_original": "Ingeniería agronómica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": []}]},
+    {"numero": "2026-C1592", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de MAESTRIA EN INGENIERIA - INGENIERIA AMBIENTAL", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ingeniería Ambiental"], "datos_adicionales": []}]},
+    {"numero": "2026-C1591", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo(a) del pregrado de Farmacia de la Facultad de Ciencias de la Universidad Nacional de Colombia - Sede Bogotá", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": ["Ciencias"], "carreras": ["Farmacia"], "datos_adicionales": []}]},
+    {"numero": "2026-C1590", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de la Sede Bogotá, de cualquier programa académico con un avance de carrera superior del 60% del plan de estudios", "abierto_a_todos": "cualquier programa académico", "sedes": ["Bogotá"], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "avance", "valor": "con un avance de carrera superior del 60% del plan de estudios", "texto_original": "con un avance de carrera superior del 60% del plan de estudios"}]}]},
+    {"numero": "2026-C1589", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de pregrado o posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales", "abierto_a_todos": null, "sedes": [], "facultades": ["Derecho, Ciencias Políticas y Sociales"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1588", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo(a) del pregrado de Farmacia de la Facultad de Ciencias de la Universidad Nacional de Colombia - Sede Bogotá", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": ["Ciencias"], "carreras": ["Farmacia"], "datos_adicionales": []}]},
+    {"numero": "2026-C1587", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante regular de la Carrera de Estadística o de Ingeniería Industrial", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Estadística", "Ingeniería Industrial"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "regular", "texto_original": "estudiante regular"}]}]},
+    {"numero": "2026-C1586", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de las carreras de Matemáticas y Ciencias de la Computación,", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Matemáticas", "Ciencias de la Computación"], "datos_adicionales": []}]},
+    {"numero": "2026-C1585", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de posgrado en Física de primer o segundo semestre", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Física"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "de primer o segundo semestre", "texto_original": "de primer o segundo semestre"}]}]},
+    {"numero": "2026-C1584", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de posgrado de las facultades de Medicina, Ciencias Económicas, Ciencias Humanas.", "abierto_a_todos": null, "sedes": [], "facultades": ["Medicina", "Ciencias Económicas", "Ciencias Humanas"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1583", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del pregrado en Ingeniería Agrícola.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agrícola"], "datos_adicionales": []}]},
+    {"numero": "2026-C1582", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de física de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Física"], "datos_adicionales": []}]},
+    {"numero": "2026-C1581", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante del programa de pregrado de Ciencia Política", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencia Política"], "datos_adicionales": []}]},
+    {"numero": "2026-C1580", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia", "abierto_a_todos": "Estudiante de pregrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1579", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de pregrado de la sede Bogotá de las carreras de física, química, matemáticas, biología, ciencias de la computación, ingeniería de sistemas e industria, ingeniería agronómica, ingeniería agrícola, ingeniería mecatrónica, ingeniería mecánica, ingeniería electrónica, ingeniería civil, ingeniería química, ingeniería eléctrica;", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Física", "Química", "Matemáticas", "Biología", "Ciencias de la Computación", "Ingeniería de Sistemas e Industria", "Ingeniería Agronómica", "Ingeniería Agrícola", "Ingeniería Mecatrónica", "Ingeniería Mecánica", "Ingeniería Electrónica", "Ingeniería Civil", "Ingeniería Química", "Ingeniería Eléctrica"], "datos_adicionales": []}]},
+    {"numero": "2026-C1578", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en ciencias o ciencias humanas", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "ciencias o ciencias humanas", "texto_original": "en ciencias o ciencias humanas"}]}]},
+    {"numero": "2026-C1577", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del pregrado en Fisica de la Universidad Nacional de Colombia,", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Física"], "datos_adicionales": []}]},
+    {"numero": "2026-C1576", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia,", "abierto_a_todos": "Estudiante de pregrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": []}]}
+  ]
+}

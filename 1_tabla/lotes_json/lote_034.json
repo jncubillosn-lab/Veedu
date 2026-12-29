@@ -1,69 +1,511 @@
 {
   "convocatorias": [
-    {"numero": "2026-C1625", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de posgrado de las áreas de Ingeniería, ciencias humanas o ciencias económicas con experiencia en organización de eventos presenciales y/o virtuales", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
-        {"tipo": "otro", "valor": "áreas de Ingeniería, ciencias humanas o ciencias económicas", "texto_original": "de las áreas de Ingeniería, ciencias humanas o ciencias económicas"},
-        {"tipo": "habilidad", "valor": "experiencia en organización de eventos presenciales y/o virtuales", "texto_original": "con experiencia en organización de eventos presenciales y/o virtuales"}]}]},
-    {"numero": "2026-C1624", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de Química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Química"], "datos_adicionales": []}]},
-    {"numero": "2026-C1623", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de pregrado que tenga experiencia o haya pertenecido a las selecciones de Fútbol femenino o masculino de la Universidad Nacional de Colombia o Baloncesto", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": []}]},
-    {"numero": "2026-C1622", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de pregrado de ingeniería, ciencias humanas o ciencias con experiencia en organización de eventos presenciales y/o virtuales", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
-        {"tipo": "otro", "valor": "ingeniería, ciencias humanas o ciencias", "texto_original": "de ingeniería, ciencias humanas o ciencias"},
-        {"tipo": "habilidad", "valor": "experiencia en organización de eventos presenciales y/o virtuales", "texto_original": "con experiencia en organización de eventos presenciales y/o virtuales"}]}]},
-    {"numero": "2026-C1621", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de pregrado de Farmacia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Farmacia"], "datos_adicionales": []}]},
-    {"numero": "2026-C1620", "perfiles": [
-      {"orden": 1, "texto_original": "Ser estudiante de pregrado del programa de nutrición y dietética, enfermería, sociología, trabajo social o antropología.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Nutrición y Dietética", "Enfermería", "Sociología", "Trabajo Social", "Antropología"], "datos_adicionales": []}]},
-    {"numero": "2026-C1619", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de pregrado en ingeniería eléctrica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Eléctrica"], "datos_adicionales": []}]},
-    {"numero": "2026-C1618", "perfiles": [
-      {"orden": 1, "texto_original": "Ser estudiante activo en un programa de pregrado en el área de cine y televisión, artes o ciencias humanas y sociales", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
-        {"tipo": "otro", "valor": "área de cine y televisión, artes o ciencias humanas y sociales", "texto_original": "en el área de cine y televisión, artes o ciencias humanas y sociales"}]}]},
-    {"numero": "2026-C1617", "perfiles": [
-      {"orden": 1, "texto_original": "Ser estudiante de pregrado de la Facultad de Ciencias Humanas o de la Facultad de Artes", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humanas", "Artes"], "carreras": [], "datos_adicionales": []}]},
-    {"numero": "2026-C1616", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiantes activos de pregrado de la Universidad Nacional de Colombia pertenecientes a programas de Diseño Gráfico, Diseño Industrial, Artes plásticas, Cine y televisión, Arquitectura, Lingüística, Antropología, Historia o Sociología.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Diseño Gráfico", "Diseño Industrial", "Artes plásticas", "Cine y televisión", "Arquitectura", "Lingüística", "Antropología", "Historia", "Sociología"], "datos_adicionales": []}]},
-    {"numero": "2026-C1615", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante activo de pregrado de la Licenciatura en Filología e Idiomas – inglés", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Licenciatura en Filología e Idiomas"], "datos_adicionales": [
-        {"tipo": "otro", "valor": "inglés", "texto_original": "inglés"}]}]},
-    {"numero": "2026-C1614", "perfiles": [
-      {"orden": 1, "texto_original": "Admitido/a a la Especialización en Fotografía 2025-2S", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Especialización en Fotografía"], "datos_adicionales": [
-        {"tipo": "otro", "valor": "Admitido/a", "texto_original": "Admitido/a"},
-        {"tipo": "otro", "valor": "2025-2S", "texto_original": "2025-2S"}]}]},
-    {"numero": "2026-C1613", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante activo de alguno de los programas curriculares de las Facultades de Ciencias Económicas o Ciencias.", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Económicas", "Ciencias"], "carreras": [], "datos_adicionales": []}]},
-    {"numero": "2026-C1612", "perfiles": [
-      {"orden": 1, "texto_original": "Haber cursado mínimo el 35% de avance en las carreras Ingeniería Civil, Ingeniería industrial, psicología y Medicina de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Civil", "Ingeniería industrial", "Psicología", "Medicina"], "datos_adicionales": [
-        {"tipo": "avance", "valor": "Haber cursado mínimo el 35% de avance en las carreras", "texto_original": "Haber cursado mínimo el 35% de avance en las carreras"}]}]},
-    {"numero": "2026-C1611", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de posgrado de la Maestría en Ingeniería – Ingeniería de Biosistemas, con formación de pregrado en Ingeniería Civil o Agrícola.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ingeniería – Ingeniería de Biosistemas"], "datos_adicionales": [
-        {"tipo": "otro", "valor": "con formación de pregrado en Ingeniería Civil o Agrícola", "texto_original": "con formación de pregrado en Ingeniería Civil o Agrícola."}]}]},
-    {"numero": "2026-C1610", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia UNAL", "abierto_a_todos": "Estudiante de pregrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": []}]},
-    {"numero": "2026-C1609", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiantes de cine y televisión de la sede Bogotá de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Cine y Televisión"], "datos_adicionales": []}]},
-    {"numero": "2026-C1608", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de la Facultad de Medicina Veterinaria y de Zootecnia de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": [], "facultades": ["Medicina Veterinaria y de Zootecnia"], "carreras": [], "datos_adicionales": []}]},
-    {"numero": "2026-C1607", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Medio Ambiente y Desarrollo"], "datos_adicionales": [
-        {"tipo": "otro", "valor": "de tercer semestre en adelante", "texto_original": "de tercer semestre en adelante"}]}]},
-    {"numero": "2026-C1606", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de doctorado en Ingeniería Civil", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Doctorado en Ingeniería Civil"], "datos_adicionales": []}]},
-    {"numero": "2026-C1605", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiantes de Ingeniería Mecatrónica de la sede Bogotá de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Ingeniería Mecatrónica"], "datos_adicionales": []}]},
-    {"numero": "2026-C1604", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de segundo semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Medio Ambiente y Desarrollo"], "datos_adicionales": [
-        {"tipo": "otro", "valor": "de segundo semestre en adelante", "texto_original": "de segundo semestre en adelante"}]}]},
-    {"numero": "2026-C1603", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de: Biología, Ingeniería Química, Química y/o farmacia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Biología", "Ingeniería Química", "Química", "farmacia"], "datos_adicionales": [
-        {"tipo": "otro", "valor": "y/o", "texto_original": "y/o"}]}]},
-    {"numero": "2026-C1602", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Medio Ambiente y Desarrollo"], "datos_adicionales": [
-        {"tipo": "otro", "valor": "de tercer semestre en adelante", "texto_original": "de tercer semestre en adelante"}]}]},
-    {"numero": "2026-C1601", "perfiles": [
-      {"orden": 1, "texto_original": "Estudiante de segundo semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Medio Ambiente y Desarrollo"], "datos_adicionales": [
-        {"tipo": "otro", "valor": "de segundo semestre en adelante", "texto_original": "de segundo semestre en adelante"}]}]}
+    {
+      "numero": "2026-C1625",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de las áreas de Ingeniería, ciencias humanas o ciencias económicas con experiencia en organización de eventos presenciales y/o virtuales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "áreas de Ingeniería, ciencias humanas o ciencias económicas",
+              "texto_original": "de las áreas de Ingeniería, ciencias humanas o ciencias económicas"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en organización de eventos presenciales y/o virtuales",
+              "texto_original": "con experiencia en organización de eventos presenciales y/o virtuales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1624",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1623",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado que tenga experiencia o haya pertenecido a las selecciones de Fútbol femenino o masculino de la Universidad Nacional de Colombia o Baloncesto",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia o haya pertenecido a las selecciones de Fútbol femenino o masculino de la Universidad Nacional de Colombia o Baloncesto",
+              "texto_original": "que tenga experiencia o haya pertenecido a las selecciones de Fútbol femenino o masculino de la Universidad Nacional de Colombia o Baloncesto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1622",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería, ciencias humanas o ciencias con experiencia en organización de eventos presenciales y/o virtuales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ingeniería, ciencias humanas o ciencias",
+              "texto_original": "de ingeniería, ciencias humanas o ciencias"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en organización de eventos presenciales y/o virtuales",
+              "texto_original": "con experiencia en organización de eventos presenciales y/o virtuales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1621",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1620",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado del programa de nutrición y dietética, enfermería, sociología, trabajo social o antropología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética",
+            "Enfermería",
+            "Sociología",
+            "Trabajo Social",
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1619",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1618",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo en un programa de pregrado en el área de cine y televisión, artes o ciencias humanas y sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "área de cine y televisión, artes o ciencias humanas y sociales",
+              "texto_original": "en el área de cine y televisión, artes o ciencias humanas y sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1617",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la Facultad de Ciencias Humanas o de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Ciencias Humanas",
+            "Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1616",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes activos de pregrado de la Universidad Nacional de Colombia pertenecientes a programas de Diseño Gráfico, Diseño Industrial, Artes plásticas, Cine y televisión, Arquitectura, Lingüística, Antropología, Historia o Sociología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial",
+            "Artes plásticas",
+            "Cine y televisión",
+            "Arquitectura",
+            "Lingüística",
+            "Antropología",
+            "Historia",
+            "Sociología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1615",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Licenciatura en Filología e Idiomas – inglés",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Licenciatura en Filología e Idiomas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "inglés",
+              "texto_original": "inglés"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1614",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Admitido/a a la Especialización en Fotografía 2025-2S",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Especialización en Fotografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Admitido/a",
+              "texto_original": "Admitido/a"
+            },
+            {
+              "tipo": "otro",
+              "valor": "2025-2S",
+              "texto_original": "2025-2S"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1613",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de alguno de los programas curriculares de las Facultades de Ciencias Económicas o Ciencias.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Ciencias Económicas",
+            "Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1612",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado mínimo el 35% de avance en las carreras Ingeniería Civil, Ingeniería industrial, psicología y Medicina de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil",
+            "Ingeniería industrial",
+            "Psicología",
+            "Medicina"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "Haber cursado mínimo el 35% de avance en las carreras",
+              "texto_original": "Haber cursado mínimo el 35% de avance en las carreras"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1611",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Maestría en Ingeniería – Ingeniería de Biosistemas, con formación de pregrado en Ingeniería Civil o Agrícola.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería – Ingeniería de Biosistemas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con formación de pregrado en Ingeniería Civil o Agrícola",
+              "texto_original": "con formación de pregrado en Ingeniería Civil o Agrícola."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1610",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia UNAL",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1609",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cine y televisión de la sede Bogotá de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1608",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Medicina Veterinaria y de Zootecnia de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Medicina Veterinaria y de Zootecnia"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1607",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de tercer semestre en adelante",
+              "texto_original": "de tercer semestre en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1606",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de doctorado en Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1605",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Ingeniería Mecatrónica de la sede Bogotá de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1604",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de segundo semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de segundo semestre en adelante",
+              "texto_original": "de segundo semestre en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1603",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de: Biología, Ingeniería Química, Química y/o farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología",
+            "Ingeniería Química",
+            "Química",
+            "farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "y/o",
+              "texto_original": "y/o"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1602",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de tercer semestre en adelante",
+              "texto_original": "de tercer semestre en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1601",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de segundo semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de segundo semestre en adelante",
+              "texto_original": "de segundo semestre en adelante"
+            }
+          ]
+        }
+      ]
+    }
   ]
 }
