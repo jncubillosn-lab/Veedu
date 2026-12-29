@@ -21,7 +21,7 @@ CREATE TABLE IF NOT EXISTS facultades (
 CREATE TABLE IF NOT EXISTS carreras (
     id           INTEGER PRIMARY KEY,
     nombre       TEXT NOT NULL,
-    facultad_id  INTEGER NOT NULL REFERENCES facultades(id),
+    facultad_id  INTEGER REFERENCES facultades(id),   -- NULL mientras la facultad de la carrera no esté asignada
     UNIQUE (nombre, facultad_id)
 );
 
