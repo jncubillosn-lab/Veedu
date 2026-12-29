@@ -1,0 +1,62 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C2325", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa de Estudios Literarios.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Estudios Literarios"], "datos_adicionales": []}]},
+    {"numero": "2026-C2324", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de maestría en Ingeniería de Biosistemas de la Facultad de Ingeniería sede Bogotá, con un avance igual o superior al 80% de su carrera.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": ["Ingeniería"], "carreras": ["Maestría en Ingeniería de Biosistemas"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance igual o superior al 80% de su carrera", "texto_original": "con un avance igual o superior al 80% de su carrera."}]}]},
+    {"numero": "2026-C2323", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de la Universidad Nacional de Colombia", "abierto_a_todos": "Estudiante activo de la Universidad Nacional de Colombia", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2322", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Pregrado de Cine y TV, Diseño Gráfico o Diseño Industrial que cuente con un avance de carrera superior al 50% de su plan de estudios.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Cine y TV", "Diseño Gráfico", "Diseño Industrial"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance de carrera superior al 50% de su plan de estudios", "texto_original": "que cuente con un avance de carrera superior al 50% de su plan de estudios"}]}]},
+    {"numero": "2026-C2321", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del Programa académico: Ingeniería Agrícola o Ingeniería Civil", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agrícola", "Ingeniería Civil"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Programa académico", "texto_original": "Programa académico"}]}]},
+    {"numero": "2026-C2320", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del Programa académico: Ingeniería Agrícola o Ingeniería Civil", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agrícola", "Ingeniería Civil"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Programa académico", "texto_original": "Programa académico"}]}]},
+    {"numero": "2026-C2319", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de cualquier programa de Pregrado de la Sede Bogotá,", "abierto_a_todos": "cualquier programa de Pregrado", "sedes": ["Bogotá"], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2318", "perfiles": [
+      {"orden": 1, "texto_original": "Cine y Televisión", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Cine y Televisión"], "datos_adicionales": []}]},
+    {"numero": "2026-C2317", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Maestría Interdisciplinar en Teatro y Artes Vivas", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría Interdisciplinar en Teatro y Artes Vivas"], "datos_adicionales": []}]},
+    {"numero": "2026-C2316", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Maestría Interdisciplinar en Teatro y Artes Vivas", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría Interdisciplinar en Teatro y Artes Vivas"], "datos_adicionales": []}]},
+    {"numero": "2026-C2315", "perfiles": [
+      {"orden": 1, "texto_original": "Posgrado Biologia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Biología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2314", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Biologia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Biología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2313", "perfiles": [
+      {"orden": 1, "texto_original": "1. Tener la calidad de estudiante del Programa Interfacultades Maestría en Ciencias - Biotecnología de la Universidad Nacional de Colombia, Sede Bogotá.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Maestría en Ciencias - Biotecnología"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Tener la calidad de estudiante", "texto_original": "Tener la calidad de estudiante"},
+        {"tipo": "otro", "valor": "Programa Interfacultades", "texto_original": "Programa Interfacultades"}]}]},
+    {"numero": "2026-C2312", "perfiles": [
+      {"orden": 1, "texto_original": "Ingeniería Agronómica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2311", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado del programa de Ingeniería Civil.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Civil"], "datos_adicionales": []}]},
+    {"numero": "2026-C2310", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado del programa de Ingeniería Civil.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Civil"], "datos_adicionales": []}]},
+    {"numero": "2026-C2309", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa curricular de Ingeniería Agrícola de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agrícola"], "datos_adicionales": []}]},
+    {"numero": "2026-C2308", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa curricular de Ingeniería Mecatrónica o Ingeniería de Control de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Mecatrónica", "Ingeniería de Control"], "datos_adicionales": []}]},
+    {"numero": "2026-C2307", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de alguno de los programas curriculares definidos como pertinentes para la convocatoria de la Sede Tumaco: Administración de Empresas, Administración de Sistemas Informáticos, Antropología, Arquitectura, Construcción, Derecho, Diseño Industrial, Estadística, Gestión Cultural y Comunicativa, Ingeniería Administrativa, Ingeniería Civil, Ingeniería de Control, Ingeniería de Sistemas e Informática, Ingeniería Eléctrica, Ingeniería Industrial y Diseño Industrial", "abierto_a_todos": null, "sedes": ["Tumaco"], "facultades": [], "carreras": ["Administración de Empresas", "Administración de Sistemas Informáticos", "Antropología", "Arquitectura", "Construcción", "Derecho", "Diseño Industrial", "Estadística", "Gestión Cultural y Comunicativa", "Ingeniería Administrativa", "Ingeniería Civil", "Ingeniería de Control", "Ingeniería de Sistemas e Informática", "Ingeniería Eléctrica", "Ingeniería Industrial"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "definidos como pertinentes para la convocatoria", "texto_original": "definidos como pertinentes para la convocatoria de la Sede Tumaco"}]}]},
+    {"numero": "2026-C2306", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de posgrado del programa académico: Maestría en Ingeniería - Geotecnia.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ingeniería - Geotecnia"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "programa académico", "texto_original": "programa académico"}]}]},
+    {"numero": "2026-C2305", "perfiles": [
+      {"orden": 1, "texto_original": "Ingeniero Civil", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniero Civil"], "datos_adicionales": []}]},
+    {"numero": "2026-C2304", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del pregrado en arquitectura", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Arquitectura"], "datos_adicionales": []}]},
+    {"numero": "2026-C2303", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Pregrado en Psicología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Psicología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2302", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de la maestría en Geomática", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Geomática"], "datos_adicionales": []}]},
+    {"numero": "2026-C2301", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante pregrado quimica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Química"], "datos_adicionales": []}]}
+  ]
+}
