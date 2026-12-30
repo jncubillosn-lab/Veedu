@@ -473,6 +473,50 @@ La clave es documento, cabecera y cuadro. Un cuadro solo está `leido` si tiene 
 | Documento cerrado | `cerrado_transcripcion_nueva`, `cerrado_transcripcion_cambio`, `cerrado_lecturas`, `cerrado_validaciones_nuevas`, `cerrado_validaciones_cambio`, `cerrado_validaciones_borrado`, `no_se_reabre` | No recibe registros ni se reabre. Los errores posteriores van a `correcciones` |
 | Lotes | `asigna_lote`, `cierre_automatico_lote`, `cierre_de_lote`, `lote_en_orden`, `tope_de_detenidos` | Lotes de 25 sin rechazar documentos ni acumular sin límite |
 
+### Las 39 reglas, una por una
+
+| Regla | Tabla | Cuándo actúa | Qué hace |
+|---|---|---|---|
+| `no_sobrescribir` | `transcripcion` | Antes de cambiar | Rechaza cambiar un cuadro que ya está `leido` o `en_blanco`. Solo se puede escribir sobre `pendiente` o `no_leido` |
+| `no_borrar_transcripcion` | `transcripcion` | Antes de borrar | Rechaza borrar un cuadro |
+| `no_cambiar_lectura` | `lecturas` | Antes de cambiar | Rechaza cambiar una lectura |
+| `no_borrar_lectura` | `lecturas` | Antes de borrar | Rechaza borrar una lectura |
+| `no_borrar_incidencia` | `incidencias` | Antes de borrar | Rechaza borrar una incidencia |
+| `marca_en_proceso` | `lecturas` | Antes de crear | Pasa el documento de `pendiente` a `en_proceso` con su primera lectura |
+| `cabecera_desconocida` | `lecturas` | Después de crear | Si ni la posición ni el texto identifican la cabecera, crea la incidencia y pasa el documento a `detenido` |
+| `cabecera_contradictoria` | `lecturas` | Después de crear | Si la posición y el texto señalan cabeceras distintas, crea la incidencia y pasa el documento a `detenido` |
+| `cabecera_sin_posicion` | `lecturas` | Después de crear | Si solo el texto identifica la cabecera, crea la incidencia ya resuelta |
+| `cabecera_texto_difiere` | `lecturas` | Después de crear | Si solo la posición identifica la cabecera, crea la incidencia abierta |
+| `confirma_cabecera` | `incidencias` | Después de crear | Resuelve la incidencia `cabecera_texto_difiere` si otro método ya había leído bien esa cabecera |
+| `confirma_cabecera_posterior` | `lecturas` | Después de crear | Resuelve las incidencias `cabecera_texto_difiere` anteriores cuando un método distinto lee bien esa cabecera |
+| `lecturas_distintas` | `lecturas` | Después de crear | Crea una incidencia si la lectura nueva difiere de la de otro método en el mismo cuadro |
+| `texto_conocido_difiere` | `validaciones` | Después de crear | Crea una incidencia si un texto de verificación no coincide. Los de calibración no generan incidencia |
+| `no_leido_insert` | `transcripcion` | Después de crear | Crea una incidencia si un cuadro se registra como `no_leido` |
+| `no_leido_update` | `transcripcion` | Después de cambiar | Crea una incidencia si un cuadro pasa a `no_leido` |
+| `cuadro_de_mas` | `transcripcion` | Después de crear | Crea una incidencia si una cabecera fija o de opciones recibe más cuadros que los del formato. El dato se guarda |
+| `no_nace_cerrado` | `documentos` | Antes de crear | Rechaza crear un documento ya `cerrado` |
+| `cierre_cabeceras` | `documentos` | Antes de cambiar el estado | Rechaza cerrar si falta alguna de las 22 cabeceras |
+| `cierre_pendientes` | `documentos` | Antes de cambiar el estado | Rechaza cerrar si hay cuadros `pendiente` |
+| `cierre_incidencias` | `documentos` | Antes de cambiar el estado | Rechaza cerrar si hay incidencias sin resolver |
+| `cierre_tres_lecturas` | `documentos` | Antes de cambiar el estado | Rechaza cerrar si algún cuadro tiene menos de tres lecturas de métodos distintos |
+| `cierre_lectura_sin_cuadro` | `documentos` | Antes de cambiar el estado | Rechaza cerrar si alguna lectura no tiene su cuadro en `transcripcion` |
+| `cierre_texto_sin_respaldo` | `documentos` | Antes de cambiar el estado | Rechaza cerrar si algún texto transcrito no coincide con ninguna lectura |
+| `cierre_validaciones` | `documentos` | Antes de cambiar el estado | Rechaza cerrar si a algún método le falta registrar un texto de verificación |
+| `cerrado_transcripcion_nueva` | `transcripcion` | Antes de crear | Rechaza cuadros nuevos en un documento cerrado |
+| `cerrado_transcripcion_cambio` | `transcripcion` | Antes de cambiar | Rechaza cambiar cuadros de un documento cerrado |
+| `cerrado_lecturas` | `lecturas` | Antes de crear | Rechaza lecturas nuevas en un documento cerrado |
+| `cerrado_validaciones_nuevas` | `validaciones` | Antes de crear | Rechaza validaciones nuevas en un documento cerrado |
+| `cerrado_validaciones_cambio` | `validaciones` | Antes de cambiar | Rechaza cambiar validaciones de un documento cerrado |
+| `cerrado_validaciones_borrado` | `validaciones` | Antes de borrar | Rechaza borrar validaciones de un documento cerrado |
+| `no_se_reabre` | `documentos` | Antes de cambiar el estado | Rechaza que un documento `cerrado` pase a otro estado |
+| `no_cambiar_correccion` | `correcciones` | Antes de cambiar | Rechaza cambiar una corrección; se registra otra |
+| `no_borrar_correccion` | `correcciones` | Antes de borrar | Rechaza borrar una corrección |
+| `asigna_lote` | `documentos` | Después de crear | Pone el documento en el primer lote abierto con espacio; si no hay, crea el siguiente |
+| `cierre_automatico_lote` | `documentos` | Después de cambiar el estado | Cierra el lote cuando tiene 25 documentos y todos están `cerrado` o `detenido` |
+| `cierre_de_lote` | `lotes` | Antes de cambiar el estado | Rechaza cerrar un lote con documentos `pendiente` o `en_proceso` |
+| `lote_en_orden` | `documentos` | Antes de cambiar el estado | Rechaza empezar un documento `pendiente` si un lote anterior sigue abierto |
+| `tope_de_detenidos` | `documentos` | Antes de cambiar el estado | Rechaza empezar un documento `pendiente` si ya hay 25 detenidos |
+
 ### Funcionamiento de los lotes
 1. Al registrar un documento, la base lo pone en el lote abierto con espacio. El número 26 pasa al lote siguiente.
 2. Un lote de 25 se cierra solo cuando todos sus documentos están `cerrado` o `detenido`.
@@ -494,6 +538,208 @@ La clave es documento, cabecera y cuadro. Un cuadro solo está `leido` si tiene 
 10. Un documento cerrado no se reabre ni recibe registros en `transcripcion`, `lecturas` o `validaciones`.
 11. Con 25 documentos detenidos no se empieza ninguno nuevo. El tope es ajustable.
 12. Hay 18 textos de calibración y 19 de verificación. El cierre exige solo los de verificación.
+
+## 6.5 Relaciones entre tablas
+
+```mermaid
+erDiagram
+    cabeceras ||--o{ opciones : "tiene"
+    cabeceras ||--o{ transcripcion : "ordena"
+    lotes ||--o{ documentos : "agrupa hasta 25"
+    documentos ||--o{ transcripcion : "se transcribe en"
+    documentos ||--o{ lecturas : "recibe"
+    documentos ||--o{ validaciones : "se comprueba con"
+    documentos ||--o{ incidencias : "genera"
+    transcripcion ||--o{ correcciones : "se corrige en"
+```
+
+| Tabla que depende | Columna | Tabla de la que depende | Consecuencia |
+|---|---|---|---|
+| `opciones` | `numero_cabecera` | `cabeceras` | No hay opción sin cabecera |
+| `documentos` | `numero_lote` | `lotes` | No hay documento en un lote inexistente |
+| `transcripcion` | `archivo` | `documentos` | No hay cuadro sin documento |
+| `transcripcion` | `numero_cabecera` | `cabeceras` | No hay cuadro fuera de las 22 cabeceras |
+| `lecturas` | `archivo` | `documentos` | No hay lectura sin documento |
+| `validaciones` | `archivo` | `documentos` | No hay validación sin documento |
+| `incidencias` | `archivo` | `documentos` | No hay incidencia sin documento |
+| `correcciones` | `archivo`, `numero_cabecera` y `numero_cuadro`, juntas | `transcripcion` | Solo se corrige un cuadro que existe |
+
+Ninguna relación borra en cascada: mientras un registro tenga otros que dependen de él, no se puede borrar.
+
+**Vínculos que no son relación obligatoria, a propósito**
+- `lecturas` no exige que la cabecera exista. Así una cabecera desconocida se guarda en lugar de perderse. La vista `lecturas_identificadas` la une con `cabeceras`.
+- `validaciones.referencia` se une con la vista `textos_conocidos`. SQLite no permite una relación obligatoria hacia una vista.
+- `textos_fijos` no se une con ninguna tabla: alimenta la vista `textos_conocidos`.
+
+**Índice adicional:** `una_lectura_por_posicion` impide que un mismo método guarde dos lecturas del mismo cuadro de una cabecera ubicada. Las cabeceras no ubicadas quedan fuera del índice y se distinguen por su texto.
+
+## 6.6 Tipo y restricciones de cada columna
+
+"Entero" se usa solo para numerar y marcar. Todo dato que viene del PDF es texto.
+
+**`cabeceras`**
+
+| Columna | Tipo | Obligatoria | Valor inicial | Clave | Valores admitidos |
+|---|---|---|---|---|---|
+| `numero_cabecera` | Entero | Sí | — | Primaria | 1 a 22 en el formato actual |
+| `cabecera` | Texto | Sí | — | — | Cualquiera |
+| `tipo_cuadros` | Texto | Sí | — | — | `fijo`, `opciones` o `variable` |
+| `cuadros_base` | Entero | No | — | — | Vacío = sin tope |
+| `texto_impreso` | Texto | No | — | — | Cualquiera |
+
+**`opciones`**
+
+| Columna | Tipo | Obligatoria | Valor inicial | Clave | Valores admitidos |
+|---|---|---|---|---|---|
+| `numero_cabecera` | Entero | Sí | — | Parte de la primaria; Referencia a `cabeceras` | Uno que exista en `cabeceras` |
+| `numero_cuadro` | Entero | Sí | — | Parte de la primaria | Cualquiera |
+| `opcion` | Texto | Sí | — | — | Cualquiera |
+
+**`textos_fijos`**
+
+| Columna | Tipo | Obligatoria | Valor inicial | Clave | Valores admitidos |
+|---|---|---|---|---|---|
+| `elemento` | Texto | No | — | Primaria | Cualquiera |
+| `texto` | Texto | Sí | — | — | Cualquiera |
+
+**`lotes`**
+
+| Columna | Tipo | Obligatoria | Valor inicial | Clave | Valores admitidos |
+|---|---|---|---|---|---|
+| `numero_lote` | Entero | Sí | — | Primaria | Cualquiera |
+| `estado` | Texto | Sí | `abierto` | — | `abierto` o `cerrado` |
+
+**`documentos`**
+
+| Columna | Tipo | Obligatoria | Valor inicial | Clave | Valores admitidos |
+|---|---|---|---|---|---|
+| `archivo` | Texto | No | — | Primaria | Cualquiera |
+| `numero_lote` | Entero | No | — | Referencia a `lotes` | Lo escribe la base |
+| `estado` | Texto | Sí | `pendiente` | — | `pendiente`, `en_proceso`, `detenido` o `cerrado` |
+
+**`transcripcion`**
+
+| Columna | Tipo | Obligatoria | Valor inicial | Clave | Valores admitidos |
+|---|---|---|---|---|---|
+| `archivo` | Texto | Sí | — | Parte de la primaria; Referencia a `documentos` | Uno que exista en `documentos` |
+| `numero_cabecera` | Entero | Sí | — | Parte de la primaria; Referencia a `cabeceras` | Uno que exista en `cabeceras` |
+| `cabecera` | Texto | Sí | — | — | Cualquiera |
+| `numero_cuadro` | Entero | Sí | — | Parte de la primaria | 1 o mayor, sin máximo |
+| `opcion` | Texto | No | — | — | Cualquiera |
+| `contenido` | Texto | Sí | Texto vacío | — | Con texto solo si el estado es `leido` |
+| `estado_lectura` | Texto | Sí | `pendiente` | — | `pendiente`, `leido`, `en_blanco` o `no_leido` |
+
+**`lecturas`**
+
+| Columna | Tipo | Obligatoria | Valor inicial | Clave | Valores admitidos |
+|---|---|---|---|---|---|
+| `archivo` | Texto | Sí | — | Parte de la primaria; Referencia a `documentos` | Uno que exista en `documentos` |
+| `metodo` | Texto | Sí | — | Parte de la primaria | Cualquiera |
+| `numero_cabecera_posicion` | Entero | Sí | `0` | Parte de la primaria | 0 o mayor. 0 = no ubicada |
+| `cabecera_leida` | Texto | Sí | — | Parte de la primaria | Cualquiera |
+| `numero_cuadro` | Entero | Sí | — | Parte de la primaria | 1 o mayor |
+| `texto` | Texto | Sí | Texto vacío | — | Con texto solo si el estado es `leido` |
+| `estado_lectura` | Texto | Sí | — | — | `leido`, `en_blanco` o `no_leido` |
+
+**`correcciones`**
+
+| Columna | Tipo | Obligatoria | Valor inicial | Clave | Valores admitidos |
+|---|---|---|---|---|---|
+| `id` | Entero | Sí | Automático | Primaria | Cualquiera |
+| `archivo` | Texto | Sí | — | Referencia a `transcripcion` | Uno que exista en `transcripcion` |
+| `numero_cabecera` | Entero | Sí | — | Referencia a `transcripcion` | Uno que exista en `transcripcion` |
+| `numero_cuadro` | Entero | Sí | — | Referencia a `transcripcion` | Uno que exista en `transcripcion` |
+| `contenido_corregido` | Texto | Sí | — | — | Cualquiera |
+| `motivo` | Texto | Sí | — | — | No puede ser texto vacío |
+
+**`validaciones`**
+
+| Columna | Tipo | Obligatoria | Valor inicial | Clave | Valores admitidos |
+|---|---|---|---|---|---|
+| `archivo` | Texto | Sí | — | Parte de la primaria; Referencia a `documentos` | Uno que exista en `documentos` |
+| `metodo` | Texto | Sí | — | Parte de la primaria | Cualquiera |
+| `referencia` | Texto | Sí | — | Parte de la primaria | Cualquiera |
+| `texto_leido` | Texto | Sí | — | — | Texto vacío = no lo encontró |
+
+**`incidencias`**
+
+| Columna | Tipo | Obligatoria | Valor inicial | Clave | Valores admitidos |
+|---|---|---|---|---|---|
+| `id` | Entero | Sí | Automático | Primaria | Cualquiera |
+| `archivo` | Texto | Sí | — | Referencia a `documentos` | Uno que exista en `documentos` |
+| `tipo` | Texto | Sí | — | — | Uno de los 8 tipos de la sección 6.1 |
+| `cabecera` | Texto | No | — | — | Cualquiera |
+| `numero_cuadro` | Entero | No | — | — | Cualquiera |
+| `metodo` | Texto | No | — | — | Cualquiera |
+| `detalle` | Texto | Sí | — | — | Cualquiera |
+| `resuelta` | Entero | Sí | `0` | — | 0 o 1 |
+| `resolucion` | Texto | Sí | Texto vacío | — | No puede ser texto vacío si `resuelta` es 1 |
+
+## 6.7 Recorrido de la información
+1. Se registra el PDF en `documentos`. La base le asigna un lote.
+2. Se abren sus 31 cuadros en `transcripcion`, todos `pendiente`.
+3. Cada método guarda lo que leyó en `lecturas` y en `validaciones`. Las diferencias crean `incidencias` automáticamente.
+4. Se escribe el texto de cada cuadro en `transcripcion`. Si una cabecera variable trae más cuadros, se crean el 2, el 3 y los siguientes.
+5. Se revisan las `incidencias` y se escribe su resolución.
+6. Se intenta cerrar el documento. Si alguna regla lo rechaza, queda `detenido`.
+7. Si después aparece un error, se registra en `correcciones`. El original no cambia.
+
+## 6.8 Ciclo de un documento
+
+```mermaid
+stateDiagram-v2
+    [*] --> pendiente
+    pendiente --> en_proceso : primera lectura
+    en_proceso --> detenido : cabecera no identificada o cierre rechazado
+    detenido --> en_proceso : se retoma
+    en_proceso --> cerrado : cumple todo
+    detenido --> cerrado : se resuelve y cumple todo
+    cerrado --> [*]
+```
+
+| Paso | Quién lo hace | Qué lo controla |
+|---|---|---|
+| Nace `pendiente` | Quien registra | No puede nacer `cerrado` (`no_nace_cerrado`) |
+| `pendiente` a `en_proceso` | La base, con la primera lectura | Se rechaza, junto con esa lectura, si un lote anterior sigue abierto (`lote_en_orden`) o si hay 25 detenidos (`tope_de_detenidos`) |
+| `en_proceso` a `detenido` | La base, si no se identifica una cabecera; o el programa, si el cierre se rechaza | Sin restricción |
+| `detenido` a `en_proceso` | Quien retoma el documento | Sin restricción, aunque haya 25 detenidos |
+| `en_proceso` o `detenido` a `cerrado` | El programa | Las siete reglas de cierre: `cierre_cabeceras`, `cierre_pendientes`, `cierre_incidencias`, `cierre_tres_lecturas`, `cierre_lectura_sin_cuadro`, `cierre_texto_sin_respaldo` y `cierre_validaciones` |
+| `cerrado` a cualquier otro | Nadie | Prohibido (`no_se_reabre`) |
+
+Un documento `detenido` sigue aceptando lecturas y cuadros.
+
+### Ciclo de un cuadro de `transcripcion`
+
+| Estado | Significado | Puede cambiar |
+|---|---|---|
+| `pendiente` | Abierto, sin resolver | Sí, a cualquiera |
+| `no_leido` | Se intentó y no se pudo leer | Sí, a cualquiera. La incidencia que creó sigue abierta hasta resolverla |
+| `leido` | Tiene texto | No |
+| `en_blanco` | El cuadro está vacío en el PDF | No |
+
+### Ciclo de un lote
+Nace `abierto`. Pasa a `cerrado` solo, al completar 25 documentos `cerrado` o `detenido`, o a mano si es el último.
+
+## 6.9 Qué no controla la base
+Estas acciones se probaron y la base **las permite**. Dependen de quien la use:
+
+| Acción permitida | Efecto |
+|---|---|
+| Cambiar los textos de `cabeceras`, `opciones` o `textos_fijos`, o borrar opciones y textos fijos | Alteraría el formato base. No hay regla que lo proteja |
+| Escribir en `transcripcion.cabecera` un texto distinto al de `cabeceras` | El número manda, pero la copia del texto quedaría mal |
+| Devolver un documento a `pendiente` antes de cerrarlo | Vuelve a contar para las reglas de inicio |
+| Registrar un documento directamente como `en_proceso` o `detenido` | Se salta el control de inicio |
+| Borrar un documento que todavía no tiene cuadros, lecturas, validaciones ni incidencias | Desaparece sin rastro |
+| Crear, borrar o reabrir un lote a mano | Puede alterar el orden de los lotes |
+| Cambiar o borrar `validaciones` antes de cerrar el documento | Se pierde lo que leyó el método en ese texto conocido |
+| Cambiar el detalle de una incidencia o volverla a abrir | Javier decidió no añadir regla para el detalle |
+| Cerrar un documento al que le falta un cuadro fijo o una casilla, si no se abrieron antes sus 31 cuadros | **Pérdida de información sin aviso.** La regla de cierre cuenta cabeceras, no cuadros. Se evita ejecutando siempre la sentencia "Abrir sus cuadros" del Anexo A: los cuadros faltantes quedan `pendiente` e impiden cerrar |
+| Mover un documento a otro lote que exista | Puede alterar el orden de los lotes |
+| Dejar vacío `documentos.archivo` o `textos_fijos.elemento` | SQLite lo admite en claves de texto que no se declaran obligatorias |
+| Abrir la base sin `PRAGMA foreign_keys = ON` | Las relaciones de la sección 6.5 dejan de exigirse |
+| Abrir la base sin `PRAGMA recursive_triggers = ON` | Un `INSERT OR REPLACE` borra la fila anterior sin que actúen las reglas que prohíben borrar |
+
+Tampoco indica cuál de varias correcciones de un mismo cuadro es la vigente: por orden, la de `id` mayor es la última registrada.
 
 ---
 
