@@ -1,0 +1,575 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0201",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas y Computación o Ingeniería Mecatrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0200",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Industrial o Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial",
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0199",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 1 – Programación Orientada a Objetos (2): ● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Programación Orientada a Objetos”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "2",
+              "texto_original": "Perfil 1 – Programación Orientada a Objetos (2):"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Programación Orientada a Objetos",
+              "texto_original": "Programación Orientada a Objetos"
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "texto_original": "Perfil 2 – Programación de Computadores (4): ● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Programación de Computadores”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "4",
+              "texto_original": "Perfil 2 – Programación de Computadores (4):"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Programación de Computadores",
+              "texto_original": "Programación de Computadores"
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "texto_original": "Perfil 3 - Finanzas (2): ● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Finanzas”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "2",
+              "texto_original": "Perfil 3 - Finanzas (2):"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Finanzas",
+              "texto_original": "Finanzas"
+            }
+          ]
+        },
+        {
+          "orden": 4,
+          "texto_original": "Perfil 4 – Ingeniería Económica (2): ● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Ingeniería Económica”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "2",
+              "texto_original": "Perfil 4 – Ingeniería Económica (2):"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería Económica",
+              "texto_original": "Ingeniería Económica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0198",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Economía o Administración de Empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía",
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0197",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0196",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la Facultad de Ingeniería o de Ciencias Puras.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Puras",
+              "texto_original": "Ciencias Puras"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0195",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "PREGRADO DE GEOLOGÍA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0194",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingenieria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingenieria",
+              "texto_original": "Ingenieria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0193",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Activo del programa curricular de contaduría pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0192",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ADENDA 2025-C0192-1 del 22/01/2025 Por la cual se adiciona al perfil el siguiente Ítem Estudiante Activo del programa curricular de contaduría pública Haber cursado y aprobado las asignaturas “Contabilidad y Regulación Tributaria II” (otras materias pueden ser Auditoria financiera II y Revisoría Fiscal)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ADENDA 2025-C0192-1 del 22/01/2025",
+              "texto_original": "ADENDA 2025-C0192-1 del 22/01/2025"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Contabilidad y Regulación Tributaria II",
+              "texto_original": "Contabilidad y Regulación Tributaria II"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0191",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0190",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0189",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica Haber cursado y aprobado al menos el 70% del plan de estudios correspondiente. Preferiblemente tener Inglés nivel B2 o superior",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "Haber cursado y aprobado al menos el 70% del plan de estudios correspondiente",
+              "texto_original": "Haber cursado y aprobado al menos el 70% del plan de estudios correspondiente"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Preferiblemente tener Inglés nivel B2 o superior",
+              "texto_original": "Preferiblemente tener Inglés nivel B2 o superior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0188",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Terapia Ocupacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Terapia Ocupacional"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0187",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0186",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de Administración de empresas/contaduría o Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "contaduría",
+              "texto_original": "contaduría"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0185",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: Maestría en Gobierno Urbano (Habilitante)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Gobierno Urbano",
+              "texto_original": "Maestría en Gobierno Urbano"
+            },
+            {
+              "tipo": "otro",
+              "valor": "(Habilitante)",
+              "texto_original": "(Habilitante)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0184",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con avance de carrera mas del 70% de carrera de ingeniería eléctrica y/o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "avance de carrera mas del 70%",
+              "texto_original": "avance de carrera mas del 70%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "electrónica",
+              "texto_original": "electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0183",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: Ciencia Política, Economía, Ingeniería, Derecho o Geografía (Habilitante)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía",
+            "Derecho",
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencia Política",
+              "texto_original": "Ciencia Política"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería",
+              "texto_original": "Ingeniería"
+            },
+            {
+              "tipo": "otro",
+              "valor": "(Habilitante)",
+              "texto_original": "(Habilitante)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0182",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pertenecer a cualquier Programa Curricular de Posgrado de la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa Curricular de Posgrado",
+              "texto_original": "Programa Curricular de Posgrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0181",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "facultad de Ingeniería",
+              "texto_original": "facultad de Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0180",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de ingeniería electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0179",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de ingeniería eléctrica y/o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "electrónica",
+              "texto_original": "electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0178",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Administración de Empresas, Contaduría Pública o Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0177",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Administración de Empresas, Contaduría Pública o Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
