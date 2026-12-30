@@ -1,0 +1,547 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2510",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería de Sistemas / Ingeniería Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2509",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado los cuatro niveles de inglés en la Universidad. En caso de ser estudiante de la Carrera de Filología e Idiomas haber cursado y aprobado las asignaturas Inglés III Comunicación Escrita e Inglés III Comunicación Oral",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado los cuatro niveles de inglés en la Universidad",
+              "texto_original": "Haber cursado y aprobado los cuatro niveles de inglés en la Universidad"
+            },
+            {
+              "tipo": "otro",
+              "valor": "En caso de ser estudiante de la Carrera de Filología e Idiomas haber cursado y aprobado las asignaturas Inglés III Comunicación Escrita e Inglés III Comunicación Oral",
+              "texto_original": "En caso de ser estudiante de la Carrera de Filología e Idiomas haber cursado y aprobado las asignaturas Inglés III Comunicación Escrita e Inglés III Comunicación Oral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2508",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura Introducción a la cultura coreana con una nota de 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura Introducción a la cultura coreana con una nota de 4.0",
+              "texto_original": "Haber cursado y aprobado la asignatura Introducción a la cultura coreana con una nota de 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2507",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura Farsi I con una calificación de 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura Farsi I con una calificación de 4.0",
+              "texto_original": "Haber cursado y aprobado la asignatura Farsi I con una calificación de 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2506",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas de las Sedes Bogotá o Medellín con un porcentaje de avance superior al 90% de la carrera",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá",
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un porcentaje de avance superior al 90% de la carrera",
+              "texto_original": "con un porcentaje de avance superior al 90% de la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2505",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa académico de Ciencias de la Computación Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2504",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de pregrado",
+              "texto_original": "Ser estudiante activo de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2503",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado de la facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del pregrado",
+              "texto_original": "Estudiante activo del pregrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "facultad de Artes",
+              "texto_original": "facultad de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2502",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de pregrado",
+              "texto_original": "Ser estudiante activo de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2501",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Doctorado en Oncología con conocimientos en química; teniendo en cuenta que se requiere habilidades avanzadas en técnicas de cultivo celular, pruebas de viabilidad celular, y caracterización bioquímica de compuestos, así como una capacidad analítica para interpretar resultados experimentales en el contexto de terapias oncológicas innovadoras. Se valorará altamente la experiencia en el manejo de modelos de glioblastoma o cáncer cerebral y el conocimiento sobre formulaciones de cannabinoides aplicadas a la oncología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Oncología",
+              "texto_original": "Estudiante del Doctorado en Oncología"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos en química",
+              "texto_original": "conocimientos en química"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades avanzadas en técnicas de cultivo celular, pruebas de viabilidad celular, y caracterización bioquímica de compuestos",
+              "texto_original": "habilidades avanzadas en técnicas de cultivo celular, pruebas de viabilidad celular, y caracterización bioquímica de compuestos"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en el manejo de modelos de glioblastoma o cáncer cerebral",
+              "texto_original": "experiencia en el manejo de modelos de glioblastoma o cáncer cerebral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2500",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Ser estudiante activo de pregrado de la facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "facultad de Artes",
+              "texto_original": "facultad de Artes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de pregrado",
+              "texto_original": "Ser estudiante activo de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2499",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2498",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante activo del pregrado de la facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del pregrado",
+              "texto_original": "Estudiante activo del pregrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "facultad de Artes",
+              "texto_original": "facultad de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2497",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de contaduría pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2496",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de pregrado",
+              "texto_original": "Estudiante activo de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2495",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la Sede Bogotá con avance de carrera entre el 10% y el 57%",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de la Sede Bogotá",
+              "texto_original": "Estudiantes de la Sede Bogotá"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con avance de carrera entre el 10% y el 57%",
+              "texto_original": "con avance de carrera entre el 10% y el 57%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2494",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado",
+              "texto_original": "Estudiante de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2493",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría de Recursos Hidráulicos, Profesional en Ingeniería civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría de Recursos Hidráulicos",
+              "texto_original": "Estudiante de maestría de Recursos Hidráulicos"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Profesional en Ingeniería civil",
+              "texto_original": "Profesional en Ingeniería civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2492",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener título en Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2491",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2490",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Mediciana Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa de Mediciana Veterinaria",
+              "texto_original": "Estudiante del Programa de Mediciana Veterinaria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2489",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Sociologia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2488",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de doctorad en geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de doctorad en geografía",
+              "texto_original": "Estudiante de doctorad en geografía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2487",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa de Postgrado en Ciencias - Meteorología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa de Postgrado en Ciencias - Meteorología",
+              "texto_original": "Programa de Postgrado en Ciencias - Meteorología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2486",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Doctorado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Geografía",
+              "texto_original": "Doctorado en Geografía"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
