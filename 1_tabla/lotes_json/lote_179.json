@@ -1,0 +1,465 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0501",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa de Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0500",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE PREGRADO MINIMO 8 SEMESTRE DE DISEÑO GRAFICO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "MINIMO 8 SEMESTRE",
+              "texto_original": "MINIMO 8 SEMESTRE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0499",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional de Medicina, Estudiante de posgrado en la Maestría en Neurociencias.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional de Medicina",
+              "texto_original": "Profesional de Medicina"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Neurociencias",
+              "texto_original": "la Maestría en Neurociencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0498",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de contaduría pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0497",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa de derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0496",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa de Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0495",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Contabilidad y Finanzas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Contabilidad y Finanzas",
+              "texto_original": "Maestría en Contabilidad y Finanzas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0494",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Derecho, administración de empresas o diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Administración de Empresas",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0493",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado con éxito o estar cursando las siguientes materias de la línea de derecho privado (derecho civil, Derechos reales, obligaciones, derecho comercial y contratos).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado con éxito o estar cursando las siguientes materias de la línea de derecho privado (derecho civil, Derechos reales, obligaciones, derecho comercial y contratos)",
+              "texto_original": "Haber cursado con éxito o estar cursando las siguientes materias de la línea de derecho privado (derecho civil, Derechos reales, obligaciones, derecho comercial y contratos)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0492",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Cine y TV",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Cine y TV",
+              "texto_original": "Cine y TV"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0491",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Música",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Música",
+              "texto_original": "Música"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0490",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Artes plásticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0489",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0488",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0487",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Diseño Grafico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0486",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la facultad de Artes que este cursando carreras a fines en la música",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "carreras a fines en la música",
+              "texto_original": "que este cursando carreras a fines en la música"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0485",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0484",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de doctorado en física.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "doctorado en física",
+              "texto_original": "Estudiante de doctorado en física"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0483",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0482",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de los programas curriculares Diseño Gráfico, Artes Plásticas o Cine y Televisión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Artes Plásticas",
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0481",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante inscrito en programas de pregrado de la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Ingeniería",
+              "texto_original": "de la Facultad de Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0480",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Posgrado en Estudios Literarios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Posgrado en Estudios Literarios",
+              "texto_original": "Posgrado en Estudios Literarios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0479",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Medio Ambiente y Desarrollo",
+              "texto_original": "la Maestría en Medio Ambiente y Desarrollo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0478",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en ingeniería-geotecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en ingeniería-geotecnia",
+              "texto_original": "maestría en ingeniería-geotecnia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0477",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
