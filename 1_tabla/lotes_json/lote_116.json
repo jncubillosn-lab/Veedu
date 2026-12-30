@@ -1,0 +1,553 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C2079",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2078",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier carrera de la Facultad de Ciencias",
+          "abierto_a_todos": "Estudiante de pregrado de cualquier carrera",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2077",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante del Programa Interfacultades Maestría en Ciencias - Biotecnología de la Universidad Nacional de Colombia, Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa Interfacultades Maestría en Ciencias - Biotecnología",
+              "texto_original": "Programa Interfacultades Maestría en Ciencias - Biotecnología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2076",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Facultad de Artes",
+          "abierto_a_todos": "Estudiante activo de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2075",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Ciencias Humanas",
+          "abierto_a_todos": "Estudiante de Pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Humanas",
+              "texto_original": "de Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2074",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa de pregrado de la Sede Bogotá.",
+          "abierto_a_todos": "Estudiantes de cualquier programa de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2073",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa de posgrado de la Sede Bogotá.",
+          "abierto_a_todos": "Estudiantes de cualquier programa de posgrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2072",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Egresado(a) preferiblemente del programa de Ciencia Política de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Egresado(a) preferiblemente",
+              "texto_original": "Egresado(a) preferiblemente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2071",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Pregrado en Trabajo Social, Sociología o Antropología con avance superior al 50%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social",
+            "Sociología",
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 50%",
+              "texto_original": "con avance superior al 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2070",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de alguno de los programas curriculares de la Facultad de Ciencias Económicas con un P.A.P.A. igual o superior a 4.0 y que tenga mínimo el 50% de avance en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "alguno de los programas curriculares",
+              "texto_original": "alguno de los programas curriculares"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con un P.A.P.A. igual o superior a 4.0",
+              "texto_original": "con un P.A.P.A. igual o superior a 4.0"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 50%",
+              "texto_original": "que tenga mínimo el 50% de avance en el plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2069",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Posgrado en Derecho, Trabajo Social, Sociología, Género o Antropología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Trabajo Social",
+            "Sociología",
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Género",
+              "texto_original": "Género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2068",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Psicología con un P.A.P.A. igual o superior a 4.0.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado",
+              "texto_original": "de Doctorado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con un P.A.P.A. igual o superior a 4.0",
+              "texto_original": "con un P.A.P.A. igual o superior a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2067",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Ciencias Astronomía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ciencias Astronomía",
+              "texto_original": "Maestría en Ciencias Astronomía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2066",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes matriculados en alguno de los programas de posgrado del Departamento de Física: Doctorado en Ciencias - Física, Maestría en Ciencias Física, Maestría en Física Médica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "matriculados en alguno de los programas de posgrado del Departamento de Física",
+              "texto_original": "matriculados en alguno de los programas de posgrado del Departamento de Física"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Ciencias - Física",
+              "texto_original": "Doctorado en Ciencias - Física"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ciencias Física",
+              "texto_original": "Maestría en Ciencias Física"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Física Médica",
+              "texto_original": "Maestría en Física Médica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2065",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Terapia ocupacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Terapia Ocupacional"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2064",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes matriculados en alguno de los programas de posgrado del Departamento de Física: Doctorado en Ciencias - Física, Maestría en Ciencias Física, Maestría en Física Médica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "matriculados en alguno de los programas de posgrado del Departamento de Física",
+              "texto_original": "matriculados en alguno de los programas de posgrado del Departamento de Física"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Ciencias - Física",
+              "texto_original": "Doctorado en Ciencias - Física"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ciencias Física",
+              "texto_original": "Maestría en Ciencias Física"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Física Médica",
+              "texto_original": "Maestría en Física Médica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2063",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar vinculado a un programa de Medicina o de Ingenierías (Computación, Electrónica, Eléctrica o afines).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingenierías (Computación, Electrónica, Eléctrica o afines)",
+              "texto_original": "de Ingenierías (Computación, Electrónica, Eléctrica o afines)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2062",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería eléctrica, electrónica, mecánica, mecatrónica, odontología o medicina de la sede de Bogotá de la Universidad Nacional de Colombia, con un avance mínimo al 60% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica",
+            "Odontología",
+            "Medicina"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "electrónica",
+              "texto_original": "electrónica"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo al 60%",
+              "texto_original": "con un avance mínimo al 60% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2061",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2060",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener un Promedio Aritmético Ponderado Acumulado- P.A.P.A Igual o superior a 3.5",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Promedio Aritmético Ponderado Acumulado- P.A.P.A Igual o superior a 3.5",
+              "texto_original": "Promedio Aritmético Ponderado Acumulado- P.A.P.A Igual o superior a 3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2059",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado que haya cursado y aprobado el 60% del avance de carrera en los programas académicos de la Facultad de Ciencias Agrarias.",
+          "abierto_a_todos": "Estudiante activo de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Agrarias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "el 60%",
+              "texto_original": "que haya cursado y aprobado el 60% del avance de carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2058",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa curricular de Ingeniería Agronómica de la Facultad de Ciencias Agrarias que tenga inscrita o haya aprobado el curso de Café y su contexto productivo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Agrarias"
+          ],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que tenga inscrita o haya aprobado el curso de Café y su contexto productivo",
+              "texto_original": "que tenga inscrita o haya aprobado el curso de Café y su contexto productivo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2057",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2056",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Medicina.",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2055",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Filología e idiomas / Lingüística.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Filología e idiomas",
+              "texto_original": "Filología e idiomas"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
