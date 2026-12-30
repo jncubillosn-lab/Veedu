@@ -1,0 +1,490 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0800",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Ciencias Humana",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de la Facultad de Ciencias Humana",
+              "texto_original": "de la Facultad de Ciencias Humana"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0799",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Activo del programa curricular de contaduría pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0798",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de la carrera Historia, Ciencias políticas, Antropología o Sociología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Historia",
+            "Antropología",
+            "Sociología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias políticas",
+              "texto_original": "Ciencias políticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0797",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas y Computación de la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0796",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la Facultad de Artes de Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0795",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Antropología, línea de Arqueología y Bioarqueología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "línea de Arqueología y Bioarqueología",
+              "texto_original": "línea de Arqueología y Bioarqueología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0794",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0793",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Maestría en Estudios Literarios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Estudios Literarios"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0792",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica ó Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0791",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en ingeniería Eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0790",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la UNAL sede Bogotá",
+          "abierto_a_todos": "cualquier programa curricular de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0789",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño gráfico o Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0788",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría y/o Administración de empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Contaduría",
+              "texto_original": "Contaduría"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0787",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Geografia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0786",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Sede Bogotá de las carreras de Ingeniería de Sistemas, Ciencias de la computación, Matemáticas, Física con un porcentaje superior al 60 % del plan de estudio, para apoyar las actividades operativas del proyecto.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación",
+            "Matemáticas",
+            "Física"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "superior al 60 % del plan de estudio",
+              "texto_original": "con un porcentaje superior al 60 % del plan de estudio"
+            },
+            {
+              "tipo": "otro",
+              "valor": "para apoyar las actividades operativas del proyecto",
+              "texto_original": "para apoyar las actividades operativas del proyecto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0785",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "* Pregrado de ingeniería agrícola, civil, química o disciplinas afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agrícola",
+            "Ingeniería Civil",
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "disciplinas afines",
+              "texto_original": "o disciplinas afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0784",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "* Pregrado en trabajo social, psicología, sociología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social",
+            "Psicología",
+            "Sociología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0783",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de fonoaudiología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Fonoaudiología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0782",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la Maestría en Políticas Públicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Políticas Públicas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0781",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "estudiantes pregrado de Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0780",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo y matriculado con habilidades de base en danzas latinoamericanas.",
+          "abierto_a_todos": "Estudiante activo y matriculado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades de base en danzas latinoamericanas",
+              "texto_original": "con habilidades de base en danzas latinoamericanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0779",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de posgrado en Derecho de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrado en Derecho",
+              "texto_original": "posgrado en Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0778",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de fonoaudiología de la facultad de medicina con un porcentaje de avance mayor al 80%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina"
+          ],
+          "carreras": [
+            "Fonoaudiología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor al 80%",
+              "texto_original": "con un porcentaje de avance mayor al 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0777",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Eléctrica, Electrónica o Mecatrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0776",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de los programas curriculares de las Facultades de Ciencias Económicas; Ciencias Humanas y; Derecho, Ciencias Políticas y Sociales; y/o áreas afines.",
+          "abierto_a_todos": "Estudiante activo",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas",
+            "Facultad de Ciencias Humanas",
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "y/o áreas afines",
+              "texto_original": "y/o áreas afines"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
