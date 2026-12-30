@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0223",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante con pregrado en el área de la salud.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante con pregrado en el área de la salud.",
+              "texto_original": "Estudiante con pregrado en el área de la salud."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0222",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado Ingeniería Electrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado Ingeniería Electrónica.",
+              "texto_original": "Estudiante de pregrado Ingeniería Electrónica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0221",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: Estudiante activo de posgrado en temas ambientales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: Estudiante activo de posgrado en temas ambientales",
+              "texto_original": "Área de formación o programa curricular: Estudiante activo de posgrado en temas ambientales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0220",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: Estudiante activo de posgrado en la Maestría en Trabajo Social con Énfasis en Familia y Redes Sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: Estudiante activo de posgrado en la Maestría en Trabajo Social con Énfasis en Familia y Redes Sociales",
+              "texto_original": "Área de formación o programa curricular: Estudiante activo de posgrado en la Maestría en Trabajo Social con Énfasis en Familia y Redes Sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0219",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con 80% de avance de carrera y promedio por encima de 4.0. Experiencia temas de divulgación en la facultad de Ciencias y manejo de redes sociales, transmisiones en vivo. Habilidad en la redacción de textos comunicativos y seguimiento de campañas promocionales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado con 80% de avance de carrera y promedio por encima de 4.0. Experiencia temas de divulgación en la facultad de Ciencias y manejo de redes sociales, transmisiones en vivo. Habilidad en la redacción de textos comunicativos y seguimiento de campañas promocionales.",
+              "texto_original": "Estudiante de pregrado con 80% de avance de carrera y promedio por encima de 4.0. Experiencia temas de divulgación en la facultad de Ciencias y manejo de redes sociales, transmisiones en vivo. Habilidad en la redacción de textos comunicativos y seguimiento de campañas promocionales."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0218",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de un programa de pregrado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de un programa de pregrado",
+              "texto_original": "Estudiante de un programa de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0217",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "•Estudiante de Pregrado de cualquier programa de la facultad de ingeniería con un avance igual o superior al 85% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "•Estudiante de Pregrado de cualquier programa de la facultad de ingeniería con un avance igual o superior al 85% de su programa académico.",
+              "texto_original": "•Estudiante de Pregrado de cualquier programa de la facultad de ingeniería con un avance igual o superior al 85% de su programa académico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0216",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del departamento de Trabajo Social que se encuentre cursando su trabajo de grado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del departamento de Trabajo Social que se encuentre cursando su trabajo de grado.",
+              "texto_original": "Estudiante del departamento de Trabajo Social que se encuentre cursando su trabajo de grado."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0215",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de biología, con más del 80 % de asignaturas cursadas, conocimiento herramientas TICS",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de biología, con más del 80 % de asignaturas cursadas, conocimiento herramientas TICS",
+              "texto_original": "Estudiante de biología, con más del 80 % de asignaturas cursadas, conocimiento herramientas TICS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0214",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de biología, con más del 80 % de asignaturas cursadas, conocimiento herramientas TICS",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de biología, con más del 80 % de asignaturas cursadas, conocimiento herramientas TICS",
+              "texto_original": "Estudiante de biología, con más del 80 % de asignaturas cursadas, conocimiento herramientas TICS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0213",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de biología, con más del 80 % de asignaturas cursadas, conocimiento herramientas TICS",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de biología, con más del 80 % de asignaturas cursadas, conocimiento herramientas TICS",
+              "texto_original": "Estudiante de biología, con más del 80 % de asignaturas cursadas, conocimiento herramientas TICS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0212",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de biología, con más del 80 % de asignaturas cursadas, conocimiento herramientas TICS",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de biología, con más del 80 % de asignaturas cursadas, conocimiento herramientas TICS",
+              "texto_original": "Estudiante de biología, con más del 80 % de asignaturas cursadas, conocimiento herramientas TICS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0211",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de biología, de sexto semestre en adelante, que haya cursado la asignatura de taxonomía de angiospermas y que tenga experiencia en manejo de colecciones de herbario.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de biología, de sexto semestre en adelante, que haya cursado la asignatura de taxonomía de angiospermas y que tenga experiencia en manejo de colecciones de herbario.",
+              "texto_original": "Estudiante de la carrera de biología, de sexto semestre en adelante, que haya cursado la asignatura de taxonomía de angiospermas y que tenga experiencia en manejo de colecciones de herbario."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0210",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Biología, que haya cursado taxonomía animal y con experiencia en reptiles escamados y manejo de material de colecciones científicas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Biología, que haya cursado taxonomía animal y con experiencia en reptiles escamados y manejo de material de colecciones científicas.",
+              "texto_original": "Estudiante de pregrado en Biología, que haya cursado taxonomía animal y con experiencia en reptiles escamados y manejo de material de colecciones científicas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0209",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de biología que haya cursado las asignaturas de taxonomía animal y/o mastozoologia general",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de biología que haya cursado las asignaturas de taxonomía animal y/o mastozoologia general",
+              "texto_original": "Estudiante de la carrera de biología que haya cursado las asignaturas de taxonomía animal y/o mastozoologia general"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0208",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo en Pregrado de Geología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo en Pregrado de Geología.",
+              "texto_original": "Estudiante activo en Pregrado de Geología."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0207",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de quinto semestre activo en Pregrado de Geología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de quinto semestre activo en Pregrado de Geología.",
+              "texto_original": "Estudiante de quinto semestre activo en Pregrado de Geología."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0206",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado en Física.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Pregrado en Física.",
+              "texto_original": "Estudiantes de Pregrado en Física."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0205",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de farmacia que haya cursado al menos el 85% de la carrera y haya cursado farmacia hospitalaria I",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de farmacia que haya cursado al menos el 85% de la carrera y haya cursado farmacia hospitalaria I",
+              "texto_original": "Estudiante de farmacia que haya cursado al menos el 85% de la carrera y haya cursado farmacia hospitalaria I"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0204",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante regular de la Carrera de Estadística con mínimo el 60% de avance en el plan de estudio. El porcentaje de avance debe incluir la totalidad de los créditos exigidos en las Agrupaciones Fundamentación Matemático-Estadística, Programación y Guarda y Flujo de Datos, así como también los créditos correspondientes a las asignaturas obligatorias de la Agrupación Núcleo Estadístico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante regular de la Carrera de Estadística con mínimo el 60% de avance en el plan de estudio. El porcentaje de avance debe incluir la totalidad de los créditos exigidos en las Agrupaciones Fundamentación Matemático-Estadística, Programación y Guarda y Flujo de Datos, así como también los créditos correspondientes a las asignaturas obligatorias de la Agrupación Núcleo Estadístico.",
+              "texto_original": "Estudiante regular de la Carrera de Estadística con mínimo el 60% de avance en el plan de estudio. El porcentaje de avance debe incluir la totalidad de los créditos exigidos en las Agrupaciones Fundamentación Matemático-Estadística, Programación y Guarda y Flujo de Datos, así como también los créditos correspondientes a las asignaturas obligatorias de la Agrupación Núcleo Estadístico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0203",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de farmacia que haya cursado al menos el 60% de la carrera y tener un P.A.P.A. mínimo de 3,5 pregrado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de farmacia que haya cursado al menos el 60% de la carrera y tener un P.A.P.A. mínimo de 3,5 pregrado",
+              "texto_original": "Estudiante de farmacia que haya cursado al menos el 60% de la carrera y tener un P.A.P.A. mínimo de 3,5 pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0202",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de farmacia que haya cursado al menos el 60% de la carrera y tener un P.A.P.A. mínimo de 3,5 pregrado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de farmacia que haya cursado al menos el 60% de la carrera y tener un P.A.P.A. mínimo de 3,5 pregrado",
+              "texto_original": "Estudiante de farmacia que haya cursado al menos el 60% de la carrera y tener un P.A.P.A. mínimo de 3,5 pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0201",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ciencias Agrarias, énfasis Fitopatología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en Ciencias Agrarias, énfasis Fitopatología",
+              "texto_original": "Estudiante de posgrado en Ciencias Agrarias, énfasis Fitopatología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0200",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado de cualquier programa de la Facultad de Ciencias que haya cursado el 50% de la carrera y tenga una P.A.P.A igual o superior a 3,5",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Pregrado de cualquier programa de la Facultad de Ciencias que haya cursado el 50% de la carrera y tenga una P.A.P.A igual o superior a 3,5",
+              "texto_original": "Estudiantes de Pregrado de cualquier programa de la Facultad de Ciencias que haya cursado el 50% de la carrera y tenga una P.A.P.A igual o superior a 3,5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0199",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante adscrito al programa curricular de Química (2519), a partir de la quinta matrícula. Se dará preferencia a aquellos que hayan aprobado los Laboratorios del Componente de Formación Disciplinar o Profesional del plan de estudios- definido en el ARTÍCULO 1. del ACUERDO 510 de 2023.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante adscrito al programa curricular de Química (2519), a partir de la quinta matrícula. Se dará preferencia a aquellos que hayan aprobado los Laboratorios del Componente de Formación Disciplinar o Profesional del plan de estudios- definido en el ARTÍCULO 1. del ACUERDO 510 de 2023.",
+              "texto_original": "Estudiante adscrito al programa curricular de Química (2519), a partir de la quinta matrícula. Se dará preferencia a aquellos que hayan aprobado los Laboratorios del Componente de Formación Disciplinar o Profesional del plan de estudios- definido en el ARTÍCULO 1. del ACUERDO 510 de 2023."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
