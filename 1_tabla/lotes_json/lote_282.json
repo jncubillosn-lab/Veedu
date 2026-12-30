@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0623",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ciencia Política o Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en Ciencia Política o Derecho",
+              "texto_original": "Estudiante de posgrado en Ciencia Política o Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0622",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la carrera de Diseño Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado de la carrera de Diseño Industrial.",
+              "texto_original": "Ser estudiante de pregrado de la carrera de Diseño Industrial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0621",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Carrera Geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Carrera Geología",
+              "texto_original": "Estudiante de Carrera Geología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0620",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1.Tener la calidad de estudiante de pregrado en Derecho o Ciencia Política de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "1.Tener la calidad de estudiante de pregrado en Derecho o Ciencia Política de la Universidad Nacional de Colombia",
+              "texto_original": "1.Tener la calidad de estudiante de pregrado en Derecho o Ciencia Política de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0619",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado del programa curricular de Cine y Televisión de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado del programa curricular de Cine y Televisión de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado del programa curricular de Cine y Televisión de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0618",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Química",
+              "texto_original": "Estudiante de Química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0617",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiantes de pregrado de cualquier carrera, con avance superior al 5%, beneficiarios de los Programas Ser Pilo Paga o Generación E.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "-Estudiantes de pregrado de cualquier carrera, con avance superior al 5%, beneficiarios de los Programas Ser Pilo Paga o Generación E.",
+              "texto_original": "-Estudiantes de pregrado de cualquier carrera, con avance superior al 5%, beneficiarios de los Programas Ser Pilo Paga o Generación E."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0616",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de pregrado de la Facultad de Artes con avance de carrera superior al 50%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "-Estudiante de pregrado de la Facultad de Artes con avance de carrera superior al 50%.",
+              "texto_original": "-Estudiante de pregrado de la Facultad de Artes con avance de carrera superior al 50%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0615",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Posgrados en Historia (Maestría y/o Doctorado) de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular del Posgrados en Historia (Maestría y/o Doctorado) de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante regular del Posgrados en Historia (Maestría y/o Doctorado) de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0614",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de cualquier carrera, con avance superior al 5%, que hayan participado en laboratorios de creación del proyecto Crea-lo 2022 y 2023.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado de cualquier carrera, con avance superior al 5%, que hayan participado en laboratorios de creación del proyecto Crea-lo 2022 y 2023.",
+              "texto_original": "Estudiantes de pregrado de cualquier carrera, con avance superior al 5%, que hayan participado en laboratorios de creación del proyecto Crea-lo 2022 y 2023."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0613",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: Ingeniería Agronómica",
+              "texto_original": "Área de formación o programa curricular: Ingeniería Agronómica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0612",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado mínimo el 70% de un pregrado de las Unidades Académicas Básicas (UAB) de Psicología y/o Trabajo Social.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado mínimo el 70% de un pregrado de las Unidades Académicas Básicas (UAB) de Psicología y/o Trabajo Social.",
+              "texto_original": "Haber cursado mínimo el 70% de un pregrado de las Unidades Académicas Básicas (UAB) de Psicología y/o Trabajo Social."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0611",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en enfermería con profundización en oncología o doctorado en enfermería con énfasis en el área de oncología; con un porcentaje de avance igual o mayor al 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría en enfermería con profundización en oncología o doctorado en enfermería con énfasis en el área de oncología; con un porcentaje de avance igual o mayor al 60%",
+              "texto_original": "Estudiante de maestría en enfermería con profundización en oncología o doctorado en enfermería con énfasis en el área de oncología; con un porcentaje de avance igual o mayor al 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0610",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Medicina Veterinaria o de Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de Medicina Veterinaria o de Zootecnia",
+              "texto_original": "Estudiante activo de Medicina Veterinaria o de Zootecnia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0609",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en trabajo social, psicología, sociología, o antropología, que cuente con un avance de carrera mínimo del 50%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en trabajo social, psicología, sociología, o antropología, que cuente con un avance de carrera mínimo del 50%.",
+              "texto_original": "Estudiante de pregrado en trabajo social, psicología, sociología, o antropología, que cuente con un avance de carrera mínimo del 50%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0608",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en enfermería con profundización en oncología o doctorado en enfermería con énfasis en el área de oncología; con un porcentaje de avance igual o mayor al 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría en enfermería con profundización en oncología o doctorado en enfermería con énfasis en el área de oncología; con un porcentaje de avance igual o mayor al 60%",
+              "texto_original": "Estudiante de maestría en enfermería con profundización en oncología o doctorado en enfermería con énfasis en el área de oncología; con un porcentaje de avance igual o mayor al 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0607",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de diseño industrial",
+              "texto_original": "Estudiante de diseño industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0606",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante matriculado para el periodo académico en el Pregrado en Derecho 2024-1",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "-Estudiante matriculado para el periodo académico en el Pregrado en Derecho 2024-1",
+              "texto_original": "-Estudiante matriculado para el periodo académico en el Pregrado en Derecho 2024-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0605",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Preferiblemente haber sido estudiante auxiliar en alguna Cátedra de Sede Bogotá, en la Cátedra de Inducción de la Dirección Académica de la Sede Bogotá o tutor de los Grupos de Estudio Autónomo de la Dirección Académica de la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Preferiblemente haber sido estudiante auxiliar en alguna Cátedra de Sede Bogotá, en la Cátedra de Inducción de la Dirección Académica de la Sede Bogotá o tutor de los Grupos de Estudio Autónomo de la Dirección Académica de la Sede Bogotá.",
+              "texto_original": "Preferiblemente haber sido estudiante auxiliar en alguna Cátedra de Sede Bogotá, en la Cátedra de Inducción de la Dirección Académica de la Sede Bogotá o tutor de los Grupos de Estudio Autónomo de la Dirección Académica de la Sede Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0604",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Física que haya cursado ya la mitad de la carrera. (6 semestre) conocimientos en Termodinámica - mecanismos de transferencia de calor.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Física que haya cursado ya la mitad de la carrera. (6 semestre) conocimientos en Termodinámica - mecanismos de transferencia de calor.",
+              "texto_original": "Estudiante de pregrado de Física que haya cursado ya la mitad de la carrera. (6 semestre) conocimientos en Termodinámica - mecanismos de transferencia de calor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0603",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Conocimiento o experiencia en la elaboración de material visual, elementos de señalización, diagramación y fotografía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento o experiencia en la elaboración de material visual, elementos de señalización, diagramación y fotografía.",
+              "texto_original": "Conocimiento o experiencia en la elaboración de material visual, elementos de señalización, diagramación y fotografía."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0602",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Arquitectura",
+              "texto_original": "Estudiante de la carrera de Arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0601",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del programa Curricular de psicología de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular del programa Curricular de psicología de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante regular del programa Curricular de psicología de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0600",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado de la Sede Bogotá",
+              "texto_original": "Estudiante activo de pregrado de la Sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0599",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Arquitectura y urbanismo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Arquitectura y urbanismo",
+              "texto_original": "Estudiante de Arquitectura y urbanismo"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
