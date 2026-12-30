@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1149",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Diseño Gráfico (que haya cursado más del 60% de la carrera).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Diseño Gráfico (que haya cursado más del 60% de la carrera).",
+              "texto_original": "Estudiante de la carrera de Diseño Gráfico (que haya cursado más del 60% de la carrera)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1148",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser una persona activa y con iniciativa",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser una persona activa y con iniciativa",
+              "texto_original": "Ser una persona activa y con iniciativa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1147",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de séptimo semestre en adelante, de la carrera de Medicina Veterinaria o Zootecnia de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de séptimo semestre en adelante, de la carrera de Medicina Veterinaria o Zootecnia de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de pregrado de séptimo semestre en adelante, de la carrera de Medicina Veterinaria o Zootecnia de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1146",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: ESTUDIANTE DE LA FACULTAD DE ARTES",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: ESTUDIANTE DE LA FACULTAD DE ARTES",
+              "texto_original": "Área de formación o programa curricular: ESTUDIANTE DE LA FACULTAD DE ARTES"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1145",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar cursando el programa de Música Instrumental",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estar cursando el programa de Música Instrumental",
+              "texto_original": "Estar cursando el programa de Música Instrumental"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1144",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: FACULTAD DE ARTES",
+              "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1143",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: FACULTAD DE ARTES",
+              "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1142",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: FACULTAD DE ARTES",
+              "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1141",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES y Haber cursado clases de Cerámica Artística, Procesos del Fuego o haber participado en el Encuentro de cerámica Artística Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: FACULTAD DE ARTES y Haber cursado clases de Cerámica Artística, Procesos del Fuego o haber participado en el Encuentro de cerámica Artística Colombia",
+              "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES y Haber cursado clases de Cerámica Artística, Procesos del Fuego o haber participado en el Encuentro de cerámica Artística Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1140",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES y Haber cursado asignaturas afines al tema",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: FACULTAD DE ARTES y Haber cursado asignaturas afines al tema",
+              "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES y Haber cursado asignaturas afines al tema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1139",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la maestría en salud y producción animal",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la maestría en salud y producción animal",
+              "texto_original": "Estudiante de la maestría en salud y producción animal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1138",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Zootecnia de la Sede Palmira",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Zootecnia de la Sede Palmira",
+              "texto_original": "Estudiante de Zootecnia de la Sede Palmira"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1137",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de ingeniería agronómica de la sede BOGOTÁ",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de ingeniería agronómica de la sede BOGOTÁ",
+              "texto_original": "Estudiante del programa de ingeniería agronómica de la sede BOGOTÁ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1136",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de sociología de la sede BOGOTÁ",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de sociología de la sede BOGOTÁ",
+              "texto_original": "Estudiante del programa de sociología de la sede BOGOTÁ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1135",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Geografía de la Sede de LA PAZ con avance de carrera igual o superior a 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de Geografía de la Sede de LA PAZ con avance de carrera igual o superior a 70%.",
+              "texto_original": "Estudiante del programa de Geografía de la Sede de LA PAZ con avance de carrera igual o superior a 70%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1134",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de economía de la sede BOGOTÁ con interés en política fiscal, catastro y economía de la tierra",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de economía de la sede BOGOTÁ con interés en política fiscal, catastro y economía de la tierra",
+              "texto_original": "Estudiante del programa de economía de la sede BOGOTÁ con interés en política fiscal, catastro y economía de la tierra"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1133",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de la Facultad de Artes o Ciencias Humanas, haber cursado el 80% de las materias, con un Promedio Aritmético Ponderado Acumulado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia de la Facultad de Artes o Ciencias Humanas, haber cursado el 80% de las materias, con un Promedio Aritmético Ponderado Acumulado.",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de la Facultad de Artes o Ciencias Humanas, haber cursado el 80% de las materias, con un Promedio Aritmético Ponderado Acumulado."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1132",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión, que haya cursado la asignatura Dirección de Arte, Dirección de Actores I y II Cinematografía I y II",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular de Cine y Televisión, que haya cursado la asignatura Dirección de Arte, Dirección de Actores I y II Cinematografía I y II",
+              "texto_original": "Estudiante del programa curricular de Cine y Televisión, que haya cursado la asignatura Dirección de Arte, Dirección de Actores I y II Cinematografía I y II"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1131",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión, que haya cursado la asignatura Dirección de Arte, Dirección de Actores I",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular de Cine y Televisión, que haya cursado la asignatura Dirección de Arte, Dirección de Actores I",
+              "texto_original": "Estudiante del programa curricular de Cine y Televisión, que haya cursado la asignatura Dirección de Arte, Dirección de Actores I"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1130",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de los programas de Ingeniería mecánica, ingeniería mecatrónica o de ingeniería de Sistemas de la sede Bogotá de la Universidad Nacional de Colombia, con un avance entre el 50% y el 80% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de los programas de Ingeniería mecánica, ingeniería mecatrónica o de ingeniería de Sistemas de la sede Bogotá de la Universidad Nacional de Colombia, con un avance entre el 50% y el 80% de su programa académico.",
+              "texto_original": "Estudiante de pregrado de los programas de Ingeniería mecánica, ingeniería mecatrónica o de ingeniería de Sistemas de la sede Bogotá de la Universidad Nacional de Colombia, con un avance entre el 50% y el 80% de su programa académico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1129",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia Haber sido admitido(a) bajo la modalidad PEAMA - SUMAPAZ.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia Haber sido admitido(a) bajo la modalidad PEAMA - SUMAPAZ.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia Haber sido admitido(a) bajo la modalidad PEAMA - SUMAPAZ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1128",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: FACULTAD DE ARTES",
+              "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1127",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar cursando programa Facultad de artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estar cursando programa Facultad de artes",
+              "texto_original": "Estar cursando programa Facultad de artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1126",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado del programa de Maestría en Producción y Salud Animal de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado del programa de Maestría en Producción y Salud Animal de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de posgrado del programa de Maestría en Producción y Salud Animal de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1125",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante regular en el programa de Maestría en Psicología de la línea de profundización en psicología clínica de posgrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante regular en el programa de Maestría en Psicología de la línea de profundización en psicología clínica de posgrado de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante regular en el programa de Maestría en Psicología de la línea de profundización en psicología clínica de posgrado de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
