@@ -1,0 +1,532 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1679",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de ingeniería Civil con un avance igual o superior al 85% de su programa",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 85%",
+              "texto_original": "con un avance igual o superior al 85% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1678",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier carrera",
+          "abierto_a_todos": "Estudiante de pregrado de cualquier carrera",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1677",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Tener la disponibilidad el día 21 de septiembre de 2025. - Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos. - Que tengan disponibilidad para la capacitación, reunión de grupo y participación en la prueba. - Que no tengan otras vinculaciones de estudiantes auxiliares. Se excluirán aquellos que tengan vinculaciones vigentes. - Que hayan tenido buen comportamiento, responsabilidad y ejecución en las pruebas anteriores. - Que no hayan incumplido en la participación en procesos anteriores con la División de Registro (puntaje negativo en la calificación) sin justificaciones de fuerza mayor. - Que tengan el ánimo e iniciativa para apoyar a la Universidad Nacional.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la disponibilidad el día 21 de septiembre de 2025",
+              "texto_original": "1. Tener la disponibilidad el día 21 de septiembre de 2025."
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos",
+              "texto_original": "Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos."
+            },
+            {
+              "tipo": "otro",
+              "valor": "ánimo e iniciativa para apoyar a la Universidad Nacional",
+              "texto_original": "Que tengan el ánimo e iniciativa para apoyar a la Universidad Nacional."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1676",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la UNAL sede Bogotá",
+          "abierto_a_todos": "Estudiantes de cualquier programa curricular de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1675",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 1: 22 estudiantes: Atención para aspirantes Regulares 1. Tener la disponibilidad el día 21 de septiembre de 2025. -Estudiantes de áreas de la salud con experiencia en atención de urgencias o primeros auxilios en eventos. - Que tenga disponibilidad para la capacitación, reunión de grupo y participación en la prueba. - Que tengan el ánimo e iniciativa para apoyar a la Universidad Nacional. - Porcentaje de avance mayor al 40% - Que no tengan otras vinculaciones de estudiantes auxiliares. Se excluirán aquellos que tengan vinculaciones vigentes. - Que hayan tenido buen comportamiento, responsabilidad y ejecución en las pruebas anteriores. - Que no haya incumplido en la participación en procesos anteriores con la División de Registro (puntaje negativo en la calificación) sin justificaciones de fuerza mayor. 2. Tendrán mejor puntaje aquellos estudiantes: - Estudiantes de últimos semestres de Enfermería o Medicina o Áreas afines a la salud (experiencia comprobada) con asignaturas de primeros auxilios, certificación en primeros auxilios o soporte vital básico o experiencia en atención en las prácticas de sus carreras. - Que hayan participado en pruebas de admisión, pruebas locales en la Universidad Nacional. y con la División de Registro. - Que pueda desplazarse a localidades del norte y centro de la ciudad el día domingo 21 de septiembre (puntaje adicional). ACLARACIÓN ESTÍMULO ECONÓMICO: el valor a cancelar por la actividad es de $100000.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Perfil 1: 22 estudiantes: Atención para aspirantes Regulares",
+              "texto_original": "Perfil 1: 22 estudiantes: Atención para aspirantes Regulares"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mayor al 40%",
+              "texto_original": "Porcentaje de avance mayor al 40%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "el valor a cancelar por la actividad es de $100000",
+              "texto_original": "ACLARACIÓN ESTÍMULO ECONÓMICO: el valor a cancelar por la actividad es de $100000."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1674",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Tener la disponibilidad el día 21 de septiembre de 2025. - Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos. - Que tenga disponibilidad para las actividades de planeación de la prueba y asistencia. - Aquellos que tengan vinculaciones vigentes no tendrán opción a menos que hayan suficientes vacantes, aunque cumplan con los límites normativos. - Que hayan tenido buen comportamiento, responsabilidad y ejecución en las pruebas anteriores. - Que no hayan incumplido en la participación en procesos anteriores con la División de Registro (puntaje negativo en la calificación) sin justificaciones de fuerza mayor. - Que tengan el ánimo e iniciativa para apoyar a la Universidad Nacional. - Porcentaje de avance mayor al 25%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor al 25%",
+              "texto_original": "Porcentaje de avance mayor al 25%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1673",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Tener la disponibilidad el día 21 de septiembre de 2025. - Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos. - Que tenga disponibilidad para las actividades de planeación de la prueba y asistencia. - Aquellos que tengan vinculaciones vigentes no tendrán opción a menos que hayan suficientes vacantes, aunque cumplan con los límites normativos. - Que hayan tenido buen comportamiento, responsabilidad y ejecución en las pruebas anteriores. - Que no hayan incumplido en la participación en procesos anteriores con la División de Registro (puntaje negativo en la calificación) sin justificaciones de fuerza mayor. - Que tengan el ánimo e iniciativa para apoyar a la Universidad Nacional. - Porcentaje de avance mayor al 25%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor al 25%",
+              "texto_original": "Porcentaje de avance mayor al 25%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1672",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Haber cursado mínimo el 60% de la carrera, preferiblemente de Arquitectura.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 60% de la carrera",
+              "texto_original": "Haber cursado mínimo el 60% de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente de Arquitectura",
+              "texto_original": "preferiblemente de Arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1671",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Si las actividades a desarrollar están relacionadas con docencia, el estudiante deberá tener un Promedio Aritmético Ponderado Acumulado ­ P.A.P.A. igual o superior a 3.5. para estudiantes de pregrado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "igual o superior a 3.5",
+              "texto_original": "igual o superior a 3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1670",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Si las actividades a desarrollar están relacionadas con docencia, el estudiante deberá tener un Promedio Aritmético Ponderado Acumulado ­ P.A.P.A. igual o superior a 3.5. para estudiantes de pregrado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "igual o superior a 3.5",
+              "texto_original": "igual o superior a 3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1669",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1668",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1667",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1666",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de cualquier programa de pregrado de la Universidad Nacional de Colombia (sede Bogotá).",
+          "abierto_a_todos": "Estudiante de cualquier programa de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1665",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la sede Bogotá con el 35% de avance en su plan de estudios",
+          "abierto_a_todos": "Estudiante activo de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "el 35% de avance en su plan de estudios",
+              "texto_original": "con el 35% de avance en su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1664",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Sede Bogotá.",
+          "abierto_a_todos": "Estudiante de Posgrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1663",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Sede Bogotá. Con más del 35% de avance en su plan de estudios",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 35% de avance en su plan de estudios",
+              "texto_original": "Con más del 35% de avance en su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1662",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Derecho de la Facultad de Derecho, Ciencias Políticas y Sociales que, o de otras Facultades en la modalidad de doble titulación cuyo primer Programa haya sido de Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "modalidad de doble titulación cuyo primer Programa haya sido de Derecho",
+              "texto_original": "en la modalidad de doble titulación cuyo primer Programa haya sido de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1661",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "a. Dirigido a estudiantes de cualquier carrera de pregrado de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": "Dirigido a estudiantes de cualquier carrera de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1660",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Demostrar formación académica en áreas relacionadas con el curso.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "formación académica en áreas relacionadas con el curso",
+              "texto_original": "Demostrar formación académica en áreas relacionadas con el curso"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1659",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Demostrar formación académica en áreas relacionadas con el curso.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "formación académica en áreas relacionadas con el curso",
+              "texto_original": "Demostrar formación académica en áreas relacionadas con el curso"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1658",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ingeniería Ambiental de la sede Palmira (2° semestre en adelante)",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Palmira"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería Ambiental",
+              "texto_original": "Estudiante de Maestría en Ingeniería Ambiental"
+            },
+            {
+              "tipo": "avance",
+              "valor": "2° semestre en adelante",
+              "texto_original": "(2° semestre en adelante)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1657",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la sede Medellin- PEAMA de 4° semestre en adelante (Ingeniería Forestal o afines).",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Forestal"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "PEAMA",
+              "texto_original": "sede Medellin- PEAMA"
+            },
+            {
+              "tipo": "avance",
+              "valor": "4° semestre en adelante",
+              "texto_original": "de 4° semestre en adelante"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o afines",
+              "texto_original": "o afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1656",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Farmacia, avance de carrera mínimo del 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 80%",
+              "texto_original": "avance de carrera mínimo del 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1655",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Medio Ambiente y Desarrollo de la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Medio Ambiente y Desarrollo",
+              "texto_original": "Estudiante de la Maestría en Medio Ambiente y Desarrollo"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
