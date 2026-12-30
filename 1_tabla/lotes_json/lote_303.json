@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0096",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de doctorado en psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de doctorado en psicología",
+              "texto_original": "Estudiante de doctorado en psicología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0095",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Enfermería",
+              "texto_original": "Estudiante de Pregrado en Enfermería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0094",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS CON 40% DE AVANCE EN ADELANTE, DESEABLE CON CONOCIMIENTOS EN FINANZAS Y ANÁLISIS DE DATOS, Y MANEJO DE MICROSOFT 365",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS CON 40% DE AVANCE EN ADELANTE, DESEABLE CON CONOCIMIENTOS EN FINANZAS Y ANÁLISIS DE DATOS, Y MANEJO DE MICROSOFT 365",
+              "texto_original": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS CON 40% DE AVANCE EN ADELANTE, DESEABLE CON CONOCIMIENTOS EN FINANZAS Y ANÁLISIS DE DATOS, Y MANEJO DE MICROSOFT 365"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0093",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS CON 40% DE AVANCE EN ADELANTE, DESEABLE CON CONOCIMIENTOS EN FINANZAS Y ANÁLISIS DE DATOS, Y MANEJO DE MICROSOFT 365",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS CON 40% DE AVANCE EN ADELANTE, DESEABLE CON CONOCIMIENTOS EN FINANZAS Y ANÁLISIS DE DATOS, Y MANEJO DE MICROSOFT 365",
+              "texto_original": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS CON 40% DE AVANCE EN ADELANTE, DESEABLE CON CONOCIMIENTOS EN FINANZAS Y ANÁLISIS DE DATOS, Y MANEJO DE MICROSOFT 365"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0092",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS CON 40% DE AVANCE EN ADELANTE, DESEABLE CON CONOCIMIENTOS EN FINANZAS Y ANÁLISIS DE DATOS, Y MANEJO DE MICROSOFT 365",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS CON 40% DE AVANCE EN ADELANTE, DESEABLE CON CONOCIMIENTOS EN FINANZAS Y ANÁLISIS DE DATOS, Y MANEJO DE MICROSOFT 365",
+              "texto_original": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS CON 40% DE AVANCE EN ADELANTE, DESEABLE CON CONOCIMIENTOS EN FINANZAS Y ANÁLISIS DE DATOS, Y MANEJO DE MICROSOFT 365"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0091",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Universidad Nacional cualquier carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la Universidad Nacional cualquier carrera",
+              "texto_original": "Estudiante activo de la Universidad Nacional cualquier carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0090",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo del programa de Cine y Televisión",
+              "texto_original": "Ser estudiante activo del programa de Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0089",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS CON 40% DE AVANCE EN ADELANTE, DESEABLE CON CONOCIMIENTOS EN PROYECTOS Y MANEJO DE MICROSOFT 365",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS CON 40% DE AVANCE EN ADELANTE, DESEABLE CON CONOCIMIENTOS EN PROYECTOS Y MANEJO DE MICROSOFT 365",
+              "texto_original": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS CON 40% DE AVANCE EN ADELANTE, DESEABLE CON CONOCIMIENTOS EN PROYECTOS Y MANEJO DE MICROSOFT 365"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0088",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE LA FACULTAD DE ARTES CON 40% DE AVANCE EN ADELANTE, Y MANEJO DE PROGRAMAS DE DISEÑO, REDES SOCIALES Y MEDIOS DE DIBULGACIÓN",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE LA FACULTAD DE ARTES CON 40% DE AVANCE EN ADELANTE, Y MANEJO DE PROGRAMAS DE DISEÑO, REDES SOCIALES Y MEDIOS DE DIBULGACIÓN",
+              "texto_original": "ESTUDIANTE DE LA FACULTAD DE ARTES CON 40% DE AVANCE EN ADELANTE, Y MANEJO DE PROGRAMAS DE DISEÑO, REDES SOCIALES Y MEDIOS DE DIBULGACIÓN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0087",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE LA FACULTAD DE INGENIERÍA CON 40% DE AVANCE EN ADELANTE, Y MANEJO DE POWE BI, MICROSOFT 365 (EXCEL AVANZADO, SHARE POINT, ACCESS, POWER APPS, ETC)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE LA FACULTAD DE INGENIERÍA CON 40% DE AVANCE EN ADELANTE, Y MANEJO DE POWE BI, MICROSOFT 365 (EXCEL AVANZADO, SHARE POINT, ACCESS, POWER APPS, ETC)",
+              "texto_original": "ESTUDIANTE DE LA FACULTAD DE INGENIERÍA CON 40% DE AVANCE EN ADELANTE, Y MANEJO DE POWE BI, MICROSOFT 365 (EXCEL AVANZADO, SHARE POINT, ACCESS, POWER APPS, ETC)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0086",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de pregrado en Ciencia Política o de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa de pregrado en Ciencia Política o de Derecho",
+              "texto_original": "Estudiante activo del programa de pregrado en Ciencia Política o de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0085",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de pregrado en Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa de pregrado en Ciencia Política",
+              "texto_original": "Estudiante activo del programa de pregrado en Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0084",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado con una nota igual o superior a 4.0 la asignatura “Partidos Políticos y Sistemas electorales” perteneciente al plan de estudios del programa de pregrado de Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado con una nota igual o superior a 4.0 la asignatura “Partidos Políticos y Sistemas electorales” perteneciente al plan de estudios del programa de pregrado de Ciencia Política",
+              "texto_original": "Haber cursado y aprobado con una nota igual o superior a 4.0 la asignatura “Partidos Políticos y Sistemas electorales” perteneciente al plan de estudios del programa de pregrado de Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0083",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Facultad de Derecho, Ciencias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado de la Facultad de Derecho, Ciencias",
+              "texto_original": "Estudiante activo de pregrado de la Facultad de Derecho, Ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0082",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Políticas y Sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Políticas y Sociales",
+              "texto_original": "Políticas y Sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0081",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura “Teorías de la Cultura Política” perteneciente al plan de estudios del programa de pregrado en Ciencia Política.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura “Teorías de la Cultura Política” perteneciente al plan de estudios del programa de pregrado en Ciencia Política.",
+              "texto_original": "Haber cursado y aprobado la asignatura “Teorías de la Cultura Política” perteneciente al plan de estudios del programa de pregrado en Ciencia Política."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0080",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa de Ingeniería Civil",
+              "texto_original": "Estudiante activo del programa de Ingeniería Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0079",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Facultad de Ciencias Económicas",
+              "texto_original": "Estudiante de la Facultad de Ciencias Económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0078",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado por lo menos 60 créditos aprobados equivalentes al 50% de la Carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado por lo menos 60 créditos aprobados equivalentes al 50% de la Carrera.",
+              "texto_original": "Haber cursado por lo menos 60 créditos aprobados equivalentes al 50% de la Carrera."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0077",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la carrera de Ingeniería de Sistemas y Computación de la Sede Bogotá de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de la carrera de Ingeniería de Sistemas y Computación de la Sede Bogotá de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de Pregrado de la carrera de Ingeniería de Sistemas y Computación de la Sede Bogotá de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0076",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Medicina Veterinaria o de Zootecnia que haya cursado la Línea de Profundización en Medicina y Producción",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del Programa de Medicina Veterinaria o de Zootecnia que haya cursado la Línea de Profundización en Medicina y Producción",
+              "texto_original": "Estudiante del Programa de Medicina Veterinaria o de Zootecnia que haya cursado la Línea de Profundización en Medicina y Producción"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0075",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Antropología",
+              "texto_original": "Estudiante de pregrado en Antropología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0074",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de las carreras de Pregrado de la Facultad de Medicina",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de las carreras de Pregrado de la Facultad de Medicina",
+              "texto_original": "Estudiante de las carreras de Pregrado de la Facultad de Medicina"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0073",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Antropología",
+              "texto_original": "Estudiante de Antropología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0072",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la carreras de Pregrado de Filosofía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la carreras de Pregrado de Filosofía",
+              "texto_original": "Estudiante activo de la carreras de Pregrado de Filosofía"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
