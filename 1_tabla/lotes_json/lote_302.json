@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0121",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ingeniería-Geotecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ingeniería-Geotecnia",
+              "texto_original": "Estudiante de Maestría en Ingeniería-Geotecnia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0120",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de ingeniería civil",
+              "texto_original": "Estudiante de pregrado de ingeniería civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0119",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de ingeniería civil",
+              "texto_original": "Estudiante de pregrado de ingeniería civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0118",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de alguno de los programas de posgrado del Departamento de Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de alguno de los programas de posgrado del Departamento de Ciencia Política",
+              "texto_original": "Ser estudiante activo de alguno de los programas de posgrado del Departamento de Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0117",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0116",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en alguno de los programas de Español y lenguas clásicas, Lingüística, Filología e idiomas o Literatura. (Puede estar haciendo doble titulación), con al menos el 50% de avance en los créditos del plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en alguno de los programas de Español y lenguas clásicas, Lingüística, Filología e idiomas o Literatura. (Puede estar haciendo doble titulación), con al menos el 50% de avance en los créditos del plan de estudios.",
+              "texto_original": "Estudiante de pregrado en alguno de los programas de Español y lenguas clásicas, Lingüística, Filología e idiomas o Literatura. (Puede estar haciendo doble titulación), con al menos el 50% de avance en los créditos del plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0115",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado, preferiblemente de la Facultad de Ciencias Humanas de la carrera de Geografía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado, preferiblemente de la Facultad de Ciencias Humanas de la carrera de Geografía.",
+              "texto_original": "Estudiante de pregrado, preferiblemente de la Facultad de Ciencias Humanas de la carrera de Geografía."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0114",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Se requieren 2 estudiantes de pregrado de la Sede Bogotá́",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Se requieren 2 estudiantes de pregrado de la Sede Bogotá́",
+              "texto_original": "Se requieren 2 estudiantes de pregrado de la Sede Bogotá́"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0113",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Se requiere 1 estudiante de pregrado de la Facultad de Artes de la Sede Bogotá́",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Se requiere 1 estudiante de pregrado de la Facultad de Artes de la Sede Bogotá́",
+              "texto_original": "Se requiere 1 estudiante de pregrado de la Facultad de Artes de la Sede Bogotá́"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0112",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Nutrición y Dietética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Nutrición y Dietética",
+              "texto_original": "Estudiante de la carrera de Nutrición y Dietética"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0111",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser activo del programa de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser activo del programa de Diseño Gráfico",
+              "texto_original": "Ser activo del programa de Diseño Gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0110",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Experiencia en realización audiovisual y diseño web, además, con muy buenas competencias de escritura para realizar textos informativos y manejo de bases de datos. Competencias en búsqueda de información y alimentación de las bases de datos para el sistema de Autoevaluación, y alto grado de dedicación responsabilidad, iniciativa y puntualidad.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Experiencia en realización audiovisual y diseño web, además, con muy buenas competencias de escritura para realizar textos informativos y manejo de bases de datos. Competencias en búsqueda de información y alimentación de las bases de datos para el sistema de Autoevaluación, y alto grado de dedicación responsabilidad, iniciativa y puntualidad.",
+              "texto_original": "Experiencia en realización audiovisual y diseño web, además, con muy buenas competencias de escritura para realizar textos informativos y manejo de bases de datos. Competencias en búsqueda de información y alimentación de las bases de datos para el sistema de Autoevaluación, y alto grado de dedicación responsabilidad, iniciativa y puntualidad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0109",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la carrera de Pregrado de Sociología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la carrera de Pregrado de Sociología",
+              "texto_original": "Estudiante activo de la carrera de Pregrado de Sociología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0108",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la Facultad de Ingeniería o la Facultad de Ciencias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de la Facultad de Ingeniería o la Facultad de Ciencias",
+              "texto_original": "Estudiante de Pregrado de la Facultad de Ingeniería o la Facultad de Ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0107",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Filología e Idiomas (Inglés, Francés y Alemán) que hayan aprobado mínimo el 40 % del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Filología e Idiomas (Inglés, Francés y Alemán) que hayan aprobado mínimo el 40 % del plan de estudios",
+              "texto_original": "Estudiante de la carrera de Filología e Idiomas (Inglés, Francés y Alemán) que hayan aprobado mínimo el 40 % del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0106",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Enfermería que hayan aprobado mínimo el 80 % del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Enfermería que hayan aprobado mínimo el 80 % del plan de estudios",
+              "texto_original": "Estudiante de la carrera de Enfermería que hayan aprobado mínimo el 80 % del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0105",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Literatura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Literatura",
+              "texto_original": "Estudiante de Literatura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0104",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Química o Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Química o Farmacia",
+              "texto_original": "Química o Farmacia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0103",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Física",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Física",
+              "texto_original": "Estudiante de Física"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0102",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería Mecatrónica",
+              "texto_original": "Ingeniería Mecatrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0101",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de las carreras de Pregrado de la Facultad de Medicina",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de las carreras de Pregrado de la Facultad de Medicina",
+              "texto_original": "Estudiante de las carreras de Pregrado de la Facultad de Medicina"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0100",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Facultad de Ciencias.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrado de la Facultad de Ciencias.",
+              "texto_original": "Estudiante de Posgrado de la Facultad de Ciencias."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0099",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas.",
+              "texto_original": "Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0098",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Avance mínimo del 50% en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Avance mínimo del 50% en el plan de estudios.",
+              "texto_original": "Avance mínimo del 50% en el plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0097",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del doctorado en ciencias humanas y sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del doctorado en ciencias humanas y sociales",
+              "texto_original": "Estudiante del doctorado en ciencias humanas y sociales"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
