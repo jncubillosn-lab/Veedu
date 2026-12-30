@@ -1,0 +1,521 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2485",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2484",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia UNAL",
+          "abierto_a_todos": "Estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "UNAL",
+              "texto_original": "UNAL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2483",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en fisioterapia, fonoaudiologia, terapia ocupacional o nutrición y dietética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en fisioterapia, fonoaudiologia, terapia ocupacional o nutrición y dietética",
+              "texto_original": "Estudiante de pregrado en fisioterapia, fonoaudiologia, terapia ocupacional o nutrición y dietética"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2482",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2481",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2480",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2479",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Doctorado en Estudios Urbanos y Territoriales de la Sede Medellín",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Estudios Urbanos y Territoriales",
+              "texto_original": "Doctorado en Estudios Urbanos y Territoriales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2478",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de las Facultades de Ciencias ó Ciencias Humanas, con un avance mínimo del 50% en la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de las Facultades de Ciencias ó Ciencias Humanas",
+              "texto_original": "Estudiante de las Facultades de Ciencias ó Ciencias Humanas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance mínimo del 50% en la carrera",
+              "texto_original": "con un avance mínimo del 50% en la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2477",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del Doctorado en Arte y Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo del Doctorado en Arte y Arquitectura",
+              "texto_original": "Ser estudiante activo del Doctorado en Arte y Arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2476",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la facultad de artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la facultad de artes",
+              "texto_original": "Estudiante de pregrado de la facultad de artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2475",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2474",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Pregrado Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Pregrado",
+              "texto_original": "Estudiante Pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2473",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia - Sede Bogotá del programa de Ingeniería de Sistemas y computación o del programa de Estadística.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2472",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de Pregrado de Administración de empresas, contaduría pública o economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2471",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de posgrado activo de la Maestría en Toxicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de posgrado activo de la Maestría en Toxicología",
+              "texto_original": "Tener la calidad de estudiante de posgrado activo de la Maestría en Toxicología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2470",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Conocimiento y experiencia en curaduría y taxonomía de insectos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento y experiencia en curaduría y taxonomía de insectos",
+              "texto_original": "Conocimiento y experiencia en curaduría y taxonomía de insectos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2469",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la carrera de Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2468",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo, o en proceso de formalización, de la Especialización en Justicia, Víctimas y Construcción de paz, con estudios previos en programas universitarios de relaciones públicas o relaciones internacionales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo, o en proceso de formalización, de la Especialización en Justicia, Víctimas y Construcción de paz",
+              "texto_original": "Estudiante activo, o en proceso de formalización, de la Especialización en Justicia, Víctimas y Construcción de paz"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con estudios previos en programas universitarios de relaciones públicas o relaciones internacionales",
+              "texto_original": "con estudios previos en programas universitarios de relaciones públicas o relaciones internacionales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2467",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado en Derecho y Ciencia Política con avance de carrera del 28% o más en su programa, preferiblemente beneficiarios de programas especiales de admisión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Pregrado en Derecho y Ciencia Política",
+              "texto_original": "Estudiantes de Pregrado en Derecho y Ciencia Política"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con avance de carrera del 28% o más en su programa",
+              "texto_original": "con avance de carrera del 28% o más en su programa"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente beneficiarios de programas especiales de admisión",
+              "texto_original": "preferiblemente beneficiarios de programas especiales de admisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2466",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en psicología.",
+              "texto_original": "Estudiante de posgrado en psicología."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2465",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia, con al menos 40 % de avance en su programa curricular.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con al menos 40 % de avance en su programa curricular",
+              "texto_original": "con al menos 40 % de avance en su programa curricular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2464",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Sede PALMIRA, con al menos 50% de avance en su plan de estudio",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Sede PALMIRA",
+              "texto_original": "Estudiante de pregrado de Sede PALMIRA"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con al menos 50% de avance en su plan de estudio",
+              "texto_original": "con al menos 50% de avance en su plan de estudio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2463",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Gestión y Desarrollo Rural",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Maestría en Gestión y Desarrollo Rural",
+              "texto_original": "Estudiante de la Maestría en Gestión y Desarrollo Rural"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2462",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ciencias económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de ciencias económicas",
+              "texto_original": "Estudiante de ciencias económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2461",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Sede Medellín, con al menos 50% de avance en su plan de estudio",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Sede Medellín",
+              "texto_original": "Estudiante de pregrado de Sede Medellín"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con al menos 50% de avance en su plan de estudio",
+              "texto_original": "con al menos 50% de avance en su plan de estudio"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
