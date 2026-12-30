@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1803",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de Programa de Fisioterapia o áreas de la salud con experiencia en educación para la salud",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante auxiliar de Programa de Fisioterapia o áreas de la salud con experiencia en educación para la salud",
+              "texto_original": "Estudiante auxiliar de Programa de Fisioterapia o áreas de la salud con experiencia en educación para la salud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1802",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de postgrado en un programa de posgrado en Enfermería y/o área a fines a Ciencias Humanas (maestría-doctorado)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de postgrado en un programa de posgrado en Enfermería y/o área a fines a Ciencias Humanas (maestría-doctorado)",
+              "texto_original": "Estudiante de postgrado en un programa de posgrado en Enfermería y/o área a fines a Ciencias Humanas (maestría-doctorado)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1801",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado de cualquier carrera con conocimiento y experiencia en actividades recreo deportivas y juzgamiento principalmente de baloncesto, voleibol, fútbol y futbol de salón.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante auxiliar de pregrado de cualquier carrera con conocimiento y experiencia en actividades recreo deportivas y juzgamiento principalmente de baloncesto, voleibol, fútbol y futbol de salón.",
+              "texto_original": "Estudiante auxiliar de pregrado de cualquier carrera con conocimiento y experiencia en actividades recreo deportivas y juzgamiento principalmente de baloncesto, voleibol, fútbol y futbol de salón."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1800",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes auxiliares de pregrado en Diseño Gráfico con experiencia en diseño de contenido, manejo y administración de Redes sociales para a la División de Actividad Física y Deporte",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes auxiliares de pregrado en Diseño Gráfico con experiencia en diseño de contenido, manejo y administración de Redes sociales para a la División de Actividad Física y Deporte",
+              "texto_original": "Estudiantes auxiliares de pregrado en Diseño Gráfico con experiencia en diseño de contenido, manejo y administración de Redes sociales para a la División de Actividad Física y Deporte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1799",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado con conocimiento, experiencia e interés en actividades lúdicas y deportivas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante auxiliar de pregrado con conocimiento, experiencia e interés en actividades lúdicas y deportivas.",
+              "texto_original": "Estudiante auxiliar de pregrado con conocimiento, experiencia e interés en actividades lúdicas y deportivas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1798",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado en carrera con núcleo de conocimiento en CIENCIAS DE LA SALUD",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante auxiliar de pregrado en carrera con núcleo de conocimiento en CIENCIAS DE LA SALUD",
+              "texto_original": "Estudiante auxiliar de pregrado en carrera con núcleo de conocimiento en CIENCIAS DE LA SALUD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1797",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de Pregrado en Derecho de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de Pregrado en Derecho de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante de Pregrado en Derecho de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1796",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado en Fisioterapia u otras ciencias de la Salud",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante auxiliar de pregrado en Fisioterapia u otras ciencias de la Salud",
+              "texto_original": "Estudiante auxiliar de pregrado en Fisioterapia u otras ciencias de la Salud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1795",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ciencia y Tecnología de alimentos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en Ciencia y Tecnología de alimentos.",
+              "texto_original": "Estudiante de posgrado en Ciencia y Tecnología de alimentos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1794",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería",
+              "texto_original": "Estudiante de Pregrado en Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1793",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería.",
+              "texto_original": "Estudiante de Pregrado en Ingeniería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1792",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ingeniería civil",
+              "texto_original": "Estudiante de pregrado en ingeniería civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1791",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ingeniería civil",
+              "texto_original": "Estudiante de pregrado en ingeniería civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1790",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ingeniería civil",
+              "texto_original": "Estudiante de pregrado en ingeniería civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1789",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Contaduría Pública",
+              "texto_original": "Estudiante de Contaduría Pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1788",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado en Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado en Ingeniería Civil",
+              "texto_original": "Ser estudiante de pregrado en Ingeniería Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1787",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Contaduría Pública",
+              "texto_original": "Estudiante de Contaduría Pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1786",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Contaduría Pública",
+              "texto_original": "Estudiante de Contaduría Pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1785",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de los programas de Ciencias de la Universidad Nacional de Colombia en la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de los programas de Ciencias de la Universidad Nacional de Colombia en la Sede Bogotá.",
+              "texto_original": "Estudiante de pregrado de los programas de Ciencias de la Universidad Nacional de Colombia en la Sede Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1784",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado preferiblemente de la Maestría en Ingeniería Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado preferiblemente de la Maestría en Ingeniería Industrial.",
+              "texto_original": "Estudiante de posgrado preferiblemente de la Maestría en Ingeniería Industrial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1783",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1782",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado del departamento de Lenguas Extranjeras",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado del departamento de Lenguas Extranjeras",
+              "texto_original": "Ser estudiante de pregrado del departamento de Lenguas Extranjeras"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1781",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería Química",
+              "texto_original": "Estudiante de pregrado en Ingeniería Química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1780",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado.",
+              "texto_original": "Estudiante de pregrado."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1779",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Se requiere un estudiante de pregrado en economía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Se requiere un estudiante de pregrado en economía.",
+              "texto_original": "Se requiere un estudiante de pregrado en economía."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
