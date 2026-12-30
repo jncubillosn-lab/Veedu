@@ -1,0 +1,482 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2535",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Gráfico de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2534",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del pregrado de Artes Plásticas la Universidad Nacional de Colombia, sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2533",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Economía - Administración de Empresas o Historia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía",
+            "Administración de Empresas",
+            "Historia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2532",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "FORMA DE PAGO :Primer pago por: $4.550.000 (1 mes) o 30 días y un segundo pago por $909.996 (6 días) Estudiante del programa curricular de posgrado de Maestría en ingeniería de sistemas y computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "FORMA DE PAGO :Primer pago por: $4.550.000 (1 mes) o 30 días y un segundo pago por $909.996 (6 días)",
+              "texto_original": "FORMA DE PAGO :Primer pago por: $4.550.000 (1 mes) o 30 días y un segundo pago por $909.996 (6 días)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular de posgrado de Maestría en ingeniería de sistemas y computación",
+              "texto_original": "Estudiante del programa curricular de posgrado de Maestría en ingeniería de sistemas y computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2531",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Administrador de Empresas, con conocimiento en Contaduría Publica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Administrador de Empresas",
+              "texto_original": "Administrador de Empresas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con conocimiento en Contaduría Publica",
+              "texto_original": "con conocimiento en Contaduría Publica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2530",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de ingeniería electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2529",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de las facultades de Ciencias Humanas y Derecho, Ciencias Políticas y Sociales (sede Bogotá).",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "facultades de Ciencias Humanas y Derecho, Ciencias Políticas y Sociales",
+              "texto_original": "facultades de Ciencias Humanas y Derecho, Ciencias Políticas y Sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2528",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de Geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2527",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "facultad de Ciencias Humanas",
+              "texto_original": "facultad de Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2526",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2525",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2524",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ingeniería Electrónica de a Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ingeniería Electrónica",
+              "texto_original": "Estudiante de Maestría en Ingeniería Electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2523",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2522",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Electrónica de la Sede Bogotá con avance igual o spuerior al 85%",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con avance igual o spuerior al 85%",
+              "texto_original": "con avance igual o spuerior al 85%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2521",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2520",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2519",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Museología y Gestión del Patrimonio.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Maestría en Museología y Gestión del Patrimonio",
+              "texto_original": "Estudiante de la Maestría en Museología y Gestión del Patrimonio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2518",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Administración de empresas, contaduría pública o economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2517",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2516",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Psicología - Profundización en Clínica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Psicología - Profundización en Clínica",
+              "texto_original": "Maestría en Psicología - Profundización en Clínica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2515",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ingeniería Química",
+              "texto_original": "Estudiante de Maestría en Ingeniería Química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2514",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de la carrera de Programa de filología e idiomas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "filología e idiomas",
+              "texto_original": "filología e idiomas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2513",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia, con PBM inferior a 10",
+          "abierto_a_todos": "Tener la calidad de estudiante de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con PBM inferior a 10",
+              "texto_original": "con PBM inferior a 10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2512",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura lengua Turca I o lengua Turca II con una nota de 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura lengua Turca I o lengua Turca II con una nota de 4.0",
+              "texto_original": "Haber cursado y aprobado la asignatura lengua Turca I o lengua Turca II con una nota de 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2511",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura Lengua Coreana I o II con una calificación de 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura Lengua Coreana I o II con una calificación de 4.0",
+              "texto_original": "Haber cursado y aprobado la asignatura Lengua Coreana I o II con una calificación de 4.0"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
