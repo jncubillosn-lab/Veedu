@@ -1,0 +1,497 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0925",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0924",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de administración de empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0923",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Cine y Televisión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0922",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser un estudiante activo del programa de Administración de Empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0921",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser un estudiante activo del programa de Contaduría Pública.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0920",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiantes de pregrado de la Universidad Nacional de Colombia Sede Bogotá, del programa de Ciencias Humanas y Artes.",
+          "abierto_a_todos": "Estudiantes de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "del programa de Ciencias Humanas y Artes",
+              "texto_original": "del programa de Ciencias Humanas y Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0919",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "MEDICINA VETERINARIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0918",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado en Derecho en el semestre 2026-1S",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en el semestre 2026-1S",
+              "texto_original": "en el semestre 2026-1S"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0917",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Doctorado en Arte y Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Arte y Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0916",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa académico de Maestría en Ingeniería – Transporte con un avance superior o igual al 50%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería – Transporte"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior o igual al 50%",
+              "texto_original": "con un avance superior o igual al 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0915",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de posgrado en la especialización en diseño y desarrollo de productos, segundo semestre.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Especialización en Diseño y Desarrollo de Productos"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "segundo semestre",
+              "texto_original": "segundo semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0914",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de antropología, con avance superior al 45%. de quinta matrícula.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 45%",
+              "texto_original": "con avance superior al 45%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de quinta matrícula",
+              "texto_original": "de quinta matrícula"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0913",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "i. Estudiantes con experiencia en custodia de exámenes de inglés presenciales o virtuales realizados por la División de Registro, o vinculaciones anteriores con la División de Registro en otras pruebas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en custodia de exámenes de inglés presenciales o virtuales realizados por la División de Registro",
+              "texto_original": "Estudiantes con experiencia en custodia de exámenes de inglés presenciales o virtuales realizados por la División de Registro"
+            },
+            {
+              "tipo": "otro",
+              "valor": "vinculaciones anteriores con la División de Registro en otras pruebas",
+              "texto_original": "vinculaciones anteriores con la División de Registro en otras pruebas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0912",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante activo de pregrado de la Universidad Nacional de Colombia de la Facultad de Ingeniería del Programa de Ingeniería Química.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante activo de pregrado",
+              "texto_original": "Tener la calidad de estudiante activo de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0911",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante activo de pregrado de la Universidad Nacional de Colombia de la Facultad de Ciencias de los programas de Química o Biología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [
+            "Química",
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante activo de pregrado",
+              "texto_original": "Tener la calidad de estudiante activo de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0910",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante Activo de pregrado de la Universidad Nacional de Colombia de los programas de pregrado de la Facultad de Ingeniería o de la Facultad de Ciencias de los programas de pregrado de matemáticas o física.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería",
+            "Facultad de Ciencias"
+          ],
+          "carreras": [
+            "Matemáticas",
+            "Física"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante Activo de pregrado",
+              "texto_original": "Tener la calidad de estudiante Activo de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0909",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0908",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante activo de pregrado de la Universidad Nacional de Colombia, del programa de Lingüística de la Facultad de Ciencias Humanas .",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante activo de pregrado",
+              "texto_original": "Tener la calidad de estudiante activo de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0907",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la facultad de Ciencias",
+          "abierto_a_todos": "Estudiante de la facultad de Ciencias",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0906",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Antropología, Sociología o Trabajo Social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología",
+            "Sociología",
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0905",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Especialización en Fotografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Especialización en Fotografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0904",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "pregrado de Ingeniería",
+              "texto_original": "Estudiante de pregrado de Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0903",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0902",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de economía, administración o ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía",
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "administración",
+              "texto_original": "administración"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0901",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas o Ciencias Económicas",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Ciencias Humanas o Ciencias Económicas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
