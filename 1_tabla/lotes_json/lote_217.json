@@ -1,0 +1,603 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2260",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Psicología de la sede Bogotá con porcentaje de avance del plan de estudios (cursado y aprobado) entre 25 y 40%",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en",
+              "texto_original": "Estudiante de pregrado en"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con porcentaje de avance del plan de estudios (cursado y aprobado) entre 25 y 40%",
+              "texto_original": "con porcentaje de avance del plan de estudios (cursado y aprobado) entre 25 y 40%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2259",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestria en Salud y Producción Animal Conocimientos en Nutrición y alimentación de Cerdos Experiencia en formulación de dietas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Maestria en Salud y Producción Animal",
+              "texto_original": "Estudiante de la Maestria en Salud y Producción Animal"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimientos en Nutrición y alimentación de Cerdos",
+              "texto_original": "Conocimientos en Nutrición y alimentación de Cerdos"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Experiencia en formulación de dietas",
+              "texto_original": "Experiencia en formulación de dietas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2258",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de Pregrado de la Facultad de Ciencias Humanas. Porcentaje de avance de la carrera superior al 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de Pregrado de la",
+              "texto_original": "Tener la calidad de estudiante de Pregrado de la"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Porcentaje de avance de la carrera superior al 70%",
+              "texto_original": "Porcentaje de avance de la carrera superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2257",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de Pregrado de la Facultad de Ingeniería. Porcentaje de avance de la carrera superior al 50%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de Pregrado de la",
+              "texto_original": "Tener la calidad de estudiante de Pregrado de la"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Porcentaje de avance de la carrera superior al 50%",
+              "texto_original": "Porcentaje de avance de la carrera superior al 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2256",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado ingeniería de sistemas y computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante pregrado",
+              "texto_original": "Estudiante pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2255",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería - Química, Industrial o Agrícola de la sede Bogotá de la Universidad Nacional de Colombia con un avance igual o superior al 70%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la",
+              "texto_original": "Estudiante de pregrado de la"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Química, Industrial o Agrícola",
+              "texto_original": "Química, Industrial o Agrícola"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance igual o superior al 70%",
+              "texto_original": "con un avance igual o superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2254",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería Civil o Agrícola de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de ingeniería Civil o Agrícola de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de pregrado de ingeniería Civil o Agrícola de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2253",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Ingeniería Mecánica o Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa de Ingeniería Mecánica o Ingeniería Mecatrónica",
+              "texto_original": "Estudiante activo del programa de Ingeniería Mecánica o Ingeniería Mecatrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2252",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Oncologìa o programas afines que haya aprobado examen de calificación doctoral y que actualmente se encuentre desarrollando la tesis de Doctorado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Doctorado en Oncologìa o programas afines que haya aprobado examen de calificación doctoral y que actualmente se encuentre desarrollando la tesis de Doctorado",
+              "texto_original": "Estudiante de Doctorado en Oncologìa o programas afines que haya aprobado examen de calificación doctoral y que actualmente se encuentre desarrollando la tesis de Doctorado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2251",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Derecho",
+              "texto_original": "Estudiante de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2250",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Disponibilidad de tiempo en los horarios de la Cátedra (11:00 - 13:00 los días martes y jueves durante todo el semestre) y de atención a estudiantes en horarios acordados.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Disponibilidad de tiempo en los horarios de la Cátedra (11:00 - 13:00 los días martes y jueves durante todo el semestre) y de atención a estudiantes en horarios acordados",
+              "texto_original": "Disponibilidad de tiempo en los horarios de la Cátedra (11:00 - 13:00 los días martes y jueves durante todo el semestre) y de atención a estudiantes en horarios acordados"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2249",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Disponibilidad de tiempo en los horarios de la Cátedra (11:00 - 13:00 los días martes y jueves durante todo el semestre) y de atención a estudiantes en horarios acordados.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Disponibilidad de tiempo en los horarios de la Cátedra (11:00 - 13:00 los días martes y jueves durante todo el semestre) y de atención a estudiantes en horarios acordados",
+              "texto_original": "Disponibilidad de tiempo en los horarios de la Cátedra (11:00 - 13:00 los días martes y jueves durante todo el semestre) y de atención a estudiantes en horarios acordados"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2248",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería.",
+              "texto_original": "Estudiante de Pregrado en Ingeniería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2247",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Terapia Ocupacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del Programa de Terapia Ocupacional",
+              "texto_original": "Estudiante del Programa de Terapia Ocupacional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2246",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Terapia Ocupacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del Programa de Terapia Ocupacional",
+              "texto_original": "Estudiante del Programa de Terapia Ocupacional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2245",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Diseño Gráfico con un avance de por lo menos el 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de",
+              "texto_original": "Estudiante de pregrado de"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance de por lo menos el 80%",
+              "texto_original": "con un avance de por lo menos el 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2244",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la facultad de artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la facultad de artes",
+              "texto_original": "Estudiante de pregrado de la facultad de artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2243",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería electrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en",
+              "texto_original": "Estudiante de pregrado en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2242",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2241",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2240",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Artes plásticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2239",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en Medicina con calidad de estudiante de Maestría en Epidemiologia Clínica Avance del posgrado mínimo del 55% que hayan cursado materias. Que hayan tenido alguna experiencia en proyectos de investigación y/o extensión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en Medicina con calidad de estudiante de Maestría en Epidemiologia Clínica",
+              "texto_original": "Profesional en Medicina con calidad de estudiante de Maestría en Epidemiologia Clínica"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Avance del posgrado mínimo del 55%",
+              "texto_original": "Avance del posgrado mínimo del 55%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que hayan cursado materias",
+              "texto_original": "que hayan cursado materias"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Que hayan tenido alguna experiencia en proyectos de investigación y/o extensión",
+              "texto_original": "Que hayan tenido alguna experiencia en proyectos de investigación y/o extensión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2238",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria. Haber cursado como mínimo el 40% del plan de estudios y que no supere el 95% del mismo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria",
+              "texto_original": "Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Haber cursado como mínimo el 40% del plan de estudios",
+              "texto_original": "Haber cursado como mínimo el 40% del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "y que no supere el 95% del mismo",
+              "texto_original": "y que no supere el 95% del mismo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2237",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de los programas de Artes, Ciencias, Ciencias Agrarias, Ciencias Humanas, Enfermería, Ingeniería, Odontología, Medicina, Medicina Veterinaria y de Zootecnia de la Universidad Nacional de Colombia en la Sede Bogotá. Avance en el programa curricular como mínimo del 80% del plan de estudios. Conocimientos en equipos de laboratorio y en sistemas de información. Buen manejo de herramientas informáticas y conocimiento en la elaboración de informes.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de los programas de Artes, Ciencias, Ciencias Agrarias, Ciencias Humanas, Enfermería, Ingeniería, Odontología, Medicina, Medicina Veterinaria y de Zootecnia de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de pregrado de los programas de Artes, Ciencias, Ciencias Agrarias, Ciencias Humanas, Enfermería, Ingeniería, Odontología, Medicina, Medicina Veterinaria y de Zootecnia de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Avance en el programa curricular como mínimo del 80% del plan de estudios",
+              "texto_original": "Avance en el programa curricular como mínimo del 80% del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimientos en equipos de laboratorio y en sistemas de información",
+              "texto_original": "Conocimientos en equipos de laboratorio y en sistemas de información"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Buen manejo de herramientas informáticas y conocimiento en la elaboración de informes",
+              "texto_original": "Buen manejo de herramientas informáticas y conocimiento en la elaboración de informes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2236",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Gráfico Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria. ADENDA 2024-C2236-2 Por la cual se modifica el siguiente ítem del perfil Haber cursado como mínimo el 40% del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria",
+              "texto_original": "Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria"
+            },
+            {
+              "tipo": "otro",
+              "valor": "ADENDA 2024-C2236-2 Por la cual se modifica el siguiente ítem del perfil Haber cursado como mínimo el 40% del plan de estudios",
+              "texto_original": "ADENDA 2024-C2236-2 Por la cual se modifica el siguiente ítem del perfil Haber cursado como mínimo el 40% del plan de estudios"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
