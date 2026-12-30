@@ -1,0 +1,528 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C1275",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado en ingeniería agronómica con interés en investigación aplicada y trabajo en territorio.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "interés en investigación aplicada y trabajo en territorio",
+              "texto_original": "con interés en investigación aplicada y trabajo en territorio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1274",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Ingeniería del programa Ingeniería Industrial con porcentaje de avance mínimo del 50%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance mínimo del 50%",
+              "texto_original": "con porcentaje de avance mínimo del 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1273",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Maestría en Museología y Gestión Patrimonial de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Museología y Gestión Patrimonial",
+              "texto_original": "Maestría en Museología y Gestión Patrimonial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1272",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Maestría en Museología y Gestión Patrimonial de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Museología y Gestión Patrimonial",
+              "texto_original": "Maestría en Museología y Gestión Patrimonial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1271",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en Administración o áreas afines, que actualmente sea estudiante de un programa de posgrado de la Universidad Nacional de Colombia, Sede Bogotá, preferiblemente en programas relacionados con temas ambientales.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en Administración o áreas afines",
+              "texto_original": "Profesional en Administración o áreas afines"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente en programas relacionados con temas ambientales",
+              "texto_original": "preferiblemente en programas relacionados con temas ambientales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1270",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la facultad de Artes de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1269",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1268",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE MEDICINA, VETERINARIA, ZOOTECNIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina",
+            "Zootecnia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "VETERINARIA",
+              "texto_original": "VETERINARIA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1267",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de los programas de Cine y Televisión o Diseño gráfico de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión",
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1266",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa de Doctorado en Estudios Ambientales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Estudios Ambientales",
+              "texto_original": "Programa de Doctorado en Estudios Ambientales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1265",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo en un programa de pregrado en el área de la salud, ciencias humanas y sociales o de ciencias.",
+          "abierto_a_todos": "Ser estudiante activo en un programa de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en el área de la salud, ciencias humanas y sociales o de ciencias",
+              "texto_original": "en el área de la salud, ciencias humanas y sociales o de ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1264",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la facultad de ingenieria",
+          "abierto_a_todos": "Estudiante de pregrado de la facultad de ingenieria",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1263",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa de POSGRADO de la Sede Bogotá. Debe contar con disponibilidad de tiempo para una jornada fija de 4 horas diarias de lunes a viernes, de 08:00 a 12:00 (1 estudiante) o 13:00 a 17:00 horas (1 estudiante). Adicionalmente, se requiere disponibilidad de tiempo de algunos fines de semana según programación.",
+          "abierto_a_todos": "Estudiantes de cualquier programa de POSGRADO",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "1",
+              "texto_original": "08:00 a 12:00 (1 estudiante)"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "1",
+              "texto_original": "13:00 a 17:00 horas (1 estudiante)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "jornada fija de 4 horas diarias de lunes a viernes",
+              "texto_original": "jornada fija de 4 horas diarias de lunes a viernes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de tiempo de algunos fines de semana según programación",
+              "texto_original": "se requiere disponibilidad de tiempo de algunos fines de semana según programación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1262",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de pregrado de la facultad de Ciencias Humanas",
+          "abierto_a_todos": "-Estudiante de pregrado de la facultad de Ciencias Humanas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1261",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Medicina de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1260",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de los programas de Terapia Ocupacional, Fonoaudiología, Fisioterapia, Nutrición y Dietética de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Terapia Ocupacional",
+            "Fonoaudiología",
+            "Fisioterapia",
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1259",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de décima matrícula del programa de Enfermería, que este próximo a graduarse. Avance de la carrera superior al 85%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de décima matrícula",
+              "texto_original": "de décima matrícula"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que este próximo a graduarse",
+              "texto_original": "que este próximo a graduarse"
+            },
+            {
+              "tipo": "avance",
+              "valor": "superior al 85%",
+              "texto_original": "Avance de la carrera superior al 85%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1258",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería de Sistemas de la Universidad Nacional de Colombia sede Bogotá con un avance inferior al 70% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "inferior al 70% de su programa académico",
+              "texto_original": "con un avance inferior al 70% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1257",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado de la Sede Bogotá que cuenten con un avance de carrera superior al 30% y menor al 85% de su plan de estudios preferiblemente.",
+          "abierto_a_todos": "Estudiantes de Pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 30% y menor al 85% de su plan de estudios",
+              "texto_original": "que cuenten con un avance de carrera superior al 30% y menor al 85% de su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente",
+              "texto_original": "preferiblemente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1256",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) del posgrado en Maestría en estudios sociales de la ciencia de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en estudios sociales de la ciencia",
+              "texto_original": "Maestría en estudios sociales de la ciencia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1255",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1254",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener un Pregrado en Geografia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1253",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Diseño Industrial de la universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1252",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Maestría en psicología preferiblemente de profundización en psicología clínica o línea investigación psicología de la salud o educación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente de profundización en psicología clínica o línea investigación psicología de la salud o educación",
+              "texto_original": "preferiblemente de profundización en psicología clínica o línea investigación psicología de la salud o educación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1251",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en Ciencias - Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias - Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
