@@ -1,0 +1,506 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C2004",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería industrial y/o administración de empresas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial",
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2003",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de nutrición y dietética.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2002",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2001",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de economía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2000",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de \"Ingeniería mecatrónica”.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1999",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Español y Filología Clásica con mínimo el 90% de avance en su plan de estudios, o que esté cursando doble titulación con algún programa curricular de la Facultad de Ciencias Humanas que tenga experiencia en acompañamiento académico y/o programas de formación pedagógico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Español y Filología Clásica",
+              "texto_original": "Español y Filología Clásica"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 90%",
+              "texto_original": "con mínimo el 90% de avance en su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o que esté cursando doble titulación con algún programa curricular de la Facultad de Ciencias Humanas que tenga experiencia en acompañamiento académico y/o programas de formación pedagógico",
+              "texto_original": "o que esté cursando doble titulación con algún programa curricular de la Facultad de Ciencias Humanas que tenga experiencia en acompañamiento académico y/o programas de formación pedagógico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1998",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1997",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de MÚSICA o MÚSICA INSTRUMENTAL.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "MÚSICA",
+              "texto_original": "MÚSICA"
+            },
+            {
+              "tipo": "otro",
+              "valor": "MÚSICA INSTRUMENTAL",
+              "texto_original": "MÚSICA INSTRUMENTAL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1996",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa de Maestría en Historia. Departamento de Historia - Facultad de Ciencias Humanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa de Maestría en Historia",
+              "texto_original": "Programa de Maestría en Historia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Departamento de Historia",
+              "texto_original": "Departamento de Historia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1995",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la sede Bogotá, perteneciente al Programa Jóvenes a la U/E, Línea de Permanencia de las siguientes cohortes: - JU3 (2022-2) - JU4 (2023-1) - JU5 (2023-2) - JE1 (2024-1)",
+          "abierto_a_todos": "Estudiantes de cualquier programa curricular de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "perteneciente al Programa Jóvenes a la U/E, Línea de Permanencia",
+              "texto_original": "perteneciente al Programa Jóvenes a la U/E, Línea de Permanencia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "JU3 (2022-2)",
+              "texto_original": "JU3 (2022-2)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "JU4 (2023-1)",
+              "texto_original": "JU4 (2023-1)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "JU5 (2023-2)",
+              "texto_original": "JU5 (2023-2)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "JE1 (2024-1)",
+              "texto_original": "JE1 (2024-1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1994",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría o doctorado de la facultad de derecho",
+          "abierto_a_todos": "Estudiante de maestría o doctorado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1993",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes / Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes",
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1992",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de antropología, con avance superior al 90%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 90%",
+              "texto_original": "con avance superior al 90%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1991",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante en estado activo de la Maestría en Discapacidad e Inclusión Social de la sede Bogotá.",
+          "abierto_a_todos": "Ser estudiante en estado activo",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Discapacidad e Inclusión Social",
+              "texto_original": "Maestría en Discapacidad e Inclusión Social"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1990",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1989",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Cine y Televisión",
+              "texto_original": "Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1988",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1987",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1986",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Historia y teoría de la Arquitectura de cuarto semestre",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Historia y teoría de la Arquitectura",
+              "texto_original": "Maestría en Historia y teoría de la Arquitectura"
+            },
+            {
+              "tipo": "otro",
+              "valor": "cuarto semestre",
+              "texto_original": "cuarto semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1985",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Historia y teoría de la Arquitectura de cuarto semestre",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Historia y teoría de la Arquitectura",
+              "texto_original": "Maestría en Historia y teoría de la Arquitectura"
+            },
+            {
+              "tipo": "otro",
+              "valor": "cuarto semestre",
+              "texto_original": "cuarto semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1984",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia – Sede Bogotá",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1983",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "MEDICINA VETERINARIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1982",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1981",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1980",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de fisioterapia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "fisioterapia",
+              "texto_original": "fisioterapia"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
