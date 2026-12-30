@@ -1,0 +1,552 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C2429",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Mecánica, Mecatrónica, Civil o Agrícola de la sede de Bogotá de la Universidad Nacional de Colombia, con un avance minimo al 70% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica",
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Agrícola",
+              "texto_original": "Agrícola"
+            },
+            {
+              "tipo": "avance",
+              "valor": "minimo al 70%",
+              "texto_original": "con un avance minimo al 70% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2428",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la carrera de Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2427",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Sede la Paz",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [
+            "La Paz"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2426",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de los programas de Terapia Ocupacional, Fonoaudiología, Fisioterapia, Nutrición y Dietética de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Terapia Ocupacional",
+              "texto_original": "Terapia Ocupacional"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Fonoaudiología",
+              "texto_original": "Fonoaudiología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Fisioterapia",
+              "texto_original": "Fisioterapia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2425",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Ciencias – Matemáticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ciencias – Matemáticas",
+              "texto_original": "Maestría en Ciencias – Matemáticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2424",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado del programa de Medicina de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2423",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de Maestría en Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2422",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de trabajo social, matriculado en la sede Orinoquia del programa PAET, con un porcentaje de avance en su plan de estudios superior al 20%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Orinoquía"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "programa PAET",
+              "texto_original": "programa PAET"
+            },
+            {
+              "tipo": "avance",
+              "valor": "superior al 20%",
+              "texto_original": "con un porcentaje de avance en su plan de estudios superior al 20%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2421",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería agronómica, matriculado en la sede Palmira con un porcentaje de avance en su plan de estudios superior al 50%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Palmira"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 50%",
+              "texto_original": "con un porcentaje de avance en su plan de estudios superior al 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2420",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de la Maestría en Conservación del Patrimonio Cultural Inmueble o ser estudiante de pregrado de Admisión Anticipada de la Maestría en Conservación del Patrimonio Cultural Inmueble.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Conservación del Patrimonio Cultural Inmueble"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Admisión Anticipada",
+              "texto_original": "ser estudiante de pregrado de Admisión Anticipada"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2419",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Pregrado en Psicología con un porcentaje de avance igual o superior al 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 70%",
+              "texto_original": "con un porcentaje de avance igual o superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2418",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de: Biología, Ingeniería Química, Química y/o Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología",
+            "Ingeniería Química",
+            "Química",
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2417",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Debe ser estudiante de pregrado de Antropología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2416",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del posgrado Maestría en Conservación del Patrimonio Cultural Inmueble de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Conservación del Patrimonio Cultural Inmueble"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2415",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional, estudiante de posgrado de la Universidad Nacional de Colombia, plan de estudios de MAESTRÍA EN INGENIERÍA - INGENIERÍA ELÉCTRICA.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional",
+              "texto_original": "Profesional"
+            },
+            {
+              "tipo": "otro",
+              "valor": "MAESTRÍA EN INGENIERÍA - INGENIERÍA ELÉCTRICA",
+              "texto_original": "MAESTRÍA EN INGENIERÍA - INGENIERÍA ELÉCTRICA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2414",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "A. Estudiantes de pregrado, con un avance en su plan de estudios mínimo del 70% o de doble titulación que ya hayan completado el 100% de avance en uno de sus planes de estudio.",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 70%",
+              "texto_original": "con un avance en su plan de estudios mínimo del 70%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o de doble titulación que ya hayan completado el 100% de avance en uno de sus planes de estudio",
+              "texto_original": "o de doble titulación que ya hayan completado el 100% de avance en uno de sus planes de estudio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2413",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Haber cursado mínimo el 90% de avance de un pregrado en Antropología de la Universidad Nacional de Colombia. - Tener habilidades de comunicación efectiva y orientada al servicio. - Capacidad para seguir instrucciones Actitud y disposición hacia el aprendizaje y mejoramiento de procesos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 90% de avance",
+              "texto_original": "Haber cursado mínimo el 90% de avance de un pregrado en Antropología"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades de comunicación efectiva y orientada al servicio",
+              "texto_original": "Tener habilidades de comunicación efectiva y orientada al servicio"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Capacidad para seguir instrucciones",
+              "texto_original": "Capacidad para seguir instrucciones"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Actitud y disposición hacia el aprendizaje y mejoramiento de procesos",
+              "texto_original": "Actitud y disposición hacia el aprendizaje y mejoramiento de procesos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2412",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO DE LA CARRERA DE ARQUITECTURA, PROACTIVO CON ACTITUD POSITIVA, DISPOSICION, INICIATIVA, APORTE DE IDEAS Y SOLUCIONES",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "PROACTIVO CON ACTITUD POSITIVA, DISPOSICION, INICIATIVA, APORTE DE IDEAS Y SOLUCIONES",
+              "texto_original": "PROACTIVO CON ACTITUD POSITIVA, DISPOSICION, INICIATIVA, APORTE DE IDEAS Y SOLUCIONES"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2411",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Maestría en Geografía o Maestría en Medio Ambiente y Desarrollo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Geografía",
+              "texto_original": "Maestría en Geografía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2410",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2409",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Mecánica o Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2408",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Ciencias Agrarias con enfasis en el análisis estadístico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias Agrarias"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con enfasis en el análisis estadístico",
+              "texto_original": "con enfasis en el análisis estadístico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2407",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2406",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Psicología con un P.A.P.A. igual o superior a 4.0.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. igual o superior a 4.0",
+              "texto_original": "con un P.A.P.A. igual o superior a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2405",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del pregrado en Ciencia Política de la Universidad Nacional de Colombia, sede Bogotá que tenga un avance de carrera mayor al 30% en su programa curricular y un promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 4.5.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor al 30%",
+              "texto_original": "que tenga un avance de carrera mayor al 30% en su programa curricular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "un promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 4.5",
+              "texto_original": "un promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 4.5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
