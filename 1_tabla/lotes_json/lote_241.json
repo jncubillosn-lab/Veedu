@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1653",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: Ingeniería Química",
+              "texto_original": "Área de formación o programa curricular: Ingeniería Química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1652",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de Derecho",
+              "texto_original": "Estudiante de Pregrado de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1651",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Farmacia",
+              "texto_original": "Estudiante de Farmacia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1650",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de economía",
+              "texto_original": "Estudiante del programa de economía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1649",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Zootecnia con experiencia que haya visto o esté viendo asignaturas relacionadas a agronegocios y /o planeación de negocios agropecuarios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Zootecnia con experiencia que haya visto o esté viendo asignaturas relacionadas a agronegocios y /o planeación de negocios agropecuarios.",
+              "texto_original": "Estudiante de Zootecnia con experiencia que haya visto o esté viendo asignaturas relacionadas a agronegocios y /o planeación de negocios agropecuarios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1648",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Experiencia en la elaboración de flujogramas de procesos de extensión, el uso de Google Script (JS) para el tratamiento de formularios y en los procesos de extensión de laboratorios y conocimientos básicos en Resonancia Paramagnética Electrónica (EPR)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Experiencia en la elaboración de flujogramas de procesos de extensión, el uso de Google Script (JS) para el tratamiento de formularios y en los procesos de extensión de laboratorios y conocimientos básicos en Resonancia Paramagnética Electrónica (EPR)",
+              "texto_original": "Experiencia en la elaboración de flujogramas de procesos de extensión, el uso de Google Script (JS) para el tratamiento de formularios y en los procesos de extensión de laboratorios y conocimientos básicos en Resonancia Paramagnética Electrónica (EPR)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1647",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Ciencias Humanas - sede BOGOTÁ",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la Facultad de Ciencias Humanas - sede BOGOTÁ",
+              "texto_original": "Estudiante de posgrado de la Facultad de Ciencias Humanas - sede BOGOTÁ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1646",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Nutrición y Dietética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado en Nutrición y Dietética",
+              "texto_original": "Estudiante del pregrado en Nutrición y Dietética"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1645",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales o de otras",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales o de otras",
+              "texto_original": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales o de otras"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1644",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de diseño industrial",
+              "texto_original": "Estudiante de pregrado de diseño industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1643",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de lingüística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de lingüística",
+              "texto_original": "Estudiante de pregrado de lingüística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1642",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de lingüística o español y filología clásica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de lingüística o español y filología clásica",
+              "texto_original": "Estudiante de pregrado de lingüística o español y filología clásica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1641",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 5 - Termodinámica y transferencia de calor y masa Estudiante de Ingeniería Química o de Química, preferiblemente que haya cursado y obtenido una calificación final igual o superior a 3.8 en al menos 4 (cuatro) de las siguientes asignaturas: Transferencia de masa Transferencia de calor Fundamentos de transferencia de Calor Transferencia de calor y masa Termodinámica química Termodinámica Termodinámica técnica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Perfil 5 - Termodinámica y transferencia de calor y masa Estudiante de Ingeniería Química o de Química, preferiblemente que haya cursado y obtenido una calificación final igual o superior a 3.8 en al menos 4 (cuatro) de las siguientes asignaturas: Transferencia de masa Transferencia de calor Fundamentos de transferencia de Calor Transferencia de calor y masa Termodinámica química Termodinámica Termodinámica técnica",
+              "texto_original": "Perfil 5 - Termodinámica y transferencia de calor y masa Estudiante de Ingeniería Química o de Química, preferiblemente que haya cursado y obtenido una calificación final igual o superior a 3.8 en al menos 4 (cuatro) de las siguientes asignaturas: Transferencia de masa Transferencia de calor Fundamentos de transferencia de Calor Transferencia de calor y masa Termodinámica química Termodinámica Termodinámica técnica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1640",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica ó electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de ingeniería eléctrica ó electrónica",
+              "texto_original": "Estudiante de pregrado de ingeniería eléctrica ó electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1639",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en Derecho, estudiante de posgrado cuyo programa académico este asociado a la facultad de Derecho y Ciencias Políticas o la facultad de Ciencias Humanas y Sociales de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en Derecho, estudiante de posgrado cuyo programa académico este asociado a la facultad de Derecho y Ciencias Políticas o la facultad de Ciencias Humanas y Sociales de la Universidad Nacional de Colombia",
+              "texto_original": "Profesional en Derecho, estudiante de posgrado cuyo programa académico este asociado a la facultad de Derecho y Ciencias Políticas o la facultad de Ciencias Humanas y Sociales de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1638",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas, Derecho y Ciencia Política de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ciencias Humanas, Derecho y Ciencia Política de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas, Derecho y Ciencia Política de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1637",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería de sistemas y computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de ingeniería de sistemas y computación.",
+              "texto_original": "Estudiante de ingeniería de sistemas y computación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1636",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería Química con un avance igual o superior al 90% de su programa académico en la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ingeniería Química con un avance igual o superior al 90% de su programa académico en la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de pregrado en ingeniería Química con un avance igual o superior al 90% de su programa académico en la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1635",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en sociología: Cursando Especialización en estudios feministas y de género.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en sociología: Cursando Especialización en estudios feministas y de género.",
+              "texto_original": "Estudiante de posgrado en sociología: Cursando Especialización en estudios feministas y de género."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1634",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de los programas de Artes Plásticas, Diseño Gráfico y/o Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de los programas de Artes Plásticas, Diseño Gráfico y/o Cine y Televisión",
+              "texto_original": "Estudiante activo de los programas de Artes Plásticas, Diseño Gráfico y/o Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1633",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de los programas de Diseño gráfico o Artes Visuales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de los programas de Diseño gráfico o Artes Visuales",
+              "texto_original": "Estudiante de los programas de Diseño gráfico o Artes Visuales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1632",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO DE LA CARRERA DE ARQUITECTURA, PROACTIVO CON ACTITUD POSITIVA, DISPOSICIÓN, INICIATIVA, APORTE DE IDEAS Y SOLUCIONES",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE PREGRADO DE LA CARRERA DE ARQUITECTURA, PROACTIVO CON ACTITUD POSITIVA, DISPOSICIÓN, INICIATIVA, APORTE DE IDEAS Y SOLUCIONES",
+              "texto_original": "ESTUDIANTE DE PREGRADO DE LA CARRERA DE ARQUITECTURA, PROACTIVO CON ACTITUD POSITIVA, DISPOSICIÓN, INICIATIVA, APORTE DE IDEAS Y SOLUCIONES"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1631",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería agrícola, ingeniería agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ingeniería agrícola, ingeniería agronómica",
+              "texto_original": "Estudiante de pregrado en ingeniería agrícola, ingeniería agronómica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1630",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Estudios Literarios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Estudios Literarios",
+              "texto_original": "Estudiante de pregrado de Estudios Literarios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1629",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Nutrición y Dietética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado en Nutrición y Dietética",
+              "texto_original": "Estudiante del pregrado en Nutrición y Dietética"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
