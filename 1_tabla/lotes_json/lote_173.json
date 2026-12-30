@@ -1,0 +1,565 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0651",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado de la Facultad de Ciencias.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0650",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Estudios Culturales o Maestría en Sociología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Estudios Culturales",
+              "texto_original": "Maestría en Estudios Culturales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Sociología",
+              "texto_original": "Maestría en Sociología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0649",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0648",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Experiencia en gestión de la información y manejo de datos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "gestión de la información y manejo de datos",
+              "texto_original": "Experiencia en gestión de la información y manejo de datos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0647",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Número de estudiantes requeridos: Seis (6) estudiantes: Inglés (2), Italiano (1), Portugués (1), francés (1), alemán (1) Perfil INGLÉS (2 estudiantes): - Ser estudiante activo de pregrado en Filología e Idiomas - Inglés o de un programa de posgrado afín, con dominio del idioma inglés en un nivel mínimo de C1, acreditado mediante certificado o reporte de horas de aprendizaje. La Coordinación Académica verificará y avalará los soportes presentados. - Se valorará positivamente a quienes hayan realizado movilidad académica en países de habla inglesa o cuenten con experiencia en actividades afines dentro de la universidad. - Contar con disponibilidad de tiempo para un total de veinte (20) horas semanales, incluyendo sábados, según las necesidades específicas del Programa. - Demostrar cualidades como autonomía, liderazgo, responsabilidad y buenas relaciones interpersonales. - Poseer habilidades en el uso de herramientas ofimáticas (Excel, Word, PowerPoint) y plataformas en la nube (Google Drive, Formularios de Google, Canva, Genially, entre otras), así como en la gestión de contenidos académicos, el manejo de grupos y la comunicación efectiva en entornos académicos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filología e Idiomas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "Seis (6) estudiantes",
+              "texto_original": "Seis (6) estudiantes"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "Inglés (2), Italiano (1), Portugués (1), francés (1), alemán (1)",
+              "texto_original": "Inglés (2), Italiano (1), Portugués (1), francés (1), alemán (1)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "dominio del idioma inglés en un nivel mínimo de C1, acreditado mediante certificado o reporte de horas de aprendizaje",
+              "texto_original": "con dominio del idioma inglés en un nivel mínimo de C1, acreditado mediante certificado o reporte de horas de aprendizaje"
+            },
+            {
+              "tipo": "otro",
+              "valor": "movilidad académica en países de habla inglesa",
+              "texto_original": "hayan realizado movilidad académica en países de habla inglesa"
+            },
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de tiempo para un total de veinte (20) horas semanales, incluyendo sábados",
+              "texto_original": "disponibilidad de tiempo para un total de veinte (20) horas semanales, incluyendo sábados"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "cualidades como autonomía, liderazgo, responsabilidad y buenas relaciones interpersonales",
+              "texto_original": "cualidades como autonomía, liderazgo, responsabilidad y buenas relaciones interpersonales"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades en el uso de herramientas ofimáticas (Excel, Word, PowerPoint) y plataformas en la nube (Google Drive, Formularios de Google, Canva, Genially, entre otras)",
+              "texto_original": "habilidades en el uso de herramientas ofimáticas (Excel, Word, PowerPoint) y plataformas en la nube (Google Drive, Formularios de Google, Canva, Genially, entre otras)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0646",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0645",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "facultad de Ingeniería",
+              "texto_original": "de facultad de Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0644",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "\"Estudiante de último semestre de Ingeniería Industrial o administración. \"",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "último semestre",
+              "texto_original": "de último semestre"
+            },
+            {
+              "tipo": "otro",
+              "valor": "administración",
+              "texto_original": "o administración"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0643",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado en Ciencias Agrarias, énfasis en Fitopatología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Posgrado en Ciencias Agrarias",
+              "texto_original": "Posgrado en Ciencias Agrarias"
+            },
+            {
+              "tipo": "otro",
+              "valor": "énfasis en Fitopatología",
+              "texto_original": "énfasis en Fitopatología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0642",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0641",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Derecho, Ciencias Políticas y Sociales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0640",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la sede Bogotá con el 30% de avance en su plan de estudios",
+          "abierto_a_todos": "Estudiante activo de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con el 30% de avance en su plan de estudios",
+              "texto_original": "con el 30% de avance en su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0639",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Sede Bogotá.",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0638",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Sede Bogotá.",
+          "abierto_a_todos": "Estudiante de Posgrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0637",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Contabilidad y Finanzas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Contabilidad y Finanzas",
+              "texto_original": "la Maestría en Contabilidad y Finanzas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0636",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de maestría en Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en Ingeniería eléctrica",
+              "texto_original": "maestría en Ingeniería eléctrica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0635",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en ingeniería civil con tarjeta profesional vigente Estudiante de Maestría de Ingeniería- Transporte con el 50 % aprobado de carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "tarjeta profesional vigente",
+              "texto_original": "con tarjeta profesional vigente"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría de Ingeniería- Transporte",
+              "texto_original": "Estudiante de Maestría de Ingeniería- Transporte"
+            },
+            {
+              "tipo": "avance",
+              "valor": "el 50 % aprobado de carrera",
+              "texto_original": "con el 50 % aprobado de carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0634",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado en Terapia Ocupacional, Trabajo Social o Psicología, para el apoyo de actividades de la División de Actividad Física y Deporte en el proyecto Deporte y Mente",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Terapia Ocupacional",
+            "Trabajo Social",
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "apoyo de actividades de la División de Actividad Física y Deporte en el proyecto Deporte y Mente",
+              "texto_original": "para el apoyo de actividades de la División de Actividad Física y Deporte en el proyecto Deporte y Mente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0633",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado con conocimiento y experiencia en actividades recreo deportivas y juzgamiento principalmente de baloncesto, voleibol, fútbol y futbol de salón.",
+          "abierto_a_todos": "Estudiante auxiliar de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "conocimiento y experiencia en actividades recreo deportivas y juzgamiento principalmente de baloncesto, voleibol, fútbol y futbol de salón",
+              "texto_original": "con conocimiento y experiencia en actividades recreo deportivas y juzgamiento principalmente de baloncesto, voleibol, fútbol y futbol de salón"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0632",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes auxiliares de pregrado en Diseño Gráfico con experiencia en diseño de contenido, manejo y administración de Redes sociales para a la División de Actividad Física y Deporte",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en diseño de contenido, manejo y administración de Redes sociales",
+              "texto_original": "con experiencia en diseño de contenido, manejo y administración de Redes sociales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "División de Actividad Física y Deporte",
+              "texto_original": "para a la División de Actividad Física y Deporte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0631",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado con conocimiento, experiencia e interés en actividades lúdicas y deportivas, con el fin de apoyar en la logística de los programas de la División de Actividad Física y Deporte",
+          "abierto_a_todos": "Estudiante auxiliar de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "conocimiento, experiencia e interés en actividades lúdicas y deportivas",
+              "texto_original": "con conocimiento, experiencia e interés en actividades lúdicas y deportivas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "apoyar en la logística de los programas de la División de Actividad Física y Deporte",
+              "texto_original": "con el fin de apoyar en la logística de los programas de la División de Actividad Física y Deporte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0630",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado en carrera con núcleo de conocimiento en CIENCIAS DE LA SALUD, con el fin de realizar apoyo en las actividades de los programas de la División de Actividad Física y Deporte",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "núcleo de conocimiento en CIENCIAS DE LA SALUD",
+              "texto_original": "con núcleo de conocimiento en CIENCIAS DE LA SALUD"
+            },
+            {
+              "tipo": "otro",
+              "valor": "apoyo en las actividades de los programas de la División de Actividad Física y Deporte",
+              "texto_original": "realizar apoyo en las actividades de los programas de la División de Actividad Física y Deporte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0629",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado en Fisioterapia u otras ciencias de la Salud para realizar apoyo de actividades en los programas de la División de Actividad Física y Deporte.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Fisioterapia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "otras ciencias de la Salud",
+              "texto_original": "u otras ciencias de la Salud"
+            },
+            {
+              "tipo": "otro",
+              "valor": "apoyo de actividades en los programas de la División de Actividad Física y Deporte",
+              "texto_original": "para realizar apoyo de actividades en los programas de la División de Actividad Física y Deporte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0628",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado proveniente del campo de las Artes Plásticas o las Artes Vivas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "proveniente del campo de las Artes Plásticas o las Artes Vivas",
+              "texto_original": "proveniente del campo de las Artes Plásticas o las Artes Vivas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0627",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado de la Sede Bogotá preferiblemente con experiencia en ferias de divulgación de programas académicos de la Sede Bogotá y/o acompañamiento estudiantil.",
+          "abierto_a_todos": "Estudiantes de Pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente con experiencia en ferias de divulgación de programas académicos de la Sede Bogotá y/o acompañamiento estudiantil",
+              "texto_original": "preferiblemente con experiencia en ferias de divulgación de programas académicos de la Sede Bogotá y/o acompañamiento estudiantil"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
