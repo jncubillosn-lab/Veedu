@@ -1,0 +1,520 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1203",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Papa superior a 4,0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Papa superior a 4,0",
+              "texto_original": "Papa superior a 4,0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1202",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        },
+        {
+          "orden": 2,
+          "texto_original": "Perfil requerido ADENDA 2025-C1202-1 DEL 21/05/2025 Por la cual se modifica el perfil del los estudiantes requeridos: Estudiante de pregrado de la Facultad de Ciencias Económicas y/o de la facultad de Ciencias Humanas y/o de la facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas",
+            "Facultad de Ciencias Humanas",
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1201",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa Curricular de Contaduría Pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Contaduría Pública",
+              "texto_original": "Programa Curricular de Contaduría Pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1200",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1199",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Gestión Cultural y Comunicativa de la sede La Paz con avance de al menos el 10% en la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "La Paz"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Gestión Cultural y Comunicativa",
+              "texto_original": "Gestión Cultural y Comunicativa"
+            },
+            {
+              "tipo": "avance",
+              "valor": "al menos el 10% en la carrera",
+              "texto_original": "con avance de al menos el 10% en la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1198",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Gestión Cultural y Comunicativa (Sede La Paz), con avance en la carrera de al menos el 10%",
+          "abierto_a_todos": null,
+          "sedes": [
+            "La Paz"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Gestión Cultural y Comunicativa",
+              "texto_original": "Gestión Cultural y Comunicativa"
+            },
+            {
+              "tipo": "avance",
+              "valor": "al menos el 10%",
+              "texto_original": "con avance en la carrera de al menos el 10%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1197",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "plan de estudios de DOCTORADO EN INGENIERÍA - SISTEMAS E INFORMÁTICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "DOCTORADO EN INGENIERÍA - SISTEMAS E INFORMÁTICA",
+              "texto_original": "DOCTORADO EN INGENIERÍA - SISTEMAS E INFORMÁTICA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1196",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ciencia Politíca y/o Derecho y/o Administración de Empresas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencia Politíca",
+              "texto_original": "Ciencia Politíca"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1195",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa de posgrado de la Sede Bogotá.",
+          "abierto_a_todos": "Estudiantes de cualquier programa de posgrado de la Sede Bogotá",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1194",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Geografía",
+              "texto_original": "Pregrado en Geografía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1193",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1192",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Agronómica, con conocimientos en desarrollo web y espacios digitales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos en desarrollo web y espacios digitales",
+              "texto_original": "con conocimientos en desarrollo web y espacios digitales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1191",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en Ciencias Agrarias",
+              "texto_original": "maestría en Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1190",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de farmacia con conocimientos en derivados de plantas, farmacología y evaluación en al menos 2 modelos in vitro del sistema nervioso central.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos en derivados de plantas, farmacología y evaluación en al menos 2 modelos in vitro del sistema nervioso central",
+              "texto_original": "con conocimientos en derivados de plantas, farmacología y evaluación en al menos 2 modelos in vitro del sistema nervioso central"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1189",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de Administración de Empresas de la Facultad de Ciencias Económicas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1188",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de la Ingeniería Química de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1187",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Educación Artística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Educación Artística",
+              "texto_original": "Maestría en Educación Artística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1186",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de Ingeniería Mecatrónica o de Ingeniería de Sistemas y Computación de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Ingeniería Mecatrónica",
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1185",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de los programas de Ingeniería Eléctrica de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 60% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 60% de su programa académico",
+              "texto_original": "con un avance igual o superior al 60% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1184",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Titulo de abogado/a o estudiante de Posgrado ( Especialización, Maestria o Doctorado) de la facultad de Derecho P.A.P.A. Requisito habilitante igual o superior a 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "abogado/a",
+              "texto_original": "Titulo de abogado/a"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Posgrado ( Especialización, Maestria o Doctorado) de la facultad de Derecho",
+              "texto_original": "estudiante de Posgrado ( Especialización, Maestria o Doctorado) de la facultad de Derecho"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. Requisito habilitante igual o superior a 4.0",
+              "texto_original": "P.A.P.A. Requisito habilitante igual o superior a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1183",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Cualquier programa de pregrado de la Sede",
+          "abierto_a_todos": "Cualquier programa de pregrado de la Sede",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1182",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Químico, estudiante del programa de Maestría en ciencias -Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Químico",
+              "texto_original": "Químico"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en ciencias -Química",
+              "texto_original": "Maestría en ciencias -Química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1181",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Estadística.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1180",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Fonoaudiología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Fonoaudiología",
+              "texto_original": "Fonoaudiología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1179",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de PREGRADO de la FACULTAD DE MEDICINA VETERINARIA Y DE ZOOTECNIA de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina Veterinaria y de Zootecnia"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
