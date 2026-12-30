@@ -1,0 +1,672 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2235",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Administración de empresas de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 70%, que se encuentre en proceso de práctica académica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Administración de empresas de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de Administración de empresas de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance de carrera igual o superior al 70%",
+              "texto_original": "con un avance de carrera igual o superior al 70%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que se encuentre en proceso de práctica académica",
+              "texto_original": "que se encuentre en proceso de práctica académica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2234",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Derecho",
+              "texto_original": "Estudiante de pregrado en Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2233",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Terapia Ocupacional Con un porcentaje de avance en su programa del 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Terapia Ocupacional"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de",
+              "texto_original": "Estudiante del programa de"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Con un porcentaje de avance en su programa del 70%",
+              "texto_original": "Con un porcentaje de avance en su programa del 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2232",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de música o música instrumental",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de música o música instrumental",
+              "texto_original": "Estudiante de música o música instrumental"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2231",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de Contaduría Pública de la Facultad de Ciencias Económicas. Nivel de avance en sus estudios entre el 50% y el 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante pregrado de",
+              "texto_original": "Estudiante pregrado de"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Nivel de avance en sus estudios entre el 50% y el 70%",
+              "texto_original": "Nivel de avance en sus estudios entre el 50% y el 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2230",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de contaduría pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 90%, que se encuentre en proceso de pasantía académica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de contaduría pública de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de contaduría pública de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance de carrera igual o superior al 90%",
+              "texto_original": "con un avance de carrera igual o superior al 90%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que se encuentre en proceso de pasantía académica",
+              "texto_original": "que se encuentre en proceso de pasantía académica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2229",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Industrial con avance igual o superior al 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de",
+              "texto_original": "Estudiante de pregrado de"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con avance igual o superior al 80%",
+              "texto_original": "con avance igual o superior al 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2228",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado Maestría en Ciencias – Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado Maestría en Ciencias – Biología",
+              "texto_original": "Estudiante de posgrado Maestría en Ciencias – Biología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2227",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Biología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2226",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de",
+              "texto_original": "Estudiante del programa de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2225",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura de la electiva Gramsci (Curso de Contexto «Antonio Gramsci: Subalternidad, hegemonía y autonomía») Conocimiento del último programa de la electiva Gramsci (Curso de Contexto «Antonio Gramsci: Subalternidad, hegemonía y autonomía»).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura de la electiva Gramsci (Curso de Contexto «Antonio Gramsci: Subalternidad, hegemonía y autonomía»)",
+              "texto_original": "Haber cursado y aprobado la asignatura de la electiva Gramsci (Curso de Contexto «Antonio Gramsci: Subalternidad, hegemonía y autonomía»)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento del último programa de la electiva Gramsci (Curso de Contexto «Antonio Gramsci: Subalternidad, hegemonía y autonomía»)",
+              "texto_original": "Conocimiento del último programa de la electiva Gramsci (Curso de Contexto «Antonio Gramsci: Subalternidad, hegemonía y autonomía»)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2224",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de pregrado de Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa de pregrado de",
+              "texto_original": "Estudiante activo del programa de pregrado de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2223",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser Estudiante de la Facultad de Ciencias Humanas Ser Afrodescendiente o Indígena",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser Estudiante de la",
+              "texto_original": "Ser Estudiante de la"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ser Afrodescendiente o Indígena",
+              "texto_original": "Ser Afrodescendiente o Indígena"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2222",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrados de la Escuela de Estudios de Género Conocimientos en Estudios de Género o haber participado en el Curso Géneros, Feminismos y Diversidades UN",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrados de la Escuela de Estudios de Género",
+              "texto_original": "Estudiante de posgrados de la Escuela de Estudios de Género"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimientos en Estudios de Género o haber participado en el Curso Géneros, Feminismos y Diversidades UN",
+              "texto_original": "Conocimientos en Estudios de Género o haber participado en el Curso Géneros, Feminismos y Diversidades UN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2221",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado, 7ma matrícula en adelante, del programa de Ingeniería de Sistemas, buenas relaciones interpersonales y compromiso. Conocimientos en soporte técnico. Habilidades en el manejo de herramientas ofimáticas. Entrevista.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado, 7ma matrícula en adelante, del programa de Ingeniería de Sistemas",
+              "texto_original": "Estudiante de pregrado, 7ma matrícula en adelante, del programa de Ingeniería de Sistemas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "buenas relaciones interpersonales y compromiso",
+              "texto_original": "buenas relaciones interpersonales y compromiso"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimientos en soporte técnico",
+              "texto_original": "Conocimientos en soporte técnico"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Habilidades en el manejo de herramientas ofimáticas",
+              "texto_original": "Habilidades en el manejo de herramientas ofimáticas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Entrevista",
+              "texto_original": "Entrevista"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2220",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular : QUÍMICA Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria. Porcentaje de avance en el plan de estudios EL 80 %",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular : QUÍMICA",
+              "texto_original": "Área de formación o programa curricular : QUÍMICA"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria",
+              "texto_original": "Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Porcentaje de avance en el plan de estudios EL 80 %",
+              "texto_original": "Porcentaje de avance en el plan de estudios EL 80 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2219",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado activo del departamento de ingeniería química y ambiental Un porcentaje de estudios mayor al 60% Estudiante vinculado al semillero de Nuevas Tecnologías de Separación (NTS)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado activo del departamento de ingeniería química y ambiental",
+              "texto_original": "Estudiante de pregrado activo del departamento de ingeniería química y ambiental"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Un porcentaje de estudios mayor al 60%",
+              "texto_original": "Un porcentaje de estudios mayor al 60%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante vinculado al semillero de Nuevas Tecnologías de Separación (NTS)",
+              "texto_original": "Estudiante vinculado al semillero de Nuevas Tecnologías de Separación (NTS)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2218",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Terapia Ocupacional Con un porcentaje de avance en su plan de estudios del 80% Que haya cursado y aprobado Práctica Profesional integral sociolaboral",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del Programa de Terapia Ocupacional",
+              "texto_original": "Estudiante del Programa de Terapia Ocupacional"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Con un porcentaje de avance en su plan de estudios del 80%",
+              "texto_original": "Con un porcentaje de avance en su plan de estudios del 80%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Que haya cursado y aprobado Práctica Profesional integral sociolaboral",
+              "texto_original": "Que haya cursado y aprobado Práctica Profesional integral sociolaboral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2217",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Biotecnología con título en Medicina o Ciencias de la Salud",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Doctorado en Biotecnología con título en Medicina o Ciencias de la Salud",
+              "texto_original": "Estudiante de Doctorado en Biotecnología con título en Medicina o Ciencias de la Salud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2216",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en Terapia Ocupacional Estudiante de Maestría en Salud Pública, con avance del posgrado mínimo del 25% que hayan cursado materias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en Terapia Ocupacional",
+              "texto_original": "Profesional en Terapia Ocupacional"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Salud Pública",
+              "texto_original": "Estudiante de Maestría en Salud Pública"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con avance del posgrado mínimo del 25%",
+              "texto_original": "con avance del posgrado mínimo del 25%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que hayan cursado materias",
+              "texto_original": "que hayan cursado materias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2215",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa curricular de Estadística Haber cursado cómo mínimo la asignatura “Modelos lineales generalizados” y preferiblemente “Epidemiología” o “Estadística espacial”.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del programa curricular de Estadística",
+              "texto_original": "Estudiante de pregrado del programa curricular de Estadística"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado cómo mínimo la asignatura “Modelos lineales generalizados”",
+              "texto_original": "Haber cursado cómo mínimo la asignatura “Modelos lineales generalizados”"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente “Epidemiología” o “Estadística espacial”",
+              "texto_original": "preferiblemente “Epidemiología” o “Estadística espacial”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2214",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de ingeniería eléctrica y/o electrónica Contar con al menos el 60% de avance de carrera o más",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado de ingeniería eléctrica y/o electrónica",
+              "texto_original": "Estudiante del pregrado de ingeniería eléctrica y/o electrónica"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Contar con al menos el 60% de avance de carrera o más",
+              "texto_original": "Contar con al menos el 60% de avance de carrera o más"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2213",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Sede Bogotá, preferiblemente de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la Sede Bogotá",
+              "texto_original": "Estudiante de posgrado de la Sede Bogotá"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente de la Facultad de Ciencias Económicas",
+              "texto_original": "preferiblemente de la Facultad de Ciencias Económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2212",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado. 2. Habilidades para el manejo de grupos de trabajo y uso de las TICs. 3. Haber cursado y aprobado por lo menos el 60% y máximo el 90% del plan de estudios correspondiente.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado",
+              "texto_original": "Estudiante de pregrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Habilidades para el manejo de grupos de trabajo y uso de las TICs",
+              "texto_original": "Habilidades para el manejo de grupos de trabajo y uso de las TICs"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado por lo menos el 60% y máximo el 90% del plan de estudios correspondiente",
+              "texto_original": "Haber cursado y aprobado por lo menos el 60% y máximo el 90% del plan de estudios correspondiente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2211",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ingeniería. Habilidades para el manejo de grupos de trabajo, uso de las TICs y logística de actividades.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ingeniería",
+              "texto_original": "Estudiante de Maestría en Ingeniería"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Habilidades para el manejo de grupos de trabajo, uso de las TICs y logística de actividades",
+              "texto_original": "Habilidades para el manejo de grupos de trabajo, uso de las TICs y logística de actividades"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
