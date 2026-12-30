@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0698",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+              "texto_original": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0697",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa de Nutrición y Dietética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa de Nutrición y Dietética",
+              "texto_original": "Programa de Nutrición y Dietética"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0696",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de alguno de los programas de pregrado de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de alguno de los programas de pregrado de la Facultad de Ciencias Humanas",
+              "texto_original": "Estudiante de alguno de los programas de pregrado de la Facultad de Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0695",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en estadística o sociología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado en estadística o sociología.",
+              "texto_original": "Estudiante del pregrado en estadística o sociología."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0694",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Arquitectura que haya cursado al menos el 90% de los créditos totales del programa Académico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Arquitectura que haya cursado al menos el 90% de los créditos totales del programa Académico",
+              "texto_original": "Estudiante de pregrado en Arquitectura que haya cursado al menos el 90% de los créditos totales del programa Académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0693",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0692",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0691",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la Universidad Nacional de Colombia, Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado de la Universidad Nacional de Colombia, Bogotá",
+              "texto_original": "Ser estudiante de pregrado de la Universidad Nacional de Colombia, Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0690",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la Facultad de Economía con 40% mínimo de porcentaje de avance en el plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de la Facultad de Economía con 40% mínimo de porcentaje de avance en el plan de estudios",
+              "texto_original": "Estudiantes de la Facultad de Economía con 40% mínimo de porcentaje de avance en el plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0689",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Carrera de Química con un avance superior al 90 %",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Carrera de Química con un avance superior al 90 %",
+              "texto_original": "Estudiante de la Carrera de Química con un avance superior al 90 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0688",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+              "texto_original": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0687",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas que haya aprobado como mínimo el 95% de la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas que haya aprobado como mínimo el 95% de la carrera.",
+              "texto_original": "Estudiante de Ingeniería de Sistemas que haya aprobado como mínimo el 95% de la carrera."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0686",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0685",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0684",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0683",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0682",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0681",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Gestión Cultural de la Sede La Paz",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Gestión Cultural de la Sede La Paz",
+              "texto_original": "Estudiante de la carrera de Gestión Cultural de la Sede La Paz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0680",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0679",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0678",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "*Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "*Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+              "texto_original": "*Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0677",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0676",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Porcentaje mínimo de avance en la carrera del 84%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Porcentaje mínimo de avance en la carrera del 84%",
+              "texto_original": "Porcentaje mínimo de avance en la carrera del 84%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0675",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de postgrado de Diseño Gráfico de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de postgrado de Diseño Gráfico de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de postgrado de Diseño Gráfico de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0674",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculado en el Pregrado de Derecho para el periodo académico 2024-1S",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante matriculado en el Pregrado de Derecho para el periodo académico 2024-1S",
+              "texto_original": "Estudiante matriculado en el Pregrado de Derecho para el periodo académico 2024-1S"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
