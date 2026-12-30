@@ -1,0 +1,538 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0650",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado Odontología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Odontología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0649",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado Odontología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Odontología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0648",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ciencias Agrarias, énfasis en fitopatología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrado en Ciencias Agrarias, énfasis en fitopatología",
+              "texto_original": "posgrado en Ciencias Agrarias, énfasis en fitopatología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0647",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de ingeniería civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0646",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de postgrados en: Especialización en Análisis Espacial o Especialización en Turismo, Ambiente y Territorio o Maestría en Geografía o Doctorado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Especialización en Análisis Espacial",
+            "Especialización en Turismo, Ambiente y Territorio",
+            "Maestría en Geografía",
+            "Doctorado en Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0645",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de postgrados en: Especialización en Análisis Espacial o Especialización en Turismo, Ambiente y Territorio o Maestría en Geografía o Doctorado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Especialización en Análisis Espacial",
+            "Especialización en Turismo, Ambiente y Territorio",
+            "Maestría en Geografía",
+            "Doctorado en Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0644",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería Eléctrica o Electrónica de 4 semestre en adelante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de 4 semestre en adelante",
+              "texto_original": "de 4 semestre en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0643",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Electrónica o Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0642",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Avance de carrera igual o superior al 25%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 25%",
+              "texto_original": "igual o superior al 25%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0641",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Biología Estudiante de pregrado de Biología con matrícula vigente en el periodo 2026-I 2. Conocimientos en botánica y/o dendrología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con matrícula vigente en el periodo 2026-I",
+              "texto_original": "con matrícula vigente en el periodo 2026-I"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "botánica y/o dendrología",
+              "texto_original": "Conocimientos en botánica y/o dendrología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0640",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante sordo/a usuario/a de la Lengua de Señas Colombiana (LSC).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "sordo/a usuario/a de la Lengua de Señas Colombiana (LSC)",
+              "texto_original": "sordo/a usuario/a de la Lengua de Señas Colombiana (LSC)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0639",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño gráfico o Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0638",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Contaduría y/o Administración de empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Contaduría",
+              "texto_original": "Contaduría"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0637",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Geomática de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Geomática"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0636",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Conocimientos en Sistemas de Información Geográfica (SIG) y plataformas Esri: ArcGIS Pro, ArcGIS Online, ArcGIS Dashboards, ArcGIS Experience Builder y ArcGIS Enterprise (Server/Portal).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "Sistemas de Información Geográfica (SIG) y plataformas Esri",
+              "texto_original": "Conocimientos en Sistemas de Información Geográfica (SIG) y plataformas Esri"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "ArcGIS Pro, ArcGIS Online, ArcGIS Dashboards, ArcGIS Experience Builder y ArcGIS Enterprise (Server/Portal)",
+              "texto_original": "ArcGIS Pro, ArcGIS Online, ArcGIS Dashboards, ArcGIS Experience Builder y ArcGIS Enterprise (Server/Portal)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0635",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante que haya cursado más del 50% de la carrera y que tenga disponibilidad plena en el horario de la clase: martes y jueves de 7am a 9am",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 50% de la carrera",
+              "texto_original": "que haya cursado más del 50% de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que tenga disponibilidad plena en el horario de la clase: martes y jueves de 7am a 9am",
+              "texto_original": "que tenga disponibilidad plena en el horario de la clase: martes y jueves de 7am a 9am"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0634",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiantes de Derecho o de Ciencia Política con más del 70% de avance en la carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 70% de avance en la carrera",
+              "texto_original": "con más del 70% de avance en la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0633",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en derecho con mínimo 70% de avance",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo 70%",
+              "texto_original": "con mínimo 70% de avance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0632",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Médico veterinario que esté cursando un posgrado en el área de Salud Animal y que cuente con experiencia en el desarrollo de técnicas de biología molecular y en el análisis bioinformático de agentes infecciosos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Médico veterinario",
+              "texto_original": "Médico veterinario"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que esté cursando un posgrado en el área de Salud Animal",
+              "texto_original": "que esté cursando un posgrado en el área de Salud Animal"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en el desarrollo de técnicas de biología molecular y en el análisis bioinformático de agentes infecciosos",
+              "texto_original": "que cuente con experiencia en el desarrollo de técnicas de biología molecular y en el análisis bioinformático de agentes infecciosos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0631",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Universidad Nacional con matrícula activa para el período 2026-1S, en áreas afines a Biología Molecular y Bioinformática",
+          "abierto_a_todos": "Estudiante de Posgrado de la Universidad Nacional",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con matrícula activa para el período 2026-1S",
+              "texto_original": "con matrícula activa para el período 2026-1S"
+            },
+            {
+              "tipo": "otro",
+              "valor": "en áreas afines a Biología Molecular y Bioinformática",
+              "texto_original": "en áreas afines a Biología Molecular y Bioinformática"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0630",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero(a) Civil, estudiante de Maestría en Ingeniería - Recursos Hidráulicos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería - Recursos Hidráulicos"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero(a) Civil",
+              "texto_original": "Ingeniero(a) Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0629",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Facultad de Medicina Veterinaria y de Zootecnia debe contar con conocimientos y experiencia en histología y patología veterinaria, especialmente enfocado en tejido glandular mamario.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina Veterinaria y de Zootecnia"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrado",
+              "texto_original": "Estudiante de Posgrado"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos y experiencia en histología y patología veterinaria, especialmente enfocado en tejido glandular mamario",
+              "texto_original": "debe contar con conocimientos y experiencia en histología y patología veterinaria, especialmente enfocado en tejido glandular mamario"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0628",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0627",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ingeniería Ambiental",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería Ambiental"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0626",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeneiría con más del 70% de de avance en el programa de pregrado, que haya cursado asignaturas de postcosecha de frutas y hortalizas, con interés en trabajar en extensión solidaria y apoyar capacitación de manejo postcosecha.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de ingeneiría",
+              "texto_original": "Estudiante de ingeneiría"
+            },
+            {
+              "tipo": "avance",
+              "valor": "más del 70% de de avance en el programa de pregrado",
+              "texto_original": "con más del 70% de de avance en el programa de pregrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado asignaturas de postcosecha de frutas y hortalizas",
+              "texto_original": "que haya cursado asignaturas de postcosecha de frutas y hortalizas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con interés en trabajar en extensión solidaria y apoyar capacitación de manejo postcosecha",
+              "texto_original": "con interés en trabajar en extensión solidaria y apoyar capacitación de manejo postcosecha"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
