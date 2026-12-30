@@ -1,0 +1,486 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0850",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0849",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0848",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0847",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0846",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Agronómica (Sede medellín)",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0845",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa curricular de Biología,",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0844",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la carrera de Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0843",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Actuaría y Finanzas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Actuaría y Finanzas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0842",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en biología, zootecnia, medicina veterinaria o cualquier área del conocimiento relacionada con animales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología",
+            "Zootecnia",
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional",
+              "texto_original": "Profesional en"
+            },
+            {
+              "tipo": "otro",
+              "valor": "cualquier área del conocimiento relacionada con animales",
+              "texto_original": "cualquier área del conocimiento relacionada con animales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0841",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Miembro activo del grupo de investigación Micelio",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Miembro activo del grupo de investigación Micelio",
+              "texto_original": "Miembro activo del grupo de investigación Micelio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0840",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en Química, Posgrado en Maestría en Ciencias - Microbiología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Posgrado en Maestría en Ciencias - Microbiología",
+              "texto_original": "Posgrado en Maestría en Ciencias - Microbiología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0839",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en filosofía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filosofía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0838",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Facultad de Derecho, Ciencias Políticas y Sociales o de la Facultad de Ciencias Económicas.",
+          "abierto_a_todos": "Estudiante activo",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales",
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0837",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Biotecnólogía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Biotecnólogía",
+              "texto_original": "Maestría en Biotecnólogía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0836",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingenieria química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0835",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 1: 20 Estudiantes: Atención para aspirantes Regulares",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "20",
+              "texto_original": "20 Estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Atención para aspirantes Regulares",
+              "texto_original": "Atención para aspirantes Regulares"
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "texto_original": "Perfil 2: 5 Estudiantes de apoyo para la aplicación de la prueba de admisión a pregrado de aspirantes con discapacidad",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "5",
+              "texto_original": "5 Estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de apoyo para la aplicación de la prueba de admisión a pregrado de aspirantes con discapacidad",
+              "texto_original": "de apoyo para la aplicación de la prueba de admisión a pregrado de aspirantes con discapacidad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0834",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0833",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Tener la disponibilidad el día 26 de abril de 2026.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la disponibilidad el día 26 de abril de 2026",
+              "texto_original": "Tener la disponibilidad el día 26 de abril de 2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0832",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Tener la disponibilidad el día 26 de abril de 2026.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la disponibilidad el día 26 de abril de 2026",
+              "texto_original": "Tener la disponibilidad el día 26 de abril de 2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0831",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la especialización en animación, UNAL, Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Especialización en Animación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0830",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Tener la disponibilidad el día 26 de abril de 2026.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la disponibilidad el día 26 de abril de 2026",
+              "texto_original": "Tener la disponibilidad el día 26 de abril de 2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0829",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "* Estudiante de Ingeniería Electrónica o Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0828",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0827",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado de química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0826",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa académico: Geografía, Gestión Cultural, Biología, Ingeniería Biológica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía",
+            "Gestión Cultural",
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería Biológica",
+              "texto_original": "Ingeniería Biológica"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
