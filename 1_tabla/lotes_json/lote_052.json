@@ -1,0 +1,475 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C1175",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de posgrado, en áreas relacionadas con las ciencias humanas, diseño industrial o diseño gráfico.",
+          "abierto_a_todos": "Estudiante activo de posgrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en áreas relacionadas con las ciencias humanas, diseño industrial o diseño gráfico",
+              "texto_original": "en áreas relacionadas con las ciencias humanas, diseño industrial o diseño gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1174",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1173",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional graduado de medicina veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional graduado",
+              "texto_original": "Profesional graduado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1172",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero(a) civil y estudiante de la Maestría en Ingeniería - Recursos Hidráulicos de la UNAL",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería - Recursos Hidráulicos"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero(a) civil",
+              "texto_original": "Ingeniero(a) civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1171",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1170",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en Química Estudiante de Maestría en Ciencias química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en Química",
+              "texto_original": "Profesional en Química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1169",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería agronómica con al menos 50% de avance de carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "al menos 50% de avance de carrera",
+              "texto_original": "con al menos 50% de avance de carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1168",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1167",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes de la Universidad Nacional de Colombia, preferiblemente diseño.",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente diseño",
+              "texto_original": "preferiblemente diseño"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1166",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar cursando o haber cursado 6 semestres de la carrera de arquitectura.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "cursando o haber cursado 6 semestres",
+              "texto_original": "Estar cursando o haber cursado 6 semestres"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1165",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Haber cursado mínimo 6 semestres académicos de pregrado en Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "mínimo 6 semestres académicos de pregrado",
+              "texto_original": "Haber cursado mínimo 6 semestres académicos de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1164",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de las carreras de Cine y Televisión y/o Diseño Gráfico de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión",
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1163",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Biologia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1162",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1161",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Física sede Medellín",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Física"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1160",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Agrícola sede Medellín",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1159",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Agronómica sede Medellín",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1158",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Agronómica sede Medellín plan de estudios mínimo del 60 % - sistemas hidropónicos",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "plan de estudios mínimo del 60 %",
+              "texto_original": "plan de estudios mínimo del 60 %"
+            },
+            {
+              "tipo": "otro",
+              "valor": "sistemas hidropónicos",
+              "texto_original": "sistemas hidropónicos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1157",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Agronómica sede Medellín",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1156",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Agronómica sede Medellín",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1155",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1154",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1153",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "abierto_a_todos": "Estudiante activo de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1152",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de alguno de los programas de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "abierto_a_todos": "Ser estudiante activo de alguno de los programas de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1151",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Facultad de Derecho, Ciencias Políticas y Sociales o de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": "Estudiante activo de la Facultad de Derecho, Ciencias Políticas y Sociales o de la Facultad de Ciencias Económicas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales",
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
