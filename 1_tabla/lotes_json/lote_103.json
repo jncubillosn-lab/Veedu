@@ -1,0 +1,502 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C2404",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Administración de empresas, contaduría pública o economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2403",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Ser estudiante de pregrado del programa de nutrición y dietética, sociología, trabajo social o antropología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética",
+            "Sociología",
+            "Trabajo Social",
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2402",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Ciencias Humanas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2401",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Hábitat",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Hábitat",
+              "texto_original": "Maestría en Hábitat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2400",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante que pertenezca al del Programa de Maestría en Medio Ambiente y Desarrollo y haya cursado los dos primeros semestres.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado los dos primeros semestres",
+              "texto_original": "haya cursado los dos primeros semestres"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2399",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Maestría en Medio Ambiente y Desarrollo o de la Especialización en Turismo, Ambiente y Territorio.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Especialización en Turismo, Ambiente y Territorio",
+              "texto_original": "Especialización en Turismo, Ambiente y Territorio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2398",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería Eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2397",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Medios Ambiente y Desarrollo de cualquier semestre.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Medios Ambiente y Desarrollo",
+              "texto_original": "Maestría en Medios Ambiente y Desarrollo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de cualquier semestre",
+              "texto_original": "de cualquier semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2396",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Medicina Veterinaria y de Zootecnia, con al menos primer semestre cursado y aprobado.",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Medicina Veterinaria y de Zootecnia",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina Veterinaria y de Zootecnia"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con al menos primer semestre cursado y aprobado",
+              "texto_original": "con al menos primer semestre cursado y aprobado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2395",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas o de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2394",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa académico de Ingeniería Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2393",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado (últimos semestres) o posgrado en Ciencias Sociales (sociología, antropología, economía, geografía, etc.) o Agronomía / Ciencias Agrarias. También se considerarán estudiantes de la Maestría de Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología",
+            "Antropología",
+            "Economía",
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "últimos semestres",
+              "texto_original": "(últimos semestres)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Agronomía / Ciencias Agrarias",
+              "texto_original": "Agronomía / Ciencias Agrarias"
+            },
+            {
+              "tipo": "otro",
+              "valor": "También se considerarán estudiantes de la Maestría de Medio Ambiente y Desarrollo",
+              "texto_original": "También se considerarán estudiantes de la Maestría de Medio Ambiente y Desarrollo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2392",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de pregrado en Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2391",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de pregrado Universidad Nacional de Colombia -Facultad de Ciencias exactas y naturales (Admisión PAET) programa Ciencias de la computación – Sede Orinoquia.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Orinoquía"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Ciencias exactas y naturales (Admisión PAET)",
+              "texto_original": "Facultad de Ciencias exactas y naturales (Admisión PAET)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2390",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional, estudiante de posgrado de la Universidad Nacional de Colombia, plan de estudios de MAESTRÍA EN INGENIERÍA -INGENIERÍA ELÉCTRICA.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional",
+              "texto_original": "Profesional"
+            },
+            {
+              "tipo": "otro",
+              "valor": "MAESTRÍA EN INGENIERÍA -INGENIERÍA ELÉCTRICA",
+              "texto_original": "MAESTRÍA EN INGENIERÍA -INGENIERÍA ELÉCTRICA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2389",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2388",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2387",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo o de segundo semestre en delante de la Especialización en Turismo, Ambiente y Territorio",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de tercer semestre en adelante",
+              "texto_original": "de tercer semestre en adelante"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de segundo semestre en delante de la Especialización en Turismo, Ambiente y Territorio",
+              "texto_original": "de segundo semestre en delante de la Especialización en Turismo, Ambiente y Territorio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2386",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE INGENIERIA MECANICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2385",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2384",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería Química con 25% de avance en la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "25%",
+              "texto_original": "con 25% de avance en la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2383",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2382",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular de formación en Ciencias Sociales, Humanidades y/o asuntos de Género, la mujer y feminismo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular de formación en Ciencias Sociales, Humanidades y/o asuntos de Género, la mujer y feminismo",
+              "texto_original": "Área de formación o programa curricular de formación en Ciencias Sociales, Humanidades y/o asuntos de Género, la mujer y feminismo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2381",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTA CONVOCATORIA YA NO SE REQUIERE, POR TANTO SERÁ DECLARADA DESIERTA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTA CONVOCATORIA YA NO SE REQUIERE, POR TANTO SERÁ DECLARADA DESIERTA",
+              "texto_original": "ESTA CONVOCATORIA YA NO SE REQUIERE, POR TANTO SERÁ DECLARADA DESIERTA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2380",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Quìmica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
