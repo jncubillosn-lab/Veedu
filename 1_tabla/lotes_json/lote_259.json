@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1200",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de medicina veterinaria, zootecnia o biología, con interés en investigación con animales y que se encuentre cursando los últimos semestres de la carrera (noveno semestre en adelante).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de medicina veterinaria, zootecnia o biología, con interés en investigación con animales y que se encuentre cursando los últimos semestres de la carrera (noveno semestre en adelante).",
+              "texto_original": "Estudiante de medicina veterinaria, zootecnia o biología, con interés en investigación con animales y que se encuentre cursando los últimos semestres de la carrera (noveno semestre en adelante)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1199",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Pregrado en Psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de Pregrado en Psicología.",
+              "texto_original": "Estudiante del programa de Pregrado en Psicología."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1198",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil requerido Estudiante activo del programa de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Perfil requerido Estudiante activo del programa de Ingeniería Mecánica",
+              "texto_original": "Perfil requerido Estudiante activo del programa de Ingeniería Mecánica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1197",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Geografía de la Sede de LA PAZ con avance de carrera igual o superior a 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de Geografía de la Sede de LA PAZ con avance de carrera igual o superior a 70%.",
+              "texto_original": "Estudiante del programa de Geografía de la Sede de LA PAZ con avance de carrera igual o superior a 70%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1196",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Se requiere estudiante activo del programa de Sociología en la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Se requiere estudiante activo del programa de Sociología en la Sede Bogotá",
+              "texto_original": "Se requiere estudiante activo del programa de Sociología en la Sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1195",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de economía de la sede BOGOTÁ con interés en política fiscal, catastro y economía de la tierra",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de economía de la sede BOGOTÁ con interés en política fiscal, catastro y economía de la tierra",
+              "texto_original": "Estudiante del programa de economía de la sede BOGOTÁ con interés en política fiscal, catastro y economía de la tierra"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1194",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de derecho de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de derecho de la Sede Bogotá",
+              "texto_original": "Estudiante del programa de derecho de la Sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1193",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de pregrado en Ingeniería Agrícola, Ingeniería Agronómica, Biología, Geología, o Geografía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "1. Estudiante de pregrado en Ingeniería Agrícola, Ingeniería Agronómica, Biología, Geología, o Geografía.",
+              "texto_original": "1. Estudiante de pregrado en Ingeniería Agrícola, Ingeniería Agronómica, Biología, Geología, o Geografía."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1192",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado del programa de Ingeniería Química de la sede Bogotá de la Universidad Nacional de Colombia, con un avance mayor o igual a 60% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado del programa de Ingeniería Química de la sede Bogotá de la Universidad Nacional de Colombia, con un avance mayor o igual a 60% de su programa académico.",
+              "texto_original": "Estudiante de Pregrado del programa de Ingeniería Química de la sede Bogotá de la Universidad Nacional de Colombia, con un avance mayor o igual a 60% de su programa académico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1191",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del pregrado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante del pregrado en Geografía",
+              "texto_original": "Ser estudiante del pregrado en Geografía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1190",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Activo de pregrado en Medicina de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Activo de pregrado en Medicina de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante Activo de pregrado en Medicina de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1189",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en ciencias-estadística o doctorado en ciencias-estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría en ciencias-estadística o doctorado en ciencias-estadística",
+              "texto_original": "Estudiante de maestría en ciencias-estadística o doctorado en ciencias-estadística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1188",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1187",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de psicología, con un avance en la carrera superior al 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de psicología, con un avance en la carrera superior al 60%",
+              "texto_original": "Estudiante de psicología, con un avance en la carrera superior al 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1186",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Farmacia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Farmacia.",
+              "texto_original": "Estudiante de la carrera de Farmacia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1185",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la UNAL",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la UNAL",
+              "texto_original": "Estudiante de posgrado de la UNAL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1184",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en Economía de la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado en Economía de la Sede Bogotá.",
+              "texto_original": "Estudiante activo de pregrado en Economía de la Sede Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1183",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Ciencias Agrarias - Área genética y Fitomejoramiento",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Doctorado en Ciencias Agrarias - Área genética y Fitomejoramiento",
+              "texto_original": "Estudiante de Doctorado en Ciencias Agrarias - Área genética y Fitomejoramiento"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1182",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Ciencias Económicas, Ciencias o Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Facultad de Ciencias Económicas, Ciencias o Ingeniería.",
+              "texto_original": "Estudiante de la Facultad de Ciencias Económicas, Ciencias o Ingeniería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1181",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Terapia Ocupacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de Terapia Ocupacional",
+              "texto_original": "Estudiante del programa de Terapia Ocupacional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1180",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial, civil o agrícola.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas o Industrial, civil o agrícola.",
+              "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial, civil o agrícola."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1179",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante vigente de Ingeniería civil o agrícola con un avance de carrera igual o superior al 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante vigente de Ingeniería civil o agrícola con un avance de carrera igual o superior al 60%",
+              "texto_original": "Estudiante vigente de Ingeniería civil o agrícola con un avance de carrera igual o superior al 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1178",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado del programa de Ingeniería de Sistemas o Industrial de la sede Bogotá de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado del programa de Ingeniería de Sistemas o Industrial de la sede Bogotá de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de Pregrado del programa de Ingeniería de Sistemas o Industrial de la sede Bogotá de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1177",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ciencias, Geografía, Ingeniería Ambiental, Medio Ambiente y Desarrollo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ciencias, Geografía, Ingeniería Ambiental, Medio Ambiente y Desarrollo",
+              "texto_original": "Estudiante de Maestría en Ciencias, Geografía, Ingeniería Ambiental, Medio Ambiente y Desarrollo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1175",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado: Maestría en Ingeniería Transporte.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrado: Maestría en Ingeniería Transporte.",
+              "texto_original": "Estudiante de Posgrado: Maestría en Ingeniería Transporte."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
