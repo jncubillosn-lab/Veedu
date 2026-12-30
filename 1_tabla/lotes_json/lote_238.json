@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1728",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la disponibilidad el día 22 de septiembre de 2024 Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la disponibilidad el día 22 de septiembre de 2024 Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos",
+              "texto_original": "Tener la disponibilidad el día 22 de septiembre de 2024 Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1727",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos.f",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos.f",
+              "texto_original": "Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos.f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1726",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Educación Artística Contar con pregrado en Música o Licenciatura musical o en cualquiera de las disciplinas de la música.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Maestría en Educación Artística Contar con pregrado en Música o Licenciatura musical o en cualquiera de las disciplinas de la música.",
+              "texto_original": "Estudiante de la Maestría en Educación Artística Contar con pregrado en Música o Licenciatura musical o en cualquiera de las disciplinas de la música."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1725",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado mínimo el 18 % de avance de un pregrado en la Universidad Nacional de Colombia, Que cuente con computador, conexión a internet estable y con todas las herramientas necesarias para el desarrollo de cursos virtuales (cámara y micrófono).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado mínimo el 18 % de avance de un pregrado en la Universidad Nacional de Colombia, Que cuente con computador, conexión a internet estable y con todas las herramientas necesarias para el desarrollo de cursos virtuales (cámara y micrófono).",
+              "texto_original": "Haber cursado mínimo el 18 % de avance de un pregrado en la Universidad Nacional de Colombia, Que cuente con computador, conexión a internet estable y con todas las herramientas necesarias para el desarrollo de cursos virtuales (cámara y micrófono)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1724",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de áreas de la salud con experiencia en atención de urgencias o primeros auxilios en eventos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de áreas de la salud con experiencia en atención de urgencias o primeros auxilios en eventos.",
+              "texto_original": "Estudiantes de áreas de la salud con experiencia en atención de urgencias o primeros auxilios en eventos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1723",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado de Arquitectura de la Facultad de Artes de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de pregrado de Arquitectura de la Facultad de Artes de la Universidad Nacional de Colombia.",
+              "texto_original": "Ser estudiante activo de pregrado de Arquitectura de la Facultad de Artes de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1722",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de Ingeniería de Sistemas y Computación",
+              "texto_original": "Estudiante de Pregrado de Ingeniería de Sistemas y Computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1721",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Artes Plásticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Artes Plásticas",
+              "texto_original": "Estudiante de Pregrado en Artes Plásticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1720",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Química que ya haya cursado Trabajo de Grado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Química que ya haya cursado Trabajo de Grado",
+              "texto_original": "Estudiante de la carrera de Química que ya haya cursado Trabajo de Grado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1719",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS CON 50% DE AVANCE EN ADELANTE",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS CON 50% DE AVANCE EN ADELANTE",
+              "texto_original": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS CON 50% DE AVANCE EN ADELANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1718",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE LA FACULTAD DE INGENIERÍA CON 50% DE AVANCE EN ADELANTE",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE LA FACULTAD DE INGENIERÍA CON 50% DE AVANCE EN ADELANTE",
+              "texto_original": "ESTUDIANTE DE LA FACULTAD DE INGENIERÍA CON 50% DE AVANCE EN ADELANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1717",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "*Ser estudiante de pregrado de Estudios Literarios, Lingüística y español y Filología Clásica de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "*Ser estudiante de pregrado de Estudios Literarios, Lingüística y español y Filología Clásica de la Universidad Nacional de Colombia, sede Bogotá.",
+              "texto_original": "*Ser estudiante de pregrado de Estudios Literarios, Lingüística y español y Filología Clásica de la Universidad Nacional de Colombia, sede Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1716",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Maestría en Administración",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Maestría en Administración",
+              "texto_original": "Estudiante Maestría en Administración"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1715",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño gráfico o Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Diseño gráfico o Diseño Industrial",
+              "texto_original": "Estudiante de Diseño gráfico o Diseño Industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1714",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Universidad Nacional, de la Facultad de Ingeniería o Ciencias De 6 semestres en adelante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la Universidad Nacional, de la Facultad de Ingeniería o Ciencias De 6 semestres en adelante",
+              "texto_original": "Estudiante activo de la Universidad Nacional, de la Facultad de Ingeniería o Ciencias De 6 semestres en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1713",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Universidad Nacional de la Facultad de Ingeniería o Ciencias. Mínimo 6 semestre",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la Universidad Nacional de la Facultad de Ingeniería o Ciencias. Mínimo 6 semestre",
+              "texto_original": "Estudiante activo de la Universidad Nacional de la Facultad de Ingeniería o Ciencias. Mínimo 6 semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1712",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Derecho o Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Derecho o Ciencia Política",
+              "texto_original": "Estudiante de Derecho o Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1711",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) del programa de Ingeniería Mecánica con avance en el plan de estudios de mínimo el 75 %.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo(a) del programa de Ingeniería Mecánica con avance en el plan de estudios de mínimo el 75 %.",
+              "texto_original": "Estudiante activo(a) del programa de Ingeniería Mecánica con avance en el plan de estudios de mínimo el 75 %."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1710",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Estadística",
+              "texto_original": "Estudiante de pregrado en Estadística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1709",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado en Arquitectura de la facultad de Artes .",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del pregrado en Arquitectura de la facultad de Artes .",
+              "texto_original": "Estudiante activo del pregrado en Arquitectura de la facultad de Artes ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1708",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Eléctrica o Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería Eléctrica o Electrónica",
+              "texto_original": "Estudiante de pregrado en Ingeniería Eléctrica o Electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1707",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Sociología, Derecho o Ciencia Política.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Sociología, Derecho o Ciencia Política.",
+              "texto_original": "Estudiante de pregrado en Sociología, Derecho o Ciencia Política."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1706",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa Curricular de Quimica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa Curricular de Quimica.",
+              "texto_original": "Estudiante del programa Curricular de Quimica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1705",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Sede Bogotá de cualquier área del conocimiento. Haber cursado mínimo el 70% del programa curricular. Preferiblemente que haya realizado actividades relacionadas con el manejo de la plataforma SCienTI (aplicaciones CvLAC y GrupLAC) y el Modelo de Medición de Grupos de investigación e Investigadores de Minciencias. (Demostrar sus conocimientos)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Sede Bogotá de cualquier área del conocimiento. Haber cursado mínimo el 70% del programa curricular. Preferiblemente que haya realizado actividades relacionadas con el manejo de la plataforma SCienTI (aplicaciones CvLAC y GrupLAC) y el Modelo de Medición de Grupos de investigación e Investigadores de Minciencias. (Demostrar sus conocimientos)",
+              "texto_original": "Estudiante de pregrado de la Sede Bogotá de cualquier área del conocimiento. Haber cursado mínimo el 70% del programa curricular. Preferiblemente que haya realizado actividades relacionadas con el manejo de la plataforma SCienTI (aplicaciones CvLAC y GrupLAC) y el Modelo de Medición de Grupos de investigación e Investigadores de Minciencias. (Demostrar sus conocimientos)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1704",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de la Sede Bogotá de cualquier área del conocimiento.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado de la Sede Bogotá de cualquier área del conocimiento.",
+              "texto_original": "Estudiantes de pregrado de la Sede Bogotá de cualquier área del conocimiento."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
