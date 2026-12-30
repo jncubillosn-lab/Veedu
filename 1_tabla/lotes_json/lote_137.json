@@ -1,0 +1,601 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1553",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Biología, con más del 80% de asignaturas cursadas, conocimiento herramientas TICS",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 80% de asignaturas cursadas",
+              "texto_original": "con más del 80% de asignaturas cursadas"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimiento herramientas TICS",
+              "texto_original": "conocimiento herramientas TICS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1552",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de doctorado en Ingeniería - Ingeniería Civil, en la línea de investigación de agua y medio ambiente",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "doctorado en Ingeniería - Ingeniería Civil",
+              "texto_original": "Estudiante de doctorado en Ingeniería - Ingeniería Civil"
+            },
+            {
+              "tipo": "otro",
+              "valor": "línea de investigación de agua y medio ambiente",
+              "texto_original": "en la línea de investigación de agua y medio ambiente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1551",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 1º: 7 (SIETE) estudiantes de los programas curriculares de Matemáticas, Física, Ciencias de la Computación o cualquier programa de la Facultad de Ingeniería; con mínimo el 50% de avance en su plan de estudios, que hayan cursado y aprobado satisfactoriamente las asignaturas: Cálculo Diferencial, Cálculo Integral y Álgebra Lineal.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Matemáticas",
+            "Física",
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Perfil 1º: 7 (SIETE) estudiantes",
+              "texto_original": "Perfil 1º: 7 (SIETE) estudiantes"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 50% de avance en su plan de estudios",
+              "texto_original": "con mínimo el 50% de avance en su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Cálculo Diferencial, Cálculo Integral y Álgebra Lineal",
+              "texto_original": "Cálculo Diferencial, Cálculo Integral y Álgebra Lineal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1550",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 1: 4 (CUATRO) estudiantes de los programas curriculares de Derecho, Ciencia Política o Filosofía con mínimo el 50% de avance en su plan de estudios o que hayan finalizado uno de estos programas curriculares y esté cursando doble titulación para acompañar el componente de Comunicación Oral del área de Habilidades Comunicativas del programa.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Ciencia Política",
+            "Filosofía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Perfil 1: 4 (CUATRO) estudiantes",
+              "texto_original": "Perfil 1: 4 (CUATRO) estudiantes"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 50% de avance en su plan de estudios",
+              "texto_original": "con mínimo el 50% de avance en su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "doble titulación",
+              "texto_original": "esté cursando doble titulación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1549",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de cualquier facultad de la universidad, con mínimo el 40% de avance en su plan de estudios para apoyar las actividades de comunicación y difusión de los programas de Acompañamiento Académico de la Sede Bogotá que ofrecen sus servicios en la Sala Central de Informática.",
+          "abierto_a_todos": "Estudiantes de pregrado de cualquier facultad",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 40% de avance en su plan de estudios",
+              "texto_original": "con mínimo el 40% de avance en su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1548",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de maestría en Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en Ingeniería eléctrica",
+              "texto_original": "posgrado de maestría en Ingeniería eléctrica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1547",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de estadística, con avance en plan de estudios superior o igual al 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior o igual al 60%",
+              "texto_original": "con avance en plan de estudios superior o igual al 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1546",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Soberanía y Seguridad Alimentaria y Nutricional con pregrado en Nutrición y Dietética o Agronomía y/o Ingeniería Agrícola y/o Ingeniería Agronómica y/o Ambiental.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética",
+            "Ingeniería Agrícola",
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Soberanía y Seguridad Alimentaria y Nutricional",
+              "texto_original": "Maestría en Soberanía y Seguridad Alimentaria y Nutricional"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Agronomía",
+              "texto_original": "Agronomía"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ambiental",
+              "texto_original": "Ambiental"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1545",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de Medicina Veterinaria de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1544",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Matemáticas o Ciencias de la Computación. Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 3.0.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas",
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. igual o superior a 3.0",
+              "texto_original": "Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 3.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1543",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas. - Promedio académico igual o superior a 3.0. - Haber cursado al menos una cátedra relacionada con el tema de género. - Estudiante con por lo menos 4 semestres aprobado - Contar con disponibilidad para apoyar eventos académicos realizados por la Escuela de Estudios de Género. - Contar con disponibilidad de tiempo para instalar y desinstalar equipos para las clases de la Escuela de Estudios de Género de acuerdo a la siguiente programación: L: 5a8PM, M: 9a12m, 2a5PM y 5a8PM MC: 2a5PM y 5a8PM J: 2a5PM y 5a8PM V: 9a12m",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Promedio académico igual o superior a 3.0",
+              "texto_original": "Promedio académico igual o superior a 3.0"
+            },
+            {
+              "tipo": "avance",
+              "valor": "por lo menos 4 semestres aprobado",
+              "texto_original": "Estudiante con por lo menos 4 semestres aprobado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "L: 5a8PM, M: 9a12m, 2a5PM y 5a8PM MC: 2a5PM y 5a8PM J: 2a5PM y 5a8PM V: 9a12m",
+              "texto_original": "L: 5a8PM, M: 9a12m, 2a5PM y 5a8PM MC: 2a5PM y 5a8PM J: 2a5PM y 5a8PM V: 9a12m"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1542",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de los posgrados en estudios de género Promedio igual o superior a 4.0 Contar con disponibilidad de tiempo (20 horas de dedicación semanal). Buen manejo de relaciones personales, capacidad de trabajo autónomo y en equipo. Manejo de programas de diseño y transmisiones en vivo Habilidades en escritura Habilidades de comunicación oral",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Promedio igual o superior a 4.0",
+              "texto_original": "Promedio igual o superior a 4.0"
+            },
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de tiempo (20 horas de dedicación semanal)",
+              "texto_original": "Contar con disponibilidad de tiempo (20 horas de dedicación semanal)"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Manejo de programas de diseño y transmisiones en vivo",
+              "texto_original": "Manejo de programas de diseño y transmisiones en vivo"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Habilidades en escritura",
+              "texto_original": "Habilidades en escritura"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Habilidades de comunicación oral",
+              "texto_original": "Habilidades de comunicación oral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1541",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales o de otras Facultades de la Universidad Nacional de Colombia que haya cursado y aprobado el Programa Curricular de Ciencias políticas de la Facultad de Derecho, Ciencias Políticas y Sociales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa Curricular de Ciencias políticas",
+              "texto_original": "el Programa Curricular de Ciencias políticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1540",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculado en el pregrado de Ingeniería Mecánica, con avance de carrera del 60 %",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "del 60 %",
+              "texto_original": "con avance de carrera del 60 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1539",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "*Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas. *Promedio académico igual o superior a 3.0. *Haber cursado al menos una cátedra relacionada con el tema de género. *Estudiantes con por lo menos 8 semestres aprobados. *Con conocimiento de plataformas de actualización de información de la Universidad Nacional de Colombia *Capacidad de trabajo autónomo, organizada y cumplida con buena redacción.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Promedio académico igual o superior a 3.0",
+              "texto_original": "Promedio académico igual o superior a 3.0"
+            },
+            {
+              "tipo": "avance",
+              "valor": "por lo menos 8 semestres aprobados",
+              "texto_original": "Estudiantes con por lo menos 8 semestres aprobados"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Capacidad de trabajo autónomo, organizada y cumplida con buena redacción",
+              "texto_original": "Capacidad de trabajo autónomo, organizada y cumplida con buena redacción"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1538",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la Maestría o el Doctorado en Psicología Plan Investigación con un P.A.P.A. igual o superior a 4.0.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría o el Doctorado en Psicología Plan Investigación",
+              "texto_original": "Estudiantes de la Maestría o el Doctorado en Psicología Plan Investigación"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. igual o superior a 4.0",
+              "texto_original": "P.A.P.A. igual o superior a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1537",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1536",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1535",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "profesional vinculada actualmente el Magíster de Enfermería con Profundización en Oncología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Magíster de Enfermería con Profundización en Oncología",
+              "texto_original": "el Magíster de Enfermería con Profundización en Oncología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1534",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Ingeniería civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Ingeniería civil",
+              "texto_original": "Estudiante de Doctorado en Ingeniería civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1533",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1532",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1531",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": "Estudiante",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1530",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes",
+          "abierto_a_todos": "Estudiante",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1529",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas y Computación con un avance superior al 40% de la carrera. (Historia Académica).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 40% de la carrera",
+              "texto_original": "con un avance superior al 40% de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Historia Académica",
+              "texto_original": "(Historia Académica)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
