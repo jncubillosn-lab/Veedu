@@ -1,0 +1,515 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C2379",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de gestión cultural y comunicativa, matriculado en la sede La Paz, con un porcentaje de avance en su plan de estudios superior a 60%",
+          "abierto_a_todos": null,
+          "sedes": [
+            "La Paz"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "gestión cultural y comunicativa",
+              "texto_original": "gestión cultural y comunicativa"
+            },
+            {
+              "tipo": "avance",
+              "valor": "superior a 60%",
+              "texto_original": "con un porcentaje de avance en su plan de estudios superior a 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2378",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de gestión cultural y comunicativa, matriculado en la sede la Paz, con un porcentaje de avance en su plan de estudios superior a 60%",
+          "abierto_a_todos": null,
+          "sedes": [
+            "La Paz"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "gestión cultural y comunicativa",
+              "texto_original": "gestión cultural y comunicativa"
+            },
+            {
+              "tipo": "avance",
+              "valor": "superior a 60%",
+              "texto_original": "con un porcentaje de avance en su plan de estudios superior a 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2377",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Bioquímica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Bioquímica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2376",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Museología y Gestión del Patrimonio",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Museología y Gestión del Patrimonio",
+              "texto_original": "Maestría en Museología y Gestión del Patrimonio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2375",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de quinta matrícula en delante de los programas de: Trabajo Social, Sociología, Antropología, geografía o afines.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social",
+            "Sociología",
+            "Antropología",
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de quinta matrícula en delante",
+              "texto_original": "de quinta matrícula en delante"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o afines",
+              "texto_original": "o afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2374",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de cualquier programa de las áreas de ciencias sociales y humanas de la Sede",
+          "abierto_a_todos": "Estudiante activo de cualquier programa",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de las áreas de ciencias sociales y humanas",
+              "texto_original": "de las áreas de ciencias sociales y humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2373",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia que pertenezcan a alguno de los programas de especialización o maestría ofrecidos por la facultad de ciencias humanas y ciencias económicas",
+          "abierto_a_todos": "Estudiante de posgrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "programas de especialización o maestría",
+              "texto_original": "programas de especialización o maestría"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2372",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Música",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Música"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2371",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa académico de Maestría en Ingeniería - Ingeniería de Biosistemas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería - Ingeniería de Biosistemas",
+              "texto_original": "Maestría en Ingeniería - Ingeniería de Biosistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2370",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de Pregrado de Ingeniería del programa de Sistemas y Computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería del programa de Sistemas y Computación",
+              "texto_original": "Ingeniería del programa de Sistemas y Computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2369",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Posgrado de Ortodoncia y Ortopedia Maxilar",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Posgrado de Ortodoncia y Ortopedia Maxilar",
+              "texto_original": "Posgrado de Ortodoncia y Ortopedia Maxilar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2368",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de la Maestría en Gestión y Desarrollo Rural de la Facultad de Ciencias Agrarias - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias Agrarias"
+          ],
+          "carreras": [
+            "Maestría en Gestión y Desarrollo Rural"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2367",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Biología: Estudiante de Maestría en biotecnología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en biotecnología",
+              "texto_original": "Maestría en biotecnología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2366",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo con avance mayor a la 6 matricula en la carrera de Derecho Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con avance mayor a la 6 matricula",
+              "texto_original": "con avance mayor a la 6 matricula"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2365",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2364",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Farmacia de la Sede Medellín",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2363",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo adscrito al programa curricular de derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2362",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "(i) estudiante de pregrado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2361",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ciencia política matriculado en la sede Bogotá, con un porcentaje de avance en su plan de estudios superior a 65%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior a 65%",
+              "texto_original": "con un porcentaje de avance en su plan de estudios superior a 65%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2360",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Terapia ocupacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Terapia ocupacional",
+              "texto_original": "Terapia ocupacional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2359",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Hábitat",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Hábitat",
+              "texto_original": "Maestría en Hábitat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2358",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Hábitat",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Hábitat",
+              "texto_original": "Maestría en Hábitat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2357",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Ser estudiante en estado activo del pregrado en sociología de la sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2356",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2355",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa Maestría en Ciencias Agrarias (Área Suelos y Aguas)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias Agrarias"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área Suelos y Aguas",
+              "texto_original": "(Área Suelos y Aguas)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
