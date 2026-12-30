@@ -1,0 +1,546 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0400",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de ingeniería de Sistemas de la sede Bogotá de la Universidad Nocional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ingeniería de Sistemas",
+              "texto_original": "ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0399",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de ingeniería de Sistemas de la sede Bogotá de la Universidad Nocional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ingeniería de Sistemas",
+              "texto_original": "ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0398",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Ingeniería Civil cursando posgrado de Maestría en Ingeniería - Estructuras",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil",
+            "Maestría en Ingeniería - Estructuras"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0397",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN INGENIERÍA CIVIL DE 8º SEMESTRE EN ADELANTE.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "8º semestre en adelante",
+              "texto_original": "DE 8º SEMESTRE EN ADELANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0396",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Licenciatura en Filología e Idiomas – inglés que cuente con un nivel de suficiencia mínimo de C1, acreditado mediante certificado de un examen estandarizado reconocido nacional o internacionalmente o reporte de horas de aprendizaje.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Licenciatura en Filología e Idiomas – inglés",
+              "texto_original": "Licenciatura en Filología e Idiomas – inglés"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "nivel de suficiencia mínimo de C1",
+              "texto_original": "que cuente con un nivel de suficiencia mínimo de C1"
+            },
+            {
+              "tipo": "otro",
+              "valor": "acreditado mediante certificado de un examen estandarizado reconocido nacional o internacionalmente o reporte de horas de aprendizaje",
+              "texto_original": "acreditado mediante certificado de un examen estandarizado reconocido nacional o internacionalmente o reporte de horas de aprendizaje"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0395",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de Ingeniería Ambiental, programa PAET de la sede Amazonia.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Amazonia"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Ambiental"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "programa PAET",
+              "texto_original": "programa PAET"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0394",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Física de primer o segundo semestre se tendrá en cuenta el PAPA de pregrado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de primer o segundo semestre",
+              "texto_original": "de primer o segundo semestre"
+            },
+            {
+              "tipo": "otro",
+              "valor": "se tendrá en cuenta el PAPA de pregrado",
+              "texto_original": "se tendrá en cuenta el PAPA de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0393",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Maestría en Estudios Políticos, con un porcentaje de avance en su plan de estudios superior al 50%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Estudios Políticos"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 50%",
+              "texto_original": "con un porcentaje de avance en su plan de estudios superior al 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0392",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería Eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0391",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0390",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE DERECHO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0389",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de pregrado de los programas académicos de Lingüística, Filología, Estudios Literarios o Filosofía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística",
+            "Estudios Literarios",
+            "Filosofía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Filología",
+              "texto_original": "Filología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0388",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Nutrición y Dietética perteneciente al PEAMA que haya cursado y aprobado mínimo el 70% y máximo el 80% de las asignaturas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "perteneciente al PEAMA",
+              "texto_original": "perteneciente al PEAMA"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 70% y máximo el 80% de las asignaturas",
+              "texto_original": "que haya cursado y aprobado mínimo el 70% y máximo el 80% de las asignaturas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0387",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1.Estudiante del programa curricular de Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0386",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería Eléctrica o Electrónica de 4 semestre en adelante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de 4 semestre en adelante",
+              "texto_original": "de 4 semestre en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0385",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0384",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0383",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de 35% de Creditos ó Superior De La Facultad De Ciencias En Los Programas De: Ingenieria De Sistemas, Electronica ó Mecatronica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "35% de Creditos ó Superior",
+              "texto_original": "de 35% de Creditos ó Superior"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ingenieria De Sistemas",
+              "texto_original": "Ingenieria De Sistemas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Electronica ó Mecatronica",
+              "texto_original": "Electronica ó Mecatronica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0382",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado matriculado en programa de las facultades de Ciencias Humanas, Ciencias e Ingeniería.",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Ciencias",
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "matriculado en programa",
+              "texto_original": "matriculado en programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0381",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Estructuras",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Estructuras"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0380",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "i. Estudiante de pregrado del programa de Ingeniería Mecatrónica con avance mayor al 40%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor al 40%",
+              "texto_original": "con avance mayor al 40%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0379",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de las facultades de Ingeniería, Ciencias y Ciencias Económicas o afines con capacidad para analizar tecnologías emergentes y proponer su uso práctico en el ámbito educativo.",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería",
+            "Facultad de Ciencias",
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "o afines con capacidad para analizar tecnologías emergentes y proponer su uso práctico en el ámbito educativo",
+              "texto_original": "o afines con capacidad para analizar tecnologías emergentes y proponer su uso práctico en el ámbito educativo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0378",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería de Sistemas y Computación con avance mayor al 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor al 70%",
+              "texto_original": "con avance mayor al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0377",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas con avance de carrera superior al 70%.",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Ciencias Humanas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 70%",
+              "texto_original": "con avance de carrera superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0376",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado matriculado en un programa de las facultades de Ciencias Humanas, Ciencias e Ingeniería.",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Ciencias",
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "matriculado en un programa",
+              "texto_original": "matriculado en un programa"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
