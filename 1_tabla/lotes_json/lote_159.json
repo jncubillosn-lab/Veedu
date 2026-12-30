@@ -1,0 +1,602 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1003",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1002",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Doctorado en Salud Pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Salud Pública",
+              "texto_original": "Estudiante del Doctorado en Salud Pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1001",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la universidad Nacional de Colombia, sede Bogotá",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado de la universidad Nacional de Colombia, sede Bogotá",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1000",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Geología",
+              "texto_original": "Estudiante activo del programa de Geología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0999",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Geología",
+              "texto_original": "Estudiante activo del programa de Geología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0998",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0997",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa curricular de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0996",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante activo del programa de Geología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Geología",
+              "texto_original": "Estudiante activo del programa de Geología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0995",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0994",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Biología (4 semestre y más)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "4 semestre y más",
+              "texto_original": "(4 semestre y más)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0993",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Nutrición y Dietética que haya cursado y aprobado la asignatura Gerencia de servicios de alimentación y nutrición.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Nutrición y Dietética",
+              "texto_original": "Estudiante de Nutrición y Dietética"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Gerencia de servicios de alimentación y nutrición",
+              "texto_original": "asignatura Gerencia de servicios de alimentación y nutrición"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0992",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de diseño grafico, diseño industrial o similares",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "o similares",
+              "texto_original": "o similares"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0991",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de pregrado de cualquier facultad de Ciencias Humanas - Habilidades con el manejo de office, bases de datos, herramientas G suite.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "manejo de office, bases de datos, herramientas G suite",
+              "texto_original": "Habilidades con el manejo de office, bases de datos, herramientas G suite"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0990",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0989",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de cualquier semestre de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Medio Ambiente y Desarrollo",
+              "texto_original": "la Maestría en Medio Ambiente y Desarrollo"
+            },
+            {
+              "tipo": "avance",
+              "valor": "cualquier semestre",
+              "texto_original": "de cualquier semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0988",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes Carrera Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0987",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Facultad de Enfermería de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Enfermería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0986",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "● Estudiante de pregrado.",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0985",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "● Estudiante de Ingeniería de Sistemas y Computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0984",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "● Estudiante de Ingeniería de Sistemas y Computación o Ingeniería Mecatrónica. ● Haber cursado y aprobado por lo menos el 60% de los créditos de su programa académico. ● Haber cursado y aprobado las asignaturas “Ingeniería Económica” y “Finanzas”. ● Tener disponibilidad para realizar actividades presenciales de 20 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "por lo menos el 60% de los créditos de su programa académico",
+              "texto_original": "por lo menos el 60% de los créditos de su programa académico"
+            },
+            {
+              "tipo": "otro",
+              "valor": "asignaturas “Ingeniería Económica” y “Finanzas”",
+              "texto_original": "las asignaturas “Ingeniería Económica” y “Finanzas”"
+            },
+            {
+              "tipo": "otro",
+              "valor": "20 horas semanales",
+              "texto_original": "Tener disponibilidad para realizar actividades presenciales de 20 horas semanales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0983",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "[Perfil 1]: - Programación Orientada a Objetos (4): ● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Programación Orientada a Objetos”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programación Orientada a Objetos",
+              "texto_original": "la asignatura “Programación Orientada a Objetos”"
+            },
+            {
+              "tipo": "avance",
+              "valor": "por lo menos el 50% de los créditos de su programa académico",
+              "texto_original": "por lo menos el 50% de los créditos de su programa académico"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "4",
+              "texto_original": "Programación Orientada a Objetos (4)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "6 horas semanales",
+              "texto_original": "Tener disponibilidad para realizar actividades presenciales de 6 horas semanales"
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "texto_original": "[Perfil 2] - Programación de Computadores (4): ● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Programación de Computadores”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programación de Computadores",
+              "texto_original": "la asignatura “Programación de Computadores”"
+            },
+            {
+              "tipo": "avance",
+              "valor": "por lo menos el 50% de los créditos de su programa académico",
+              "texto_original": "por lo menos el 50% de los créditos de su programa académico"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "4",
+              "texto_original": "Programación de Computadores (4)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "6 horas semanales",
+              "texto_original": "Tener disponibilidad para realizar actividades presenciales de 6 horas semanales"
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "texto_original": "[Perfil 3] - Finanzas (3) ● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Finanzas”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Finanzas",
+              "texto_original": "la asignatura “Finanzas”"
+            },
+            {
+              "tipo": "avance",
+              "valor": "por lo menos el 50% de los créditos de su programa académico",
+              "texto_original": "por lo menos el 50% de los créditos de su programa académico"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "3",
+              "texto_original": "Finanzas (3)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "6 horas semanales",
+              "texto_original": "Tener disponibilidad para realizar actividades presenciales de 6 horas semanales"
+            }
+          ]
+        },
+        {
+          "orden": 4,
+          "texto_original": "[Perfil 4] - Ingeniería Económica (1) ● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Ingeniería Económica”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería Económica",
+              "texto_original": "la asignatura “Ingeniería Económica”"
+            },
+            {
+              "tipo": "avance",
+              "valor": "por lo menos el 50% de los créditos de su programa académico",
+              "texto_original": "por lo menos el 50% de los créditos de su programa académico"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "1",
+              "texto_original": "Ingeniería Económica (1)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "6 horas semanales",
+              "texto_original": "Tener disponibilidad para realizar actividades presenciales de 6 horas semanales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0982",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en medicina con posgrado en genética humana y conocimientos en neurología clínica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en medicina",
+              "texto_original": "Profesional en medicina"
+            },
+            {
+              "tipo": "otro",
+              "valor": "posgrado en genética humana",
+              "texto_original": "posgrado en genética humana"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos en neurología clínica",
+              "texto_original": "conocimientos en neurología clínica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0981",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE MEDICINA VETERINARIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0980",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la facultad de Ciencia Política o Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencia Política o Derecho",
+              "texto_original": "posgrado de la facultad de Ciencia Política o Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0979",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de: Biología, Ingeniería Química, Química y/o Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología",
+            "Ingeniería Química",
+            "Química",
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
