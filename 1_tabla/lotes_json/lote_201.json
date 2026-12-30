@@ -1,0 +1,484 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2661",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado de antropología de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2660",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Enfermería de 8va matrícula en adelante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de 8va matrícula en adelante",
+              "texto_original": "de 8va matrícula en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2659",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la maestría en ciencias - estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la maestría en ciencias - estadística",
+              "texto_original": "Estudiante de posgrado de la maestría en ciencias - estadística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2658",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Estadística.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2657",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de alguno de los programas de posgrado del Departamento de Ciencia Política.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de alguno de los programas de posgrado del Departamento de Ciencia Política",
+              "texto_original": "Ser estudiante activo de alguno de los programas de posgrado del Departamento de Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2656",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2655",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado en Psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2654",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE ACTIVO DE LA MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE ACTIVO DE LA MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA",
+              "texto_original": "ESTUDIANTE ACTIVO DE LA MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2652",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante de Lingüística.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Lingüística",
+              "texto_original": "Lingüística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2651",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2650",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del posgrado Maestría en Historia y Teoría del Arte, la Arquitectura y la Ciudad de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del posgrado Maestría en Historia y Teoría del Arte, la Arquitectura y la Ciudad",
+              "texto_original": "Estudiante activo del posgrado Maestría en Historia y Teoría del Arte, la Arquitectura y la Ciudad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2649",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "A. Estudiantes de pregrado de la Sede Bogotá, mínimo con el 40% de avance en su plan de estudios.",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo con el 40% de avance en su plan de estudios",
+              "texto_original": "mínimo con el 40% de avance en su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2648",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en Medicina con calidad de estudiante de Maestría en Epidemiologia Clínica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en Medicina con calidad de estudiante de Maestría en Epidemiologia Clínica",
+              "texto_original": "Profesional en Medicina con calidad de estudiante de Maestría en Epidemiologia Clínica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2647",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en Terapia Ocupacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en Terapia Ocupacional",
+              "texto_original": "Profesional en Terapia Ocupacional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2646",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "(i) estudiante de pregrado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2645",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de maestría en ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de maestría en ingeniería industrial",
+              "texto_original": "Estudiante del programa de maestría en ingeniería industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2644",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Practicante de ingeniería agronómica de la Universidad Nacional de Colombia - sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2643",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Física",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2642",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado la Cátedra \"Pinsus Julio Carrizosa\"",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado la Cátedra Pinsus Julio Carrizosa",
+              "texto_original": "Haber cursado la Cátedra \"Pinsus Julio Carrizosa\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2641",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en el programa de estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2640",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la carrera de Odontología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Odontología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2639",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Conservación del Patrimonio Cultural Inmueble de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Conservación del Patrimonio Cultural Inmueble",
+              "texto_original": "Estudiante de Maestría en Conservación del Patrimonio Cultural Inmueble"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2638",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria. Porcentaje de avance en el plan de estudios Conocimientos específicos que se exigen Otros (agregar o eliminar los que considere necesarios dependiendo de la convocatoria) El P.A.P.A., es un criterio habilitante que se puede calificar, por lo que se solicita no indicar como requisito un P.A.P.A. superior al que está en la normatividad.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria.",
+              "texto_original": "Área de formación o programa curricular Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria."
+            },
+            {
+              "tipo": "otro",
+              "valor": "El P.A.P.A., es un criterio habilitante que se puede calificar, por lo que se solicita no indicar como requisito un P.A.P.A. superior al que está en la normatividad.",
+              "texto_original": "El P.A.P.A., es un criterio habilitante que se puede calificar, por lo que se solicita no indicar como requisito un P.A.P.A. superior al que está en la normatividad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2637",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria. Porcentaje de avance en el plan de estudios Conocimientos específicos que se exigen Otros (agregar o eliminar los que considere necesarios dependiendo de la convocatoria) El P.A.P.A., es un criterio habilitante que se puede calificar, por lo que se solicita no indicar como requisito un P.A.P.A. superior al que está en la normatividad.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria.",
+              "texto_original": "Área de formación o programa curricular Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria."
+            },
+            {
+              "tipo": "otro",
+              "valor": "El P.A.P.A., es un criterio habilitante que se puede calificar, por lo que se solicita no indicar como requisito un P.A.P.A. superior al que está en la normatividad.",
+              "texto_original": "El P.A.P.A., es un criterio habilitante que se puede calificar, por lo que se solicita no indicar como requisito un P.A.P.A. superior al que está en la normatividad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2636",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del Posgrado de Endodoncia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del Posgrado de Endodoncia",
+              "texto_original": "Estudiante activo del Posgrado de Endodoncia"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
