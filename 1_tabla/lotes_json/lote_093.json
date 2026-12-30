@@ -1,0 +1,549 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0150",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia en áreas de ciencias humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en áreas de ciencias humanas",
+              "texto_original": "en áreas de ciencias humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0149",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa curricular de geología, de mínimo octavo semestre.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de mínimo octavo semestre",
+              "texto_original": "de mínimo octavo semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0148",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "estudiante de posgrado de física de primer semestre con trabajo de grado en física de partículas o cosmología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrado de física",
+              "texto_original": "posgrado de física"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de primer semestre",
+              "texto_original": "de primer semestre"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con trabajo de grado en física de partículas o cosmología",
+              "texto_original": "con trabajo de grado en física de partículas o cosmología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0147",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas o Ingeniería Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0146",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "4 estudiantes de pregrado de física que hayan cursado física subatómica y papa 3.5.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "4 estudiantes",
+              "texto_original": "4 estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que hayan cursado física subatómica y papa 3.5",
+              "texto_original": "que hayan cursado física subatómica y papa 3.5"
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "texto_original": "1 estudiante de ingeniería de sistemas papa mínimo de 3.5 con 60% de avance",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "1 estudiante",
+              "texto_original": "1 estudiante"
+            },
+            {
+              "tipo": "otro",
+              "valor": "ingeniería de sistemas papa mínimo de 3.5",
+              "texto_original": "ingeniería de sistemas papa mínimo de 3.5"
+            },
+            {
+              "tipo": "avance",
+              "valor": "60%",
+              "texto_original": "con 60% de avance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0145",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de: Biología, Ingeniería Química, Química y/o Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología",
+            "Ingeniería Química",
+            "Química",
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0144",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Fisica de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0143",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1 Estudiante del programa de Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "1 Estudiante",
+              "texto_original": "1 Estudiante"
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "texto_original": "1 Estudiante del programa de Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "1 Estudiante",
+              "texto_original": "1 Estudiante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0142",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería de Sistemas y computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0141",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de cualquier pregrado de la Facultad de Ciencias Económicas de la Universidad Nacional de Colombia – Sede Bogotá con un porcentaje de avance en el SIA igual o mayor al 70% en su plan de estudios.",
+          "abierto_a_todos": "Estudiante de cualquier pregrado de la Facultad de Ciencias Económicas",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o mayor al 70%",
+              "texto_original": "con un porcentaje de avance en el SIA igual o mayor al 70% en su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0140",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0139",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Ingeniería de Sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0138",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Ciencias Humanas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0137",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0136",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Demostrar formación académica en áreas relacionadas con el curso.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Demostrar formación académica en áreas relacionadas con el curso",
+              "texto_original": "Demostrar formación académica en áreas relacionadas con el curso"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0135",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería.",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Ingeniería",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0134",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Demostrar formación académica en áreas relacionadas con el curso.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Demostrar formación académica en áreas relacionadas con el curso",
+              "texto_original": "Demostrar formación académica en áreas relacionadas con el curso"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0133",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0132",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería mecánica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0131",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de Ingeniería Química de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0130",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Física o de Maestría en Enseñanza de las Ciencias, que haya hecho su pregrado en Ciencias Física",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física",
+            "Maestría en Enseñanza de las Ciencias"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya hecho su pregrado en Ciencias Física",
+              "texto_original": "que haya hecho su pregrado en Ciencias Física"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0129",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de la carrera de Física Disponibilidad 3 horas semanales para que asistan al profesor responsable de la asignatura Cuántica para todos en el desarrollo del curso.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Disponibilidad 3 horas semanales",
+              "texto_original": "Disponibilidad 3 horas semanales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "para que asistan al profesor responsable de la asignatura Cuántica para todos en el desarrollo del curso",
+              "texto_original": "para que asistan al profesor responsable de la asignatura Cuántica para todos en el desarrollo del curso"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0128",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de la Ingeniería Química de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0127",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Sociología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0126",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia, que haya cursado y aprobado la asignatura \"Agujeros Negros y Máquinas del Tiempo\".",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado y aprobado la asignatura",
+              "texto_original": "que haya cursado y aprobado la asignatura"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Agujeros Negros y Máquinas del Tiempo",
+              "texto_original": "Agujeros Negros y Máquinas del Tiempo"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
