@@ -1,0 +1,527 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0751",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0750",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0749",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0748",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de “Ciencias de la computación”",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0747",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de Pregrado de la Facultad de Ciencias Humanas. Porcentaje de avance de la carrera superior al 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "Porcentaje de avance de la carrera superior al 70%",
+              "texto_original": "Porcentaje de avance de la carrera superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0746",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0745",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, sede Bogotá, con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 70%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 70%",
+              "texto_original": "con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0744",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de Pregrado de la Facultad de Ingeniería. Porcentaje de avance de la carrera superior al 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Ingeniería",
+              "texto_original": "de la Facultad de Ingeniería"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Porcentaje de avance de la carrera superior al 70%",
+              "texto_original": "Porcentaje de avance de la carrera superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0743",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0742",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del pregrado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0741",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en ingeniería industrial con tarjeta profesional vigente Estudiante de Maestría en Ingeniería industrial con el 50 % aprobado de carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "tarjeta profesional vigente",
+              "texto_original": "con tarjeta profesional vigente"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería industrial",
+              "texto_original": "Estudiante de Maestría en Ingeniería industrial"
+            },
+            {
+              "tipo": "avance",
+              "valor": "el 50 % aprobado de carrera",
+              "texto_original": "con el 50 % aprobado de carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0740",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Enfermería con un porcentaje de avance de carrera entre el 60% y el 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un porcentaje de avance de carrera entre el 60% y el 80%",
+              "texto_original": "con un porcentaje de avance de carrera entre el 60% y el 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0739",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado en Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Agrarias",
+              "texto_original": "Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0738",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Hábitat",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Hábitat",
+              "texto_original": "Maestría en Hábitat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0737",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de los siguientes programas de pregrado: Matemáticas, Ciencias de la Computación o Estadística, con al menos el 50% de créditos aprobados en el programa. En caso de doble titulación el aspirante, o bien deberá certificar que ha terminado uno de los programas mencionados, o bien debe certificar el cumplimiento de al menos el 50% en alguno de los programas mencionados.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas",
+            "Ciencias de la Computación",
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con al menos el 50% de créditos aprobados en el programa",
+              "texto_original": "con al menos el 50% de créditos aprobados en el programa"
+            },
+            {
+              "tipo": "otro",
+              "valor": "En caso de doble titulación el aspirante, o bien deberá certificar que ha terminado uno de los programas mencionados",
+              "texto_original": "En caso de doble titulación el aspirante, o bien deberá certificar que ha terminado uno de los programas mencionados"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0736",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como mínimo el 70% del plan de estudios",
+              "texto_original": "que haya cursado y aprobado como mínimo el 70% del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "modalidad de doble titulación cuyo primer programa curricular haya sido Derecho",
+              "texto_original": "en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0735",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de Ingeniería de Sistemas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Estudiante de Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0734",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Maestrías en la Facultad de Ciencias Humanas, Ciencias Políticas y Derecho, y Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Maestrías",
+              "texto_original": "Estudiantes de Maestrías"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0733",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional de las ciencias sociales, económicas, humanas, políticas, licenciaturas, artes o comunicación social, estudiante ACTIVA DE POSGRADO DE LA ESCUELA DE ESTUDIOS DE GÉNERO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional de las ciencias sociales, económicas, humanas, políticas, licenciaturas, artes o comunicación social",
+              "texto_original": "Profesional de las ciencias sociales, económicas, humanas, políticas, licenciaturas, artes o comunicación social"
+            },
+            {
+              "tipo": "otro",
+              "valor": "ACTIVA DE POSGRADO DE LA ESCUELA DE ESTUDIOS DE GÉNERO",
+              "texto_original": "estudiante ACTIVA DE POSGRADO DE LA ESCUELA DE ESTUDIOS DE GÉNERO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0732",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del Conservatorio de Música, o estudiante de pregrado de la sede Bogotá realizando doble titulación en música.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Conservatorio de Música",
+              "texto_original": "Conservatorio de Música"
+            },
+            {
+              "tipo": "otro",
+              "valor": "doble titulación en música",
+              "texto_original": "realizando doble titulación en música"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0731",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado",
+          "abierto_a_todos": "Estudiante de Pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0730",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante o admitido de la maestría en Interpretación y Pedagogía Instrumental del Conservatorio de Música.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en Interpretación y Pedagogía Instrumental",
+              "texto_original": "la maestría en Interpretación y Pedagogía Instrumental"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conservatorio de Música",
+              "texto_original": "Conservatorio de Música"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0729",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en Ingeniería Eléctrica o Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0728",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Ingeniería",
+              "texto_original": "la Facultad de Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0727",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional de las ciencias sociales, económicas, humanas, políticas, licenciaturas, artes o comunicación social, estudiante ACTIVA DE POSGRADO DE LA ESCUELA DE ESTUDIOS DE GENERO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional de las ciencias sociales, económicas, humanas, políticas, licenciaturas, artes o comunicación social",
+              "texto_original": "Profesional de las ciencias sociales, económicas, humanas, políticas, licenciaturas, artes o comunicación social"
+            },
+            {
+              "tipo": "otro",
+              "valor": "ACTIVA DE POSGRADO DE LA ESCUELA DE ESTUDIOS DE GENERO",
+              "texto_original": "estudiante ACTIVA DE POSGRADO DE LA ESCUELA DE ESTUDIOS DE GENERO"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
