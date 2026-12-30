@@ -1,0 +1,664 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2182",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2181",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de Maestría y/o doctorado del programa de Salud pública de la universidad Nacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de Maestría y/o doctorado del programa de Salud pública de la universidad Nacional",
+              "texto_original": "Ser estudiante de Maestría y/o doctorado del programa de Salud pública de la universidad Nacional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2180",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado de Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del pregrado de Ciencia Política",
+              "texto_original": "Estudiante activo del pregrado de Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2179",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia. Haber realizado y culminado el curso de Gestión Empresarial. Contar con experiencia laboral y certificada en Gestión Administrativa",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de la Universidad Nacional de Colombia",
+              "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber realizado y culminado el curso de Gestión Empresarial",
+              "texto_original": "Haber realizado y culminado el curso de Gestión Empresarial"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Contar con experiencia laboral y certificada en Gestión Administrativa",
+              "texto_original": "Contar con experiencia laboral y certificada en Gestión Administrativa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2178",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activa/activo de cualquier programa curricular de pregrado de la sede Bogotá. Tener el 40% o más del plan de estudios aprobado. Tener experiencia demostrable en labores logísticas y/o administrativas, preferiblemente con los sistemas de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activa/activo de cualquier programa curricular de pregrado de la sede Bogotá",
+              "texto_original": "Ser estudiante activa/activo de cualquier programa curricular de pregrado de la sede Bogotá"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Tener el 40% o más del plan de estudios aprobado",
+              "texto_original": "Tener el 40% o más del plan de estudios aprobado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener experiencia demostrable en labores logísticas y/o administrativas",
+              "texto_original": "Tener experiencia demostrable en labores logísticas y/o administrativas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente con los sistemas de la Universidad Nacional de Colombia",
+              "texto_original": "preferiblemente con los sistemas de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2177",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Farmacia Avance de carrera de mínimo el 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de",
+              "texto_original": "Estudiante de pregrado de"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Avance de carrera de mínimo el 70%",
+              "texto_original": "Avance de carrera de mínimo el 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2176",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS CON 70% DE AVANCE EN ADELANTE. Experiencia como estudiante auxiliar.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS",
+              "texto_original": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS"
+            },
+            {
+              "tipo": "avance",
+              "valor": "CON 70% DE AVANCE EN ADELANTE",
+              "texto_original": "CON 70% DE AVANCE EN ADELANTE"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Experiencia como estudiante auxiliar",
+              "texto_original": "Experiencia como estudiante auxiliar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2175",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de enfermería con un porcentaje de avance de carrera mayor al 90% Manejo de Microsoft Office certificado. Experiencia como estudiante auxiliar apoyando gestión administrativa (alimentación bases de datos)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de enfermería",
+              "texto_original": "Estudiante de pregrado de enfermería"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un porcentaje de avance de carrera mayor al 90%",
+              "texto_original": "con un porcentaje de avance de carrera mayor al 90%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Manejo de Microsoft Office certificado",
+              "texto_original": "Manejo de Microsoft Office certificado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Experiencia como estudiante auxiliar apoyando gestión administrativa (alimentación bases de datos)",
+              "texto_original": "Experiencia como estudiante auxiliar apoyando gestión administrativa (alimentación bases de datos)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2174",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Se considerarán estudiantes de cualquier programa de maestría de la Universidad, dándole preferencia a quienes pertenezcan a las maestrías de: Comunicación y Medios, Lingüística, Ciencias-Estadística o áreas afines a las Ciencias Humanas. Manejo práctico de Excel y conocimiento en análisis de datos. Capacidad para organizar y gestionar documentos y archivos de manera eficiente. Habilidad para escribir textos académicos de forma clara y estructurada. Comunicación precisa y cumplimiento de plazos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Se considerarán estudiantes de cualquier programa de maestría de la Universidad",
+              "texto_original": "Se considerarán estudiantes de cualquier programa de maestría de la Universidad"
+            },
+            {
+              "tipo": "otro",
+              "valor": "dándole preferencia a quienes pertenezcan a las maestrías de: Comunicación y Medios, Lingüística, Ciencias-Estadística o áreas afines a las Ciencias Humanas",
+              "texto_original": "dándole preferencia a quienes pertenezcan a las maestrías de: Comunicación y Medios, Lingüística, Ciencias-Estadística o áreas afines a las Ciencias Humanas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Manejo práctico de Excel y conocimiento en análisis de datos",
+              "texto_original": "Manejo práctico de Excel y conocimiento en análisis de datos"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Capacidad para organizar y gestionar documentos y archivos de manera eficiente",
+              "texto_original": "Capacidad para organizar y gestionar documentos y archivos de manera eficiente"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Habilidad para escribir textos académicos de forma clara y estructurada",
+              "texto_original": "Habilidad para escribir textos académicos de forma clara y estructurada"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Comunicación precisa y cumplimiento de plazos",
+              "texto_original": "Comunicación precisa y cumplimiento de plazos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2173",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de carrera de Filología e idioma-francés con 75% de avance del plan curricular",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de carrera de Filología e idioma-francés",
+              "texto_original": "Ser estudiante activo de carrera de Filología e idioma-francés"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con 75% de avance del plan curricular",
+              "texto_original": "con 75% de avance del plan curricular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2172",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado del programa de enfermería de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado del programa de enfermería de la Universidad Nacional de Colombia",
+              "texto_original": "Tener la calidad de estudiante de pregrado del programa de enfermería de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2171",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 3.0. No ostentar la calidad de monitor o becario de la Universidad Nacional de Colombia. Estudiante de pregrado 8a matrícula en adelante del programa de Enfermería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 3.0",
+              "texto_original": "Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 3.0"
+            },
+            {
+              "tipo": "otro",
+              "valor": "No ostentar la calidad de monitor o becario de la Universidad Nacional de Colombia",
+              "texto_original": "No ostentar la calidad de monitor o becario de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado 8a matrícula en adelante del programa de Enfermería",
+              "texto_original": "Estudiante de pregrado 8a matrícula en adelante del programa de Enfermería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2170",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de los siguientes programas de pregrado: Matemáticas, Ciencias de la Computación o Estadística, con al menos el 50% de créditos aprobados en el programa. En caso de doble titulación el aspirante, o bien deberá certificar que ha terminado uno de los programas mencionados, o bien debe certificar el cumplimiento de al menos el 50% en alguno de los programas mencionados.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas",
+            "Ciencias de la Computación",
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de los siguientes programas de pregrado:",
+              "texto_original": "Estudiantes de los siguientes programas de pregrado:"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con al menos el 50% de créditos aprobados en el programa",
+              "texto_original": "con al menos el 50% de créditos aprobados en el programa"
+            },
+            {
+              "tipo": "otro",
+              "valor": "En caso de doble titulación el aspirante, o bien deberá certificar que ha terminado uno de los programas mencionados, o bien debe certificar el cumplimiento de al menos el 50% en alguno de los programas mencionados",
+              "texto_original": "En caso de doble titulación el aspirante, o bien deberá certificar que ha terminado uno de los programas mencionados, o bien debe certificar el cumplimiento de al menos el 50% en alguno de los programas mencionados"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2169",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Ingeniería Mecatrónica Cuarto semestre en adelante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante",
+              "texto_original": "Estudiante"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Cuarto semestre en adelante",
+              "texto_original": "Cuarto semestre en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2168",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Civil Integrante del semillero de Investigación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Integrante del semillero de Investigación",
+              "texto_original": "Integrante del semillero de Investigación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2167",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de contaduria Pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2166",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado, último sementre de diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado, último sementre de",
+              "texto_original": "Estudiante de pregrado, último sementre de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2165",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingenieria de Sistema y Computación en la Universdiad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingenieria de Sistema y Computación en la Universdiad Nacional de Colombia.",
+              "texto_original": "Estudiante de pregrado en Ingenieria de Sistema y Computación en la Universdiad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2164",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Administación de empresas o Psicologia de la Univrsidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Administación de empresas o Psicologia de la Univrsidad Nacional de Colombia.",
+              "texto_original": "Estudiante de Administación de empresas o Psicologia de la Univrsidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2163",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la Facultad de Artes de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de la",
+              "texto_original": "Estudiante de Pregrado de la"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de la Universidad Nacional de Colombia",
+              "texto_original": "de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2162",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado de la Facultades de Ciencias Económicas o Ciencias de la Universidasd Nacional de Colombia + tener 50 créditos aprobados del plan de Estudio. Deseable maenjo de sofwares aplicado a la economia, Adm9inistración de empresas o Contaduria Pública.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Pregrado de la Facultades de Ciencias Económicas o Ciencias de la Universidasd Nacional de Colombia",
+              "texto_original": "Estudiantes de Pregrado de la Facultades de Ciencias Económicas o Ciencias de la Universidasd Nacional de Colombia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "tener 50 créditos aprobados del plan de Estudio",
+              "texto_original": "tener 50 créditos aprobados del plan de Estudio"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Deseable maenjo de sofwares aplicado a la economia, Adm9inistración de empresas o Contaduria Pública",
+              "texto_original": "Deseable maenjo de sofwares aplicado a la economia, Adm9inistración de empresas o Contaduria Pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2161",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingenieria de Sistema y Computación en la Universdiad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingenieria de Sistema y Computación en la Universdiad Nacional de Colombia.",
+              "texto_original": "Estudiante de pregrado en Ingenieria de Sistema y Computación en la Universdiad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2160",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia sede Bogotá familiarizado con plataformas XR (Oculus, HTC Vive, Pico, etc.) y software de desarrollo básico como Unity o Unreal Engine, pero sin requerir un dominio avanzado.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia sede Bogotá familiarizado con plataformas XR (Oculus, HTC Vive, Pico, etc.) y software de desarrollo básico como Unity o Unreal Engine, pero sin requerir un dominio avanzado",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia sede Bogotá familiarizado con plataformas XR (Oculus, HTC Vive, Pico, etc.) y software de desarrollo básico como Unity o Unreal Engine, pero sin requerir un dominio avanzado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2159",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Economia, Administación o contabilidad",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Economia, Administación o contabilidad",
+              "texto_original": "Estudiante de Economia, Administación o contabilidad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2158",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Farmacia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en",
+              "texto_original": "Estudiante de Pregrado en"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
