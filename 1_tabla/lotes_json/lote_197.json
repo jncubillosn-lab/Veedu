@@ -1,0 +1,508 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0050",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Enfermería de con 50% o más de avance de carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con 50% o más de avance de carrera",
+              "texto_original": "con 50% o más de avance de carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0049",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE CIENCIAS AGRARIAS",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE CIENCIAS AGRARIAS",
+              "texto_original": "ESTUDIANTE DE CIENCIAS AGRARIAS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0048",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado adscritos a la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0047",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Agrarias",
+              "texto_original": "Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0046",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la maestría en ciencias - estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la maestría en ciencias - estadística",
+              "texto_original": "Estudiante de posgrado de la maestría en ciencias - estadística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0045",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa de Maestría en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa de Maestría en Geografía",
+              "texto_original": "Programa de Maestría en Geografía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0044",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Programa de Doctorado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Programa de Doctorado en Geografía",
+              "texto_original": "Estudiante de Programa de Doctorado en Geografía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0043",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Doctorado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Geografía",
+              "texto_original": "Doctorado en Geografía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0042",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en meteorología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría en meteorología",
+              "texto_original": "Estudiante de maestría en meteorología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0041",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Administración de empresas, contaduría pública o economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0040",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de últimos semestres en el programa de química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de últimos semestres",
+              "texto_original": "Ser estudiante de últimos semestres"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0039",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Economía de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0038",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en lingüística o filología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en lingüística o filología",
+              "texto_original": "Estudiante de pregrado en lingüística o filología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "lingüística",
+              "texto_original": "lingüística"
+            },
+            {
+              "tipo": "otro",
+              "valor": "filología",
+              "texto_original": "filología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0037",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Ingeniería Eléctrica o Ingeniería Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0036",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Ingeniería Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0035",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Derecho o Ciencia Política de mínimo tercera matricula y máxima séptima matricula",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de mínimo tercera matricula y máxima séptima matricula",
+              "texto_original": "de mínimo tercera matricula y máxima séptima matricula"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0034",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de Pregrado de la Facultad de Ingeniería. Porcentaje de avance de la carrera superior al 50%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "Porcentaje de avance de la carrera superior al 50%",
+              "texto_original": "Porcentaje de avance de la carrera superior al 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0033",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTES DE MAESTRÍA EN ARQUITECTURA DE LA VIVIENDA O ARQUITECTURA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTES DE MAESTRÍA EN ARQUITECTURA DE LA VIVIENDA O ARQUITECTURA",
+              "texto_original": "ESTUDIANTES DE MAESTRÍA EN ARQUITECTURA DE LA VIVIENDA O ARQUITECTURA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0032",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0031",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Se priorizará estudiantes que cumplan en perfil y que habiten en la localidad de Usaquén",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Se priorizará estudiantes que cumplan en perfil y que habiten en la localidad de Usaquén",
+              "texto_original": "Se priorizará estudiantes que cumplan en perfil y que habiten en la localidad de Usaquén"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0030",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE ACTIVO DE CUALQUIER PROGRAMA ACADÉMICO ADSCRITO A LA FACULTAD DE INGENIERÍA - SEDE BOGOTÁ",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE ACTIVO DE CUALQUIER PROGRAMA ACADÉMICO ADSCRITO A LA FACULTAD DE INGENIERÍA",
+              "texto_original": "ESTUDIANTE ACTIVO DE CUALQUIER PROGRAMA ACADÉMICO ADSCRITO A LA FACULTAD DE INGENIERÍA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0029",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante con doble titulación, una carrera al 100% y que en su segunda carrera lleve mínimo el 20% de avance",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante con doble titulación",
+              "texto_original": "Estudiante con doble titulación"
+            },
+            {
+              "tipo": "avance",
+              "valor": "una carrera al 100% y que en su segunda carrera lleve mínimo el 20% de avance",
+              "texto_original": "una carrera al 100% y que en su segunda carrera lleve mínimo el 20% de avance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0028",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Historia, con un avance del 80% y un promedio P.A.P.A igual o mayor a 4.5",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con un avance del 80%",
+              "texto_original": "con un avance del 80%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "un promedio P.A.P.A igual o mayor a 4.5",
+              "texto_original": "un promedio P.A.P.A igual o mayor a 4.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0027",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0026",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Agronómica de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
