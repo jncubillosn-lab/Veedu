@@ -1,0 +1,492 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0025",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Civil o Agricola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Agricola",
+              "texto_original": "Agricola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0024",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría o Doctorado en Psicología, en modalidad de plan de investigación, con un P.A.P.A. igual o superior a 4.0, que se encuentre cursando una sublínea de investigación relacionada con el área de la educación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría o Doctorado en Psicología",
+              "texto_original": "Maestría o Doctorado en Psicología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "en modalidad de plan de investigación",
+              "texto_original": "en modalidad de plan de investigación"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. igual o superior a 4.0",
+              "texto_original": "con un P.A.P.A. igual o superior a 4.0"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que se encuentre cursando una sublínea de investigación relacionada con el área de la educación",
+              "texto_original": "que se encuentre cursando una sublínea de investigación relacionada con el área de la educación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0023",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Psicología que haya cursado y aprobado las asignaturas de Métodos Cuantitativos, Métodos Cualitativos y Psicometría, con un P.A.P.A. igual o superior a 3.0.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado y aprobado las asignaturas de Métodos Cuantitativos, Métodos Cualitativos y Psicometría",
+              "texto_original": "que haya cursado y aprobado las asignaturas de Métodos Cuantitativos, Métodos Cualitativos y Psicometría"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. igual o superior a 3.0",
+              "texto_original": "con un P.A.P.A. igual o superior a 3.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0022",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Ingeniería Civil o Ingeniería Agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil",
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0021",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Ingeniería - Recursos Hidráulicos de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería - Recursos Hidráulicos"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0020",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTES DE PREGRADO ADSCRITO A LA FACULTAD DE INGENIERA",
+          "abierto_a_todos": "ESTUDIANTES DE PREGRADO",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ADSCRITO A LA FACULTAD DE INGENIERA",
+              "texto_original": "ADSCRITO A LA FACULTAD DE INGENIERA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0019",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de Física, Diseño Industrial o Diseño Gráfico, de la sede Bogotá con el 35% de avance en su plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Física",
+            "Diseño Industrial",
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "el 35%",
+              "texto_original": "con el 35% de avance en su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0018",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Enfermería con un porcentaje de avance de carrera entre el 60% y el 90%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "entre el 60% y el 90%",
+              "texto_original": "con un porcentaje de avance de carrera entre el 60% y el 90%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0017",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas",
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0016",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas",
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0015",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería",
+              "texto_original": "Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0014",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0013",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes de la Universidad Nacional de Colombia, preferiblemente diseño.",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente diseño",
+              "texto_original": "preferiblemente diseño"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0012",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0011",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado en Ciencias de la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Posgrado en Ciencias",
+              "texto_original": "Posgrado en Ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0010",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas",
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0009",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0008",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0007",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "MEDICINA VETERINARIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0006",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa Ciencia Política con un porcentaje de avance mínimo del 75%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 75%",
+              "texto_original": "con un porcentaje de avance mínimo del 75%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0005",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0004",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de pregrado en Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0003",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de pregrado en Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0002",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la sede Bogotá con el 35% de avance en su plan de estudios.",
+          "abierto_a_todos": "Estudiante activo de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "el 35%",
+              "texto_original": "con el 35% de avance en su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0001",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Sede Bogotá.",
+          "abierto_a_todos": "Estudiante de Posgrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
