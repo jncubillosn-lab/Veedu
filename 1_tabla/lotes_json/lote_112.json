@@ -1,0 +1,549 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C2179",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Nutrición y Dietética o Ciencias Sociales que haya cursado y aprobado al menos el 50% del programa académico, que esté cursando o hayan cursado la electiva de Situación del Derecho a la Seguridad Alimentaria y Nutricional o que sea integrante del Observatorio de Soberanía y Seguridad alimentaria y Nutricional-OBSSAN.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Sociales",
+              "texto_original": "Ciencias Sociales"
+            },
+            {
+              "tipo": "avance",
+              "valor": "al menos el 50%",
+              "texto_original": "que haya cursado y aprobado al menos el 50% del programa académico"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que esté cursando o hayan cursado la electiva de Situación del Derecho a la Seguridad Alimentaria y Nutricional",
+              "texto_original": "que esté cursando o hayan cursado la electiva de Situación del Derecho a la Seguridad Alimentaria y Nutricional"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que sea integrante del Observatorio de Soberanía y Seguridad alimentaria y Nutricional-OBSSAN",
+              "texto_original": "que sea integrante del Observatorio de Soberanía y Seguridad alimentaria y Nutricional-OBSSAN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2178",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Química",
+              "texto_original": "Química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2177",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Avance de carrera 50%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "50%",
+              "texto_original": "Avance de carrera 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2176",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Fisioterapia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Fisioterapia",
+              "texto_original": "Fisioterapia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2175",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2174",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de Ingeniería de sistemas de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de sistemas",
+              "texto_original": "Ingeniería de sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2173",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado preferiblemente de Diseño gráfico con habilidades de diseño para crear elementos gráficos, visión estética, redacción, organización de información y capacidad de usar herramientas digitales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente",
+              "texto_original": "preferiblemente"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades de diseño para crear elementos gráficos, visión estética, redacción, organización de información y capacidad de usar herramientas digitales",
+              "texto_original": "con habilidades de diseño para crear elementos gráficos, visión estética, redacción, organización de información y capacidad de usar herramientas digitales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2172",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes de Diseño Gráfico o Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2171",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en la sede Orinoquía admitido a través del Programa Especial de Admisión y Movilidad Académica PEAMA o del Programa de Admisión Especial con Enfoque Territorial PAET",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Orinoquía"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "admitido a través del Programa Especial de Admisión y Movilidad Académica PEAMA o del Programa de Admisión Especial con Enfoque Territorial PAET",
+              "texto_original": "admitido a través del Programa Especial de Admisión y Movilidad Académica PEAMA o del Programa de Admisión Especial con Enfoque Territorial PAET"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2170",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "A. Tener la calidad de estudiante de pregrado con más del 70% de avance en su plan de estudio de la Universidad Nacional.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 70%",
+              "texto_original": "con más del 70% de avance en su plan de estudio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2169",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2168",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Filología e Idiomas con énfasis en Francés, con un avance superior al 90 % en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Filología e Idiomas",
+              "texto_original": "Filología e Idiomas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "énfasis en Francés",
+              "texto_original": "con énfasis en Francés"
+            },
+            {
+              "tipo": "avance",
+              "valor": "superior al 90 %",
+              "texto_original": "con un avance superior al 90 % en el plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2167",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "A. Tener la calidad de estudiante de pregrado con más del 50% de avance en su plan de estudio de la Universidad Nacional.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 50%",
+              "texto_original": "con más del 50% de avance en su plan de estudio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2166",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado cuyo programa académico sea ofertado por la Escuela de Estudios de Género, la Facultad de Ciencias Humanas o la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Escuela de Estudios de Género",
+              "texto_original": "Escuela de Estudios de Género"
+            },
+            {
+              "tipo": "otro",
+              "valor": "cuyo programa académico sea ofertado por",
+              "texto_original": "cuyo programa académico sea ofertado por"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2165",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de doctorado en ingeniería",
+          "abierto_a_todos": "Estudiante de doctorado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en ingeniería",
+              "texto_original": "en ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2164",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "A. Estudiante de posgrado activo de la Universidad Nacional de Colombia con PAPA mayor o igual a 4.0.",
+          "abierto_a_todos": "Estudiante de posgrado activo",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "PAPA mayor o igual a 4.0",
+              "texto_original": "con PAPA mayor o igual a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2163",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Diseño Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2162",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de los siguientes programas de pregrado: Matemáticas, Ciencias de la Computación o Estadística, con al menos el 50% de créditos aprobados en el programa. En caso de doble titulación el aspirante, o bien deberá certificar que ha terminado uno de los programas mencionados, o bien debe certificar el cumplimiento de al menos el 50% en alguno de los programas mencionados.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas",
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias de la Computación",
+              "texto_original": "Ciencias de la Computación"
+            },
+            {
+              "tipo": "avance",
+              "valor": "al menos el 50% de créditos aprobados en el programa",
+              "texto_original": "con al menos el 50% de créditos aprobados en el programa"
+            },
+            {
+              "tipo": "otro",
+              "valor": "En caso de doble titulación el aspirante, o bien deberá certificar que ha terminado uno de los programas mencionados, o bien debe certificar el cumplimiento de al menos el 50% en alguno de los programas mencionados",
+              "texto_original": "En caso de doble titulación el aspirante, o bien deberá certificar que ha terminado uno de los programas mencionados, o bien debe certificar el cumplimiento de al menos el 50% en alguno de los programas mencionados."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2161",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional de las ciencias agrarias, Estudiante de Doctorado en Administración",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional de las ciencias agrarias",
+              "texto_original": "Profesional de las ciencias agrarias"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Doctorado en Administración",
+              "texto_original": "Estudiante de Doctorado en Administración"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2160",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Maestría o Doctorado de los programas curriculares de Artes, Derecho y Ciencias Sociales de la Sede Bogotá.",
+          "abierto_a_todos": "Estudiantes de Maestría o Doctorado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "programas curriculares de Artes, Derecho y Ciencias Sociales",
+              "texto_original": "de los programas curriculares de Artes, Derecho y Ciencias Sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2159",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Activo Posgrado - Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Posgrado",
+              "texto_original": "Posgrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2158",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ADENDA 2025-C2158-1 del 06/10/2025 Estudiante de pregrado de la carrera de diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2157",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2156",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Administración de Empresas de la sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2155",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudios Literarios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudios Literarios",
+              "texto_original": "Estudios Literarios"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
