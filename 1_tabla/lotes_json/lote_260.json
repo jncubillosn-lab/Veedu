@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1174",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Artes.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Artes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1173",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Médico(a) Veterinario(a) con experiencia en el desarrollo de técnicas de biología molecular, análisis, bioinformático de agentes infecciosos, manejo de unidades experimentales y conocimientos en biomodelos aviares.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Médico(a) Veterinario(a) con experiencia en el desarrollo de técnicas de biología molecular, análisis, bioinformático de agentes infecciosos, manejo de unidades experimentales y conocimientos en biomodelos aviares.",
+              "texto_original": "Médico(a) Veterinario(a) con experiencia en el desarrollo de técnicas de biología molecular, análisis, bioinformático de agentes infecciosos, manejo de unidades experimentales y conocimientos en biomodelos aviares."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1172",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del Doctorado en Ingeniería - Automática de la Universidad Nacional de Colombia sede Manizales que posea título de maestría en Ingeniería - Automatización Industrial e Ingeniería Electrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del Doctorado en Ingeniería - Automática de la Universidad Nacional de Colombia sede Manizales que posea título de maestría en Ingeniería - Automatización Industrial e Ingeniería Electrónica.",
+              "texto_original": "Estudiante activo del Doctorado en Ingeniería - Automática de la Universidad Nacional de Colombia sede Manizales que posea título de maestría en Ingeniería - Automatización Industrial e Ingeniería Electrónica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1171",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero en Ingeniería Electrónica, estudiante de Ingeniería Eléctrica (pendiente de grados), estudiante de maestría ingeniería automatización industrial de la Universidad Nacional de Colombia sede Medellín.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero en Ingeniería Electrónica, estudiante de Ingeniería Eléctrica (pendiente de grados), estudiante de maestría ingeniería automatización industrial de la Universidad Nacional de Colombia sede Medellín.",
+              "texto_original": "Ingeniero en Ingeniería Electrónica, estudiante de Ingeniería Eléctrica (pendiente de grados), estudiante de maestría ingeniería automatización industrial de la Universidad Nacional de Colombia sede Medellín."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1170",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero de Control, con maestría en automatización industrial. Estudiante de Doctorado en Ingeniería - Sistemas Energéticos de la Universidad Nacional de Colombia Sede Medellín.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero de Control, con maestría en automatización industrial. Estudiante de Doctorado en Ingeniería - Sistemas Energéticos de la Universidad Nacional de Colombia Sede Medellín.",
+              "texto_original": "Ingeniero de Control, con maestría en automatización industrial. Estudiante de Doctorado en Ingeniería - Sistemas Energéticos de la Universidad Nacional de Colombia Sede Medellín."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1169",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa de Ingeniería Mecánica",
+              "texto_original": "Estudiante activo del programa de Ingeniería Mecánica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1168",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Mecánica o Mecatrónica con un avance de carrera Igual o superior al 70% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Mecánica o Mecatrónica con un avance de carrera Igual o superior al 70% de su programa académico",
+              "texto_original": "Estudiante de Ingeniería de Mecánica o Mecatrónica con un avance de carrera Igual o superior al 70% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1167",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en lingüística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en lingüística",
+              "texto_original": "Estudiante de pregrado en lingüística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1166",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la carrera de historia o áreas afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de la carrera de historia o áreas afines",
+              "texto_original": "Estudiantes de la carrera de historia o áreas afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1165",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de doctorado en Ingeniería eléctrica y que posea título de maestría en Ingeniería Biomédica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de doctorado en Ingeniería eléctrica y que posea título de maestría en Ingeniería Biomédica.",
+              "texto_original": "Estudiante de doctorado en Ingeniería eléctrica y que posea título de maestría en Ingeniería Biomédica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1164",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de doctorado en ciencias biomédicas con maestría en ingeniería biomédica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de doctorado en ciencias biomédicas con maestría en ingeniería biomédica.",
+              "texto_original": "Estudiante de doctorado en ciencias biomédicas con maestría en ingeniería biomédica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1163",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la carrera de Sociología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la carrera de Sociología",
+              "texto_original": "Estudiante activo de la carrera de Sociología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1162",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Economía, Ingeniería Industrial o Administración",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Economía, Ingeniería Industrial o Administración",
+              "texto_original": "Estudiante de pregrado en Economía, Ingeniería Industrial o Administración"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1161",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado mínimo el 70% de un pregrado de las Unidades Académicas Básicas (UAB)de Nutrición y dietética.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado mínimo el 70% de un pregrado de las Unidades Académicas Básicas (UAB)de Nutrición y dietética.",
+              "texto_original": "Haber cursado mínimo el 70% de un pregrado de las Unidades Académicas Básicas (UAB)de Nutrición y dietética."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1160",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser profesional de núcleo básico en Medicina veterinaria.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser profesional de núcleo básico en Medicina veterinaria.",
+              "texto_original": "Ser profesional de núcleo básico en Medicina veterinaria."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1159",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) del programa de Ingeniería Mecánica o Ingeniería Química.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo(a) del programa de Ingeniería Mecánica o Ingeniería Química.",
+              "texto_original": "Estudiante activo(a) del programa de Ingeniería Mecánica o Ingeniería Química."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1158",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en el programa de Diseño Gráfico con interés en producción audiovisual que haya cursado y aprobado al menos el 60% del plan de estudios correspondiente, con conocimientos en la Suite Adobe que tenga conocimientos en registro, edición y producción audiovisual.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en el programa de Diseño Gráfico con interés en producción audiovisual que haya cursado y aprobado al menos el 60% del plan de estudios correspondiente, con conocimientos en la Suite Adobe que tenga conocimientos en registro, edición y producción audiovisual.",
+              "texto_original": "Estudiante de pregrado en el programa de Diseño Gráfico con interés en producción audiovisual que haya cursado y aprobado al menos el 60% del plan de estudios correspondiente, con conocimientos en la Suite Adobe que tenga conocimientos en registro, edición y producción audiovisual."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1157",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Salud y Producción Animal con formación de pregrado en Zootecnia o Medicina Veterinaria proactivo y con alta capacidad y experiencia comprobable en comunicación verbal y escrita de contenidos científicos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Salud y Producción Animal con formación de pregrado en Zootecnia o Medicina Veterinaria proactivo y con alta capacidad y experiencia comprobable en comunicación verbal y escrita de contenidos científicos.",
+              "texto_original": "Estudiante de Maestría en Salud y Producción Animal con formación de pregrado en Zootecnia o Medicina Veterinaria proactivo y con alta capacidad y experiencia comprobable en comunicación verbal y escrita de contenidos científicos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1156",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en el programa de Diseño Gráfico que haya cursado y aprobado al menos el 50% del plan de estudios correspondiente, con conocimientos en la Suite Adobe, con experiencia en la creación de piezas gráficas y en postproducción fotográfica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en el programa de Diseño Gráfico que haya cursado y aprobado al menos el 50% del plan de estudios correspondiente, con conocimientos en la Suite Adobe, con experiencia en la creación de piezas gráficas y en postproducción fotográfica.",
+              "texto_original": "Estudiante de pregrado en el programa de Diseño Gráfico que haya cursado y aprobado al menos el 50% del plan de estudios correspondiente, con conocimientos en la Suite Adobe, con experiencia en la creación de piezas gráficas y en postproducción fotográfica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1155",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de alguno de los Posgrados de la Facultad de Derecho, Ciencias Políticas y Sociales de la Universidad Nacional de Colombia Tener experiencia en políticas públicas con componentes en asuntos de mujer, género y enfoque diferencial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de alguno de los Posgrados de la Facultad de Derecho, Ciencias Políticas y Sociales de la Universidad Nacional de Colombia Tener experiencia en políticas públicas con componentes en asuntos de mujer, género y enfoque diferencial",
+              "texto_original": "Tener la calidad de estudiante de alguno de los Posgrados de la Facultad de Derecho, Ciencias Políticas y Sociales de la Universidad Nacional de Colombia Tener experiencia en políticas públicas con componentes en asuntos de mujer, género y enfoque diferencial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1154",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de geografía de la sede BOGOTÁ.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de geografía de la sede BOGOTÁ.",
+              "texto_original": "Estudiante de geografía de la sede BOGOTÁ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1153",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Maestría en Ingeniería - Geotecnia con avance del 80% o superior en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la Maestría en Ingeniería - Geotecnia con avance del 80% o superior en el plan de estudios.",
+              "texto_original": "Estudiante activo de la Maestría en Ingeniería - Geotecnia con avance del 80% o superior en el plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1152",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Automatización Industrial Graduado de pregrado en Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Automatización Industrial Graduado de pregrado en Ingeniería Mecatrónica",
+              "texto_original": "Estudiante de Maestría en Automatización Industrial Graduado de pregrado en Ingeniería Mecatrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1151",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Agrícola",
+              "texto_original": "Estudiante de pregrado de Ingeniería Agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1150",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Diseño Gráfico con un avance de por lo menos el 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Diseño Gráfico con un avance de por lo menos el 70%",
+              "texto_original": "Estudiante de pregrado de Diseño Gráfico con un avance de por lo menos el 70%"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
