@@ -1,0 +1,567 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0701",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0700",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como mínimo el 70% del plan de estudios",
+              "texto_original": "que haya cursado y aprobado como mínimo el 70% del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0699",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de geología y tener un avance académico superior al 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un avance académico superior al 80%",
+              "texto_original": "tener un avance académico superior al 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0698",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura: Introducción a la cultura Coreana con una calificación de 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Introducción a la cultura Coreana",
+              "texto_original": "la asignatura: Introducción a la cultura Coreana"
+            },
+            {
+              "tipo": "otro",
+              "valor": "calificación de 4.0",
+              "texto_original": "calificación de 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0697",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería de Sistemas y Computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0696",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Haber cursado y aprobado la asignatura Turco I o Turco II, con una calificación de 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "asignatura Turco I o Turco II",
+              "texto_original": "la asignatura Turco I o Turco II"
+            },
+            {
+              "tipo": "otro",
+              "valor": "calificación de 4.0",
+              "texto_original": "calificación de 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0695",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado los cuatro niveles de inglés en la Universidad. En caso de ser estudiante de la Carrera de Filología e Idiomas haber cursado y aprobado las asignaturas Inglés III Comunicación Escrita e Inglés III Comunicación Oral.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filología e Idiomas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "cuatro niveles de inglés en la Universidad",
+              "texto_original": "Haber cursado y aprobado los cuatro niveles de inglés en la Universidad"
+            },
+            {
+              "tipo": "otro",
+              "valor": "asignaturas Inglés III Comunicación Escrita e Inglés III Comunicación Oral",
+              "texto_original": "las asignaturas Inglés III Comunicación Escrita e Inglés III Comunicación Oral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0694",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Haber cursado y aprobado la asignatura Farsi I con una calificación de 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "asignatura Farsi I",
+              "texto_original": "la asignatura Farsi I"
+            },
+            {
+              "tipo": "otro",
+              "valor": "calificación de 4.0",
+              "texto_original": "calificación de 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0693",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura lengua Coreana II con una calificación de 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "asignatura lengua Coreana II",
+              "texto_original": "la asignatura lengua Coreana II"
+            },
+            {
+              "tipo": "otro",
+              "valor": "calificación de 4.0",
+              "texto_original": "calificación de 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0692",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura lengua Coreana I o II con una calificación de 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "asignatura lengua Coreana I o II",
+              "texto_original": "la asignatura lengua Coreana I o II"
+            },
+            {
+              "tipo": "otro",
+              "valor": "calificación de 4.0",
+              "texto_original": "calificación de 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0691",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ciencias de la Salud",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias de la Salud",
+              "texto_original": "Ciencias de la Salud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0690",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Farmacia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0689",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar cursando el programa de Ciencia Política de la UNAL.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0688",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial de la sede de Bogotá de la Universidad Nacional de Colombia, con un avance de carrera mínimo de 50%, de su programa",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas o Industrial",
+              "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial"
+            },
+            {
+              "tipo": "avance",
+              "valor": "un avance de carrera mínimo de 50%",
+              "texto_original": "con un avance de carrera mínimo de 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0687",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa Ingeniería Civil de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 80% de su programa",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con un avance igual o superior al 80% de su programa",
+              "texto_original": "con un avance igual o superior al 80% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0686",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de los programas de Ingeniería de Sistemas o Industrial, Civil o Agrícola de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 70% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas o Industrial, Civil o Agrícola",
+              "texto_original": "los programas de Ingeniería de Sistemas o Industrial, Civil o Agrícola"
+            },
+            {
+              "tipo": "avance",
+              "valor": "un avance igual o superior al 70% de su programa académico",
+              "texto_original": "con un avance igual o superior al 70% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0685",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de pregrado en Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0684",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado proveniente del campo de Diseño Gráfico, Diseño Industrial, Artes Visuales o Artes Vivas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrado proveniente del campo de Diseño Gráfico, Diseño Industrial, Artes Visuales o Artes Vivas",
+              "texto_original": "Estudiante de posgrado proveniente del campo de Diseño Gráfico, Diseño Industrial, Artes Visuales o Artes Vivas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0683",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de alguno de los programas de pregrado de la Facultad de Ingeniería. Persona con disponibilidad de 20 horas semanales, por un periodo de 4 meses. Persona activa con gran capacidad de análisis de actividades para la academia e investigación, demostrada en la carta de motivación e interés. Persona con habilidades destacables en redacción de informes y otros documentos de seguimiento de proyectos y/o eventos, evidenciadas en la propuesta de una relatoría interactiva o de gran interés con un diseño creativo. No tener antecedentes disciplinarios con la universidad.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "alguno de los programas de pregrado de la Facultad de Ingeniería",
+              "texto_original": "alguno de los programas de pregrado de la Facultad de Ingeniería"
+            },
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de 20 horas semanales, por un periodo de 4 meses",
+              "texto_original": "disponibilidad de 20 horas semanales, por un periodo de 4 meses"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "gran capacidad de análisis de actividades para la academia e investigación",
+              "texto_original": "gran capacidad de análisis de actividades para la academia e investigación"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades destacables en redacción de informes y otros documentos de seguimiento de proyectos y/o eventos",
+              "texto_original": "habilidades destacables en redacción de informes y otros documentos de seguimiento de proyectos y/o eventos"
+            },
+            {
+              "tipo": "otro",
+              "valor": "No tener antecedentes disciplinarios con la universidad",
+              "texto_original": "No tener antecedentes disciplinarios con la universidad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0682",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener un PAPA mayor o igual a 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "PAPA mayor o igual a 4.0",
+              "texto_original": "PAPA mayor o igual a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0681",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0680",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Preferiblemente estudiante de posgrado en Estudios Literarios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Preferiblemente estudiante de posgrado en Estudios Literarios",
+              "texto_original": "Preferiblemente estudiante de posgrado en Estudios Literarios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0679",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería eléctrica con un porcentaje de avance entre el 40% y 60%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con un porcentaje de avance entre el 40% y 60%",
+              "texto_original": "con un porcentaje de avance entre el 40% y 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0678",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener un avance de carrera igual o mayor del 90% en el programa de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un avance de carrera igual o mayor del 90%",
+              "texto_original": "Tener un avance de carrera igual o mayor del 90%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0677",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Español y Filología Clásica con mínimo el 90% de avance en su plan de estudios, o que esté cursando doble titulación con algún programa curricular de la Facultad de Ciencias Humanas que tenga experiencia en acompañamiento académico y/o programas de formación pedagógico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Español y Filología Clásica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 90% de avance en su plan de estudios",
+              "texto_original": "con mínimo el 90% de avance en su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "doble titulación con algún programa curricular de la Facultad de Ciencias Humanas que tenga experiencia en acompañamiento académico y/o programas de formación pedagógico",
+              "texto_original": "esté cursando doble titulación con algún programa curricular de la Facultad de Ciencias Humanas que tenga experiencia en acompañamiento académico y/o programas de formación pedagógico"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
