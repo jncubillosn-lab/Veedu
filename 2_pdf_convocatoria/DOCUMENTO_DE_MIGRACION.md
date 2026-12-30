@@ -37,7 +37,8 @@ No es ninguna de estas:
 Las secciones 8 y 9 resumen resultados de **pruebas**. Hablan de cómo se comportan las herramientas, no de convocatorias, y no deben cargarse a la base.
 
 ### Contenido
-1. Fin y alcance
+0. Contexto general del proyecto
+1. Fin y alcance de este espacio
 2. Normas de cumplimiento obligatorio
 3. Decisiones vigentes
 4. Fuentes de información
@@ -58,7 +59,108 @@ Anexo C. Pruebas de la base de datos
 
 ---
 
-# 1. Fin y alcance
+# 0. Contexto general del proyecto
+
+Esta sección explica el proyecto completo para quien llega sin haber leído los chats. Es contexto: **el trabajo de este espacio sigue siendo solo `2_pdf_convocatoria/`**.
+
+## 0.1 Qué es
+Una veeduría de Javier sobre las convocatorias de **Estudiantes Auxiliares** de la Universidad Nacional de Colombia, Sede Bogotá. El proyecto reúne en bases de datos la información que la Universidad publica sobre cada convocatoria, que hoy está repartida entre una hoja de cálculo y miles de PDF.
+
+Principio central: **se extrae y se ordena la información, siempre con el texto original que respalda cada dato.** No se evalúa a aspirantes ni se destacan casos.
+
+## 0.2 Las tres fuentes de cada convocatoria
+
+| Fuente | Qué contiene | Espacio que la extrae |
+|---|---|---|
+| Tabla general, en Google Sheets, con una hoja de abiertas y otra de cerradas | Una fila por convocatoria: número, tipo, estado, correo del responsable, fechas, facultad que ordena el gasto, programa curricular, nombre y enlaces a los PDF | `1_tabla/` |
+| PDF de publicación de convocatoria, enlazado en la tabla | El documento completo: requisitos, perfil, actividades, estímulo, duración, documentación, criterios de evaluación y plazos | **`2_pdf_convocatoria/`** |
+| PDF de publicación de resultados, enlazado en la tabla | El resultado del proceso. Puede no existir todavía | `3_pdf_resultados/` |
+
+## 0.3 Los cinco espacios y cómo se conectan
+
+```mermaid
+flowchart LR
+    T[Tabla general] --> E1[1_tabla]
+    C[PDF de convocatoria] --> E2[2_pdf_convocatoria]
+    R[PDF de resultados] --> E3[3_pdf_resultados]
+    E1 --> E4[4_base_transcripcion]
+    E2 --> E4
+    E3 --> E4
+    E1 --> E5[5_base_optimizada]
+    E2 --> E5
+    E3 --> E5
+```
+
+| Espacio | Recibe | Entrega | Estado al 30 de diciembre de 2026 |
+|---|---|---|---|
+| `1_tabla/` | Las dos hojas de la tabla general | Su base, con los datos normalizados y una copia original de cada celda | En carga. Iba en el lote 289, en convocatorias de 2024 |
+| **`2_pdf_convocatoria/`** | Los PDF de convocatoria | La transcripción literal de cada PDF | Estructura de la base lista y vacía; método en prueba |
+| `3_pdf_resultados/` | Los PDF de resultados | La información extraída, con su texto original | Solo tiene su descripción |
+| `4_base_transcripcion/` | Las salidas de 1, 2 y 3 | Base integrada con los datos tal como se transcribieron | Solo tiene su descripción |
+| `5_base_optimizada/` | Las salidas de 1, 2 y 3 | Base integrada optimizada para el proyecto | Solo tiene su descripción |
+
+Cada espacio lo trabaja un proceso distinto, dentro de su carpeta. Los espacios 4 y 5 usan lo que los otros entreguen.
+
+## 0.4 Qué debe cuidar este espacio para que la integración funcione
+- **El número de convocatoria es el punto de unión** entre las tres fuentes. Aquí es la primera parte de `documentos.archivo`; en `1_tabla/` es `convocatorias.numero`.
+- **Los números repetidos se tratan distinto.** `1_tabla/` los une en una sola convocatoria y guarda las diferencias. Este espacio conserva un registro por cada PDF. Al integrar, un número puede tener más de un PDF.
+- **La transcripción no se normaliza aquí.** `1_tabla/` sí normaliza sus datos y guarda la copia aparte. En este espacio todo es texto literal.
+- **La integración no se construye aquí.** No hay cruces con otras bases.
+
+## 0.5 Significado de los términos
+
+| Término | Significado en el proyecto |
+|---|---|
+| Facultad de una convocatoria | La que **ordena el gasto**. No es la facultad del aspirante |
+| Programa curricular | El **perfil de estudiante buscado**. Puede ser de otra carrera, facultad o sede |
+| Convocatoria abierta a todos | La que no exige una carrera específica. No es información incompleta |
+| Transcripción | Copia literal de lo que dice el documento |
+| Normalización | Llevar los datos a un formato único. Es otro trabajo |
+| Lote | Grupo de 25 convocatorias que se cierra antes de seguir |
+
+## 0.6 Principios comunes a todos los espacios
+1. **Misma rigurosidad en todas las fuentes.** Una menos rigurosa degrada el producto final.
+2. **Pensar dos veces para actuar una.** Antes de atacar un problema se piensan el método, la verificación y la integración.
+3. **Ninguna convocatoria publicada se rechaza ni se oculta.** Se carga todo lo disponible y validado; lo que falte o no se haya podido transcribir queda señalado. En este espacio, un documento con problemas queda `detenido`, nunca descartado.
+4. **De la más reciente a la más antigua,** en lotes de 25.
+5. **Sin juicios:** se registra lo escrito.
+6. **Se trabaja sobre el archivo actual.** No se buscan cambios posteriores en la tabla; revisar eso sería una labor aparte.
+
+## 0.7 El repositorio
+- `https://github.com/jncubillosn-lab/Veedu`. Por ahora es **público**, por decisión de Javier. Todo lo que se sube queda a la vista de cualquiera.
+- Debe existir la forma de cerrar el acceso si Javier lo decide, y las bases deben protegerse contra cambios no autorizados.
+
+| Rama | Contenido |
+|---|---|
+| `main` | Trabajo vigente. `1_tabla/` sube ahí sus lotes |
+| `2-pdf-convocatoria` | Este espacio |
+| `esqueleto-base-datos` | Inicio del proyecto. Es la que GitHub muestra por defecto, aunque está superada |
+| `espacios-de-trabajo` | Configuración inicial de los cinco espacios. Ya está incluida en `main` |
+
+**Documentos de la raíz que están desactualizados:** `README.md`, la carpeta `db/` y `docs/especificacion_base_datos.md` describen la primera versión del proyecto, anterior a los cinco espacios. `CLAUDE.md` es vigente para los demás espacios, con las diferencias de la sección 2.2.
+
+## 0.8 Qué no está escrito en ninguna parte
+Esto no se encontró en el repositorio ni en las instrucciones del proyecto. No se supone:
+- Qué preguntas concretas debe responder la veeduría con la base final.
+- Quién la va a consultar y por qué medio.
+- Qué distingue en detalle a la base optimizada (espacio 5) de la integrada (espacio 4).
+- Un plazo de entrega.
+
+Solo Javier puede definirlo. No impide continuar las pruebas de la sección 14.
+
+## 0.9 Origen de esta sección
+
+| Contenido | Origen |
+|---|---|
+| Espacios, entradas y salidas | `README.md` de cada espacio, en `main` |
+| Reglas generales | `CLAUDE.md` e instrucciones del proyecto |
+| Tratamiento de la tabla y de los números repetidos | `1_tabla/docs/especificacion.md` |
+| Veeduría, términos, rigurosidad y condiciones del repositorio | Indicaciones de Javier en los chats |
+| Estado de avance | Historial de `main` a las 4:01 a. m. del 30 de diciembre de 2026 |
+
+---
+
+# 1. Fin y alcance de este espacio
 
 ## 1.1 Fin
 Transcribir de forma **literal, palabra por palabra**, cada PDF de publicación de convocatoria de Estudiantes Auxiliares de la Universidad Nacional de Colombia, Sede Bogotá, y guardarlo en una base de datos estandarizada, ordenado por las cabeceras del propio formato y sin perder información.
@@ -66,17 +168,7 @@ Transcribir de forma **literal, palabra por palabra**, cada PDF de publicación 
 El producto es la transcripción. Normalizar, interpretar o cruzar los datos es otro trabajo y no se hace en este espacio.
 
 ## 1.2 Lugar dentro del proyecto
-El proyecto tiene cinco espacios:
-
-| Espacio | Función |
-|---|---|
-| `1_tabla/` | Extraer la información de la tabla general |
-| **`2_pdf_convocatoria/`** | **Extraer el PDF de publicación de convocatoria. Es el único que corresponde a este trabajo** |
-| `3_pdf_resultados/` | Extraer el PDF de publicación de resultados |
-| `4_base_transcripcion/` | Integrar las bases, con la transcripción sin modificar datos |
-| `5_base_optimizada/` | Integrar la base optimizada para el proyecto |
-
-Todas las fuentes deben cumplir los mismos parámetros de rigurosidad, porque una menos rigurosa degrada el producto final. Antes de atacar un problema se piensan el método, la verificación y la integración: "pensamos dos veces para actuar una".
+Es el segundo de los cinco espacios y extrae la segunda de las tres fuentes. El proyecto completo y su relación con los demás espacios están en la sección 0.
 
 ## 1.3 Límites
 - Se trabaja solo dentro de `2_pdf_convocatoria/`.
@@ -156,6 +248,7 @@ Son las instrucciones vigentes del proyecto en claude.ai, copiadas literalmente.
 - **No llamar fallo a lo que aún no existe.** Al revisar, se separan los fallos de lo ya construido del trabajo por hacer.
 - **Un fallo se presenta con su solución,** no solo enumerado.
 - **Acciones amplias o destructivas** sobre la base o el repositorio (reconstruir desde cero, borrar, sobrescribir, revertir commits) requieren autorización expresa.
+- **Lo incompleto no se valida.** Si falta algo, la respuesta es "no", no "sí, pero".
 - **Trato:** de tú.
 
 ## 2.2 Diferencia con el `CLAUDE.md` del repositorio
