@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1753",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar matriculado en la maestría en ingeniería - Recursos Hidráulicos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estar matriculado en la maestría en ingeniería - Recursos Hidráulicos.",
+              "texto_original": "Estar matriculado en la maestría en ingeniería - Recursos Hidráulicos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1752",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en ingeniería eléctrica con conocimiento en Retilap e iluminación y en revisión de diseños eléctricos de interventoría.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría en ingeniería eléctrica con conocimiento en Retilap e iluminación y en revisión de diseños eléctricos de interventoría.",
+              "texto_original": "Estudiante de maestría en ingeniería eléctrica con conocimiento en Retilap e iluminación y en revisión de diseños eléctricos de interventoría."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1751",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá, perteneciente al Programa Jóvenes a la U, línea de permanencia: JU3 (2022-2): 35 estudiantes JU4 (2023-1): 15 estudiantes JU5 (2023-2): 5 estudiantes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá, perteneciente al Programa Jóvenes a la U, línea de permanencia: JU3 (2022-2): 35 estudiantes JU4 (2023-1): 15 estudiantes JU5 (2023-2): 5 estudiantes",
+              "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá, perteneciente al Programa Jóvenes a la U, línea de permanencia: JU3 (2022-2): 35 estudiantes JU4 (2023-1): 15 estudiantes JU5 (2023-2): 5 estudiantes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1750",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Nutrición y Dietética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado en Nutrición y Dietética",
+              "texto_original": "Estudiante del pregrado en Nutrición y Dietética"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1749",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Nutrición y Dietética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado en Nutrición y Dietética",
+              "texto_original": "Estudiante del pregrado en Nutrición y Dietética"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1748",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá, perteneciente al Programa Jóvenes a la U, línea de permanencia JU3 (2022-2)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá, perteneciente al Programa Jóvenes a la U, línea de permanencia JU3 (2022-2)",
+              "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá, perteneciente al Programa Jóvenes a la U, línea de permanencia JU3 (2022-2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1747",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Nutrición y Dietética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado en Nutrición y Dietética",
+              "texto_original": "Estudiante del pregrado en Nutrición y Dietética"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1746",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Soberanía y Seguridad Alimentaria y Nutricional con pregrado en Nutrición y Dietética. Experiencia en Soberanía y Seguridad Alimentaria y Nutricional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Maestría en Soberanía y Seguridad Alimentaria y Nutricional con pregrado en Nutrición y Dietética. Experiencia en Soberanía y Seguridad Alimentaria y Nutricional",
+              "texto_original": "Estudiante de la Maestría en Soberanía y Seguridad Alimentaria y Nutricional con pregrado en Nutrición y Dietética. Experiencia en Soberanía y Seguridad Alimentaria y Nutricional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1745",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Facultad de Ingeniería.",
+              "texto_original": "Estudiante de la Facultad de Ingeniería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1744",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado del programa de Ingeniería Agrícola de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 85% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado del programa de Ingeniería Agrícola de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 85% de su programa académico.",
+              "texto_original": "Estudiante de Pregrado del programa de Ingeniería Agrícola de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 85% de su programa académico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1743",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Diseño gráfico",
+              "texto_original": "Estudiante de Diseño gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1742",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes / Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Facultad de Artes / Facultad de Ciencias Humanas",
+              "texto_original": "Estudiante de la Facultad de Artes / Facultad de Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1741",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ciencias Económicas con un avance de carrera igual o superior al 90 %",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ciencias Económicas con un avance de carrera igual o superior al 90 %",
+              "texto_original": "Estudiante de pregrado de Ciencias Económicas con un avance de carrera igual o superior al 90 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1740",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos.",
+              "texto_original": "Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1739",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia sede Bogotá del programa de ingeniería sistemas y computación y/o ingeniería agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia sede Bogotá del programa de ingeniería sistemas y computación y/o ingeniería agrícola",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia sede Bogotá del programa de ingeniería sistemas y computación y/o ingeniería agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1738",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado admitidos PEAMA - SUMAPAZ",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado admitidos PEAMA - SUMAPAZ",
+              "texto_original": "Estudiantes de pregrado admitidos PEAMA - SUMAPAZ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1737",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado adscritos a la Facultad de Derecho y Ciencias Políticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado adscritos a la Facultad de Derecho y Ciencias Políticas",
+              "texto_original": "Estudiantes de pregrado adscritos a la Facultad de Derecho y Ciencias Políticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1736",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Industrial.",
+              "texto_original": "Estudiante de Ingeniería Industrial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1735",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante ingeniería eléctrica",
+              "texto_original": "Estudiante ingeniería eléctrica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1734",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Ingeniería de Sistemas y Computación",
+              "texto_original": "Estudiante Ingeniería de Sistemas y Computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1733",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular Estudiante de diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular Estudiante de diseño industrial",
+              "texto_original": "Área de formación o programa curricular Estudiante de diseño industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1732",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en economía, administración de empresas, contaduría pública, estadística o Ingeniería Industrial, con avance en la carrera mínimo del 50%, con conocimientos en Power BI, Excel y opcional SPSS",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en economía, administración de empresas, contaduría pública, estadística o Ingeniería Industrial, con avance en la carrera mínimo del 50%, con conocimientos en Power BI, Excel y opcional SPSS",
+              "texto_original": "Estudiante de pregrado en economía, administración de empresas, contaduría pública, estadística o Ingeniería Industrial, con avance en la carrera mínimo del 50%, con conocimientos en Power BI, Excel y opcional SPSS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1731",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Industrial.",
+              "texto_original": "Estudiante de Ingeniería Industrial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1730",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en ingeniería de sistemas y computación con pregrado en estadística con certificación académica en R y Haber visto en el pregrado las asignaturas de muestreo estadístico, diseño de experimentos, diseño y desarrollo de encuestas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en ingeniería de sistemas y computación con pregrado en estadística con certificación académica en R y Haber visto en el pregrado las asignaturas de muestreo estadístico, diseño de experimentos, diseño y desarrollo de encuestas.",
+              "texto_original": "Estudiante de posgrado en ingeniería de sistemas y computación con pregrado en estadística con certificación académica en R y Haber visto en el pregrado las asignaturas de muestreo estadístico, diseño de experimentos, diseño y desarrollo de encuestas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1729",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Ingeniería - Ciencia y Tecnología de Materiales O Doctorado en Ingeniería - Ingeniería Mecánica y Mecatrónica O Maestría en Ingeniería - Materiales y Procesos O Maestría en Ingeniería - Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Doctorado en Ingeniería - Ciencia y Tecnología de Materiales O Doctorado en Ingeniería - Ingeniería Mecánica y Mecatrónica O Maestría en Ingeniería - Materiales y Procesos O Maestría en Ingeniería - Ingeniería Mecánica",
+              "texto_original": "Estudiante de Doctorado en Ingeniería - Ciencia y Tecnología de Materiales O Doctorado en Ingeniería - Ingeniería Mecánica y Mecatrónica O Maestría en Ingeniería - Materiales y Procesos O Maestría en Ingeniería - Ingeniería Mecánica"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
