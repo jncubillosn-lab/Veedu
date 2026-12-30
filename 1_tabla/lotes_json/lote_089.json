@@ -1,0 +1,446 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0250",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "A. Estudiante de pregrado del programa de Diseño Industrial activo de la Universidad Nacional de Colombia, con porcentaje de avance mayor o igual al 85%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor o igual al 85%",
+              "texto_original": "con porcentaje de avance mayor o igual al 85%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0249",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "A. Estudiante de posgrado en Derecho, Ciencia Política o Ciencias Sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Sociales",
+              "texto_original": "Ciencias Sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0248",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Geomática",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Geomática"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0247",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ciencias Agrarias en primer semestre",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias Agrarias"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en primer semestre",
+              "texto_original": "en primer semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0246",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería.",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Ingeniería",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0245",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ingeniería",
+              "texto_original": "ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0244",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa de Pregrado en Física",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0243",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ingeniería",
+              "texto_original": "ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0242",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ingeniería",
+              "texto_original": "ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0241",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0240",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Medicina veterinaria, Zootecnia o Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria",
+            "Zootecnia",
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0239",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Medicina veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0238",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Biología, Medicina veterinaria o Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología",
+            "Medicina Veterinaria",
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0237",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del programa Curricular de diseño gráfico o psicología de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0236",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0235",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Ser estudiante regular del programa Curricular de psicología de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0234",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de posgrado la Maestría en Diseño",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Diseño"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0233",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del programa Curricular de ciencias de la computación de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0232",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia - Facultad de Ciencias Humanas de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0231",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0230",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de pregrado en Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0229",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado de la facultad de Derecho, Ciencias Políticas y Sociales",
+          "abierto_a_todos": "Estudiante activo del pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0228",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa de pregrado de la Sede Bogotá.",
+          "abierto_a_todos": "Estudiantes de cualquier programa de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0227",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) de pregrado en Psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0226",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría de ciencias económicas, de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría de ciencias económicas",
+              "texto_original": "maestría de ciencias económicas"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
