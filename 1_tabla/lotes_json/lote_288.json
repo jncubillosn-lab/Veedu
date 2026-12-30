@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0473",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+              "texto_original": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0472",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado preferible Maestría o especialización en derecho del trabajo o seguridad social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado preferible Maestría o especialización en derecho del trabajo o seguridad social",
+              "texto_original": "Estudiante de posgrado preferible Maestría o especialización en derecho del trabajo o seguridad social"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0471",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado preferible Maestría o especialización en derecho del trabajo o seguridad social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrado preferible Maestría o especialización en derecho del trabajo o seguridad social",
+              "texto_original": "Estudiante de Posgrado preferible Maestría o especialización en derecho del trabajo o seguridad social"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0470",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+              "texto_original": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0469",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación: Estudiante de posgrado de la Facultad de Ciencias, de preferencia del área de Matemáticas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación: Estudiante de posgrado de la Facultad de Ciencias, de preferencia del área de Matemáticas.",
+              "texto_original": "Área de formación: Estudiante de posgrado de la Facultad de Ciencias, de preferencia del área de Matemáticas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0468",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Mecatrónica (o afines) de la Universidad Nacional de Colombia sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería Mecatrónica (o afines) de la Universidad Nacional de Colombia sede Bogotá",
+              "texto_original": "Estudiante de pregrado en Ingeniería Mecatrónica (o afines) de la Universidad Nacional de Colombia sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0467",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Debe ser estudiante de pregrado de Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Debe ser estudiante de pregrado de Antropología",
+              "texto_original": "Debe ser estudiante de pregrado de Antropología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0466",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Arquitecto/a – estudiante de Maestría en Conservación del Patrimonio Cultural Inmueble",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Arquitecto/a – estudiante de Maestría en Conservación del Patrimonio Cultural Inmueble",
+              "texto_original": "Arquitecto/a – estudiante de Maestría en Conservación del Patrimonio Cultural Inmueble"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0465",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería industrial, con avance en la carrera mínimo 90%, con experiencia en proyectos del sector textil y economía popular",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ingeniería industrial, con avance en la carrera mínimo 90%, con experiencia en proyectos del sector textil y economía popular",
+              "texto_original": "Estudiante de pregrado en ingeniería industrial, con avance en la carrera mínimo 90%, con experiencia en proyectos del sector textil y economía popular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0464",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas o Industrial.",
+              "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0463",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado que posea conocimientos de control, manejo de lenguajes de programación como Matlab, C++ y Python. Conocimientos en optimización, programación de microcontroladores y diseño de hardware y trabajos relacionados con control distribuido de sistemas usando optimización. A fin de apoyar actividades de investigación del proyecto \"Programa de Investigación en Tecnologías Emergentes para Microrredes Eléctricas Inteligentes con Alta Penetración de Energías Renovables\". que tenga experiencia en proyectos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado que posea conocimientos de control, manejo de lenguajes de programación como Matlab, C++ y Python. Conocimientos en optimización, programación de microcontroladores y diseño de hardware y trabajos relacionados con control distribuido de sistemas usando optimización. A fin de apoyar actividades de investigación del proyecto \"Programa de Investigación en Tecnologías Emergentes para Microrredes Eléctricas Inteligentes con Alta Penetración de Energías Renovables\". que tenga experiencia en proyectos.",
+              "texto_original": "Estudiante de posgrado que posea conocimientos de control, manejo de lenguajes de programación como Matlab, C++ y Python. Conocimientos en optimización, programación de microcontroladores y diseño de hardware y trabajos relacionados con control distribuido de sistemas usando optimización. A fin de apoyar actividades de investigación del proyecto \"Programa de Investigación en Tecnologías Emergentes para Microrredes Eléctricas Inteligentes con Alta Penetración de Energías Renovables\". que tenga experiencia en proyectos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0462",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado de Música o Música instrumental o Maestría en Educación Artística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del pregrado de Música o Música instrumental o Maestría en Educación Artística",
+              "texto_original": "Estudiante activo del pregrado de Música o Música instrumental o Maestría en Educación Artística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0461",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado de Música o Música instrumental o Maestría en Educación Artística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del pregrado de Música o Música instrumental o Maestría en Educación Artística",
+              "texto_original": "Estudiante activo del pregrado de Música o Música instrumental o Maestría en Educación Artística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0460",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas UNAL",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ciencias Económicas UNAL",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas UNAL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0459",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser un estudiante activo del programa de economía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser un estudiante activo del programa de economía.",
+              "texto_original": "Ser un estudiante activo del programa de economía."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0458",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería eléctrica y electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería eléctrica y electrónica",
+              "texto_original": "Estudiante de Ingeniería eléctrica y electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0457",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería eléctrica y electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería eléctrica y electrónica",
+              "texto_original": "Estudiante de Ingeniería eléctrica y electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0456",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado del programa de Ingeniería Agrícola de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 80% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado del programa de Ingeniería Agrícola de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 80% de su programa académico.",
+              "texto_original": "Estudiante de Pregrado del programa de Ingeniería Agrícola de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 80% de su programa académico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0455",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa de Nutrición y Dietética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa de Nutrición y Dietética",
+              "texto_original": "Programa de Nutrición y Dietética"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0454",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Civil y agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Civil y agrícola",
+              "texto_original": "Estudiante de Ingeniería Civil y agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0453",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) del programa de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo(a) del programa de Ingeniería Mecánica",
+              "texto_original": "Estudiante activo(a) del programa de Ingeniería Mecánica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0452",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero(a) Mecánico(a)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero(a) Mecánico(a)",
+              "texto_original": "Ingeniero(a) Mecánico(a)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0451",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de cualquier programa de pregrado de la Facultad de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de cualquier programa de pregrado de la Facultad de Artes.",
+              "texto_original": "Estudiante de cualquier programa de pregrado de la Facultad de Artes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0450",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de cualquier programa de pregrado de la Facultad de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de cualquier programa de pregrado de la Facultad de Artes.",
+              "texto_original": "Estudiante de cualquier programa de pregrado de la Facultad de Artes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0449",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Agronómica",
+              "texto_original": "Estudiante de Ingeniería Agronómica"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
