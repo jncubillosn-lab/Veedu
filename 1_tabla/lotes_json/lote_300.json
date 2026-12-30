@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0173",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de Ingeniería Mecánica de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante pregrado de Ingeniería Mecánica de la Facultad de Ingeniería.",
+              "texto_original": "Estudiante pregrado de Ingeniería Mecánica de la Facultad de Ingeniería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0172",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de Ingeniería Industrial de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante pregrado de Ingeniería Industrial de la Facultad de Ingeniería.",
+              "texto_original": "Estudiante pregrado de Ingeniería Industrial de la Facultad de Ingeniería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0171",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de Contaduría Pública de la Facultad de Ciencias Económicas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante pregrado de Contaduría Pública de la Facultad de Ciencias Económicas.",
+              "texto_original": "Estudiante pregrado de Contaduría Pública de la Facultad de Ciencias Económicas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0170",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: Estudiante pregrado de Ingeniería de Eléctrica de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: Estudiante pregrado de Ingeniería de Eléctrica de la Facultad de Ingeniería.",
+              "texto_original": "Área de formación o programa curricular: Estudiante pregrado de Ingeniería de Eléctrica de la Facultad de Ingeniería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0169",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de programa de maestría o doctorado de formación profesional Químico Farmacéutico o Químico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de programa de maestría o doctorado de formación profesional Químico Farmacéutico o Químico.",
+              "texto_original": "Estudiante de programa de maestría o doctorado de formación profesional Químico Farmacéutico o Químico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0168",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería de Sistemas, 5ta matricula en adelante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del programa de Ingeniería de Sistemas, 5ta matricula en adelante",
+              "texto_original": "Estudiante de pregrado del programa de Ingeniería de Sistemas, 5ta matricula en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0167",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Artes con interés en animación, habilidades en identidad de marca, diseño y diagramación de piezas gráficas; se solicita que destaque por su puntualidad, organización. Preferiblemente con buen dominio de software de diagramación, diseño y edición.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la Facultad de Artes con interés en animación, habilidades en identidad de marca, diseño y diagramación de piezas gráficas; se solicita que destaque por su puntualidad, organización. Preferiblemente con buen dominio de software de diagramación, diseño y edición.",
+              "texto_original": "Estudiante de posgrado de la Facultad de Artes con interés en animación, habilidades en identidad de marca, diseño y diagramación de piezas gráficas; se solicita que destaque por su puntualidad, organización. Preferiblemente con buen dominio de software de diagramación, diseño y edición."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0166",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: FACULTAD DE CIENCIAS HUMANAS",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: FACULTAD DE CIENCIAS HUMANAS",
+              "texto_original": "Área de formación o programa curricular: FACULTAD DE CIENCIAS HUMANAS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0165",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES / FACULTAD DE ADMINISTRACION",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: FACULTAD DE ARTES / FACULTAD DE ADMINISTRACION",
+              "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES / FACULTAD DE ADMINISTRACION"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0164",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES / DISEÑO GRÁFICO O DISEÑO INDUSTRIAL",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: FACULTAD DE ARTES / DISEÑO GRÁFICO O DISEÑO INDUSTRIAL",
+              "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES / DISEÑO GRÁFICO O DISEÑO INDUSTRIAL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0163",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: DISEÑO GRÁFICO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: DISEÑO GRÁFICO",
+              "texto_original": "Área de formación o programa curricular: DISEÑO GRÁFICO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0162",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser un estudiante activo del programa de economía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser un estudiante activo del programa de economía.",
+              "texto_original": "Ser un estudiante activo del programa de economía."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0161",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería con 70% de avance en su plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería con 70% de avance en su plan de estudios",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería con 70% de avance en su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0160",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Odontología, sin importar el grado de avance en el plan de estudios, que cumpla con el P.A.P.A mínimo que establece la Universidad,",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Odontología, sin importar el grado de avance en el plan de estudios, que cumpla con el P.A.P.A mínimo que establece la Universidad,",
+              "texto_original": "Estudiante de la carrera de Odontología, sin importar el grado de avance en el plan de estudios, que cumpla con el P.A.P.A mínimo que establece la Universidad,"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0159",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser profesional en Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser profesional en Diseño Gráfico",
+              "texto_original": "Ser profesional en Diseño Gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0158",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser profesional en Medicina Veterinaria o Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser profesional en Medicina Veterinaria o Zootecnia",
+              "texto_original": "Ser profesional en Medicina Veterinaria o Zootecnia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0157",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante ACTIVO (A) del pregrado en Farmacia de la Facultad de Ciencias de la Universidad Nacional de Colombia , sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante ACTIVO (A) del pregrado en Farmacia de la Facultad de Ciencias de la Universidad Nacional de Colombia , sede Bogotá.",
+              "texto_original": "Estudiante ACTIVO (A) del pregrado en Farmacia de la Facultad de Ciencias de la Universidad Nacional de Colombia , sede Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0156",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica",
+              "texto_original": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0155",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica",
+              "texto_original": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0154",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular Artes Plásticas o Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular Artes Plásticas o Diseño Gráfico",
+              "texto_original": "Estudiante del programa curricular Artes Plásticas o Diseño Gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0153",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado de ingeniería eléctrica o electrónica",
+              "texto_original": "Estudiante del pregrado de ingeniería eléctrica o electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0152",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Matemáticas o Ciencias de la Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Matemáticas o Ciencias de la Computación",
+              "texto_original": "Estudiante de pregrado en Matemáticas o Ciencias de la Computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0151",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado de ingeniería eléctrica o electrónica",
+              "texto_original": "Estudiante del pregrado de ingeniería eléctrica o electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0150",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios",
+              "texto_original": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0149",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en Ingeniería de la sede Bogotá de la Universidad Nacional de Colombia con experiencia en actividades administrativas de seguimiento de proyectos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría en Ingeniería de la sede Bogotá de la Universidad Nacional de Colombia con experiencia en actividades administrativas de seguimiento de proyectos.",
+              "texto_original": "Estudiante de maestría en Ingeniería de la sede Bogotá de la Universidad Nacional de Colombia con experiencia en actividades administrativas de seguimiento de proyectos."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
