@@ -11,6 +11,20 @@ Es la referencia para continuar el trabajo sin el chat anterior. Reúne el fin d
 
 **Qué no se pudo recuperar:** el texto exacto de la instrucción que se le dio a Haiku para leer las hojas en la prueba. Se conservan lo que recibió, lo que respondió y las reglas de esa lectura (sección 7.4), pero la frase literal no quedó guardada en ningún archivo.
 
+## De qué base de datos se habla
+
+En todo este documento, "la base" es **una sola**: la base de transcripción literal del PDF de publicación de convocatoria, archivo `2_pdf_convocatoria/transcripcion_pdf_convocatoria.sqlite`. Tiene una función específica: guardar lo que dice cada PDF de convocatoria, cuadro por cuadro.
+
+No es ninguna de estas:
+
+| Otra base del proyecto | Función | Relación con esta |
+|---|---|---|
+| `1_tabla/db/convocatorias.sqlite` | Información de la tabla general | Independiente. Solo comparten identificadores |
+| La de `3_pdf_resultados/` | PDF de resultados | Es de otro espacio |
+| La de `4_base_transcripcion/` | Integrar las transcripciones | Es de otro espacio |
+| La de `5_base_optimizada/` | Integrar la base optimizada | Es de otro espacio |
+| La carpeta `db/` de la raíz | Esquema del inicio del proyecto | No se usa en este espacio |
+
 ## Estado de los datos
 
 | Elemento | Estado |
@@ -28,7 +42,7 @@ Las secciones 8 y 9 resumen resultados de **pruebas**. Hablan de cómo se compor
 3. Decisiones vigentes
 4. Fuentes de información
 5. Qué se transcribe: el formato base
-6. Base de datos
+6. Base de datos de transcripción del PDF de convocatoria
 7. Método de lectura
 8. Prueba del método con un documento (no oficial)
 9. Prueba de motores y consumo de Haiku (no oficial)
@@ -300,9 +314,9 @@ Al abrir un documento se crean **31 cuadros**: 19 de los tipos fijo y opciones, 
 
 ---
 
-# 6. Base de datos
+# 6. Base de datos de transcripción del PDF de convocatoria
 
-**Motor:** SQLite. **Esquema:** `esqueleto_base_datos.sql` (Anexo A). **Base creada con ese esquema:** `base_datos.sqlite`, sin datos. Tiene 10 tablas, 3 vistas, 1 índice y 39 reglas automáticas.
+**Motor:** SQLite. **Esquema:** `esqueleto_base_datos.sql` (Anexo A). **Base creada con ese esquema:** `transcripcion_pdf_convocatoria.sqlite`, sin datos. Tiene 10 tablas, 3 vistas, 1 índice y 39 reglas automáticas.
 
 En **cada conexión** hay que activar:
 
@@ -313,7 +327,7 @@ PRAGMA recursive_triggers = ON;
 
 Sin ellas, parte de las protecciones no actúa.
 
-## 6.0 Contenido actual de `base_datos.sqlite`
+## 6.0 Contenido actual de `transcripcion_pdf_convocatoria.sqlite`
 
 | Tabla | Filas | Qué es |
 |---|---|---|
@@ -520,7 +534,7 @@ python lectura.py hojas  DOCUMENTO.pdf salida    # hojas para Haiku
 python lectura.py cargar DOCUMENTO.pdf salida    # carga la base y escribe comparacion.md
 ```
 
-**Comportamiento que hay que conocer:** `cargar` crea en la carpeta de salida una base para ese solo documento y, si ya existe una, la reemplaza. Esa base es de prueba y no se sube al repositorio ni se copia a `base_datos.sqlite`. Todavía no hay un programa que acumule varios documentos en una base única.
+**Comportamiento que hay que conocer:** `cargar` crea en la carpeta de salida una base para ese solo documento y, si ya existe una, la reemplaza. Esa base es de prueba y no se sube al repositorio ni se copia a `transcripcion_pdf_convocatoria.sqlite`. Todavía no hay un programa que acumule varios documentos en una base única.
 
 ## 7.6 Errores encontrados y corregidos
 | Qué falló | Qué quedó afectado | Corrección |
@@ -619,7 +633,7 @@ Cuando estas parejas coincidieron, siempre acertaron.
 # 10. Estado
 
 ## 10.1 Cerrado y en prueba
-- **Estructura de la base.** El esquema pasa 43 pruebas. Los registros de esas pruebas son inventados, existen solo en memoria mientras corren y no tocan `base_datos.sqlite`.
+- **Estructura de la base.** El esquema pasa 43 pruebas. Los registros de esas pruebas son inventados, existen solo en memoria mientras corren y no tocan `transcripcion_pdf_convocatoria.sqlite`.
 
 **Desarrollado y en prueba, sin validar:**
 
@@ -709,7 +723,7 @@ Debe responder `43 pasan; 0 fallan []`. No necesita ningún PDF, motor de OCR ni
 
 ## 12.5 Primer mensaje para la sesión nueva
 
-> Trabajas solo en `2_pdf_convocatoria/`, en la rama `2-pdf-convocatoria`. Lee completo `2_pdf_convocatoria/DOCUMENTO_DE_MIGRACION.md`: contiene las normas, las decisiones vigentes, la base de datos y el estado del trabajo. La estructura de la base está cerrada y la base está vacía: no cargues datos ni subas resultados de pruebas hasta que yo confirme un proceso validado. Donde difiera del `CLAUDE.md` de la raíz, manda ese documento. No ejecutes, instales ni modifiques nada todavía. Cuando termines, dime qué entendiste del punto en que quedamos y qué necesitas de mí.
+> Trabajas solo en `2_pdf_convocatoria/`, en la rama `2-pdf-convocatoria`. Lee completo `2_pdf_convocatoria/DOCUMENTO_DE_MIGRACION.md`: contiene las normas, las decisiones vigentes, la base de datos y el estado del trabajo. La única base de este espacio es `2_pdf_convocatoria/transcripcion_pdf_convocatoria.sqlite`; no toques las de otros espacios. Su estructura está cerrada y está vacía: no cargues datos ni subas resultados de pruebas hasta que yo confirme un proceso validado. Donde difiera del `CLAUDE.md` de la raíz, manda ese documento. No ejecutes, instales ni modifiques nada todavía. Cuando termines, dime qué entendiste del punto en que quedamos y qué necesitas de mí.
 
 ---
 
@@ -722,13 +736,13 @@ Todos están en `2_pdf_convocatoria/`.
 | `README.md` | Entrada al espacio |
 | `DOCUMENTO_DE_MIGRACION.md` | Este documento |
 | `esqueleto_base_datos.sql` | Esquema, formato base y sentencias de carga |
-| `base_datos.sqlite` | Base creada con ese esquema. Solo estructura, sin datos |
+| `transcripcion_pdf_convocatoria.sqlite` | La base de este espacio, creada con ese esquema. Solo estructura, sin datos |
 | `recorte.py` | Página a imagen y ubicación de cuadros. En prueba |
 | `lectura.py` | Asignación a cabeceras, OCR, calibración, casillas y hojas para Haiku. En prueba |
 | `cargar.py` | Comparación de lecturas y reporte. En prueba |
 | `HERRAMIENTAS.md` | Herramientas del método en prueba, con licencias y límites |
 | `informe_motores_ocr.md` | Resultado de la prueba de motores |
-| `.gitignore` | Permite subir `base_datos.sqlite` |
+| `.gitignore` | Permite subir `transcripcion_pdf_convocatoria.sqlite` |
 | `pruebas/pruebas_base_datos.py` | Las 43 pruebas del esquema. Corren en memoria |
 
 **Qué no está, a propósito:** lecturas y base de la prueba, escaneos simulados y los programas que los fabricaban, los PDF y la hoja de cálculo de Javier (sección 4.3), el video y los pesos de los motores.

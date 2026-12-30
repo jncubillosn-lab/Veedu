@@ -10,7 +10,7 @@ Transcripción literal de cada cuadro del formato en una base de datos SQLite, c
 
 ## Estado
 
-- `base_datos.sqlite`: estructura cerrada, **sin datos**.
+- `transcripcion_pdf_convocatoria.sqlite`: la única base de este espacio. Guarda la transcripción literal del PDF de convocatoria. Estructura cerrada, **sin datos**. Es independiente de `1_tabla/db/convocatorias.sqlite`.
 - Método de lectura: en prueba. Ningún proceso está validado, así que nada entra todavía a la base.
 
 ## Por dónde empezar
