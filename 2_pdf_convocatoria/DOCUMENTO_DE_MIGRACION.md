@@ -50,6 +50,7 @@ Las secciones 8 y 9 resumen resultados de **pruebas**. Hablan de cómo se compor
 11. Trabajo que sigue
 12. Cómo arrancar en Claude Code
 13. Inventario de archivos
+14. Pruebas de rendimiento: preparación y ejecución
 
 Anexo A. Esquema completo de la base de datos
 Anexo B. Programas de lectura
@@ -210,7 +211,16 @@ Mensaje de Javier del 30 de diciembre de 2026, que orienta lo que sigue:
 
 > "lo que pasa es lo siguiente el metodo actual es muy tonto, pues los archivos que son faciles de leer tienen una carga alta pues tienen una validacion exesiva con herramientas ya especializadas pero para los que son scaneados no tenemos nada diferente a ti con tu gasto en haiku por lo cual quedamos con una unica fuente, por lo que te propongo algo ordena todas las herramientas disponibles no nos importa el tema de las ñ o que no sean perfectas para todos los casos desde que se puedan ejecutar y aporten valor para algunos casos nos sirven ya con ese catalogo de herramientas vamos a generar una rutas de trabajo, entre esas herramientas tambien mide que impacto tienen en tu consumo, si elevan tu consumo o lo reducen"
 
-El catálogo y la medición están en la sección 9. Las rutas de trabajo están por definir.
+El catálogo y la medición están en la sección 9. Las rutas de trabajo están por definir: Javier decidió después hacer primero las pruebas de la sección 14.
+
+## 3.7 Sobre las pruebas de rendimiento
+24. Las rutas de trabajo **no se definen todavía**. Primero se obtienen datos.
+25. No se instala todo lo catalogado: solo las herramientas que Javier eligió (sección 14.4).
+26. Se prueban por separado y en combinación de configuraciones.
+27. Todas trabajan con el mismo paquete de unas 20 convocatorias, elegidas al azar.
+28. Los permisos se piden todos al inicio, para aprobarlos en bloque y dejar el trabajo autónomo.
+
+Las instrucciones completas están en la sección 14.
 
 ---
 
@@ -227,7 +237,7 @@ El catálogo y la medición están en la sección 9. Las rutas de trabajo están
 
 - **Total:** unos 7.659 PDF, con un peso estimado de 1,6 GB.
 - De esa columna solo importa el contenido de los PDF.
-- **Autorización:** la hoja se consultó solo en modo de lectura para ubicar la columna. **Abrir o descargar los PDF de Drive no está autorizado todavía**; requiere una orden directa.
+- **Autorización:** la hoja se consultó solo en modo de lectura para ubicar la columna. Javier pidió formar un paquete de 20 convocatorias al azar para las pruebas; su descarga se confirma en el bloque de permisos (sección 14.2). **Descargar cualquier otro PDF sigue sin autorización.**
 - **Copia local:** Javier también entregó una copia de la hoja en un archivo.
 
 ## 4.2 PDF de convocatoria: fuente de contenido
@@ -263,8 +273,9 @@ La fuente de enlaces sigue siendo la hoja de cálculo. Usar esta base en su luga
 | Se requiere | Para qué | Estado |
 |---|---|---|
 | `2026-C2451.pdf` | Repetir la prueba del método y de los motores | Lo tiene Javier |
-| Varios PDF escaneados reales | Diseñar y medir la ruta de escaneados. Todo lo medido hasta ahora es simulado | No se tiene ninguno |
-| Autorización para descargar PDF de Drive | Hacer el piloto de 25 documentos | No se ha dado |
+| Varios PDF escaneados reales | Medir la lectura de escaneados. Todo lo medido hasta ahora es simulado | No se tiene ninguno. El paquete aleatorio puede traer algunos |
+| 20 PDF sorteados | Pruebas de rendimiento | Se descargan al aprobar el bloque de permisos (sección 14.2) |
+| Autorización para descargar los demás PDF de Drive | Transcribir las convocatorias | No se ha dado |
 | Lista de la columna D con enlace, hoja y fila | Registrar los documentos en orden, de más reciente a más antiguo | Ubicada, no extraída como archivo |
 | Ejemplos de formatos antiguos | Conocer sus variaciones | Se revisan al llegar a ellos |
 | Pesos de PaddleOCR-VL y GLM-OCR | Correr los dos modelos que Javier ordenó | Bloqueados en el chat; se descargan de internet en el equipo |
@@ -889,8 +900,12 @@ Cuando estas parejas coincidieron, siempre acertaron.
 ## 10.2 Preguntas abiertas para Javier
 1. **¿Bastan dos lecturas iguales para dar por bueno un cuadro?** Se propuso que sí, registrando la diferencia de la tercera como resuelta. No hubo respuesta. Hoy `cargar.py` transcribe con dos, pero la diferencia impide cerrar el documento.
 2. **¿Se mantiene la exigencia de tres lecturas por cuadro?** Está en el supuesto 8 y en la regla `cierre_tres_lecturas`. Si una ruta para documentos fáciles usa solo dos motores, esa regla impedirá cerrarlos y habría que cambiarla.
-3. **¿Se autoriza la descarga de PDF de Drive?** Y cuáles: el lote de 25 más reciente, o una selección con escaneados.
+3. **¿El texto interno del PDF valida lo leído en la imagen?** Se propuso que valide, pero que nunca transcriba por sí solo. No hubo respuesta. En las pruebas solo califica.
 4. **¿Se actualiza el `CLAUDE.md` de la raíz?** Ver sección 2.2.
+5. **¿Se corrige el cierre de documentos incompletos?** La base deja cerrar un documento al que le faltan cuadros si no se abrieron antes sus 31 espacios (sección 6.9). Solución propuesta: que el cierre exija todos los cuadros fijos y casillas.
+6. **¿Se protege el formato base?** Hoy se pueden cambiar o borrar sus textos (sección 6.9). Solución propuesta: reglas que lo impidan.
+
+Las preguntas 1 a 3 se pueden responder con los datos de las pruebas.
 
 ## 10.3 No verificado
 - Ningún PDF escaneado real.
@@ -909,19 +924,15 @@ Cuando estas parejas coincidieron, siempre acertaron.
 
 # 11. Trabajo que sigue
 
-Ninguno de estos puntos está ordenado, salvo donde se indica. Cada uno espera orden directa.
+1. **Preparar las herramientas y correr las pruebas de rendimiento.** *Ordenado por Javier.* Instrucciones en la sección 14. Incluye PaddleOCR-VL y GLM-OCR, y la medición de Haiku en Claude Code.
 
-1. **Correr PaddleOCR-VL y GLM-OCR** sobre la misma muestra y añadirlos al catálogo. *Ordenado por Javier; se detuvo para migrar.*
-2. **Definir las rutas de trabajo** con el catálogo. *Es el objetivo que planteó Javier; las rutas se acuerdan con él.* Los datos disponibles permiten discutir:
-   - cómo distinguir un documento fácil de uno escaneado,
-   - qué motores usa cada ruta,
-   - en qué momento entra Haiku y con qué agrupación de recortes.
-3. **Conseguir escaneados reales** para medir la ruta que hoy no tiene datos.
-4. **Medir el consumo de Haiku en Claude Code**, incluida la agrupación de recortes de varios documentos.
-5. **Ajustar el cierre** según las respuestas a las preguntas 1 y 2 de la sección 10.2.
-6. **Programa de lotes** que registre los documentos en orden y acumule en una sola base.
-7. **Validar el proceso.** Hasta que Javier lo confirme, nada entra a la base.
-8. **Piloto de 25 documentos.** La medición de incidencias en un piloto está aprobada; la descarga de los PDF no.
+Lo siguiente **no está ordenado** y espera decisión de Javier después de ver los resultados:
+
+2. **Definir las rutas de trabajo.**
+3. **Conseguir más escaneados reales**, si el paquete aleatorio trae pocos.
+4. **Ajustar la base** según las respuestas de la sección 10.2.
+5. **Programa de lotes** que registre los documentos en orden y acumule en una sola base.
+6. **Validar el proceso.** Hasta que Javier lo confirme, nada entra a la base.
 
 ---
 
@@ -957,6 +968,8 @@ Ubuntu 24.04, Python 3.13.18.
 | OnnxTR | 0.10.0 |
 | Calamari, en un entorno aparte con Python 3.10 | 2.3.1 |
 
+Esta tabla registra lo que se usó en el chat. **No es la lista de instalación:** solo se instala lo de la sección 14.4.
+
 En Windows, Tesseract se instala como programa, con el idioma español. CuneiForm, Ocrad y GOCR se instalaron desde los paquetes de Ubuntu; no se comprobó si hay versión para Windows.
 
 ## 12.4 Comprobar que todo llegó bien
@@ -969,7 +982,11 @@ Debe responder `43 pasan; 0 fallan []`. No necesita ningún PDF, motor de OCR ni
 
 ## 12.5 Primer mensaje para la sesión nueva
 
-> Trabajas solo en `2_pdf_convocatoria/`, en la rama `2-pdf-convocatoria`. Lee completo `2_pdf_convocatoria/DOCUMENTO_DE_MIGRACION.md`: contiene las normas, las decisiones vigentes, la base de datos y el estado del trabajo. La única base de este espacio es `2_pdf_convocatoria/transcripcion_pdf_convocatoria.sqlite`; no toques las de otros espacios. Su estructura está cerrada y está vacía: no cargues datos ni subas resultados de pruebas hasta que yo confirme un proceso validado. Donde difiera del `CLAUDE.md` de la raíz, manda ese documento. No ejecutes, instales ni modifiques nada todavía. Cuando termines, dime qué entendiste del punto en que quedamos y qué necesitas de mí.
+> Trabajas solo en `2_pdf_convocatoria/`, en la rama `2-pdf-convocatoria`; no toques las otras áreas. Lee completo `2_pdf_convocatoria/DOCUMENTO_DE_MIGRACION.md`. Donde difiera del `CLAUDE.md` de la raíz, manda ese documento. La base `transcripcion_pdf_convocatoria.sqlite` está vacía y así se queda.
+>
+> Tu tarea es la sección 14: preparar las herramientas elegidas y correr las pruebas de rendimiento, individuales y en combinación, con un mismo paquete de 20 convocatorias al azar. No definas rutas.
+>
+> Tu primera respuesta debe traer, en un solo bloque, todos los permisos de la sección 14.2 y los dos límites que debo fijar. No instales ni descargues nada antes de que lo apruebe. Cuando lo apruebe, trabaja de forma autónoma hasta entregar el informe de la sección 14.9 y detente ahí. No subas nada al repositorio.
 
 ---
 
@@ -992,6 +1009,365 @@ Todos están en `2_pdf_convocatoria/`.
 | `pruebas/pruebas_base_datos.py` | Las 43 pruebas del esquema. Corren en memoria |
 
 **Qué no está, a propósito:** lecturas y base de la prueba, escaneos simulados y los programas que los fabricaban, los PDF y la hoja de cálculo de Javier (sección 4.3), el video y los pesos de los motores.
+
+---
+
+# 14. Pruebas de rendimiento: preparación y ejecución
+
+**Objetivo:** medir con datos reales cada herramienta por separado y en combinación, para que Javier decida después las rutas de trabajo. **Estas pruebas no deciden rutas, no validan el proceso y no cargan datos a la base.**
+
+Cada instrucción indica su origen:
+
+| Marca | Significado |
+|---|---|
+| **Chat** | Se instaló y funcionó en el chat, en Ubuntu 24.04 |
+| **Oficial** | Sale de la documentación oficial (sección 14.10). No se ha ejecutado en este proyecto |
+| **Diseño** | Es una propuesta de método de este documento. No es una orden literal de Javier |
+
+## 14.1 Orden de trabajo
+1. Presentar a Javier **todos los permisos en un solo bloque** (14.2) y esperar su respuesta. Antes de eso no se instala ni se descarga nada.
+2. Instalar solo las herramientas elegidas (14.4). El equipo ya viene preparado por Javier (14.3).
+3. Comprobar cada herramienta con una sola página (14.5).
+4. Formar el paquete aleatorio de 20 convocatorias (14.6).
+5. Correr las pruebas individuales (14.7).
+6. Calcular las combinaciones (14.8).
+7. Entregar el informe y detenerse (14.9).
+
+Después del paso 1 el trabajo es autónomo hasta el paso 7.
+
+## 14.2 Permisos que se piden al inicio, en bloque
+
+La sesión nueva copia esta tabla en su primer mensaje. Javier responde una sola vez: "apruebo todo", o los números que no aprueba, más los dos límites.
+
+| N.º | Permiso | Para qué | Alcance |
+|---|---|---|---|
+| 1 | Usar los paquetes de Ubuntu que Javier instala en 14.3 | Poppler, Tesseract, CuneiForm y los entornos de Python | Solo la lista de 14.4. La sesión no usa `sudo` |
+| 2 | Instalar paquetes de Python | Las demás herramientas | Solo la lista de 14.4, en dos entornos aislados |
+| 3 | Usar Ollama, que Javier instala en 14.3 | Correr GLM-OCR | Solo con GLM-OCR |
+| 4 | Descargar modelos | EasyOCR, PaddleOCR-VL y GLM-OCR | Solo esos modelos |
+| 5 | Conectarse a los sitios de 14.3 | Instalar y descargar | Solo esos sitios |
+| 6 | Leer la columna D de la hoja de cálculo | Hacer el sorteo | Solo lectura |
+| 7 | Descargar de Drive los PDF sorteados | Formar el paquete | 20 PDF. Si alguno no se puede abrir, su reemplazo según 14.6 |
+| 8 | Crear la carpeta `~/pruebas_pdf_convocatoria/` | Guardar paquete, lecturas y resultados | Fuera del repositorio |
+| 9 | Usar Haiku para leer recortes del paquete | Medir su lectura y su consumo | Hasta el límite A |
+| 10 | Correr sin pedir más confirmaciones | Trabajo autónomo | Hasta entregar el informe |
+
+**Límites que fija Javier en la misma respuesta**
+
+| Límite | Referencia para decidir |
+|---|---|
+| **A. Máximo de tokens de Haiku** | En el chat, un documento costó 91.577 tokens. Con una llamada por documento, 20 serían cerca de 1.830.000. Si no se fija límite, Haiku no se corre |
+| **B. Máximo de horas por herramienta** | No se sabe cuánto tardan PaddleOCR-VL y GLM-OCR en este procesador. Se mide primero una página y se proyecta. Si no se fija límite, esas dos se detienen en la comprobación de una página |
+
+**Lo que no se autoriza con este bloque**
+- Escribir en `transcripcion_pdf_convocatoria.sqlite` o en cualquier otra base.
+- Subir algo al repositorio.
+- Tocar otras áreas de trabajo.
+- Descargar otros PDF o instalar otras herramientas.
+- Modificar la hoja de cálculo o los archivos de Drive.
+
+## 14.3 Preparar el equipo
+
+**Sistema.** Se propone Ubuntu 24.04 dentro de Windows, con WSL 2. Es el mismo sistema del chat y permite instalar CuneiForm desde sus paquetes. Claude Code funciona dentro de WSL 2.
+
+| Paso | Dónde | Orden | Origen |
+|---|---|---|---|
+| 1 | PowerShell como administrador | `wsl --install -d Ubuntu-24.04` | Propuesta; confirmar el nombre con `wsl --list --online` |
+| 2 | Dentro de Ubuntu | `curl -fsSL https://claude.ai/install.sh \| bash` | Oficial |
+| 3 | Dentro de Ubuntu | `curl -fsSL https://ollama.com/install.sh \| sh` | Oficial |
+| 4 | Dentro de Ubuntu | Los dos comandos de "Paquetes de Ubuntu" (14.4) | Chat |
+| 5 | Dentro de Ubuntu | `git clone -b 2-pdf-convocatoria https://github.com/jncubillosn-lab/Veedu` | Chat |
+| 6 | En `Veedu/2_pdf_convocatoria` | `claude --permission-mode auto` | Oficial |
+
+**Los seis pasos los hace Javier antes de empezar.** Los pasos 1 a 4 piden contraseña o ejecutan un instalador descargado, algo que frenaría el trabajo autónomo: el modo automático de Claude Code bloquea por defecto descargar y ejecutar código. Si alguno falta al abrir la sesión, se incluye en el primer mensaje con los permisos.
+
+**Modo automático.** Ejecuta sin preguntar, con una revisión de seguridad en segundo plano. Si bloquea tres acciones seguidas o veinte en total, vuelve a preguntar. Por eso conviene que los instaladores queden hechos antes. No se usa el modo que omite todos los permisos.
+
+**La aprobación de 14.2 y el modo automático son cosas distintas.** La primera es la autorización de Javier; el segundo evita que el programa pregunte por cada orden. Se necesitan las dos.
+
+**Sitios a los que se conecta**
+
+| Sitio | Para qué | Origen |
+|---|---|---|
+| `archive.ubuntu.com`, `security.ubuntu.com` | Paquetes de Ubuntu | Repositorios normales de Ubuntu |
+| `pypi.org`, `files.pythonhosted.org` | Paquetes de Python | Chat |
+| `github.com` y su servicio de descargas | Repositorio y modelos de EasyOCR | Chat |
+| `huggingface.co`, `modelscope.cn`, `aistudio.baidu.com`, `paddle-model-ecology.bj.bcebos.com` | Modelos de PaddleOCR-VL. El programa intentó estos cuatro en el chat y estaban bloqueados | Chat |
+| `ollama.com` y su registro de modelos | Ollama y GLM-OCR | Oficial |
+| `docs.google.com`, `drive.google.com` | Hoja de cálculo y PDF | Fuente del proyecto |
+
+Si la sesión de Code corre en la nube en lugar del equipo de Javier, estos sitios deben permitirse en su configuración de red. En el chat, los de modelos estaban bloqueados y por eso no se pudo probar PaddleOCR-VL.
+
+## 14.4 Herramientas elegidas e instalación
+
+**Solo se instalan estas.** Son las que Javier eligió. Quedan fuera PyMuPDF, unpaper, ImageMagick, Calamari, Ocrad, GOCR, OnnxTR, RapidOCR 1.2.3, Kraken, Surya, DeepSeek-OCR y RapidFuzz.
+
+| Propósito | Herramientas |
+|---|---|
+| 1. Lectura de metadatos | Poppler (`pdfinfo`, `pdffonts`, `pdfimages`), pypdfium2, pdfplumber |
+| 3. Preparación de la imagen y ubicación de cuadros | pypdfium2, OpenCV, img2table |
+| 4. Lectura visual con OCR | Tesseract, RapidOCR 3.10.1, CuneiForm, EasyOCR |
+| 5. Lectura visual con modelos de visión | Haiku, PaddleOCR-VL, GLM-OCR |
+
+**Supuesto declarado.** En la orden de Javier el punto 1 llegó dos veces y el punto 2, "Lectura del texto del PDF", no llegó. Se interpretó así: no se instala nada adicional para el punto 2, y el texto interno del PDF se usa **solo para calificar** las lecturas, como en el chat, con pypdfium2. No participa como lector ni entra a ninguna combinación.
+
+### Paquetes de Ubuntu
+
+```bash
+sudo apt-get update
+sudo apt-get install -y python3-venv python3-pip poppler-utils tesseract-ocr tesseract-ocr-spa cuneiform
+```
+
+Origen: Chat. CuneiForm está en el repositorio `universe` de Ubuntu. Es el paso 4 de 14.3: lo ejecuta Javier.
+
+### Entorno 1: metadatos, imagen y OCR
+
+```bash
+python3 -m venv ~/pruebas_pdf_convocatoria/entorno_ocr
+source ~/pruebas_pdf_convocatoria/entorno_ocr/bin/activate
+pip install pypdfium2==5.15.2 pdfplumber==0.11.11 opencv-python==5.0.0.93 numpy==2.5.3 img2table==2.0.0 pytesseract==0.3.13 rapidocr==3.10.1 onnxruntime==1.29.0 easyocr==1.7.2
+```
+
+Origen: Chat, con esas versiones y Python 3.13. Ubuntu 24.04 trae Python 3.12, con el que no se han probado. Si alguna versión no tiene paquete para 3.12, se instala la más cercana y se anota cuál quedó.
+
+### Entorno 2: PaddleOCR-VL
+
+```bash
+python3 -m venv ~/pruebas_pdf_convocatoria/entorno_paddle
+source ~/pruebas_pdf_convocatoria/entorno_paddle/bin/activate
+pip install paddlepaddle
+pip install -U "paddleocr[doc-parser]"
+```
+
+Origen: Oficial. En el chat se instaló `paddleocr` sin el complemento `doc-parser`, que es el que trae este lector. Va en un entorno aparte para que sus dependencias no cambien las del entorno 1.
+
+**Riesgo conocido:** la documentación de PaddleOCR 3.3.2 indica que funciona en procesador x64 con PaddlePaddle y que admite Python 3.8 a 3.12. Una página de PaddleX 3.3 dice lo contrario sobre el procesador, y la de PaddleX 3.7 no lo aclara. La comprobación de una página (14.5) lo resuelve.
+
+### GLM-OCR
+
+```bash
+ollama pull glm-ocr:bf16
+ollama pull glm-ocr:q8_0
+```
+
+Origen: Oficial. La versión `bf16` ocupa entre 2,2 y 2,7 GB y la `q8_0` entre 1,6 y 1,8 GB, según la página de Ollama que se consulte. Son dos configuraciones del mismo lector.
+
+### Haiku
+No se instala. Lee mediante un agente auxiliar configurado con el modelo Haiku, como en el chat. **Ningún otro modelo de Claude lee los recortes.**
+
+## 14.5 Configuración y comprobación de cada herramienta
+
+Antes del paquete, cada herramienta procesa **una página** de `2026-C2451.pdf`. Si ese archivo no está en el equipo, se usa la primera página del primer PDF sorteado. Se registra versión instalada, si funcionó, cuánto tardó y cuánta memoria usó.
+
+### Metadatos
+
+```bash
+pdfinfo documento.pdf
+pdffonts documento.pdf
+pdfimages -list documento.pdf
+```
+
+```python
+import pypdfium2, pdfplumber
+d = pypdfium2.PdfDocument("documento.pdf"); print(len(d), d.get_metadata_dict())
+with pdfplumber.open("documento.pdf") as p: print(len(p.pages), p.metadata)
+```
+
+### Imagen y cuadros
+
+| Herramienta | Configuración base | Variantes por medir |
+|---|---|---|
+| pypdfium2 | 300 puntos por pulgada, como en `recorte.py` | 200 y 400 |
+| OpenCV | `recorte.py` tal como está | Ninguna |
+| img2table | `implicit_rows=False`, `borderless_tables=False` | `implicit_rows=True` |
+
+```python
+from img2table.document import Image
+for tabla in Image(src="pagina.png").extract_tables(implicit_rows=False, borderless_tables=False):
+    for fila in tabla.content.values():
+        for celda in fila: print(celda.bbox.x1, celda.bbox.y1, celda.bbox.x2, celda.bbox.y2)
+```
+
+### OCR
+
+| Herramienta | Configuración base | Variantes por medir |
+|---|---|---|
+| Tesseract | Idioma `spa`; modos de página 6, 7, 10 y 8, en ese orden, hasta obtener texto | Ampliada 1,5 veces; reducida a 0,75; blanco y negro |
+| RapidOCR 3.10.1 | Modelos incluidos (PP-OCRv6) | Ampliada 1,5 veces; reducida a 0,75 |
+| CuneiForm | Idioma `spa` | Ampliada 1,5 veces; blanco y negro |
+| EasyOCR | `Reader(['es'], gpu=False)` | Reducida a 0,75 y a 0,5 |
+
+**RapidOCR: error que ya ocurrió en el chat.** Si una llamada usa `use_det=False`, el lector queda así para las siguientes y falla. Se indican siempre los tres valores:
+
+```python
+from rapidocr import RapidOCR
+lector = RapidOCR(params={"Global.log_level": "error"})
+r = lector(imagen, use_det=True, use_cls=True, use_rec=True)
+if not r.txts: r = lector(imagen, use_det=False, use_cls=False, use_rec=True)
+```
+
+**CuneiForm** se ejecuta como programa y deja el texto en un archivo:
+
+```bash
+cuneiform -l spa -o salida.txt recorte.png
+```
+
+**EasyOCR y RapidOCR** devuelven fragmentos con posición. Se ordenan por renglón y luego de izquierda a derecha antes de comparar. `lectura.py` ya lo hace para EasyOCR.
+
+### Modelos de visión
+
+**PaddleOCR-VL**
+
+```python
+from paddleocr import PaddleOCRVL
+lector = PaddleOCRVL(device="cpu", use_layout_detection=False)
+for r in lector.predict("recorte.png", prompt_label="ocr"): print(r.json)
+```
+
+Variante: página completa, con `use_layout_detection=True`.
+
+**GLM-OCR**
+
+```python
+import base64, json, urllib.request
+imagen = base64.b64encode(open("recorte.png", "rb").read()).decode()
+datos = {"model": "glm-ocr:bf16", "prompt": "Text Recognition:", "images": [imagen], "stream": False, "options": {"temperature": 0}}
+pedido = urllib.request.Request("http://localhost:11434/api/generate", json.dumps(datos).encode(), {"Content-Type": "application/json"})
+print(json.load(urllib.request.urlopen(pedido))["response"])
+```
+
+Variante: `glm-ocr:q8_0`.
+
+**Haiku.** Sigue las reglas de la sección 7.4. Variantes: un documento por llamada, y recortes de varios documentos en una misma llamada. La segunda mide si agrupar reduce el consumo. La instrucción que se le dé se guarda literal junto a los resultados.
+
+**Regla para los tres:** se pide transcripción literal. Lo que devuelvan se guarda sin corregir, aunque agreguen formato o texto que no está en la imagen. Un texto que ninguna otra herramienta vio se cuenta como posible invención.
+
+## 14.6 Paquete aleatorio de 20 convocatorias
+
+**Todas las herramientas trabajan con el mismo paquete.** Se sortea una sola vez y no se cambia.
+
+1. Leer la columna D de las dos hojas y armar la lista completa: número de convocatoria, enlace, hoja y fila.
+2. Quitar solo las filas sin enlace. Los números repetidos se conservan si tienen enlaces distintos. Se esperan unos 7.659 enlaces; si el total es distinto, se anota.
+3. Ordenar la lista por hoja y fila, para que el sorteo se pueda repetir.
+4. Sortear con la semilla fijada aquí, antes de ver la lista:
+
+```python
+import random
+def sortear(lista, semilla=20261230):
+    orden = list(lista)
+    random.Random(semilla).shuffle(orden)
+    return orden            # el paquete son los primeros 20 que se puedan abrir
+```
+
+5. Descargar en ese orden hasta tener 20 PDF. Si un enlace no abre o no es un PDF, se anota con su motivo y entra el siguiente del sorteo.
+6. Guardar `paquete/lista.csv` con: posición en el sorteo, número, enlace, hoja, fila, archivo y huella SHA-256.
+7. No se reemplaza ningún documento por ser antiguo, difícil, escaneado o de otro formato. Tampoco se repite el sorteo si el resultado no gusta.
+
+**Qué puede pasar con el azar:** el paquete puede traer pocos escaneados, o ninguno. Se informa cuántos salieron. Si no alcanzan para medir esa ruta, se le dice a Javier; no se agregan escaneados a mano ni se simulan.
+
+## 14.7 Pruebas individuales
+
+Origen: Diseño.
+
+### Qué lee cada herramienta
+- **Por cuadro:** en los documentos donde se ubican las 22 cabeceras. Todos los lectores reciben los mismos recortes.
+- **Por página completa:** en los 20 documentos, incluidos los de otro formato. `recorte.py` y `lectura.py` están hechos para el formato U.FT.05.007.013, versión 2.0. Si se detienen con otro formato, se registra como resultado y el documento sigue en la prueba por página.
+
+### Contra qué se compara
+
+| Referencia | Dónde sirve | Límite |
+|---|---|---|
+| Textos conocidos del formato: 18 para ajustar y 19 para comprobar | Documentos con el formato conocido, digitales o escaneados | No mide el contenido variable |
+| Texto interno del PDF | Documentos digitales | Puede incluir texto que no se ve. Solo califica |
+| Revisión de Javier | Contenido variable de los escaneados | No hay referencia automática. Se le entrega una lista de diferencias con su recorte |
+
+El acuerdo entre dos herramientas no es una referencia: pueden equivocarse igual.
+
+### Qué se mide
+
+| Tipo de herramienta | Medidas |
+|---|---|
+| Metadatos | Documentos leídos, si distingue digital de escaneado, diferencias entre herramientas y tiempo |
+| Imagen y cuadros | Cabeceras y cuadros ubicados, tinta que queda fuera de los cuadros, documentos detenidos y tiempo |
+| OCR y modelos de visión | Cuadros exactos; aciertos por tipo de texto (cabeceras, números y fechas, texto corto, texto largo, correos y enlaces); palabras faltantes y palabras inventadas por página; textos de verificación acertados; fallos, tiempo y memoria |
+| Haiku | Lo mismo, más tokens por llamada, por documento y por recorte |
+
+"Exacto" ignora solo saltos de línea y espacios repetidos. Los resultados de digitales y escaneados se informan **siempre por separado**.
+
+### Reglas de ejecución
+- Cada lectura se guarda completa con herramienta, configuración, documento, página o cuadro, texto y tiempo.
+- Las herramientas se corren una a la vez, para que los tiempos se puedan comparar.
+- El ajuste de cada herramienta se elige solo con los 18 textos de calibración, nunca con los de verificación.
+- El trabajo guarda avance por documento, de modo que una interrupción no obliga a empezar de cero.
+
+## 14.8 Pruebas de combinación
+
+Origen: Diseño. **No requieren volver a leer:** se calculan con las lecturas guardadas de todas las configuraciones.
+
+| Combinación | Qué responde |
+|---|---|
+| OpenCV o img2table, con cada OCR | Con qué recortes lee mejor cada uno |
+| Resolución de 200, 300 o 400, con cada OCR | Cuánta calidad se gana y cuánto tiempo cuesta |
+| Dos OCR: las 6 parejas | Cuánto se resuelve sin gastar tokens |
+| Un OCR y un modelo de visión local: las 8 parejas | Si dan una segunda fuente a los escaneados |
+| Los dos modelos de visión locales | Si se equivocan igual o distinto |
+| Tres lectores distintos | Cuánto mejora una tercera lectura y cuánto tiempo agrega |
+| Cualquiera de las anteriores más Haiku en los cuadros sin acuerdo | Consumo real de cada camino |
+
+Las variantes que cambian la imagen (resolución o recortes) sí necesitan su propia lectura, y se hacen en las pruebas individuales. Para no multiplicar el tiempo, las resoluciones de 200 y 400 y los recortes de img2table se corren solo con los OCR.
+
+**Medidas de cada combinación**
+1. Cuadros en que coinciden y es correcto.
+2. **Cuadros en que coinciden y es incorrecto.** Es la más importante: son errores que nadie revisaría.
+3. Cuadros sin acuerdo, que pasarían a Haiku o a revisión.
+4. Tiempo total por documento.
+5. Tokens de Haiku por documento.
+
+## 14.9 Trabajo autónomo y entrega
+
+**Mientras trabaja, la sesión no pregunta.** Aplica estas reglas:
+
+| Situación | Qué hace |
+|---|---|
+| Una herramienta no instala o falla | Dos intentos. Si sigue fallando, anota el error exacto y continúa con las demás. No la reemplaza por otra |
+| Una herramienta supera el límite B | La detiene, conserva lo leído e informa cuántos documentos alcanzó |
+| Haiku llega al límite A | Lo detiene e informa cuántos recortes alcanzó |
+| Un documento detiene un programa | Lo anota y sigue con el siguiente |
+| Hace falta algo que no está en 14.2 | No lo hace. Lo deja en la lista de pendientes y sigue con lo demás |
+
+**Dónde queda todo:** en `~/pruebas_pdf_convocatoria/`, fuera del repositorio.
+
+```
+paquete/       los 20 PDF y lista.csv
+lecturas/      lecturas completas por herramienta y configuración
+resultados/    tablas de medidas e informe
+programas/     programas de la prueba
+```
+
+**Informe final para Javier**
+1. Al inicio, lo que falló, lo que no se corrió y lo que quedó incompleto.
+2. Composición del paquete: años, formatos, digitales y escaneados.
+3. Tabla de cada herramienta por separado.
+4. Tabla de combinaciones.
+5. Consumo de Haiku.
+6. Lista de diferencias que Javier debe revisar, con su recorte.
+7. Qué datos hay para decidir las rutas, sin decidirlas.
+
+Al entregar el informe, la sesión se detiene. Subir programas o informe al repositorio, cargar datos o definir rutas requiere una orden nueva.
+
+## 14.10 Fuentes de estas instrucciones
+
+| Tema | Fuente |
+|---|---|
+| PaddleOCR-VL: procesador, Python, parámetros | `https://www.paddleocr.ai/v3.3.2/en/version3.x/pipeline_usage/PaddleOCR-VL.html` |
+| PaddleOCR-VL: versiones recientes | `https://paddlepaddle.github.io/PaddleX/3.7/en/pipeline_usage/tutorials/ocr_pipelines/PaddleOCR-VL.html` |
+| PaddleOCR-VL: advertencia sobre el procesador | `https://paddlepaddle.github.io/PaddleX/3.3/en/pipeline_usage/tutorials/ocr_pipelines/PaddleOCR-VL.html` |
+| GLM-OCR | `https://github.com/zai-org/GLM-OCR` y `https://ollama.com/library/glm-ocr` |
+| Ollama: instalación y lectura de imágenes | `https://docs.ollama.com/linux` y `https://docs.ollama.com/api/generate` |
+| img2table | `https://pypi.org/project/img2table` |
+| Claude Code: instalación y WSL 2 | `https://code.claude.com/docs/en/overview` y `https://code.claude.com/docs/en/desktop-wsl` |
+| Claude Code: modo automático | `https://code.claude.com/docs/en/permission-modes` |
+| Versiones y errores conocidos de los OCR | Pruebas de este chat |
 
 ---
 
