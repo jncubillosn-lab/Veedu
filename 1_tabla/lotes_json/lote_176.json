@@ -1,0 +1,526 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0576",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de pregrado en Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0575",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Carrera Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0574",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de alguno de los programas de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales y/o de la Facultad de Ciencias Humanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales",
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "alguno de los programas de pregrado",
+              "texto_original": "alguno de los programas de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0573",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la Facultad de Enfermería sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Enfermería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0572",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN INGENIERÍA ELÉCTRICA O ELECTRÓNICA DE 8º SEMESTRE EN ADELANTE.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "DE 8º SEMESTRE EN ADELANTE",
+              "texto_original": "DE 8º SEMESTRE EN ADELANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0571",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN INGENIERÍA CIVIL DE 8º SEMESTRE EN ADELANTE.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "DE 8º SEMESTRE EN ADELANTE",
+              "texto_original": "DE 8º SEMESTRE EN ADELANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0570",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del área de derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "área de derecho",
+              "texto_original": "del área de derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0569",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN INGENIERÍA MECATRÓNICA DE 8º SEMESTRE EN ADELANTE.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "DE 8º SEMESTRE EN ADELANTE",
+              "texto_original": "DE 8º SEMESTRE EN ADELANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0568",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del posgrado Maestría en Ingeniería Analítica con perfil en investigación y capacidad de procesamiento y análisis de grandes volúmenes de información clínica, cognitiva y demográfica. Debe contar con habilidades en el desarrollo de modelos analíticos para la caracterización y parametrización de muestras de pacientes con Alzheimer, permitiendo la identificación de tendencias, segmentación de la población y generación de insights relevantes para la investigación. Se requiere conocimiento en técnicas de análisis de datos, modelado estadístico y manejo de herramientas de análisis que optimicen la interpretación de la información en el aplicativo virtual del Test de Evaluación Cognitiva de Montreal (MoCA), contribuyendo a la toma de decisiones en el ámbito clínico y científico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería Analítica",
+              "texto_original": "Maestría en Ingeniería Analítica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "perfil en investigación y capacidad de procesamiento y análisis de grandes volúmenes de información clínica, cognitiva y demográfica",
+              "texto_original": "perfil en investigación y capacidad de procesamiento y análisis de grandes volúmenes de información clínica, cognitiva y demográfica"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades en el desarrollo de modelos analíticos para la caracterización y parametrización de muestras de pacientes con Alzheimer",
+              "texto_original": "habilidades en el desarrollo de modelos analíticos para la caracterización y parametrización de muestras de pacientes con Alzheimer"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "técnicas de análisis de datos, modelado estadístico y manejo de herramientas de análisis que optimicen la interpretación de la información en el aplicativo virtual del Test de Evaluación Cognitiva de Montreal (MoCA)",
+              "texto_original": "conocimiento en técnicas de análisis de datos, modelado estadístico y manejo de herramientas de análisis que optimicen la interpretación de la información en el aplicativo virtual del Test de Evaluación Cognitiva de Montreal (MoCA)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0567",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Administración de Sistemas Informáticos de la Sede Manizales (UNAL) con conocimientos en frontend y backend, capaz de crear interfaces intuitivas y optimizadas utilizando HTML, CSS, JavaScript y frameworks modernos como React, y Vue.js, así como desarrollar y gestionar la lógica del servidor. Debe contar con habilidades para la colaboración interdisciplinaria, traduciendo requerimientos en soluciones funcionales, además de conocimientos en infraestructura en la nube, contenedores y seguridad, garantizando la escalabilidad y disponibilidad del sistema. Se espera que tenga capacidad para el mantenimiento y soporte técnico, asegurando la estabilidad y mejora continua del aplicativo MoCA.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Manizales"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Administración de Sistemas Informáticos",
+              "texto_original": "Estudiante de Administración de Sistemas Informáticos"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos en frontend y backend",
+              "texto_original": "con conocimientos en frontend y backend"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades para la colaboración interdisciplinaria",
+              "texto_original": "habilidades para la colaboración interdisciplinaria"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos en infraestructura en la nube, contenedores y seguridad",
+              "texto_original": "conocimientos en infraestructura en la nube, contenedores y seguridad"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "capacidad para el mantenimiento y soporte técnico",
+              "texto_original": "capacidad para el mantenimiento y soporte técnico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0566",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de Ingeniería Mecatrónica de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Ingeniería",
+              "texto_original": "de la Facultad de Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0565",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de posgrado de la Universidad Nacional de Colombia, Bogotá",
+          "abierto_a_todos": "Ser estudiante de posgrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0564",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0563",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería de sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de sistemas",
+              "texto_original": "Ingeniería de sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0562",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Ciencias Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Ciencias Biología",
+              "texto_original": "Doctorado en Ciencias Biología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0561",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado especialización en estructuras o maestría en estructuras.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "especialización en estructuras o maestría en estructuras",
+              "texto_original": "especialización en estructuras o maestría en estructuras"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0560",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de la Facultad de Artes / Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes",
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0559",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante Pregrado en Derecho, ciencia política, sociología o geografía (HABILITANTE)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Ciencia Política",
+            "Sociología",
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "HABILITANTE",
+              "texto_original": "(HABILITANTE)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0558",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de Diseño gráfico o Artes Visuales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Artes Visuales",
+              "texto_original": "Artes Visuales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0557",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de la carrera Artes Plásticas, Diseño Gráfico y/o Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas",
+            "Diseño Gráfico",
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0556",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en Ciencias Agrarias con énfasis en fitopatología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en Ciencias Agrarias",
+              "texto_original": "maestría en Ciencias Agrarias"
+            },
+            {
+              "tipo": "otro",
+              "valor": "énfasis en fitopatología",
+              "texto_original": "con énfasis en fitopatología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0555",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería de sistemas y computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0554",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0553",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0552",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
