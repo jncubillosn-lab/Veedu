@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1678",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la carrera de Trabajo Social de la Universidad Nacional de Colombia. Haber sido admitido al PEAMA - Sumapaz mediante el programa Jóvenes a la U, de la línea de admisión especial PEAMA- Sumapaz y estar en etapa inicial del PEAMA-Sumapaz.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado de la carrera de Trabajo Social de la Universidad Nacional de Colombia. Haber sido admitido al PEAMA - Sumapaz mediante el programa Jóvenes a la U, de la línea de admisión especial PEAMA- Sumapaz y estar en etapa inicial del PEAMA-Sumapaz.",
+              "texto_original": "Estudiante activo de pregrado de la carrera de Trabajo Social de la Universidad Nacional de Colombia. Haber sido admitido al PEAMA - Sumapaz mediante el programa Jóvenes a la U, de la línea de admisión especial PEAMA- Sumapaz y estar en etapa inicial del PEAMA-Sumapaz."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1677",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante con 80% o más en avance de carrera (Pregrado en Enfermería)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante con 80% o más en avance de carrera (Pregrado en Enfermería)",
+              "texto_original": "Estudiante con 80% o más en avance de carrera (Pregrado en Enfermería)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1676",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Economía con avance superior al 75%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Economía con avance superior al 75%",
+              "texto_original": "Estudiante de Economía con avance superior al 75%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1675",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Arquitectura con avance inferior al 50%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Arquitectura con avance inferior al 50%.",
+              "texto_original": "Estudiante de Arquitectura con avance inferior al 50%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1674",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Geología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Geología.",
+              "texto_original": "Estudiante de pregrado de Geología."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1673",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de carrera de Diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia de carrera de Diseño gráfico",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de carrera de Diseño gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1672",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de Filosofía con un avance en el plan de estudios mínimo del 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado de Filosofía con un avance en el plan de estudios mínimo del 60%",
+              "texto_original": "Estudiante del pregrado de Filosofía con un avance en el plan de estudios mínimo del 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1671",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de algún programa relacionado del sector agropecuario",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia de algún programa relacionado del sector agropecuario",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de algún programa relacionado del sector agropecuario"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1670",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado en Farmacia de la Facultad de Ciencias de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del pregrado en Farmacia de la Facultad de Ciencias de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante activo del pregrado en Farmacia de la Facultad de Ciencias de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1669",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ciencias Humanas",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1668",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo del programa Ingeniería Agronómica",
+              "texto_original": "Ser estudiante activo del programa Ingeniería Agronómica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1667",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Hábitat",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Maestría en Hábitat",
+              "texto_original": "Estudiante de la Maestría en Hábitat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1666",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado Análisis de Incertidumbre en Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado Análisis de Incertidumbre en Ingeniería Civil",
+              "texto_original": "Haber cursado Análisis de Incertidumbre en Ingeniería Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1665",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado del programa de Ingeniería Agrícola de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 85% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado del programa de Ingeniería Agrícola de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 85% de su programa académico.",
+              "texto_original": "Estudiante de Pregrado del programa de Ingeniería Agrícola de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 85% de su programa académico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1664",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de carrera de Filología e idioma-inglés con 70% de avance del plan curricular.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de carrera de Filología e idioma-inglés con 70% de avance del plan curricular.",
+              "texto_original": "Ser estudiante activo de carrera de Filología e idioma-inglés con 70% de avance del plan curricular."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1663",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Geografía, con un avance mínimo de carrera del 40%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Geografía, con un avance mínimo de carrera del 40%",
+              "texto_original": "Estudiante de Geografía, con un avance mínimo de carrera del 40%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1662",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado de la Universidad Nacional de Colombia Haber cursado el curso de contexto DE SERRAT A LOS BEE GEES: MÚSICA POPULAR, CULTURA Y SOCIEDAD EN LOS AÑOS SETENTA 2026870 con el profesor Egberto Bermúdez y haber obtenido una nota igual o superior a 4,5.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de pregrado de la Universidad Nacional de Colombia Haber cursado el curso de contexto DE SERRAT A LOS BEE GEES: MÚSICA POPULAR, CULTURA Y SOCIEDAD EN LOS AÑOS SETENTA 2026870 con el profesor Egberto Bermúdez y haber obtenido una nota igual o superior a 4,5.",
+              "texto_original": "Ser estudiante activo de pregrado de la Universidad Nacional de Colombia Haber cursado el curso de contexto DE SERRAT A LOS BEE GEES: MÚSICA POPULAR, CULTURA Y SOCIEDAD EN LOS AÑOS SETENTA 2026870 con el profesor Egberto Bermúdez y haber obtenido una nota igual o superior a 4,5."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1661",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de farmacia",
+              "texto_original": "Estudiante de la carrera de farmacia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1660",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de algún programa de pregrado de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de algún programa de pregrado de la Facultad de Ciencias Humanas",
+              "texto_original": "Ser estudiante de algún programa de pregrado de la Facultad de Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1659",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de algún programa de pregrado de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de algún programa de pregrado de la Facultad de Ciencias Humanas",
+              "texto_original": "Ser estudiante de algún programa de pregrado de la Facultad de Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1658",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado de la Sede Bogotá, con avance igual o superior al 60% en su formación académica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo/a de pregrado de la Sede Bogotá, con avance igual o superior al 60% en su formación académica.",
+              "texto_original": "Estudiante activo/a de pregrado de la Sede Bogotá, con avance igual o superior al 60% en su formación académica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1657",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la carrera de medicina de la Universidad Nacional de Colombia. Haber sido admitido al programa Jóvenes a la U, de la línea de admisión especial PEAMA- Sumapaz de Jóvenes a la U.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado de la carrera de medicina de la Universidad Nacional de Colombia. Haber sido admitido al programa Jóvenes a la U, de la línea de admisión especial PEAMA- Sumapaz de Jóvenes a la U.",
+              "texto_original": "Estudiante activo de pregrado de la carrera de medicina de la Universidad Nacional de Colombia. Haber sido admitido al programa Jóvenes a la U, de la línea de admisión especial PEAMA- Sumapaz de Jóvenes a la U."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1656",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de posgrado de la Facultad de Ciencias Humanas (se priorizará programas afines con las actividades del Proyecto: Maestría en Psicología, Maestría Trabajo Social, Especialización en Acción sin Daño y Construcción de paz, etc.) 2. Título de pregrado en Ciencias Humanas y Sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo/a de posgrado de la Facultad de Ciencias Humanas (se priorizará programas afines con las actividades del Proyecto: Maestría en Psicología, Maestría Trabajo Social, Especialización en Acción sin Daño y Construcción de paz, etc.) 2. Título de pregrado en Ciencias Humanas y Sociales",
+              "texto_original": "Estudiante activo/a de posgrado de la Facultad de Ciencias Humanas (se priorizará programas afines con las actividades del Proyecto: Maestría en Psicología, Maestría Trabajo Social, Especialización en Acción sin Daño y Construcción de paz, etc.) 2. Título de pregrado en Ciencias Humanas y Sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1655",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado en sociología, antropología, derecho, ciencia política o afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado en sociología, antropología, derecho, ciencia política o afines",
+              "texto_original": "Estudiantes de pregrado en sociología, antropología, derecho, ciencia política o afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1654",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
