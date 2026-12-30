@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1578",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de posgrado de la Facultad de Artes o de la Facultad de Ciencias Humanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de posgrado de la Facultad de Artes o de la Facultad de Ciencias Humanas.",
+              "texto_original": "Estudiante activo de posgrado de la Facultad de Artes o de la Facultad de Ciencias Humanas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1577",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado de la facultad de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de pregrado de la facultad de Artes.",
+              "texto_original": "Ser estudiante activo de pregrado de la facultad de Artes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1576",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de carrera de Filología e idioma-inglés con 70% de avance del plan curricular.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de carrera de Filología e idioma-inglés con 70% de avance del plan curricular.",
+              "texto_original": "Ser estudiante activo de carrera de Filología e idioma-inglés con 70% de avance del plan curricular."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1575",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Eléctrica o Electrónica de 8o semestre en adelante.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Eléctrica o Electrónica de 8o semestre en adelante.",
+              "texto_original": "Estudiante de pregrado en Eléctrica o Electrónica de 8o semestre en adelante."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1574",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Mecatrónica de 8o semestre en adelante.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería Mecatrónica de 8o semestre en adelante.",
+              "texto_original": "Estudiante de pregrado en Ingeniería Mecatrónica de 8o semestre en adelante."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1573",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Civil de 8o semestre en adelante.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería Civil de 8o semestre en adelante.",
+              "texto_original": "Estudiante de pregrado en Ingeniería Civil de 8o semestre en adelante."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1572",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Química de 8o semestre en adelante.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería Química de 8o semestre en adelante.",
+              "texto_original": "Estudiante de pregrado en Ingeniería Química de 8o semestre en adelante."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1571",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en arquitectura",
+              "texto_original": "Estudiante de pregrado en arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1570",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Enfermería que hayan aprobado mínimo el 80 % del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Enfermería que hayan aprobado mínimo el 80 % del plan de estudios",
+              "texto_original": "Estudiante de la carrera de Enfermería que hayan aprobado mínimo el 80 % del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1569",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Filología e Idiomas (Inglés, Francés y Alemán) que hayan aprobado mínimo el 40 % del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Filología e Idiomas (Inglés, Francés y Alemán) que hayan aprobado mínimo el 40 % del plan de estudios",
+              "texto_original": "Estudiante de la carrera de Filología e Idiomas (Inglés, Francés y Alemán) que hayan aprobado mínimo el 40 % del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1568",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: estudiante de la Maestría en Administración",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: estudiante de la Maestría en Administración",
+              "texto_original": "Área de formación o programa curricular: estudiante de la Maestría en Administración"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1567",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado profesional en Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado profesional en Ingeniería Civil",
+              "texto_original": "Estudiante de posgrado profesional en Ingeniería Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1566",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado profesional en arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado profesional en arquitectura",
+              "texto_original": "Estudiante de posgrado profesional en arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1565",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en Ingeniería de la sede Bogotá de la Universidad Nacional de Colombia con experiencia en actividades de prototipado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría en Ingeniería de la sede Bogotá de la Universidad Nacional de Colombia con experiencia en actividades de prototipado.",
+              "texto_original": "Estudiante de maestría en Ingeniería de la sede Bogotá de la Universidad Nacional de Colombia con experiencia en actividades de prototipado."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1564",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar matriculado en la maestría en ingeniería - Recursos Hidráulicos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estar matriculado en la maestría en ingeniería - Recursos Hidráulicos.",
+              "texto_original": "Estar matriculado en la maestría en ingeniería - Recursos Hidráulicos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1563",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar matriculado en la maestría en ingeniería - Recursos Hidráulicos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estar matriculado en la maestría en ingeniería - Recursos Hidráulicos.",
+              "texto_original": "Estar matriculado en la maestría en ingeniería - Recursos Hidráulicos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1562",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería.",
+              "texto_original": "Estudiante de Pregrado en Ingeniería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1561",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN FARMACIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE PREGRADO EN FARMACIA",
+              "texto_original": "ESTUDIANTE DE PREGRADO EN FARMACIA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1560",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado Con experiencia y conocimientos en artes escénicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado Con experiencia y conocimientos en artes escénicas",
+              "texto_original": "Estudiante de posgrado Con experiencia y conocimientos en artes escénicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1559",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1558",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Construcción que haya cursado \"Estructuras\" , “Técnicas Constructivas” y “Materiales”.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Construcción que haya cursado \"Estructuras\" , “Técnicas Constructivas” y “Materiales”.",
+              "texto_original": "Estudiante de Maestría en Construcción que haya cursado \"Estructuras\" , “Técnicas Constructivas” y “Materiales”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1557",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería electrónica que haya cursado \"electrónica análoga\" y \"señales y sistemas\"",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería electrónica que haya cursado \"electrónica análoga\" y \"señales y sistemas\"",
+              "texto_original": "Estudiante de Ingeniería electrónica que haya cursado \"electrónica análoga\" y \"señales y sistemas\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1556",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de primer o segundo semestre de un programa de maestría o doctorado de formación profesional Químico Farmacéutico o Químico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de primer o segundo semestre de un programa de maestría o doctorado de formación profesional Químico Farmacéutico o Químico.",
+              "texto_original": "Estudiante de primer o segundo semestre de un programa de maestría o doctorado de formación profesional Químico Farmacéutico o Químico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1555",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Artes Plásticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de Artes Plásticas",
+              "texto_original": "Estudiante del programa de Artes Plásticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1554",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Especialización del Departamento de Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Especialización del Departamento de Derecho.",
+              "texto_original": "Estudiante de Especialización del Departamento de Derecho."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
