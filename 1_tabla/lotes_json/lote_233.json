@@ -1,0 +1,522 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1853",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería CIVIL",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de ingeniería CIVIL",
+              "texto_original": "Estudiante de ingeniería CIVIL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1852",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en Ingeniería Eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado en Ingeniería Eléctrica",
+              "texto_original": "Estudiante activo de pregrado en Ingeniería Eléctrica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1851",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cine y televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de cine y televisión",
+              "texto_original": "Estudiante de pregrado de cine y televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1850",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante mujer del pregrado de Matemáticas de la sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante mujer del pregrado de Matemáticas de la sede Bogotá",
+              "texto_original": "Ser estudiante mujer del pregrado de Matemáticas de la sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1849",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de enfermería",
+              "texto_original": "Estudiante de pregrado de enfermería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1848",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de enfermería",
+              "texto_original": "Estudiante de pregrado de enfermería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1847",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado Con experiencia en trabajo de apoyo a grupos de investigación (Preferiblemente de Enfermería)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrado Con experiencia en trabajo de apoyo a grupos de investigación (Preferiblemente de Enfermería)",
+              "texto_original": "Estudiante de Posgrado Con experiencia en trabajo de apoyo a grupos de investigación (Preferiblemente de Enfermería)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1846",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingenieria mecanica mecatronica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de ingenieria mecanica mecatronica",
+              "texto_original": "Estudiante de pregrado de ingenieria mecanica mecatronica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1845",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar cursando el programa de Música Instrumental Soportar participación previa en las actividades relacionadas con la convocatoria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estar cursando el programa de Música Instrumental Soportar participación previa en las actividades relacionadas con la convocatoria",
+              "texto_original": "Estar cursando el programa de Música Instrumental Soportar participación previa en las actividades relacionadas con la convocatoria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1844",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de postgrado o maestría de la Facultad de Derecho, Ciencias Políticas y Sociales de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de postgrado o maestría de la Facultad de Derecho, Ciencias Políticas y Sociales de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante de postgrado o maestría de la Facultad de Derecho, Ciencias Políticas y Sociales de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1843",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la Facultad de Enfermería sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Enfermería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de la Facultad de Enfermería sede Bogotá",
+              "texto_original": "Estudiante de Pregrado de la Facultad de Enfermería sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1842",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado en sociología, antropología, derecho, ciencia política o afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado en sociología, antropología, derecho, ciencia política o afines",
+              "texto_original": "Estudiantes de pregrado en sociología, antropología, derecho, ciencia política o afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1841",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante De pregrado de ingeniería de sistemas e industrial o medicina veterinaria con un avance de carrera inferior al 30%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante De pregrado de ingeniería de sistemas e industrial o medicina veterinaria con un avance de carrera inferior al 30%",
+              "texto_original": "Estudiante De pregrado de ingeniería de sistemas e industrial o medicina veterinaria con un avance de carrera inferior al 30%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1840",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Un estudiante de pregrado en Español y Filología Clásica o Lingüística. 2. Un estudiante de pregrado en Diseño Gráfico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Un estudiante de pregrado en Español y Filología Clásica o Lingüística. 2. Un estudiante de pregrado en Diseño Gráfico.",
+              "texto_original": "Un estudiante de pregrado en Español y Filología Clásica o Lingüística. 2. Un estudiante de pregrado en Diseño Gráfico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1839",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1838",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la Sede Bogotá del programa de Administración de empresas - Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado de la Sede Bogotá del programa de Administración de empresas - Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante de pregrado de la Sede Bogotá del programa de Administración de empresas - Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1837",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Facultad de Ciencias Económicas de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Facultad de Ciencias Económicas de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Facultad de Ciencias Económicas de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1836",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de Trabajo social, Psicología, Sociología, Antropología con un avance igual o superior al 50% de su programa académico en la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de Trabajo social, Psicología, Sociología, Antropología con un avance igual o superior al 50% de su programa académico en la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de posgrado de Trabajo social, Psicología, Sociología, Antropología con un avance igual o superior al 50% de su programa académico en la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1835",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Industrial de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Diseño Industrial de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de Diseño Industrial de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1834",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de administración de empresas, economía, contaduría o ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado de administración de empresas, economía, contaduría o ingeniería industrial",
+              "texto_original": "Estudiantes de pregrado de administración de empresas, economía, contaduría o ingeniería industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1833",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la Sede Bogotá del programa de Administración de empresas - Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado de la Sede Bogotá del programa de Administración de empresas - Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante de pregrado de la Sede Bogotá del programa de Administración de empresas - Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1832",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica electrónica con un avance de carrera entre el 60 y 80 %",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de ingeniería eléctrica electrónica con un avance de carrera entre el 60 y 80 %",
+              "texto_original": "Estudiante de pregrado de ingeniería eléctrica electrónica con un avance de carrera entre el 60 y 80 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1831",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado el 70% del programa académico de diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado el 70% del programa académico de diseño gráfico",
+              "texto_original": "Haber cursado el 70% del programa académico de diseño gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1830",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado el 60% de las asignaturas de su plan de estudio de cine y televisión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado el 60% de las asignaturas de su plan de estudio de cine y televisión.",
+              "texto_original": "Haber cursado y aprobado el 60% de las asignaturas de su plan de estudio de cine y televisión."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1829",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de Diseño Gráfico, Diseño Industrial, Artes Plásticas o Cine y Televisión de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado de Diseño Gráfico, Diseño Industrial, Artes Plásticas o Cine y Televisión de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante activo de pregrado de Diseño Gráfico, Diseño Industrial, Artes Plásticas o Cine y Televisión de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
