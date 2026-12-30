@@ -1,0 +1,496 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C1400",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Administración de Empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1399",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ciencia Política que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Ciencia Política.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como mínimo el 70% del plan de estudios",
+              "texto_original": "que haya cursado y aprobado como mínimo el 70% del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Ciencia Política",
+              "texto_original": "o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1398",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de pregrado de Psicología. Haber cursado y aprobado como mínimo el 70% del plan de estudios del Programa Curricular de Psicología. Manejo de herramientas informáticas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como mínimo el 70% del plan de estudios",
+              "texto_original": "Haber cursado y aprobado como mínimo el 70% del plan de estudios"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Manejo de herramientas informáticas",
+              "texto_original": "Manejo de herramientas informáticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1397",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales o de otras Facultades de la Universidad Nacional de Colombia que haya cursado y aprobado un Programa Curricular de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales. Conocimiento de la malla curricular de pregrado en Ciencia Política y/o Derecho, así como de la normativa general de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado y aprobado un Programa Curricular de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales",
+              "texto_original": "que haya cursado y aprobado un Programa Curricular de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Conocimiento de la malla curricular de pregrado en Ciencia Política y/o Derecho, así como de la normativa general de la Universidad Nacional de Colombia",
+              "texto_original": "Conocimiento de la malla curricular de pregrado en Ciencia Política y/o Derecho, así como de la normativa general de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1396",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1395",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales que haya cursado y aprobado como mínimo el 70% del plan de estudios del respectivo programa curricular, o de otras Facultades en la modalidad de doble titulación cuyo primer Programa haya sido de la Facultad de Derecho, Ciencias Políticas y Sociales. Conocimiento de la malla curricular de pregrado en Derecho y Ciencia Política, así como de la normativa general de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como mínimo el 70% del plan de estudios del respectivo programa curricular",
+              "texto_original": "que haya cursado y aprobado como mínimo el 70% del plan de estudios del respectivo programa curricular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o de otras Facultades en la modalidad de doble titulación cuyo primer Programa haya sido de la Facultad de Derecho, Ciencias Políticas y Sociales",
+              "texto_original": "o de otras Facultades en la modalidad de doble titulación cuyo primer Programa haya sido de la Facultad de Derecho, Ciencias Políticas y Sociales"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Conocimiento de la malla curricular de pregrado en Derecho y Ciencia Política, así como de la normativa general de la Universidad Nacional de Colombia",
+              "texto_original": "Conocimiento de la malla curricular de pregrado en Derecho y Ciencia Política, así como de la normativa general de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1394",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1393",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Derecho o de Ciencias Políticas y sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Ciencias Políticas y Sociales"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1392",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de Ingeniería de sistemas de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1391",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1390",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de especialización en: 1. Derecho Constitucional o 2. Instituciones Jurídico Procesales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Especialización en Derecho Constitucional",
+            "Especialización en Instituciones Jurídico Procesales"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1389",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1388",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Agrícola o Ingeniería Civil de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agrícola",
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1387",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas.",
+          "abierto_a_todos": "Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1386",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería.",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Ingeniería",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1385",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular actual de formación en Ciencias Sociales y/o Humanidades.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular actual de formación en Ciencias Sociales y/o Humanidades",
+              "texto_original": "Área de formación o programa curricular actual de formación en Ciencias Sociales y/o Humanidades"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1384",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del pregrado en Ciencia Política de la Universidad Nacional de Colombia, sede Bogotá, que tenga un avance de carrera mayor al 50% en su programa curricular y un promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 3.0.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor al 50% en su programa curricular",
+              "texto_original": "que tenga un avance de carrera mayor al 50% en su programa curricular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "un promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 3.0",
+              "texto_original": "un promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 3.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1383",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "7 estudiantes activos de pregrado en Filología e Idiomas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filología e Idiomas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "7",
+              "texto_original": "7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1382",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Activo de posgrado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1381",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado",
+              "texto_original": "Tener la calidad de estudiante de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1380",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado",
+              "texto_original": "Tener la calidad de estudiante de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1379",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1378",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de de la Maestría en derecho penal",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Derecho Penal"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1377",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de especialización Instituciones jurídico penales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Especialización en Instituciones Jurídico Penales"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1376",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de los programas de Ingeniería agronómica o ingeniería agrícola de la sede Palmira",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Palmira"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica",
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
