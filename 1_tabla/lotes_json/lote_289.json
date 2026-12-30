@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0448",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Artes plásticas, Diseño industrial, Diseño gráfico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Artes plásticas, Diseño industrial, Diseño gráfico.",
+              "texto_original": "Artes plásticas, Diseño industrial, Diseño gráfico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0447",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Farmacia",
+              "texto_original": "Estudiante de Farmacia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0446",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "3 estudiantes: Inglés",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "3 estudiantes: Inglés",
+              "texto_original": "3 estudiantes: Inglés"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0445",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de psicología, con un avance en la carrera superior al 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de psicología, con un avance en la carrera superior al 60%",
+              "texto_original": "Estudiante de psicología, con un avance en la carrera superior al 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0444",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ciencias Agrarias, énfasis Fitopatología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en Ciencias Agrarias, énfasis Fitopatología",
+              "texto_original": "Estudiante de posgrado en Ciencias Agrarias, énfasis Fitopatología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0443",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Matemáticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Matemáticas",
+              "texto_original": "Estudiante de pregrado en Matemáticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0442",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener conocimientos en la asignatura modelación estática",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener conocimientos en la asignatura modelación estática",
+              "texto_original": "Tener conocimientos en la asignatura modelación estática"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0441",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener conocimientos en la asignatura Economía Política II",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener conocimientos en la asignatura Economía Política II",
+              "texto_original": "Tener conocimientos en la asignatura Economía Política II"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0440",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ARQUITECTURA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ARQUITECTURA",
+              "texto_original": "ARQUITECTURA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0439",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Mecánica , mecatrónica, o eléctrica y electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Mecánica , mecatrónica, o eléctrica y electrónica",
+              "texto_original": "Estudiante de Ingeniería Mecánica , mecatrónica, o eléctrica y electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0438",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado del programa de Ingeniería Agrícola de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 85% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado del programa de Ingeniería Agrícola de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 85% de su programa académico.",
+              "texto_original": "Estudiante de Pregrado del programa de Ingeniería Agrícola de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 85% de su programa académico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0437",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de cualquier programa de pregrado de la Universidad Nacional de Colombia (sede Bogotá).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de cualquier programa de pregrado de la Universidad Nacional de Colombia (sede Bogotá).",
+              "texto_original": "Estudiante de cualquier programa de pregrado de la Universidad Nacional de Colombia (sede Bogotá)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0436",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería civil y agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de ingeniería civil y agrícola",
+              "texto_original": "Estudiante de ingeniería civil y agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0435",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ARQUITECTURA DE LA VIVIENDA, ARQUITECTURA, que demuestren interés en los procesos académicos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ARQUITECTURA DE LA VIVIENDA, ARQUITECTURA, que demuestren interés en los procesos académicos.",
+              "texto_original": "ARQUITECTURA DE LA VIVIENDA, ARQUITECTURA, que demuestren interés en los procesos académicos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0434",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0433",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado en Artes Plásticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del pregrado en Artes Plásticas",
+              "texto_original": "Estudiante activo del pregrado en Artes Plásticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0432",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Diseño gráfico",
+              "texto_original": "Estudiante de Diseño gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0431",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Mecatrónica de la Universidad Nacional de Colombia, con experiencia en manufactura aditiva de materiales cerámicos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Mecatrónica de la Universidad Nacional de Colombia, con experiencia en manufactura aditiva de materiales cerámicos.",
+              "texto_original": "Estudiante de pregrado de Ingeniería Mecatrónica de la Universidad Nacional de Colombia, con experiencia en manufactura aditiva de materiales cerámicos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0430",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Terapia Ocupacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Terapia Ocupacional",
+              "texto_original": "Estudiante de pregrado en Terapia Ocupacional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0429",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Psicología de últimos semestres, que tenga experiencia en práctica psicológica profesional hospitalaria.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Psicología de últimos semestres, que tenga experiencia en práctica psicológica profesional hospitalaria.",
+              "texto_original": "Estudiante de pregrado en Psicología de últimos semestres, que tenga experiencia en práctica psicológica profesional hospitalaria."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0428",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa de Diseño Industrial",
+              "texto_original": "Estudiante activo del programa de Diseño Industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0427",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de Diseño Industrial y/o Artes Plásticas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado de Diseño Industrial y/o Artes Plásticas.",
+              "texto_original": "Estudiante del pregrado de Diseño Industrial y/o Artes Plásticas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0426",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Fisioterapia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Fisioterapia",
+              "texto_original": "Estudiante de pregrado en Fisioterapia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0425",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas de Admisión PAES o PEAMA.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas de Admisión PAES o PEAMA.",
+              "texto_original": "Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas de Admisión PAES o PEAMA."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0424",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, con experiencia en el manejo de lenguajes de programación Python y Javascript, preferiblemente con conocimiento en NodeJS y/o ReactJS, análisis y diseño de sistemas de información.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, con experiencia en el manejo de lenguajes de programación Python y Javascript, preferiblemente con conocimiento en NodeJS y/o ReactJS, análisis y diseño de sistemas de información.",
+              "texto_original": "Estudiante de pregrado de Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, con experiencia en el manejo de lenguajes de programación Python y Javascript, preferiblemente con conocimiento en NodeJS y/o ReactJS, análisis y diseño de sistemas de información."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
