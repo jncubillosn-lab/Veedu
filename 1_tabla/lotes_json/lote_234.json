@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1828",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Química: Debe estar cursando al menos el octavo semestre del programa.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería Química: Debe estar cursando al menos el octavo semestre del programa.",
+              "texto_original": "Estudiante de pregrado en Ingeniería Química: Debe estar cursando al menos el octavo semestre del programa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1827",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en Enfermería con profundización en oncología o Doctorado en Enfermería con énfasis en el área de oncología, con un porcentaje de avance igual o mayor al 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría en Enfermería con profundización en oncología o Doctorado en Enfermería con énfasis en el área de oncología, con un porcentaje de avance igual o mayor al 60%",
+              "texto_original": "Estudiante de maestría en Enfermería con profundización en oncología o Doctorado en Enfermería con énfasis en el área de oncología, con un porcentaje de avance igual o mayor al 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1826",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Enfermería de 8va matrícula en adelante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Enfermería de 8va matrícula en adelante",
+              "texto_original": "Estudiante de Enfermería de 8va matrícula en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1825",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Facultad de Ciencias, de los programas de Maestría en Actuaría y Finanzas o Maestría en Ciencias – Matemáticas o Maestría en Ciencias – Matemática Aplicada.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrado de la Facultad de Ciencias, de los programas de Maestría en Actuaría y Finanzas o Maestría en Ciencias – Matemáticas o Maestría en Ciencias – Matemática Aplicada.",
+              "texto_original": "Estudiante de Posgrado de la Facultad de Ciencias, de los programas de Maestría en Actuaría y Finanzas o Maestría en Ciencias – Matemáticas o Maestría en Ciencias – Matemática Aplicada."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1824",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de carrera de Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia de carrera de Medicina Veterinaria",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de carrera de Medicina Veterinaria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1823",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes o Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Facultad de Artes o Ciencias Humanas",
+              "texto_original": "Estudiante de la Facultad de Artes o Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1822",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en algún programa de Ciencias Humanas con un porcentaje de avance mayor al 60%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en algún programa de Ciencias Humanas con un porcentaje de avance mayor al 60%.",
+              "texto_original": "Estudiante de Pregrado en algún programa de Ciencias Humanas con un porcentaje de avance mayor al 60%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1821",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa curricular de Geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa curricular de Geología",
+              "texto_original": "Estudiante activo del programa curricular de Geología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1820",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado del programa de estadística con avance mayor al 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado del programa de estadística con avance mayor al 70%.",
+              "texto_original": "Estudiante de Pregrado del programa de estadística con avance mayor al 70%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1819",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa curricular de geología y estar cursando como mínimo octavo semestre",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa curricular de geología y estar cursando como mínimo octavo semestre",
+              "texto_original": "Estudiante activo del programa curricular de geología y estar cursando como mínimo octavo semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1818",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa curricular de Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa curricular de Enfermería",
+              "texto_original": "Programa curricular de Enfermería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1817",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa Curricular de pregrado en Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del Programa Curricular de pregrado en Cine y Televisión",
+              "texto_original": "Estudiante del Programa Curricular de pregrado en Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1816",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Eléctrica y Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería Eléctrica y Electrónica",
+              "texto_original": "Estudiante de pregrado en Ingeniería Eléctrica y Electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1815",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante De pregrado de diseño industrial con un avance de carrera entre el 50 % y el 80 %",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante De pregrado de diseño industrial con un avance de carrera entre el 50 % y el 80 %",
+              "texto_original": "Estudiante De pregrado de diseño industrial con un avance de carrera entre el 50 % y el 80 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1814",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de geología o geofísica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de geología o geofísica",
+              "texto_original": "Estudiante de posgrado de geología o geofísica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1813",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado o estar cursando la asignatura Métodos Geofísicos (2015502) Haber cursado la asignatura Fundamentación geofísica (2015499)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado o estar cursando la asignatura Métodos Geofísicos (2015502) Haber cursado la asignatura Fundamentación geofísica (2015499)",
+              "texto_original": "Haber cursado o estar cursando la asignatura Métodos Geofísicos (2015502) Haber cursado la asignatura Fundamentación geofísica (2015499)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1812",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa curricular de geología, estar como mínimo en tercer semestre y máximo en sexto semestre, haber aprobado mineralogía y haber visto o estar cursando mineralogía óptica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa curricular de geología, estar como mínimo en tercer semestre y máximo en sexto semestre, haber aprobado mineralogía y haber visto o estar cursando mineralogía óptica.",
+              "texto_original": "Estudiante activo del programa curricular de geología, estar como mínimo en tercer semestre y máximo en sexto semestre, haber aprobado mineralogía y haber visto o estar cursando mineralogía óptica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1811",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la facultad de enfermería sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la facultad de enfermería sede Bogotá",
+              "texto_original": "Estudiante de pregrado de la facultad de enfermería sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1810",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de ingeniería Mecatrónica, sistemas y computación, y electrónica . Conocimientos en programación en C# y Unity preferiblemente certificado. Experiencia en el manejo de plataformas de VR como Oculus Comprensión de los principios de la realidad virtual y diseño de experiencias inmersivas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de ingeniería Mecatrónica, sistemas y computación, y electrónica . Conocimientos en programación en C# y Unity preferiblemente certificado. Experiencia en el manejo de plataformas de VR como Oculus Comprensión de los principios de la realidad virtual y diseño de experiencias inmersivas",
+              "texto_original": "Tener la calidad de estudiante de pregrado de ingeniería Mecatrónica, sistemas y computación, y electrónica . Conocimientos en programación en C# y Unity preferiblemente certificado. Experiencia en el manejo de plataformas de VR como Oculus Comprensión de los principios de la realidad virtual y diseño de experiencias inmersivas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1809",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular en: Administración de empresas Ingeniería Administrativa Ingeniería Industrial Economía Ciencia Política Derecho Contaduría Pública Estudios Literarios Filologías Historia Ingeniería de Sistemas y Computación Lingüística Psicología Sociología Trabajo Social Antropología Geografía Gestión Cultural y Comunicativa Estadística Administración de Sistemas Informáticos Ciencias de la Computación Ingeniería de Sistemas e Informática Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular en: Administración de empresas Ingeniería Administrativa Ingeniería Industrial Economía Ciencia Política Derecho Contaduría Pública Estudios Literarios Filologías Historia Ingeniería de Sistemas y Computación Lingüística Psicología Sociología Trabajo Social Antropología Geografía Gestión Cultural y Comunicativa Estadística Administración de Sistemas Informáticos Ciencias de la Computación Ingeniería de Sistemas e Informática Diseño Industrial",
+              "texto_original": "Área de formación o programa curricular en: Administración de empresas Ingeniería Administrativa Ingeniería Industrial Economía Ciencia Política Derecho Contaduría Pública Estudios Literarios Filologías Historia Ingeniería de Sistemas y Computación Lingüística Psicología Sociología Trabajo Social Antropología Geografía Gestión Cultural y Comunicativa Estadística Administración de Sistemas Informáticos Ciencias de la Computación Ingeniería de Sistemas e Informática Diseño Industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1808",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Química: Debe estar cursando al menos el octavo semestre del programa.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería Química: Debe estar cursando al menos el octavo semestre del programa.",
+              "texto_original": "Estudiante de pregrado en Ingeniería Química: Debe estar cursando al menos el octavo semestre del programa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1807",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la Facultad de Ingeniería Admitido por programa de admisión PAES-PEAMA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de la Facultad de Ingeniería Admitido por programa de admisión PAES-PEAMA",
+              "texto_original": "Estudiante de Pregrado de la Facultad de Ingeniería Admitido por programa de admisión PAES-PEAMA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1806",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Química.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería Química.",
+              "texto_original": "Estudiante de pregrado en Ingeniería Química."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1805",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado Ingeniería Agricola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado Ingeniería Agricola",
+              "texto_original": "Estudiante de pregrado Ingeniería Agricola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1804",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado en Artes Plásticas, Diseño Gráfico y/o Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante auxiliar de pregrado en Artes Plásticas, Diseño Gráfico y/o Cine y Televisión",
+              "texto_original": "Estudiante auxiliar de pregrado en Artes Plásticas, Diseño Gráfico y/o Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

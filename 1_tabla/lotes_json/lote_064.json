@@ -1,0 +1,482 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0875",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional, estudiante de posgrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "estudiante de posgrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional",
+              "texto_original": "Profesional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0874",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de alguno de los Posgrados de la Facultad de Derecho, Ciencias Políticas y Sociales de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Tener la calidad de estudiante de alguno de los Posgrados",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0873",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Economía de la sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0872",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado del programa de Ingeniería Agronómica de la Facultad de Ciencias Agrarias.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Agrarias"
+          ],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0871",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0870",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Egresado del programa de Economía, que actualmente esté cursando la Maestría en Medio Ambiente y Desarrollo en el IDEA sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Egresado",
+              "texto_original": "Egresado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que actualmente esté cursando la Maestría en Medio Ambiente y Desarrollo en el IDEA sede Bogotá",
+              "texto_original": "que actualmente esté cursando la Maestría en Medio Ambiente y Desarrollo en el IDEA sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0869",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Tener un Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 3.5.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 3.5",
+              "texto_original": "Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0868",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Pregrado en Ingeniería",
+              "texto_original": "Estudiante de Pregrado en Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0867",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0866",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería eléctrica y/o electrónica y/o mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0865",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ZOOTECNIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0864",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en ingeniería química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0863",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con avance de carrera más del 70% de carrera de ingeniería eléctrica y/o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 70% de carrera",
+              "texto_original": "avance de carrera más del 70% de carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0862",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Ser estudiante de la Facultad de Ciencias Humanas, preferible de Antropología o Sociología, de la Universidad Nacional de Colombia, sede Bogotá, que tenga un avance de carrera mayor al 70% en su programa curricular y un promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 4.0",
+          "abierto_a_todos": "Ser estudiante de la Facultad de Ciencias Humanas",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferible de Antropología o Sociología",
+              "texto_original": "preferible de Antropología o Sociología"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mayor al 70% en su programa curricular",
+              "texto_original": "avance de carrera mayor al 70% en su programa curricular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 4.0",
+              "texto_original": "promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0861",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Abogado con tarjeta profesional.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Abogado con tarjeta profesional",
+              "texto_original": "Abogado con tarjeta profesional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0860",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Especialización en Estudios de Género",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Especialización en Estudios de Género"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0859",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de pregrado en Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0858",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en construcción",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Construcción"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0857",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "* Pregrado de Ingeniería Agronómica o Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica",
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0856",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "* Pregrado de biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0855",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0854",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE PREGRADO MÍNIMO 9 SEMESTRE DE DISEÑO GRÁFICO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo 9 semestre",
+              "texto_original": "MÍNIMO 9 SEMESTRE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0853",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0852",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del Programas de pregrado de la Facultad de Ingeniería, Ciencias o del Departamento de Lenguas Extranjeras de la Facultad de Ciencias Humanas, con un avance igual o superior al 70% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería",
+            "Facultad de Ciencias",
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Departamento de Lenguas Extranjeras",
+              "texto_original": "del Departamento de Lenguas Extranjeras"
+            },
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 70% de su programa académico",
+              "texto_original": "con un avance igual o superior al 70% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0851",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

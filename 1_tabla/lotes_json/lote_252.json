@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1375",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Civil",
+              "texto_original": "Estudiante de Ingeniería Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1374",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la carrera de cine y televisión de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la carrera de cine y televisión de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de pregrado de la carrera de cine y televisión de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1373",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Contaduría Pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 80%",
+              "texto_original": "Estudiante de Contaduría Pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1372",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de los programas de administración de empresas, ingeniería industrial, ingeniería de sistemas, estadística.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de los programas de administración de empresas, ingeniería industrial, ingeniería de sistemas, estadística.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de los programas de administración de empresas, ingeniería industrial, ingeniería de sistemas, estadística."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1371",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de ingeniería eléctrica o electrónica",
+              "texto_original": "Estudiante de ingeniería eléctrica o electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1370",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería electrónica que haya cursado \"electrónica análoga\" y \"señales y sistemas\"",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería electrónica que haya cursado \"electrónica análoga\" y \"señales y sistemas\"",
+              "texto_original": "Estudiante de Ingeniería electrónica que haya cursado \"electrónica análoga\" y \"señales y sistemas\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1369",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Cine y Televisión que haya cursado las asignaturas «Taller de producción y realización V» y «Arte sonoro».",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Cine y Televisión que haya cursado las asignaturas «Taller de producción y realización V» y «Arte sonoro».",
+              "texto_original": "Estudiante de Cine y Televisión que haya cursado las asignaturas «Taller de producción y realización V» y «Arte sonoro»."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1368",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la maestría en Ingeniería - Estructuras. Conocimientos en el área de materiales de construcción.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la maestría en Ingeniería - Estructuras. Conocimientos en el área de materiales de construcción.",
+              "texto_original": "Estudiante de posgrado de la maestría en Ingeniería - Estructuras. Conocimientos en el área de materiales de construcción."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1367",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de odontología de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de odontología de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de odontología de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1366",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado programa Mecánica y Mecatrónica Experiencia en apoyo administrativo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante pregrado programa Mecánica y Mecatrónica Experiencia en apoyo administrativo",
+              "texto_original": "Estudiante pregrado programa Mecánica y Mecatrónica Experiencia en apoyo administrativo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1365",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Agronómica con un avance en la carrera mayor al 70%, con experiencia en campo en el establecimiento de parcelas experimentales, experiencia en ensayos para la determinación de Límites Máximos de residuos de pesticidas y conocimiento de BPAs y BPLs. Con disponibilidad de 8 horas diarias del 19 al 20 de junio.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería Agronómica con un avance en la carrera mayor al 70%, con experiencia en campo en el establecimiento de parcelas experimentales, experiencia en ensayos para la determinación de Límites Máximos de residuos de pesticidas y conocimiento de BPAs y BPLs. Con disponibilidad de 8 horas diarias del 19 al 20 de junio.",
+              "texto_original": "Estudiante de pregrado en Ingeniería Agronómica con un avance en la carrera mayor al 70%, con experiencia en campo en el establecimiento de parcelas experimentales, experiencia en ensayos para la determinación de Límites Máximos de residuos de pesticidas y conocimiento de BPAs y BPLs. Con disponibilidad de 8 horas diarias del 19 al 20 de junio."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1364",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado en Diseño Gráfico o Cine y Televisión de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado en Diseño Gráfico o Cine y Televisión de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado en Diseño Gráfico o Cine y Televisión de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1363",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia. *Haber ingresado por el programa PEAMA - Sede Tumaco.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia. *Haber ingresado por el programa PEAMA - Sede Tumaco.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia. *Haber ingresado por el programa PEAMA - Sede Tumaco."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1362",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado en Trabajo Social de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado en Trabajo Social de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado en Trabajo Social de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1361",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado en Ciencias Políticas de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado en Ciencias Políticas de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado en Ciencias Políticas de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1360",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado de ingeniería eléctrica o electrónica",
+              "texto_original": "Estudiante del pregrado de ingeniería eléctrica o electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1359",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado en derecho de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado en derecho de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado en derecho de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1358",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Química o Agrícola.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Química o Agrícola.",
+              "texto_original": "Estudiante de Ingeniería Química o Agrícola."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1357",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia del programa de Trabajo social y/o Lingüística y/o Psicología y/o Sociología y/o Antropología. Con un avance igual o superior al 50% de su programa académico en la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la Universidad Nacional de Colombia del programa de Trabajo social y/o Lingüística y/o Psicología y/o Sociología y/o Antropología. Con un avance igual o superior al 50% de su programa académico en la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia del programa de Trabajo social y/o Lingüística y/o Psicología y/o Sociología y/o Antropología. Con un avance igual o superior al 50% de su programa académico en la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1356",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "\"Estudiante de posgrado de Trabajo social, Psicología,Sociología, Antropología con un avance igual o superior al 50% de su programa académico en la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "\"Estudiante de posgrado de Trabajo social, Psicología,Sociología, Antropología con un avance igual o superior al 50% de su programa académico en la Universidad Nacional de Colombia.",
+              "texto_original": "\"Estudiante de posgrado de Trabajo social, Psicología,Sociología, Antropología con un avance igual o superior al 50% de su programa académico en la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1355",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de Trabajo Social, Psicología, Sociología, Antropología con un avance igual o superior al 50% de su programa académico en la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de Trabajo Social, Psicología, Sociología, Antropología con un avance igual o superior al 50% de su programa académico en la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de posgrado de Trabajo Social, Psicología, Sociología, Antropología con un avance igual o superior al 50% de su programa académico en la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1354",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de Trabajo social, Psicología, Sociología, Antropología con un avance igual o superior al 50% de su programa académico en la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de Trabajo social, Psicología, Sociología, Antropología con un avance igual o superior al 50% de su programa académico en la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de posgrado de Trabajo social, Psicología, Sociología, Antropología con un avance igual o superior al 50% de su programa académico en la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1353",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de Doctorado de la Facultad de Derecho, Ciencias Políticas y Sociales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de Doctorado de la Facultad de Derecho, Ciencias Políticas y Sociales.",
+              "texto_original": "Ser estudiante de Doctorado de la Facultad de Derecho, Ciencias Políticas y Sociales."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1352",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo del programa de Ingeniería Mecánica",
+              "texto_original": "Ser estudiante activo del programa de Ingeniería Mecánica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1351",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "haber cursado y terminado los estudios de Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "haber cursado y terminado los estudios de Psicología",
+              "texto_original": "haber cursado y terminado los estudios de Psicología"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

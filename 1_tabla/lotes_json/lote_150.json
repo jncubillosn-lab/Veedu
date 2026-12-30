@@ -1,0 +1,529 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1228",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo programa de pregrado en Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Arquitectura",
+              "texto_original": "Arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1227",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener un avance de carrera mayor del 10% en los programas de postgrado: Maestría en Medio Ambiente y Desarrollo, Maestría de Estudios Latinoamericanos u otros postgrados en que hayan realizado algunos de los siguientes cursos: “Retos del Antropoceno: Justicia ambiental y política ecológica” y /o “Cartografías de los conflictos socioambientales en el Caribe: Ecología Política e Historia Ambiental”, y / o “Pensamiento Ambiental Latinoamericano”, y/o “Cultura, Ambiente y Sociedad”.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor del 10%",
+              "texto_original": "Tener un avance de carrera mayor del 10%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Medio Ambiente y Desarrollo",
+              "texto_original": "Maestría en Medio Ambiente y Desarrollo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría de Estudios Latinoamericanos",
+              "texto_original": "Maestría de Estudios Latinoamericanos"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Retos del Antropoceno: Justicia ambiental y política ecológica",
+              "texto_original": "Retos del Antropoceno: Justicia ambiental y política ecológica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Cartografías de los conflictos socioambientales en el Caribe: Ecología Política e Historia Ambiental",
+              "texto_original": "Cartografías de los conflictos socioambientales en el Caribe: Ecología Política e Historia Ambiental"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Pensamiento Ambiental Latinoamericano",
+              "texto_original": "Pensamiento Ambiental Latinoamericano"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Cultura, Ambiente y Sociedad",
+              "texto_original": "Cultura, Ambiente y Sociedad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1226",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de los programas de Psicología, Economía o Ingeniería de Sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Psicología",
+              "texto_original": "Psicología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1225",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de los programas de Sociología, Antropología y Trabajo social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología",
+            "Trabajo Social"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Antropología",
+              "texto_original": "Antropología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1224",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa curricular de Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1223",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1222",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Trabajo Social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1221",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1220",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Filosofía con un avance cursado del 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filosofía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "60%",
+              "texto_original": "con un avance cursado del 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1219",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Filosofía con un avance cursado del 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filosofía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "60%",
+              "texto_original": "con un avance cursado del 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1218",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "estudiante de ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1217",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes activos del programa de pregrado en Filosofía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filosofía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1216",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ciencias humanas - filología e idiomas francés",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias humanas",
+              "texto_original": "Ciencias humanas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "filología e idiomas francés",
+              "texto_original": "filología e idiomas francés"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1215",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en filología e idiomas – Alemán – ó Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "filología e idiomas – Alemán",
+              "texto_original": "filología e idiomas – Alemán"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería",
+              "texto_original": "ó Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1214",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado ingeniería electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1213",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geografía de la Sede Bogotá con un avance igual o mayor al 60 % en el plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Geografía",
+              "texto_original": "Geografía"
+            },
+            {
+              "tipo": "avance",
+              "valor": "igual o mayor al 60 % en el plan de estudios",
+              "texto_original": "con un avance igual o mayor al 60 % en el plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1212",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1211",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1210",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1209",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en la Especialización en animación con pregrado de la Facultad de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Especialización en animación",
+              "texto_original": "Especialización en animación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1208",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1207",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1206",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Maestría en Recursos Hidráulicos, Maestría en Ingeniería de Sistemas y Computación o, Maestría en Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Recursos Hidráulicos",
+              "texto_original": "Maestría en Recursos Hidráulicos"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería de Sistemas y Computación",
+              "texto_original": "Maestría en Ingeniería de Sistemas y Computación"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería Química",
+              "texto_original": "Maestría en Ingeniería Química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1205",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1204",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Vivienda con porcentaje de avance igual o superior al 45%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Vivienda",
+              "texto_original": "Maestría en Vivienda"
+            },
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 45%",
+              "texto_original": "con porcentaje de avance igual o superior al 45%"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

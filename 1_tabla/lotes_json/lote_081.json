@@ -1,0 +1,497 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0450",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de Ingeniería de sistemas de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de sistemas",
+              "texto_original": "Ingeniería de sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0449",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0448",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado en Física.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0447",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0446",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular de la Carrera de Estadística con mínimo el 50% de avance en el plan de estudio.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "regular",
+              "texto_original": "estudiante regular"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 50%",
+              "texto_original": "con mínimo el 50% de avance en el plan de estudio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0445",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Licenciatura en Filología e Idiomas – inglés que cuente con un nivel de suficiencia mínimo de C1, acreditado mediante certificado de un examen estandarizado reconocido nacional o internacionalmente o reporte de horas de aprendizaje.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Licenciatura en Filología e Idiomas – inglés",
+              "texto_original": "Licenciatura en Filología e Idiomas – inglés"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "nivel de suficiencia mínimo de C1",
+              "texto_original": "que cuente con un nivel de suficiencia mínimo de C1"
+            },
+            {
+              "tipo": "otro",
+              "valor": "acreditado mediante certificado de un examen estandarizado reconocido nacional o internacionalmente o reporte de horas de aprendizaje",
+              "texto_original": "acreditado mediante certificado de un examen estandarizado reconocido nacional o internacionalmente o reporte de horas de aprendizaje"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0444",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "A. Estudiante del pregrado en Psicología o Ciencias de la Computación o Estadística de la Universidad Nacional de Colombia, Sede Bogotá, con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior al 90%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Psicología",
+            "Ciencias de la Computación",
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 90%",
+              "texto_original": "con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior al 90%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0443",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá",
+          "abierto_a_todos": "cualquier programa curricular de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0442",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia, matriculado en el semestre 2026-1S 5 o superior",
+          "abierto_a_todos": "Estudiante de posgrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "matriculado en el semestre 2026-1S 5 o superior",
+              "texto_original": "matriculado en el semestre 2026-1S 5 o superior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0441",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculado en el pregrado en Derecho en el semestre 2026-1S",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en el semestre 2026-1S",
+              "texto_original": "en el semestre 2026-1S"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0440",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de Diseño Gráfico de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0439",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Maestría en Políticas Públicas, Maestría en Comunicación y Medios o Maestría en Gestión Cultural.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Políticas Públicas",
+            "Maestría en Comunicación y Medios",
+            "Maestría en Gestión Cultural"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0438",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "A. Estudiante de posgrado de la Facultad de Ciencias Humanas de la Universidad Nacional de Colombia, sede Bogotá. En caso de encontrarse cursando el primer periodo del programa y no contar aún con avance académico, se tendrá en cuenta que el programa de pregrado sea de la misma Facultad y que el P.A.P.A. sea igual o superior a 4.6.",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "En caso de encontrarse cursando el primer periodo del programa y no contar aún con avance académico",
+              "texto_original": "En caso de encontrarse cursando el primer periodo del programa y no contar aún con avance académico"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que el programa de pregrado sea de la misma Facultad y que el P.A.P.A. sea igual o superior a 4.6",
+              "texto_original": "que el programa de pregrado sea de la misma Facultad y que el P.A.P.A. sea igual o superior a 4.6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0437",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante activo del pregrado en Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0436",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Antropologia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0435",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas o Ciencias de la Computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0434",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0433",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ciencia Política o Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política",
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0432",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0431",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "APROBADO MÍNIMO OCTAVO SEMESTRE DE LA CARRERA - PASANTÍA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "MÍNIMO OCTAVO SEMESTRE",
+              "texto_original": "APROBADO MÍNIMO OCTAVO SEMESTRE DE LA CARRERA"
+            },
+            {
+              "tipo": "otro",
+              "valor": "PASANTÍA",
+              "texto_original": "PASANTÍA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0430",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0429",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Matemáticas, estadistica o Cincias de la Computacion",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas",
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Cincias de la Computacion",
+              "texto_original": "Cincias de la Computacion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0428",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería de Sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0427",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0426",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Cine y Television",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

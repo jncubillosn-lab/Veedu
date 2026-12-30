@@ -1,0 +1,621 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0953",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE LA FACULTAD DE ARTES",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0952",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0951",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0950",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Electrónica con avance de carrera superior al 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 80%",
+              "texto_original": "con avance de carrera superior al 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0949",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Arquitectura",
+              "texto_original": "Estudiante de pregrado en Arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0948",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como mínimo el 70% del plan de estudios",
+              "texto_original": "que haya cursado y aprobado como mínimo el 70% del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0947",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Escuela de artes plásticas y visuales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Escuela de artes plásticas y visuales",
+              "texto_original": "la Escuela de artes plásticas y visuales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0946",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Activo del pregrado en filosofía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filosofía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0945",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0944",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Geografía",
+              "texto_original": "Geografía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0943",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Geografía",
+              "texto_original": "Geografía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0942",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE LA FACULTAD DE ARTES",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0941",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0940",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante con matrícula vigente para el 2025 – I de la Maestría en Medio Ambiente y Desarrollo con porcentaje de avance de carrera de mínimo 50%. 2. Conocimiento y experiencia en el levantamiento de información en campo para diagnósticos ambientales, uso de herramientas SIG, manejo de ArcGIS y dispositivos de geoposicionamiento y toma de coordenadas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Medio Ambiente y Desarrollo",
+              "texto_original": "Maestría en Medio Ambiente y Desarrollo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "matrícula vigente para el 2025 – I",
+              "texto_original": "matrícula vigente para el 2025 – I"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo 50%",
+              "texto_original": "con porcentaje de avance de carrera de mínimo 50%"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "levantamiento de información en campo para diagnósticos ambientales, uso de herramientas SIG, manejo de ArcGIS y dispositivos de geoposicionamiento y toma de coordenadas",
+              "texto_original": "Conocimiento y experiencia en el levantamiento de información en campo para diagnósticos ambientales, uso de herramientas SIG, manejo de ArcGIS y dispositivos de geoposicionamiento y toma de coordenadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0939",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de la Sede Bogotá de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0938",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Medio Ambiente y Desarrollo que haya cursado y aprobado la asignatura Economía Ecológica y de preferencia, las demás asignaturas de la línea de investigación en Economía, Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Medio Ambiente y Desarrollo",
+              "texto_original": "Maestría en Medio Ambiente y Desarrollo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "asignatura Economía Ecológica",
+              "texto_original": "la asignatura Economía Ecológica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "las demás asignaturas de la línea de investigación en Economía, Ambiente y Desarrollo",
+              "texto_original": "las demás asignaturas de la línea de investigación en Economía, Ambiente y Desarrollo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0937",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Ser estudiante de pregrado del Departamento de Geografía 2. Haber cursado mínimo el 60% del plan de estudio 3. Tener disponibilidad los días miércoles y viernes de 7:45 am a 12:15 pm 4. Tener habilidades de comunicación efectiva y orientada al servicio. 5. Que cuente con computador, conexión a internet estable y con todas las herramientas necesarias para el desarrollo de cursos virtuales (cámara y micrófono). 6. Capacidad para seguir instrucciones, actitud y disposición hacia el aprendizaje y mejoramiento de procesos. 7. Conocimiento en el manejo de la suite de office, diferentes herramientas. 8. Con disponibilidad de 12 horas semanales de lunes a viernes. 9. Manejo de softwares: AcGis Desktop, ArcGis Pro y QGIS",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Departamento de Geografía",
+              "texto_original": "Ser estudiante de pregrado del Departamento de Geografía"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Haber cursado mínimo el 60% del plan de estudio",
+              "texto_original": "Haber cursado mínimo el 60% del plan de estudio"
+            },
+            {
+              "tipo": "otro",
+              "valor": "miércoles y viernes de 7:45 am a 12:15 pm",
+              "texto_original": "Tener disponibilidad los días miércoles y viernes de 7:45 am a 12:15 pm"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades de comunicación efectiva y orientada al servicio",
+              "texto_original": "Tener habilidades de comunicación efectiva y orientada al servicio."
+            },
+            {
+              "tipo": "otro",
+              "valor": "Que cuente con computador, conexión a internet estable y con todas las herramientas necesarias para el desarrollo de cursos virtuales (cámara y micrófono)",
+              "texto_original": "5. Que cuente con computador, conexión a internet estable y con todas las herramientas necesarias para el desarrollo de cursos virtuales (cámara y micrófono)."
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "suite de office, diferentes herramientas",
+              "texto_original": "Conocimiento en el manejo de la suite de office, diferentes herramientas."
+            },
+            {
+              "tipo": "cupos",
+              "valor": "12 horas semanales de lunes a viernes",
+              "texto_original": "Con disponibilidad de 12 horas semanales de lunes a viernes."
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Manejo de softwares: AcGis Desktop, ArcGis Pro y QGIS",
+              "texto_original": "Manejo de softwares: AcGis Desktop, ArcGis Pro y QGIS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0936",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Ser estudiante de pregrado del Departamento de Geografía 2. Haber cursado mínimo el 60% del plan de estudio 3. Tener disponibilidad los días miércoles y viernes de 7:45 am a 12:15 pm 4. Tener habilidades de comunicación efectiva y orientada al servicio. 5. Que cuente con computador, conexión a internet estable y con todas las herramientas necesarias para el desarrollo de cursos virtuales (cámara y micrófono). 6. Capacidad para seguir instrucciones, actitud y disposición hacia el aprendizaje y mejoramiento de procesos. 7. Conocimiento en el manejo de la suite de office, diferentes herramientas. 8. Con disponibilidad de 12 horas semanales de lunes a viernes. 9. Manejo de softwares: AcGis Desktop, ArcGis Pro y QGIS",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Departamento de Geografía",
+              "texto_original": "Ser estudiante de pregrado del Departamento de Geografía"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Haber cursado mínimo el 60% del plan de estudio",
+              "texto_original": "Haber cursado mínimo el 60% del plan de estudio"
+            },
+            {
+              "tipo": "otro",
+              "valor": "miércoles y viernes de 7:45 am a 12:15 pm",
+              "texto_original": "Tener disponibilidad los días miércoles y viernes de 7:45 am a 12:15 pm"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades de comunicación efectiva y orientada al servicio",
+              "texto_original": "Tener habilidades de comunicación efectiva y orientada al servicio."
+            },
+            {
+              "tipo": "otro",
+              "valor": "Que cuente con computador, conexión a internet estable y con todas las herramientas necesarias para el desarrollo de cursos virtuales (cámara y micrófono)",
+              "texto_original": "5. Que cuente con computador, conexión a internet estable y con todas las herramientas necesarias para el desarrollo de cursos virtuales (cámara y micrófono)."
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "suite de office, diferentes herramientas",
+              "texto_original": "Conocimiento en el manejo de la suite de office, diferentes herramientas."
+            },
+            {
+              "tipo": "cupos",
+              "valor": "12 horas semanales de lunes a viernes",
+              "texto_original": "Con disponibilidad de 12 horas semanales de lunes a viernes."
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Manejo de softwares: AcGis Desktop, ArcGis Pro y QGIS",
+              "texto_original": "Manejo de softwares: AcGis Desktop, ArcGis Pro y QGIS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0935",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la Facultad de Ciencias ó Ciencias Humanas, con un avance mínimo del 50% en carrera. Es obligatorio asistir a la totalidad de las clases, el martes de 2:00 a 6:00pm. Si alguno de los aspirantes ha visto el curso, este factor podría ser tenido en cuenta.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Humanas",
+              "texto_original": "Ciencias Humanas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 50% en carrera",
+              "texto_original": "con un avance mínimo del 50% en carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "martes de 2:00 a 6:00pm",
+              "texto_original": "el martes de 2:00 a 6:00pm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0934",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0933",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Debe ser estudiante de pregrado de Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Antropología",
+              "texto_original": "Debe ser estudiante de pregrado de Antropología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0932",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de posgrado en física de acuerdo con estos criterios: el estudiante debe tener un PAPA superior a 4. Preferible que hayan sido monitores del curso en semestres anteriores. Aparte de la asistencia a las sesiones (3 horas), deben destinar aproximadamente otro tanto para las tareas de evaluación y 2 más para las notas de clase.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "física",
+              "texto_original": "Estudiantes de posgrado en física"
+            },
+            {
+              "tipo": "avance",
+              "valor": "PAPA superior a 4",
+              "texto_original": "el estudiante debe tener un PAPA superior a 4"
+            },
+            {
+              "tipo": "otro",
+              "valor": "monitores del curso en semestres anteriores",
+              "texto_original": "Preferible que hayan sido monitores del curso en semestres anteriores"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0931",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado en física de acuerdo con estos criterios: el estudiante debe tener un PAPA superior a 3.5, preferiblemente de 4.0 hacia arriba. Preferible que hayan sido monitores del curso en semestres anteriores y que hayan tomado al menos un curso de Mecánica Cuántica. Aparte de la asistencia a las sesiones (3 horas), deben destinar aproximadamente otro tanto para las tareas de evaluación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "PAPA superior a 3.5",
+              "texto_original": "un PAPA superior a 3.5"
+            },
+            {
+              "tipo": "otro",
+              "valor": "monitores del curso en semestres anteriores",
+              "texto_original": "Preferible que hayan sido monitores del curso en semestres anteriores"
+            },
+            {
+              "tipo": "otro",
+              "valor": "curso de Mecánica Cuántica",
+              "texto_original": "que hayan tomado al menos un curso de Mecánica Cuántica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0930",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia, que haya cursado por lo menos dos materias de las ofertadas por el Observatorio Astronómico Nacional. El o la estudiante debe además tener idoneidad en el manejo de instrumentación astronómica y experiencia en actividades de divulgación de la ciencia. El estudiante debe tener disponibilidad de tiempo en el horario de las clases del correspondiente grupo: Grupo 2: Martes y Jueves 11:00 a 13:00",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Observatorio Astronómico Nacional",
+              "texto_original": "que haya cursado por lo menos dos materias de las ofertadas por el Observatorio Astronómico Nacional"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "idoneidad en el manejo de instrumentación astronómica y experiencia en actividades de divulgación de la ciencia",
+              "texto_original": "tener idoneidad en el manejo de instrumentación astronómica y experiencia en actividades de divulgación de la ciencia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Grupo 2: Martes y Jueves 11:00 a 13:00",
+              "texto_original": "Grupo 2: Martes y Jueves 11:00 a 13:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0929",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia, que haya cursado por lo menos dos materias de las ofertadas por el Observatorio Astronómico Nacional. El o la estudiante debe además tener idoneidad en el manejo de instrumentación astronómica y experiencia en actividades de divulgación de la ciencia. El estudiante debe tener disponibilidad de tiempo en el horario de las clases del correspondiente grupo: Grupo 1: Martes y Jueves 11:00 a 13:00",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Observatorio Astronómico Nacional",
+              "texto_original": "que haya cursado por lo menos dos materias de las ofertadas por el Observatorio Astronómico Nacional"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "idoneidad en el manejo de instrumentación astronómica y experiencia en actividades de divulgación de la ciencia",
+              "texto_original": "tener idoneidad en el manejo de instrumentación astronómica y experiencia en actividades de divulgación de la ciencia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Grupo 1: Martes y Jueves 11:00 a 13:00",
+              "texto_original": "Grupo 1: Martes y Jueves 11:00 a 13:00"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

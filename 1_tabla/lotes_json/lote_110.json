@@ -1,0 +1,518 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C2229",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del posgrado Maestría en Conservación del Patrimonio Cultural Inmueble de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Conservación del Patrimonio Cultural Inmueble",
+              "texto_original": "Maestría en Conservación del Patrimonio Cultural Inmueble"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2228",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ADENDA 2025-C2228-2 DEL 14/10/2025 Por la cual se modifica el avance de la carrera quedando así: Estudiante de pregrado con avance de carrera más del 60% de carrera de ingeniería eléctrica y/o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 60%",
+              "texto_original": "avance de carrera más del 60%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "electrónica",
+              "texto_original": "electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2227",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de sociología matriculado en la sede Bogotá, con un porcentaje de avance en su plan de estudios superior a 60%",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior a 60%",
+              "texto_original": "con un porcentaje de avance en su plan de estudios superior a 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2226",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "A. Estudiante de pregrado de los programas curriculares de Diseño Gráfico o Diseño Industrial activo de la Universidad Nacional de Colombia, con porcentaje de avance mayor o igual al 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor o igual al 70%",
+              "texto_original": "con porcentaje de avance mayor o igual al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2225",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante PEAMA de Ciencia Política de la Sede de Bogotá con un porcentaje de avance de su plan de estudios superior al 70%, cuya ciudad de nacimiento sea fuera de Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "PEAMA",
+              "texto_original": "Estudiante PEAMA"
+            },
+            {
+              "tipo": "avance",
+              "valor": "superior al 70%",
+              "texto_original": "con un porcentaje de avance de su plan de estudios superior al 70%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "cuya ciudad de nacimiento sea fuera de Bogotá",
+              "texto_original": "cuya ciudad de nacimiento sea fuera de Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2224",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Administración de empresas, contaduría pública o economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2223",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Administración de empresas, contaduría pública o economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2222",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado, preferiblemente de maestría, de la Universidad Nacional de Colombia, Sede Bogotá.",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente de maestría",
+              "texto_original": "preferiblemente de maestría"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2221",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Derecho o doble titulación con Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "doble titulación con Derecho",
+              "texto_original": "doble titulación con Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2220",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ADENDA 2025-C2220-1 DEL 8/10/2025 Por el cual se modifica el primer ítem del perfil así: Estudiante de pregrado en Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2219",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Doctorado en Biotecnología, Maestría en Biotecnología o Maestría en Microbiología de la Facultad de Ciencias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Biotecnología",
+              "texto_original": "Doctorado en Biotecnología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Biotecnología",
+              "texto_original": "Maestría en Biotecnología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Microbiología",
+              "texto_original": "Maestría en Microbiología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2218",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2217",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2216",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2215",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "A. Estudiante activo de pregrado de los programas curriculares de Sociología, Ciencia Política, Economía o Estadística de la Universidad Nacional de Colombia, con porcentaje de avance mayor o igual al 75%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología",
+            "Ciencia Política",
+            "Economía",
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor o igual al 75%",
+              "texto_original": "con porcentaje de avance mayor o igual al 75%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2214",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Mecánica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2213",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2212",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2211",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2210",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Matematicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2209",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Medicina Veterinaria o de Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria",
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2208",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de los programas de nutrición y dietética, Ingeniería Agrícola, Ingeniería agronómica, Sociología, Trabajo Social, Biología o Antropología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética",
+            "Ingeniería Agronómica",
+            "Sociología",
+            "Trabajo Social",
+            "Biología",
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería Agrícola",
+              "texto_original": "Ingeniería Agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2207",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Matematicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2206",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes activos de programas de Doctorado en Ciencias Humanas y Sociales - 20% Porcentaje de avance en el plan de estudios",
+          "abierto_a_todos": "Estudiantes activos de programas de Doctorado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en Ciencias Humanas y Sociales",
+              "texto_original": "en Ciencias Humanas y Sociales"
+            },
+            {
+              "tipo": "avance",
+              "valor": "20%",
+              "texto_original": "20% Porcentaje de avance en el plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2205",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Doctorado en Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Ciencias Agrarias",
+              "texto_original": "Doctorado en Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

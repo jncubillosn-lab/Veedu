@@ -1,0 +1,562 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0526",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa Curricular de Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0525",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado con P.A.P.A mayor o igual a 4.0, tener; Haber cursado clases de género",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A mayor o igual a 4.0",
+              "texto_original": "P.A.P.A mayor o igual a 4.0"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado clases de género",
+              "texto_original": "Haber cursado clases de género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0524",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado con P.A.P.A mayor o igual a 4.0, tener; Haber cursado clases de género",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A mayor o igual a 4.0",
+              "texto_original": "P.A.P.A mayor o igual a 4.0"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado clases de género",
+              "texto_original": "Haber cursado clases de género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0523",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Avance de carrera igual o mayor a 40%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "Avance de carrera igual o mayor a 40%",
+              "texto_original": "Avance de carrera igual o mayor a 40%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0522",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado mínimo el 40% de avance de un pregrado en Facultad Ciencias Humanas de la Universidad Nacional de Colombia - Tener habilidades de comunicación efectiva y orientada al servicio.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 40% de avance de un pregrado",
+              "texto_original": "Haber cursado mínimo el 40% de avance de un pregrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Facultad Ciencias Humanas",
+              "texto_original": "en Facultad Ciencias Humanas"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades de comunicación efectiva y orientada al servicio",
+              "texto_original": "habilidades de comunicación efectiva y orientada al servicio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0521",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Vincular un (1) estudiante de pregrado en Ingeniería Industrial de la Universidad Nacional de Colombia, para apoyar las actividades del Centro de Investigación y Extensión en divulgación de medios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "un (1) estudiante",
+              "texto_original": "Vincular un (1) estudiante"
+            },
+            {
+              "tipo": "otro",
+              "valor": "actividades del Centro de Investigación y Extensión en divulgación de medios",
+              "texto_original": "para apoyar las actividades del Centro de Investigación y Extensión en divulgación de medios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0520",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Gestión Cultural y Comunicativa de la sede Tumaco.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Tumaco"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Gestión Cultural y Comunicativa",
+              "texto_original": "Gestión Cultural y Comunicativa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0519",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Ingeniería Mecánica de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0518",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de contaduría o administración de empresas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "contaduría",
+              "texto_original": "contaduría"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0517",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0516",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0515",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la maestría de ingeniería industrial y/o de sistemas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría de ingeniería industrial y/o de sistemas",
+              "texto_original": "la maestría de ingeniería industrial y/o de sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0514",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0513",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Psicología, con pregrado en psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Psicología",
+              "texto_original": "Estudiante de Maestría en Psicología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0512",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería sistemas, con avance de más del 70% de la carrera, que haya cursado la asignatura “ESTRUCTURAS DE DATOS” con nota superior a 4.5.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería sistemas",
+              "texto_original": "Ingeniería sistemas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "avance de más del 70% de la carrera",
+              "texto_original": "con avance de más del 70% de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "asignatura “ESTRUCTURAS DE DATOS” con nota superior a 4.5",
+              "texto_original": "la asignatura “ESTRUCTURAS DE DATOS” con nota superior a 4.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0511",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Eléctrica, electrónica, con avance de más del 90% de la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "electrónica",
+              "texto_original": "electrónica"
+            },
+            {
+              "tipo": "avance",
+              "valor": "avance de más del 90% de la carrera",
+              "texto_original": "con avance de más del 90% de la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0510",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser profesional de la salud",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "profesional de la salud",
+              "texto_original": "profesional de la salud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0509",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1 Estudiante de la carrera de farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0508",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Educación Artística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Educación Artística",
+              "texto_original": "Maestría en Educación Artística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0507",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante Pregrado en Derecho - HABILITANTE",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "HABILITANTE",
+              "texto_original": "HABILITANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0506",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Maestría en Arquitectura y/o Maestría en Historia y Teoría del Arte, la Arquitectura y la Ciudad",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Arquitectura",
+              "texto_original": "Maestría en Arquitectura"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Historia y Teoría del Arte, la Arquitectura y la Ciudad",
+              "texto_original": "Maestría en Historia y Teoría del Arte, la Arquitectura y la Ciudad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0505",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pre-grado de la Universidad Nacional de Colombia de la Facultad de Artes, que como mínimo haya cursado el 70% de la carrera de Diseño Gráfico. Con un Promedio Aritmético Ponderado Acumulado – P.A.P.A. mínimo de 4.5",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como mínimo haya cursado el 70% de la carrera",
+              "texto_original": "que como mínimo haya cursado el 70% de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. mínimo de 4.5",
+              "texto_original": "P.A.P.A. mínimo de 4.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0504",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de la Maestría en Diseño de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Diseño",
+              "texto_original": "Maestría en Diseño"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0503",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho. Para los estudiantes de doble titulación, ser egresado(a) del programa de pregrado en Derecho de la Facultad a partir del primer período de 2019.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como mínimo el 70% del plan de estudios",
+              "texto_original": "que haya cursado y aprobado como mínimo el 70% del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "modalidad de doble titulación cuyo primer programa curricular haya sido Derecho",
+              "texto_original": "en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho"
+            },
+            {
+              "tipo": "otro",
+              "valor": "ser egresado(a) del programa de pregrado en Derecho de la Facultad a partir del primer período de 2019",
+              "texto_original": "ser egresado(a) del programa de pregrado en Derecho de la Facultad a partir del primer período de 2019"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0502",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Educación Artística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Educación Artística",
+              "texto_original": "Maestría en Educación Artística"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1023",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ciencias Económicas",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1022",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo del programa Ingeniería Agronómica",
+              "texto_original": "Ser estudiante activo del programa Ingeniería Agronómica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1021",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier programa curricular de la Sede Bogotá con experiencia demostrada en actividades de internacionalización.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de cualquier programa curricular de la Sede Bogotá con experiencia demostrada en actividades de internacionalización.",
+              "texto_original": "Estudiante de pregrado de cualquier programa curricular de la Sede Bogotá con experiencia demostrada en actividades de internacionalización."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1020",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de las Facultades Ciencias Económicas, Enfermería, Ciencias, Ciencias Humanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de las Facultades Ciencias Económicas, Enfermería, Ciencias, Ciencias Humanas.",
+              "texto_original": "Estudiante de pregrado de las Facultades Ciencias Económicas, Enfermería, Ciencias, Ciencias Humanas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1019",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del Programa de Psicología. Con un avance igual o superior al 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del Programa de Psicología. Con un avance igual o superior al 70%.",
+              "texto_original": "Estudiante de pregrado del Programa de Psicología. Con un avance igual o superior al 70%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1018",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Administración de Empresa Con un avance de carrera más del 70% Con experiencia como estudiante auxiliar.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Administración de Empresa Con un avance de carrera más del 70% Con experiencia como estudiante auxiliar.",
+              "texto_original": "Estudiante de la carrera de Administración de Empresa Con un avance de carrera más del 70% Con experiencia como estudiante auxiliar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1017",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular de Cine y Televisión",
+              "texto_original": "Estudiante del programa curricular de Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1016",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del programa Curricular de ingeniería de sistemas de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular del programa Curricular de ingeniería de sistemas de la Universidad Nacional de Colombia.",
+              "texto_original": "Ser estudiante regular del programa Curricular de ingeniería de sistemas de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1015",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Facultad de Ciencias Humanas",
+              "texto_original": "Estudiante de la Facultad de Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1014",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Diseño Gráfico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular de Diseño Gráfico.",
+              "texto_original": "Estudiante del programa curricular de Diseño Gráfico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1013",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública con al menos el 70% de avance en la carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Contaduría Pública con al menos el 70% de avance en la carrera",
+              "texto_original": "Estudiante de Contaduría Pública con al menos el 70% de avance en la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1012",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en estadística",
+              "texto_original": "Estudiante de pregrado en estadística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1011",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ingeniería Química",
+              "texto_original": "Estudiante de Maestría en Ingeniería Química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1010",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería civil, Ingeniería Industrial o Administración de Empresas con un porcentaje de avance de carrera mínimo del 60%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería civil, Ingeniería Industrial o Administración de Empresas con un porcentaje de avance de carrera mínimo del 60%.",
+              "texto_original": "Estudiante de pregrado en Ingeniería civil, Ingeniería Industrial o Administración de Empresas con un porcentaje de avance de carrera mínimo del 60%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1009",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado el equivalente a 50 créditos del programa académico de Estudios Literarios para estudiantes de pregrado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado el equivalente a 50 créditos del programa académico de Estudios Literarios para estudiantes de pregrado",
+              "texto_original": "Haber cursado el equivalente a 50 créditos del programa académico de Estudios Literarios para estudiantes de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1008",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de diseño gráfico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de diseño gráfico.",
+              "texto_original": "Estudiante de diseño gráfico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1007",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Agrícola o Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Agrícola o Civil",
+              "texto_original": "Estudiante de pregrado de Ingeniería Agrícola o Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1006",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Facultad de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrado de la Facultad de Artes.",
+              "texto_original": "Estudiante de Posgrado de la Facultad de Artes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1005",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrado de la Facultad de Artes",
+              "texto_original": "Estudiante de Posgrado de la Facultad de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1004",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 80 en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 80 en el plan de estudios.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 80 en el plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1003",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 80 en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 80 en el plan de estudios.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 80 en el plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1002",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un porcentaje de avance igual o superior al 70 e inferior al 80 en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un porcentaje de avance igual o superior al 70 e inferior al 80 en el plan de estudios.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un porcentaje de avance igual o superior al 70 e inferior al 80 en el plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1001",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 70 e inferior al 80 en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 70 e inferior al 80 en el plan de estudios.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 70 e inferior al 80 en el plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1000",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante en el programa curricular de pregrado en Derecho de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante en el programa curricular de pregrado en Derecho de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante en el programa curricular de pregrado en Derecho de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0999",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría de ingeniería industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría de ingeniería industrial.",
+              "texto_original": "Estudiante de maestría de ingeniería industrial."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

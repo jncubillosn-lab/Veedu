@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0323",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería eléctrica o electrónica",
+              "texto_original": "Estudiante de pregrado en Ingeniería eléctrica o electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0322",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería eléctrica",
+              "texto_original": "Estudiante de pregrado en Ingeniería eléctrica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0321",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ingeniería.",
+              "texto_original": "Estudiante de pregrado en ingeniería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0320",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de sistemas y computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería de sistemas y computación",
+              "texto_original": "Estudiante de pregrado en Ingeniería de sistemas y computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0319",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Cine y Televisión",
+              "texto_original": "Estudiante de Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0318",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería de Sistemas o ingeniería mecatrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas o ingeniería mecatrónica.",
+              "texto_original": "Ingeniería de Sistemas o ingeniería mecatrónica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0317",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Medicina veterinaria que haya cursado y aprobado las materias: Inmunología, biología molecular, bacteriología y micología y preferiblemente Salud pública.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Medicina veterinaria que haya cursado y aprobado las materias: Inmunología, biología molecular, bacteriología y micología y preferiblemente Salud pública.",
+              "texto_original": "Estudiante de pregrado de Medicina veterinaria que haya cursado y aprobado las materias: Inmunología, biología molecular, bacteriología y micología y preferiblemente Salud pública."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0316",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Estadística, Antropología, o de la Facultad de Ciencias Económicas, que haya cursado mínimo el 70% o más de los créditos del plan de estudio.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Estadística, Antropología, o de la Facultad de Ciencias Económicas, que haya cursado mínimo el 70% o más de los créditos del plan de estudio.",
+              "texto_original": "Estudiante de pregrado de Estadística, Antropología, o de la Facultad de Ciencias Económicas, que haya cursado mínimo el 70% o más de los créditos del plan de estudio."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0315",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Doctorado en Salud Pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Salud Pública",
+              "texto_original": "Doctorado en Salud Pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0314",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Posgrado en Geografía de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular del Posgrado en Geografía de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante regular del Posgrado en Geografía de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0313",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa de Ingeniería Mecánica",
+              "texto_original": "Estudiante activo del programa de Ingeniería Mecánica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0312",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado que haya cursado en el pregrado la asignatura Entomología y/o Manejo Integrado de Insectos Plaga aprobada con un puntaje igual o superior a 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado que haya cursado en el pregrado la asignatura Entomología y/o Manejo Integrado de Insectos Plaga aprobada con un puntaje igual o superior a 4.0",
+              "texto_original": "Estudiante de posgrado que haya cursado en el pregrado la asignatura Entomología y/o Manejo Integrado de Insectos Plaga aprobada con un puntaje igual o superior a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0311",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo o admitido a la Maestría en Filosofía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo o admitido a la Maestría en Filosofía",
+              "texto_original": "Estudiante activo o admitido a la Maestría en Filosofía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0310",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ciencias Agrarias (Maestría) que se encuentre mínimo en segunda matrícula (anexar reporte de SIA).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en Ciencias Agrarias (Maestría) que se encuentre mínimo en segunda matrícula (anexar reporte de SIA).",
+              "texto_original": "Estudiante de posgrado en Ciencias Agrarias (Maestría) que se encuentre mínimo en segunda matrícula (anexar reporte de SIA)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0309",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante con pregradro en Economía, Estadistica o Matemáticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante con pregradro en Economía, Estadistica o Matemáticas",
+              "texto_original": "Estudiante con pregradro en Economía, Estadistica o Matemáticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0308",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: Maestría o Doctorado en Ciencias Agrarias - Fitopatología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: Maestría o Doctorado en Ciencias Agrarias - Fitopatología",
+              "texto_original": "Área de formación o programa curricular: Maestría o Doctorado en Ciencias Agrarias - Fitopatología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0307",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de psicología, con un avance en la carrera superior al 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de psicología, con un avance en la carrera superior al 60%",
+              "texto_original": "Estudiante de psicología, con un avance en la carrera superior al 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0306",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular de la Carrera de Historia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular de la Carrera de Historia de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante regular de la Carrera de Historia de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0305",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: Diseño Industrial",
+              "texto_original": "Área de formación o programa curricular: Diseño Industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0304",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería eléctrica o electrónica",
+              "texto_original": "Estudiante de pregrado en Ingeniería eléctrica o electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0303",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Nutrición y Dietética que haya cursado y aprobado mínimo el 85% de las asignaturas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Nutrición y Dietética que haya cursado y aprobado mínimo el 85% de las asignaturas.",
+              "texto_original": "Estudiante de pregrado de Nutrición y Dietética que haya cursado y aprobado mínimo el 85% de las asignaturas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0302",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de primer semestre de Maestría Ciencias Agrarias- Suelos y aguas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de primer semestre de Maestría Ciencias Agrarias- Suelos y aguas",
+              "texto_original": "Estudiante de primer semestre de Maestría Ciencias Agrarias- Suelos y aguas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0301",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular de la Maestría en Historia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular de la Maestría en Historia de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante regular de la Maestría en Historia de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0300",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería eléctrica",
+              "texto_original": "Estudiante de pregrado en Ingeniería eléctrica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0299",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ingeniería.",
+              "texto_original": "Estudiante de pregrado en ingeniería."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1275",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Enfermería, con un avance de carrera igual o mayor al 70% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Enfermería, con un avance de carrera igual o mayor al 70% de su programa académico",
+              "texto_original": "Estudiante de Enfermería, con un avance de carrera igual o mayor al 70% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1274",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Enfermería, con un avance de carrera igual o mayor al 70% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Enfermería, con un avance de carrera igual o mayor al 70% de su programa académico",
+              "texto_original": "Estudiante de Enfermería, con un avance de carrera igual o mayor al 70% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1273",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del Doctorado en Estudios Políticos y Relaciones Internacionales Preferiblemente con formación de pregrado en Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del Doctorado en Estudios Políticos y Relaciones Internacionales Preferiblemente con formación de pregrado en Ciencia Política",
+              "texto_original": "Estudiante activo del Doctorado en Estudios Políticos y Relaciones Internacionales Preferiblemente con formación de pregrado en Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1272",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Contaduría Pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 80%",
+              "texto_original": "Estudiante de Contaduría Pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1271",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en economía",
+              "texto_original": "Estudiante de pregrado en economía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1270",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Contaduría Pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 80%",
+              "texto_original": "Estudiante de Contaduría Pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1269",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Contaduría Pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 80%",
+              "texto_original": "Estudiante de Contaduría Pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1268",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de administración de empresas de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 65%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de administración de empresas de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 65%",
+              "texto_original": "Estudiante de administración de empresas de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 65%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1267",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la carrera de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la carrera de Derecho",
+              "texto_original": "Estudiante de pregrado de la carrera de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1266",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería eléctrica",
+              "texto_original": "Estudiante de pregrado de Ingeniería eléctrica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1265",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería eléctrica",
+              "texto_original": "Estudiante de pregrado de Ingeniería eléctrica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1264",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de últimos semestres del programa de Ingeniería de Sistemas y Computación de la Sede Bogotá de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado de últimos semestres del programa de Ingeniería de Sistemas y Computación de la Sede Bogotá de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante activo de pregrado de últimos semestres del programa de Ingeniería de Sistemas y Computación de la Sede Bogotá de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1263",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión, que haya cursado la asignatura Dirección de Arte, Dirección de Actores I y II Cinefotografía I y II",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular de Cine y Televisión, que haya cursado la asignatura Dirección de Arte, Dirección de Actores I y II Cinefotografía I y II",
+              "texto_original": "Estudiante del programa curricular de Cine y Televisión, que haya cursado la asignatura Dirección de Arte, Dirección de Actores I y II Cinefotografía I y II"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1262",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado de Geografía",
+              "texto_original": "Estudiante del pregrado de Geografía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1261",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de Matemáticas o de Ciencias de la Computación de la sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado de Matemáticas o de Ciencias de la Computación de la sede Bogotá.",
+              "texto_original": "Estudiante del pregrado de Matemáticas o de Ciencias de la Computación de la sede Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1260",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Enfermería de 8va matrícula en adelante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Enfermería de 8va matrícula en adelante",
+              "texto_original": "Estudiante de Enfermería de 8va matrícula en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1259",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Civil",
+              "texto_original": "Estudiante de Ingeniería Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1258",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Química.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Química.",
+              "texto_original": "Estudiante de pregrado de Ingeniería Química."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1257",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Historia y teoría del Arte, la arquitectura y la ciudad",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Historia y teoría del Arte, la arquitectura y la ciudad",
+              "texto_original": "Estudiante de Maestría en Historia y teoría del Arte, la arquitectura y la ciudad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1256",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Cine y Televisión",
+              "texto_original": "Estudiante de Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1255",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Diseño Industrial",
+              "texto_original": "Estudiante de Diseño Industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1254",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en medicina con posgrado en genética humana y conocimientos en neurología clínica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en medicina con posgrado en genética humana y conocimientos en neurología clínica.",
+              "texto_original": "Profesional en medicina con posgrado en genética humana y conocimientos en neurología clínica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1253",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante ACTIVO (A) del posgrado en Maestría en Comunicación y Medios de la Facultad de Ciencias Humanas - Instituto de Estudios en Comunicación y Cultura-IECO de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante ACTIVO (A) del posgrado en Maestría en Comunicación y Medios de la Facultad de Ciencias Humanas - Instituto de Estudios en Comunicación y Cultura-IECO de la Universidad Nacional de Colombia, sede Bogotá.",
+              "texto_original": "Estudiante ACTIVO (A) del posgrado en Maestría en Comunicación y Medios de la Facultad de Ciencias Humanas - Instituto de Estudios en Comunicación y Cultura-IECO de la Universidad Nacional de Colombia, sede Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1252",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Química.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Química.",
+              "texto_original": "Estudiante de pregrado de Ingeniería Química."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1251",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Facultad de ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de ingeniería",
+              "texto_original": "Facultad de ingeniería"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

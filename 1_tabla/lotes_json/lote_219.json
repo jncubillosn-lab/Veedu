@@ -1,0 +1,734 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2210",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Diseño Industrial o Diseño Gráfico. Haber cursado y aprobado por lo menos el 60% del plan de estudios correspondiente.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial",
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en",
+              "texto_original": "Estudiante de pregrado en"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado por lo menos el 60% del plan de estudios correspondiente",
+              "texto_original": "Haber cursado y aprobado por lo menos el 60% del plan de estudios correspondiente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2209",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería o la Facultad de Ciencias. Haber cursado y aprobado mínimo el 15% y máximo el 75% del plan de estudios correspondiente.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería",
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la",
+              "texto_original": "Estudiante de pregrado de la"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado mínimo el 15% y máximo el 75% del plan de estudios correspondiente",
+              "texto_original": "Haber cursado y aprobado mínimo el 15% y máximo el 75% del plan de estudios correspondiente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2208",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Artes Plásticas, Cine y Televisión, Diseño Gráfico o Diseño Industrial. Avance de carrera mayor al 75%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas",
+            "Cine y Televisión",
+            "Diseño Gráfico",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en",
+              "texto_original": "Estudiante de pregrado en"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Avance de carrera mayor al 75%",
+              "texto_original": "Avance de carrera mayor al 75%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2207",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Derecho Porcentaje de avance mínimo de carrera 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Derecho",
+              "texto_original": "Estudiante de Derecho"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Porcentaje de avance mínimo de carrera 80%",
+              "texto_original": "Porcentaje de avance mínimo de carrera 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2203",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de contaduría pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 65%. No tener antecedentes disciplinarios en la Universidad Nacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de contaduría pública de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de contaduría pública de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance de carrera igual o superior al 65%",
+              "texto_original": "con un avance de carrera igual o superior al 65%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "No tener antecedentes disciplinarios en la Universidad Nacional",
+              "texto_original": "No tener antecedentes disciplinarios en la Universidad Nacional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2202",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de contaduría pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 65%. No tener antecedentes disciplinarios en la Universidad Nacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de contaduría pública de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de contaduría pública de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance de carrera igual o superior al 65%",
+              "texto_original": "con un avance de carrera igual o superior al 65%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "No tener antecedentes disciplinarios en la Universidad Nacional",
+              "texto_original": "No tener antecedentes disciplinarios en la Universidad Nacional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2201",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de contaduría pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de contaduría pública de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de contaduría pública de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance de carrera igual o superior al 80%",
+              "texto_original": "con un avance de carrera igual o superior al 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2200",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de la Facultad de Artes, Facultad de Ciencia, Facultad de Ciencias Agrarias, Facultad de Ciencias Humanas, Facultad de Ciencias Económicas, Facultad de Ingeniería, Facultad de Medicina, Facultad de Odontología, Facultad de Enfermería, Facultad de Medicina Veterinaria y de Zootecnia, Facultad de Derecho, Ciencias Políticas y Sociales, con mínimo el 40% de avance en su plan de estudios para apoyar las actividades de comunicación y difusión de los programas de Acompañamiento Académico de la Sede Bogotá que ofrecen sus servicios en la Sala Central de Informática.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado de la Facultad de Artes, Facultad de Ciencia, Facultad de Ciencias Agrarias, Facultad de Ciencias Humanas, Facultad de Ciencias Económicas, Facultad de Ingeniería, Facultad de Medicina, Facultad de Odontología, Facultad de Enfermería, Facultad de Medicina Veterinaria y de Zootecnia, Facultad de Derecho, Ciencias Políticas y Sociales",
+              "texto_original": "Estudiantes de pregrado de la Facultad de Artes, Facultad de Ciencia, Facultad de Ciencias Agrarias, Facultad de Ciencias Humanas, Facultad de Ciencias Económicas, Facultad de Ingeniería, Facultad de Medicina, Facultad de Odontología, Facultad de Enfermería, Facultad de Medicina Veterinaria y de Zootecnia, Facultad de Derecho, Ciencias Políticas y Sociales"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con mínimo el 40% de avance en su plan de estudios",
+              "texto_original": "con mínimo el 40% de avance en su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "para apoyar las actividades de comunicación y difusión de los programas de Acompañamiento Académico de la Sede Bogotá que ofrecen sus servicios en la Sala Central de Informática",
+              "texto_original": "para apoyar las actividades de comunicación y difusión de los programas de Acompañamiento Académico de la Sede Bogotá que ofrecen sus servicios en la Sala Central de Informática"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2199",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes Diseño Gráfico y de Diseño Industrial. Haber cursado y aprobado el 60% o más del plan de estudios de la carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la",
+              "texto_original": "Estudiante de la"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado el 60% o más del plan de estudios de la carrera",
+              "texto_original": "Haber cursado y aprobado el 60% o más del plan de estudios de la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2198",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activa/activo del programa curricular de Gestión Cultural y Comunicativa de la sede Manizales. Tener el 60% o más del plan de estudios aprobado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activa/activo del programa curricular de Gestión Cultural y Comunicativa de la sede Manizales",
+              "texto_original": "Ser estudiante activa/activo del programa curricular de Gestión Cultural y Comunicativa de la sede Manizales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener el 60% o más del plan de estudios aprobado",
+              "texto_original": "Tener el 60% o más del plan de estudios aprobado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2197",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil: 1 (UNO) estudiante del programa curricular de Diseño Industrial con mínimo el 90% de avance en su plan de estudios, que tenga experiencia en acompañamiento académico y/o programas de formación pedagógico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Perfil: 1 (UNO) estudiante del programa curricular de",
+              "texto_original": "Perfil: 1 (UNO) estudiante del programa curricular de"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con mínimo el 90% de avance en su plan de estudios",
+              "texto_original": "con mínimo el 90% de avance en su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que tenga experiencia en acompañamiento académico y/o programas de formación pedagógico",
+              "texto_original": "que tenga experiencia en acompañamiento académico y/o programas de formación pedagógico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2196",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Español y Filología Clásica con mínimo el 90% de avance en su plan de estudios, o que esté cursando doble titulación con algún programa curricular de la Facultad de Ciencias Humanas que tenga experiencia en acompañamiento académico y/o programas de formación pedagógico .",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular de Español y Filología Clásica",
+              "texto_original": "Estudiante del programa curricular de Español y Filología Clásica"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con mínimo el 90% de avance en su plan de estudios",
+              "texto_original": "con mínimo el 90% de avance en su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o que esté cursando doble titulación con algún programa curricular de la Facultad de Ciencias Humanas",
+              "texto_original": "o que esté cursando doble titulación con algún programa curricular de la Facultad de Ciencias Humanas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que tenga experiencia en acompañamiento académico y/o programas de formación pedagógico",
+              "texto_original": "que tenga experiencia en acompañamiento académico y/o programas de formación pedagógico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2195",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ciencias Agrarias, énfasis Fitopatología Formación de pregrado en Ingeniería agronómica Conocimientos en fitopatología, diagnóstico de enfermedades en plantas y técnicas de biología molecular",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en Ciencias Agrarias, énfasis Fitopatología",
+              "texto_original": "Estudiante de posgrado en Ciencias Agrarias, énfasis Fitopatología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Formación de pregrado en Ingeniería agronómica",
+              "texto_original": "Formación de pregrado en Ingeniería agronómica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimientos en fitopatología, diagnóstico de enfermedades en plantas y técnicas de biología molecular",
+              "texto_original": "Conocimientos en fitopatología, diagnóstico de enfermedades en plantas y técnicas de biología molecular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2194",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "\"Estudiante de Ingeniería Mecánica o Mecatrónica. *El estímulo económico por los 18 días de vinculación es de $1.500.000*\" Avance de carrera mínimo de 60% y máximo del 95%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Mecánica o Mecatrónica",
+              "texto_original": "Estudiante de Ingeniería Mecánica o Mecatrónica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "El estímulo económico por los 18 días de vinculación es de $1.500.000",
+              "texto_original": "El estímulo económico por los 18 días de vinculación es de $1.500.000"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Avance de carrera mínimo de 60% y máximo del 95%",
+              "texto_original": "Avance de carrera mínimo de 60% y máximo del 95%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2193",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de pregrado en Ciencia Política o de Derecho Haber cursado y aprobado las asignaturas “Ecologías políticas del Sur”, “Cuerpo y Poder”, y/o “Introducción a la investigación” con la docente Catalina Toro Pérez",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa de pregrado en Ciencia Política o de Derecho",
+              "texto_original": "Estudiante activo del programa de pregrado en Ciencia Política o de Derecho"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado las asignaturas “Ecologías políticas del Sur”, “Cuerpo y Poder”, y/o “Introducción a la investigación” con la docente Catalina Toro Pérez",
+              "texto_original": "Haber cursado y aprobado las asignaturas “Ecologías políticas del Sur”, “Cuerpo y Poder”, y/o “Introducción a la investigación” con la docente Catalina Toro Pérez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2192",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica ó electrónica Avance en créditos del plan de estudios: Igual o mayor al 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de ingeniería eléctrica ó electrónica",
+              "texto_original": "Estudiante de pregrado de ingeniería eléctrica ó electrónica"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Avance en créditos del plan de estudios: Igual o mayor al 70%",
+              "texto_original": "Avance en créditos del plan de estudios: Igual o mayor al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2191",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante del programa de pregrado de Psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de pregrado de",
+              "texto_original": "Estudiante del programa de pregrado de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2190",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Derecho",
+              "texto_original": "Estudiante de pregrado de Derecho"
+            },
+            {
+              "tipo": "avance",
+              "valor": "que haya cursado y aprobado como mínimo el 70% del plan de estudios",
+              "texto_original": "que haya cursado y aprobado como mínimo el 70% del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho",
+              "texto_original": "o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2189",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de los programas de Ciencias de la Universidad Nacional de Colombia en la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado de los programas de Ciencias de la Universidad Nacional de Colombia en la Sede Bogotá",
+              "texto_original": "Estudiantes de pregrado de los programas de Ciencias de la Universidad Nacional de Colombia en la Sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2188",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Conocimientos en síntesis de materiales mediante el método de Pechini Experiencia en materiales de tipo garnet: hexaferrita Habilidad en microscopía refinamiento Rietveld Análisis de imágenes de microscopía electrónica de barrido Composición física mediante técnicas de espectroscopía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Conocimientos en síntesis de materiales mediante el método de Pechini",
+              "texto_original": "Conocimientos en síntesis de materiales mediante el método de Pechini"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Experiencia en materiales de tipo garnet: hexaferrita",
+              "texto_original": "Experiencia en materiales de tipo garnet: hexaferrita"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Habilidad en microscopía refinamiento Rietveld",
+              "texto_original": "Habilidad en microscopía refinamiento Rietveld"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Análisis de imágenes de microscopía electrónica de barrido",
+              "texto_original": "Análisis de imágenes de microscopía electrónica de barrido"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Composición física mediante técnicas de espectroscopía",
+              "texto_original": "Composición física mediante técnicas de espectroscopía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2187",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de ingeniería electrónica Contar con al menos el 60% de avance de carrera o más",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado de ingeniería electrónica",
+              "texto_original": "Estudiante del pregrado de ingeniería electrónica"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Contar con al menos el 60% de avance de carrera o más",
+              "texto_original": "Contar con al menos el 60% de avance de carrera o más"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2186",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería electrónica Avance en la carrera de más del 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de ingeniería electrónica",
+              "texto_original": "Estudiante de ingeniería electrónica"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Avance en la carrera de más del 70%",
+              "texto_original": "Avance en la carrera de más del 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2185",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener habilidades y disposición por la formación docente y buena capacidad comunicativa. 6. Ser puntual en el cumplimiento de los compromisos adquiridos. 7. Preferiblemente haber participado anteriormente en el Grupo de Apoyo a los Cursos Nivelatorios de Lecto-escritura (CNLE), cursos de comunicación oral o escrita o en el desarrollo de habilidades comunicativas del programa GEA (grupos de estudio autónomo)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener habilidades y disposición por la formación docente y buena capacidad comunicativa",
+              "texto_original": "Tener habilidades y disposición por la formación docente y buena capacidad comunicativa"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ser puntual en el cumplimiento de los compromisos adquiridos",
+              "texto_original": "Ser puntual en el cumplimiento de los compromisos adquiridos"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Preferiblemente haber participado anteriormente en el Grupo de Apoyo a los Cursos Nivelatorios de Lecto-escritura (CNLE), cursos de comunicación oral o escrita o en el desarrollo de habilidades comunicativas del programa GEA (grupos de estudio autónomo)",
+              "texto_original": "Preferiblemente haber participado anteriormente en el Grupo de Apoyo a los Cursos Nivelatorios de Lecto-escritura (CNLE), cursos de comunicación oral o escrita o en el desarrollo de habilidades comunicativas del programa GEA (grupos de estudio autónomo)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2184",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier carrera que tenga experiencia o haya pertenecido a las selecciones de Fútbol femenino o masculino de la Universidad Nacional de Colombia o Baloncesto (Está información será constatada con la División de Actividad Física y Deportes).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de cualquier carrera",
+              "texto_original": "Estudiante de pregrado de cualquier carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que tenga experiencia o haya pertenecido a las selecciones de Fútbol femenino o masculino de la Universidad Nacional de Colombia o Baloncesto",
+              "texto_original": "que tenga experiencia o haya pertenecido a las selecciones de Fútbol femenino o masculino de la Universidad Nacional de Colombia o Baloncesto"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Está información será constatada con la División de Actividad Física y Deportes",
+              "texto_original": "Está información será constatada con la División de Actividad Física y Deportes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2183",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "\"Estudiante de pregrado de la Facultad de Ingeniería - Civil Sede Bogotá de la Universidad Nacional de Colombia con un avance igual o superior al 60%.\"",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la",
+              "texto_original": "Estudiante de pregrado de la"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Civil",
+              "texto_original": "Civil"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance igual o superior al 60%",
+              "texto_original": "con un avance igual o superior al 60%"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

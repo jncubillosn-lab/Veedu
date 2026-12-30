@@ -1,0 +1,536 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C2479",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Estadística, Ingeniería Industrial, o de la Facultad de Ciencias Económicas, que haya cursado mínimo el 70% o más de los créditos del plan de estudio.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [
+            "Estadística",
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 70% o más de los créditos del plan de estudio",
+              "texto_original": "que haya cursado mínimo el 70% o más de los créditos del plan de estudio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2478",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado en Filosofía, con un avance cursado del 40%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filosofía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "del 40%",
+              "texto_original": "con un avance cursado del 40%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2477",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Filosofía con un avance del 40%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filosofía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "del 40%",
+              "texto_original": "con un avance del 40%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2476",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Filosofía con un avance cursado del 40%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filosofía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "del 40%",
+              "texto_original": "con un avance cursado del 40%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2475",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado en Filosofía, con un avance cursado del 40%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filosofía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "del 40%",
+              "texto_original": "con un avance cursado del 40%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2474",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "MEDICINA VETERINARIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2473",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de posgrado de la sede Bogotá, con pregrado de economía de la UNAL",
+          "abierto_a_todos": "Estudiante activo de posgrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con pregrado de economía de la UNAL",
+              "texto_original": "con pregrado de economía de la UNAL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2472",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ciencia Política y de de Derecho, ver la descripcion de cada perfil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política",
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ver la descripcion de cada perfil",
+              "texto_original": "ver la descripcion de cada perfil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2471",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la Facultad de Enfermería sede Bogotá.",
+          "abierto_a_todos": "Estudiante de Pregrado de la Facultad de Enfermería",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Enfermería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2470",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Economía o Administración de Empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía",
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2469",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Filología e Idiomas o de otros programas de posgrado o pregrado de la universidad que cumplan con las especificaciones para cada uno de los cinco perfiles deidioma requeridos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Filología e Idiomas",
+              "texto_original": "Filología e Idiomas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de otros programas de posgrado o pregrado de la universidad que cumplan con las especificaciones para cada uno de los cinco perfiles deidioma requeridos",
+              "texto_original": "de otros programas de posgrado o pregrado de la universidad que cumplan con las especificaciones para cada uno de los cinco perfiles deidioma requeridos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2468",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2467",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2466",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Diseño Gráfico o Cine y TV de la Sede Bogotá que cuente con un avance de carrera superior al 50% de su plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Cine y TV",
+              "texto_original": "Cine y TV"
+            },
+            {
+              "tipo": "avance",
+              "valor": "superior al 50% de su plan de estudios",
+              "texto_original": "que cuente con un avance de carrera superior al 50% de su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2465",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica ó Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2464",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de pregrado de Psicología. Haber cursado y aprobado como mínimo el 70% del plan de estudios del Programa Curricular de Psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como mínimo el 70% del plan de estudios",
+              "texto_original": "Haber cursado y aprobado como mínimo el 70% del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2463",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales o de otras Facultades de la Universidad Nacional de Colombia que haya cursado y aprobado un Programa Curricular de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales. Conocimiento de la malla curricular de pregrado en Ciencia Política y/o Derecho, así como de la normativa general de la Universidad Nacional de Colombia. Manejo de herramientas informáticas.",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado y aprobado un Programa Curricular de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales",
+              "texto_original": "que haya cursado y aprobado un Programa Curricular de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento de la malla curricular de pregrado en Ciencia Política y/o Derecho, así como de la normativa general de la Universidad Nacional de Colombia",
+              "texto_original": "Conocimiento de la malla curricular de pregrado en Ciencia Política y/o Derecho, así como de la normativa general de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Manejo de herramientas informáticas",
+              "texto_original": "Manejo de herramientas informáticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2462",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales que haya cursado y aprobado como mínimo el 70% del plan de estudios del respectivo programa curricular, o de otras Facultades en la modalidad de doble titulación cuyo primer Programa haya sido de la Facultad de Derecho, Ciencias Políticas y Sociales. Conocimiento de la malla curricular de pregrado en Derecho y Ciencia Política, así como de la normativa general de la Universidad Nacional de Colombia. Manejo de herramientas informáticas.",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como mínimo el 70% del plan de estudios",
+              "texto_original": "que haya cursado y aprobado como mínimo el 70% del plan de estudios del respectivo programa curricular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o de otras Facultades en la modalidad de doble titulación cuyo primer Programa haya sido de la Facultad de Derecho, Ciencias Políticas y Sociales",
+              "texto_original": "o de otras Facultades en la modalidad de doble titulación cuyo primer Programa haya sido de la Facultad de Derecho, Ciencias Políticas y Sociales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento de la malla curricular de pregrado en Derecho y Ciencia Política, así como de la normativa general de la Universidad Nacional de Colombia",
+              "texto_original": "Conocimiento de la malla curricular de pregrado en Derecho y Ciencia Política, así como de la normativa general de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Manejo de herramientas informáticas",
+              "texto_original": "Manejo de herramientas informáticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2461",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de ingeniería civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2460",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2459",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado en Física o Geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física",
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2458",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar cursando medicina interna de rumiantes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estar cursando medicina interna de rumiantes",
+              "texto_original": "Estar cursando medicina interna de rumiantes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2457",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Posgrado en Sociología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Posgrado en Sociología",
+              "texto_original": "Posgrado en Sociología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2456",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2455",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería química de la sede de Bogotá de la Universidad Nacional de Colombia, con un avance mínimo al 50% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo al 50%",
+              "texto_original": "con un avance mínimo al 50% de su programa académico"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

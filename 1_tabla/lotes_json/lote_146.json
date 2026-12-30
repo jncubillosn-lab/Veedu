@@ -1,0 +1,541 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1328",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Historia, con un avance del 70% y un promedio P.A.P.A igual o mayor a 4.2",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "70%",
+              "texto_original": "con un avance del 70%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "promedio P.A.P.A igual o mayor a 4.2",
+              "texto_original": "un promedio P.A.P.A igual o mayor a 4.2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1327",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante activo de pregrado de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1326",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Mecatrónica o de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica",
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1325",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1324",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1323",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado - 60% de avance en plan de estudios de pregrado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "60% de avance en plan de estudios de pregrado",
+              "texto_original": "Estudiante de pregrado - 60% de avance en plan de estudios de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1322",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado 70% de avance de una carrera de un pregrado en la Facultad de Ciencias Humanas o Facultad de Artes de la Universidad Nacional de Colombia. - Conocimientos básicos en programas de edición y diseño: Capcut y Canva PRO.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "70% de avance de una carrera",
+              "texto_original": "Haber cursado 70% de avance de una carrera"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Conocimientos básicos en programas de edición y diseño: Capcut y Canva PRO",
+              "texto_original": "Conocimientos básicos en programas de edición y diseño: Capcut y Canva PRO."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1321",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Industrial, Economía, Administración",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial",
+            "Economía",
+            "Administración"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1320",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1319",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "MEDICINA VETERINARIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1318",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Estructuras",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Estructuras",
+              "texto_original": "Maestría en Estructuras"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1317",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de posgrado en la Especialización en Tránsito, Diseño y Seguridad Vial de la Universidad Nacional de Colombia, Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Especialización en Tránsito, Diseño y Seguridad Vial",
+              "texto_original": "Especialización en Tránsito, Diseño y Seguridad Vial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1316",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Carrera de Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1315",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Maestría en Estudios de Género",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Estudios de Género",
+              "texto_original": "Maestría en Estudios de Género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1314",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes Carrera Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1313",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa Diseño Gráfico de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 60% de su programa",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 60% de su programa",
+              "texto_original": "con un avance igual o superior al 60% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1312",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Ingeniería de sistemas de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 60% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de sistemas",
+              "texto_original": "Ingeniería de sistemas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 60% de su programa académico",
+              "texto_original": "con un avance igual o superior al 60% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1311",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de los programas de Ingeniería de Sistemas o Industrial de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 50% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas o Industrial",
+              "texto_original": "Ingeniería de Sistemas o Industrial"
+            },
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 50% de su programa académico",
+              "texto_original": "con un avance igual o superior al 50% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1310",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en políticas públicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en políticas públicas",
+              "texto_original": "Maestría en políticas públicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1309",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería mecatrónica de la sede de Bogotá de la Universidad Nacional de Colombia, con un avance superior al 80% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 80% de su programa académico",
+              "texto_original": "con un avance superior al 80% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1308",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de los posgrados en Cienchas Humanas, Derecho y Ciencia Politica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Cienchas Humanas",
+              "texto_original": "Cienchas Humanas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Derecho",
+              "texto_original": "Derecho"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ciencia Politica",
+              "texto_original": "Ciencia Politica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1307",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Universidad Nacional de Colombia, preferiblemente con avance de ca-rrera mayor al 60% de la Facultad de Ciencias Humanas, preferiblemente de los siguien-tes programas: o Estudios literarios o Filosofía o Lingüística o Filología o Experiencia previa en corrección de textos (puede ser en proyectos académicos, revistas estudiantiles o independientes).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Filosofía",
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor al 60%",
+              "texto_original": "avance de ca-rrera mayor al 60%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudios literarios",
+              "texto_original": "Estudios literarios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Filología",
+              "texto_original": "Filología"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Experiencia previa en corrección de textos (puede ser en proyectos académicos, revistas estudiantiles o independientes)",
+              "texto_original": "Experiencia previa en corrección de textos (puede ser en proyectos académicos, revistas estudiantiles o independientes)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1306",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de los programas Ciencias de la Computación, Física, Matemáticas, Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación",
+            "Física",
+            "Matemáticas",
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1305",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Contabilidad y Finanzas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Contabilidad y Finanzas",
+              "texto_original": "Maestría en Contabilidad y Finanzas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1304",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de doctorado del programa de Salud pública de la universidad Nacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "doctorado del programa de Salud pública",
+              "texto_original": "estudiante de doctorado del programa de Salud pública"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

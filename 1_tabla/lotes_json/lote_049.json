@@ -1,0 +1,525 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C1250",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Medicina.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1249",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de los programas curriculares de pregrado de Ingeniería Agronómica y Medicina Veterinaria, según lo requiera el perfil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica",
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "según lo requiera el perfil",
+              "texto_original": "según lo requiera el perfil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1248",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de algún programa curricular de la Facultad de Ingeniería",
+          "abierto_a_todos": "Estudiante de algún programa curricular de la Facultad de Ingeniería",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1247",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes del programa curricular de Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1246",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado de Farmacia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1245",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de programas de pregrado de Cine y Televisión, Diseño Industrial o Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión",
+            "Diseño Industrial",
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1244",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de la Facultad de Artes, Facultad de Ciencia, Facultad de Ciencias Agrarias, Facultad de Ciencias Humanas, Facultad de Ciencias Económicas, Facultad de Ingeniería, Facultad de Medicina, Facultad de Odontología, Facultad de Enfermería, Facultad de Medicina Veterinaria y de Zootecnia o de la Facultad de Derecho, Ciencias Políticas y Sociales, con mínimo el 40% de avance en su plan de estudios.",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes",
+            "Facultad de Ciencias",
+            "Facultad de Ciencias Agrarias",
+            "Facultad de Ciencias Humanas",
+            "Facultad de Ciencias Económicas",
+            "Facultad de Ingeniería",
+            "Facultad de Medicina",
+            "Facultad de Odontología",
+            "Facultad de Enfermería",
+            "Facultad de Medicina Veterinaria y de Zootecnia",
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 40% de avance en su plan de estudios",
+              "texto_original": "con mínimo el 40% de avance en su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1243",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "27 estudiantes de alguno de estos programas, según el requerimiento de cada perfil: Matemáticas, Física, Ciencias de la Computación o cualquier programa de la Facultad de Ingeniería; Química, Farmacia o Ingeniería Química; Estadística; cualquier programa de la Facultad de Ciencias Económicas.",
+          "abierto_a_todos": "cualquier programa de la Facultad de Ingeniería",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería",
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [
+            "Matemáticas",
+            "Física",
+            "Ciencias de la Computación",
+            "Química",
+            "Farmacia",
+            "Ingeniería Química",
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "27",
+              "texto_original": "27 estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "según el requerimiento de cada perfil",
+              "texto_original": "según el requerimiento de cada perfil"
+            },
+            {
+              "tipo": "otro",
+              "valor": "cualquier programa de la Facultad de Ciencias Económicas",
+              "texto_original": "cualquier programa de la Facultad de Ciencias Económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1242",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "19 estudiantes con mínimo el 50% de avance en el plan de estudios de alguno de estos programas, según el requerimiento de cada perfil: Derecho, Ciencia Política, Filosofía; Español y Filología Clásica; Estudios Literarios, Lingüística, Diseño Gráfico, Diseño Industrial, Cine y Televisión; Filología e Idiomas: Inglés, Francés o Alemán; Sociología, Psicología, Trabajo Social, Estadística y Antropología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Ciencia Política",
+            "Filosofía",
+            "Español y Filología Clásica",
+            "Estudios Literarios",
+            "Lingüística",
+            "Diseño Gráfico",
+            "Diseño Industrial",
+            "Cine y Televisión",
+            "Filología e Idiomas",
+            "Sociología",
+            "Psicología",
+            "Trabajo Social",
+            "Estadística",
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "19",
+              "texto_original": "19 estudiantes"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 50% de avance en el plan de estudios",
+              "texto_original": "con mínimo el 50% de avance en el plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Inglés, Francés o Alemán",
+              "texto_original": "Inglés, Francés o Alemán"
+            },
+            {
+              "tipo": "otro",
+              "valor": "según el requerimiento de cada perfil",
+              "texto_original": "según el requerimiento de cada perfil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1241",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1240",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería agronómica con avance de carrera entre 65% y el 90%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "entre 65% y el 90%",
+              "texto_original": "con avance de carrera entre 65% y el 90%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1239",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería agronómica con avance de carrera entre 45% y el 64%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "entre 45% y el 64%",
+              "texto_original": "con avance de carrera entre 45% y el 64%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1238",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ciencia Política de la Sede Bogotá, con porcentaje de avance en su plan de estudios superior al 70%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance en su plan de estudios superior al 70%",
+              "texto_original": "con porcentaje de avance en su plan de estudios superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1237",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería electrónica con un porcentaje de avance mayor al 95%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance mayor al 95%",
+              "texto_original": "con un porcentaje de avance mayor al 95%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1236",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica, electrónica o mecatronica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1235",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Administración de Empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1234",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo en un programa de Posgrado en el área de la salud, ciencias humanas y sociales o de ciencias.",
+          "abierto_a_todos": "Ser estudiante activo en un programa de Posgrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en el área de la salud, ciencias humanas y sociales o de ciencias",
+              "texto_original": "en el área de la salud, ciencias humanas y sociales o de ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1233",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Ciencias Económicas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1232",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de Pregrado de la Facultad de Ingeniería.",
+          "abierto_a_todos": "Estudiante de Pregrado de la Facultad de Ingeniería",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1231",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Terapia Ocupacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Terapia Ocupacional"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1230",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de Pregrado en Ingeniería de Sistemas y Computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1229",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de Pregrado en Ingeniería de Sistemas y Computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1228",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de Diseño gráfico, Diseño Industrial o Artes Visuales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial",
+            "Artes Visuales"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1227",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante de la carrera Artes Plásticas, Diseño Gráfico y/o Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas",
+            "Diseño Gráfico",
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1226",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de pregrado de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

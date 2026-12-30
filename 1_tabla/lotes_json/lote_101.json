@@ -1,0 +1,480 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C2454",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Pregrado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2453",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2452",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2451",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría o el Doctorado en Psicología Plan Investigación con un P.A.P.A. igual o superior a 4.0.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría o el Doctorado en Psicología Plan Investigación",
+              "texto_original": "Maestría o el Doctorado en Psicología Plan Investigación"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. igual o superior a 4.0",
+              "texto_original": "con un P.A.P.A. igual o superior a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2450",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Administración de empresas, contaduría pública o economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2449",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de doctorado del programa de Salud pública de la universidad Nacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "doctorado del programa de Salud pública",
+              "texto_original": "doctorado del programa de Salud pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2448",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo y matriculado con habilidades de base en danzas latinoamericanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades de base en danzas latinoamericanas",
+              "texto_original": "habilidades de base en danzas latinoamericanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2447",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2446",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes del programa de Fisioterapia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Fisioterapia",
+              "texto_original": "Fisioterapia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2445",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Sociología de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2444",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular de formación en Ciencias Sociales, Humanidades y/o asuntos de Género, la mujer y feminismo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular de formación en Ciencias Sociales, Humanidades y/o asuntos de Género, la mujer y feminismo",
+              "texto_original": "Área de formación o programa curricular de formación en Ciencias Sociales, Humanidades y/o asuntos de Género, la mujer y feminismo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2443",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de la Sede Bogotá que cuenten con un avance de carrera superior al 30% y menor al 85% de su plan de estudios preferiblemente.",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 30% y menor al 85% de su plan de estudios",
+              "texto_original": "que cuenten con un avance de carrera superior al 30% y menor al 85% de su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente",
+              "texto_original": "preferiblemente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2442",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "MEDICINA VETERINARIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2441",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de los posgrados de la maestría en Administración de Empresas, Ingeniería de sistemas y/o Ingeniería industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de sistemas y/o Ingeniería industrial",
+              "texto_original": "Ingeniería de sistemas y/o Ingeniería industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2440",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de economía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2439",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del posgrado de la maestría en Ingeniería industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2438",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2437",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de nutrición y dietética.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2436",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de un programa curricular de Especialización en la carrera de Derecho Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Especialización en la carrera de Derecho",
+              "texto_original": "Especialización en la carrera de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2435",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener calidad de estudiante de pregrado en el programa curricular de Derecho sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2434",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de la Facultad de Ciencias Humanas, del programa de Historia, con un porcentaje de avance de su plan de estudios del 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "del 60%",
+              "texto_original": "con un porcentaje de avance de su plan de estudios del 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2433",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en ingeniería",
+              "texto_original": "maestría en ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2432",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del programa de Maestría Interdisciplinar en Teatro y Artes Vivas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría Interdisciplinar en Teatro y Artes Vivas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2431",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante del pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, sede Bogotá, con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 65%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior del 65%",
+              "texto_original": "con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 65%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2430",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de los programas de Sociología, Antropología y Trabajo social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología",
+            "Antropología",
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

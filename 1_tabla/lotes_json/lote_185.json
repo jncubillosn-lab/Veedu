@@ -1,0 +1,561 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0351",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Trabajo social, Psicología, Sociología, o Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social",
+            "Psicología",
+            "Sociología",
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0350",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Biólogo, estudiante de primera matricula de maestria en biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Biólogo",
+              "texto_original": "Biólogo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "primera matricula de maestria en biología",
+              "texto_original": "estudiante de primera matricula de maestria en biología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0349",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado del Departamento de Ingeniería Civil y Agrícola, con mínimo segundo semestre cursado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado del Departamento de Ingeniería Civil y Agrícola",
+              "texto_original": "Estudiante de posgrado del Departamento de Ingeniería Civil y Agrícola"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con mínimo segundo semestre cursado",
+              "texto_original": "con mínimo segundo semestre cursado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0348",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de post grado del Departamento de Ingeniería Química y Ambiental",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de post grado del Departamento de Ingeniería Química y Ambiental",
+              "texto_original": "Estudiante de post grado del Departamento de Ingeniería Química y Ambiental"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0347",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Diseño de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Diseño",
+              "texto_original": "Estudiante de Maestría en Diseño de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0346",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Posgrado, Profesional en Nutrición y Dietética.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de Posgrado",
+              "texto_original": "Estudiante activo de Posgrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Profesional en Nutrición y Dietética",
+              "texto_original": "Profesional en Nutrición y Dietética"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0345",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado en geografía de la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0344",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0343",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales o de otras Facultades de la Universidad Nacional de Colombia que haya cursado y aprobado un Programa Curricular de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales. Conocimiento de la malla curricular de pregrado en Ciencia Política, así como de la normativa general de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado",
+              "texto_original": "Estudiante de posgrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o de otras Facultades de la Universidad Nacional de Colombia",
+              "texto_original": "o de otras Facultades de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Conocimiento de la malla curricular de pregrado en Ciencia Política, así como de la normativa general de la Universidad Nacional de Colombia",
+              "texto_original": "Conocimiento de la malla curricular de pregrado en Ciencia Política, así como de la normativa general de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0342",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales que haya cursado y aprobado como mínimo el 70% del plan de estudios del respectivo programa curricular, o de otras Facultades en la modalidad de doble titulación cuyo primer Programa haya sido de la Facultad de Derecho, Ciencias Políticas y Sociales. Conocimiento de la malla curricular de pregrado en Derecho y Ciencia Política, así como de la normativa general de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como mínimo el 70% del plan de estudios del respectivo programa curricular",
+              "texto_original": "que haya cursado y aprobado como mínimo el 70% del plan de estudios del respectivo programa curricular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "doble titulación cuyo primer Programa haya sido de la Facultad de Derecho, Ciencias Políticas y Sociales",
+              "texto_original": "doble titulación cuyo primer Programa haya sido de la Facultad de Derecho, Ciencias Políticas y Sociales"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Conocimiento de la malla curricular de pregrado en Derecho y Ciencia Política, así como de la normativa general de la Universidad Nacional de Colombia",
+              "texto_original": "Conocimiento de la malla curricular de pregrado en Derecho y Ciencia Política, así como de la normativa general de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0341",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en ciencias farmacéuticas, con un avance mayor al 50 % que se encuentre desarrollando la tesis de maestría: Contribución a la evaluación de lixiviables orgánicos en un producto farmacéutico nasal presentado en envase de polietileno de baja densidad (PEBD - LDPE). Que haya cursado y aprobado satisfactoriamente las asignaturas de Seminario de investigación I y Seminario de investigación II, Análisis instrumental farmacéutico avanzado, Solubilidad y solubilización, Legislación de productos cosméticos y Seguridad y eficacia de productos cosméticos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en ciencias farmacéuticas",
+              "texto_original": "Estudiante de Maestría en ciencias farmacéuticas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance mayor al 50 %",
+              "texto_original": "con un avance mayor al 50 %"
+            },
+            {
+              "tipo": "otro",
+              "valor": "tesis y asignaturas",
+              "texto_original": "que se encuentre desarrollando la tesis de maestría: Contribución a la evaluación de lixiviables orgánicos en un producto farmacéutico nasal presentado en envase de polietileno de baja densidad (PEBD - LDPE). Que haya cursado y aprobado satisfactoriamente las asignaturas de Seminario de investigación I y Seminario de investigación II, Análisis instrumental farmacéutico avanzado, Solubilidad y solubilización, Legislación de productos cosméticos y Seguridad y eficacia de productos cosméticos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0340",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "FARMACIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0339",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia -Sede Bogotá, de la Facultad de Derecho, Ciencias Políticas y Sociales, Programa de Derecho, que haya o esté cursando tercera matrícula.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya o esté cursando tercera matrícula",
+              "texto_original": "que haya o esté cursando tercera matrícula"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0338",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia -Sede Bogotá, de la Facultad de Derecho, Ciencias Políticas y Sociales, Programa de Derecho, que haya o esté cursando tercera matrícula.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya o esté cursando tercera matrícula",
+              "texto_original": "que haya o esté cursando tercera matrícula"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0337",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado activo del departamento de ingeniería química y ambiental. Un porcentaje de estudios mayor al 62%. Estudiante vinculado al semillero de UNAL Engineering Sustainable Processes (UNAL- ESP). Conocimiento en ciencia de datos industrial. Conocimiento en Python para modelado de procesos industriales estacionarios y dinámicos. Conocimiento de Streamlit para creación de aplicaciones web.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "Un porcentaje de estudios mayor al 62%",
+              "texto_original": "Un porcentaje de estudios mayor al 62%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante vinculado al semillero de UNAL Engineering Sustainable Processes (UNAL- ESP)",
+              "texto_original": "Estudiante vinculado al semillero de UNAL Engineering Sustainable Processes (UNAL- ESP)"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos en ciencia de datos, Python y Streamlit",
+              "texto_original": "Conocimiento en ciencia de datos industrial. Conocimiento en Python para modelado de procesos industriales estacionarios y dinámicos. Conocimiento de Streamlit para creación de aplicaciones web."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0336",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Agronómica (Habilitante)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Habilitante",
+              "texto_original": "(Habilitante)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0335",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la Facultad de Ciencias o Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería",
+              "texto_original": "o Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0334",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Sociologia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0333",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en maestría en ingeniería/ transporte",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en maestría en ingeniería/ transporte",
+              "texto_original": "Estudiante de posgrado en maestría en ingeniería/ transporte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0332",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa Ingeniería Agronómica o Ingeniería Agrícola o Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica",
+            "Ingeniería Agrícola",
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0331",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Medicina de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0330",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero Electrónico de formación, estudiante activo de la maestría en ingeniería electrónica de segundo semestre en adelante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero Electrónico de formación",
+              "texto_original": "Ingeniero Electrónico de formación"
+            },
+            {
+              "tipo": "otro",
+              "valor": "maestría en ingeniería electrónica de segundo semestre en adelante",
+              "texto_original": "maestría en ingeniería electrónica de segundo semestre en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0329",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Pregrado en Psicología con un avance igual o superior al 50% del programa de formación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con un avance igual o superior al 50% del programa de formación",
+              "texto_original": "con un avance igual o superior al 50% del programa de formación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0328",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería",
+              "texto_original": "Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0327",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0298",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de sistemas y computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería de sistemas y computación",
+              "texto_original": "Estudiante de pregrado en Ingeniería de sistemas y computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0297",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado o posgrado de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado o posgrado de la Facultad de Ciencias Humanas",
+              "texto_original": "Estudiante activo de pregrado o posgrado de la Facultad de Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0296",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "El candidato debe haber cursado al menos el 75% del programa de arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "El candidato debe haber cursado al menos el 75% del programa de arquitectura",
+              "texto_original": "El candidato debe haber cursado al menos el 75% del programa de arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0295",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Posgrados en Historia (Maestría y/o Doctorado) de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular del Posgrados en Historia (Maestría y/o Doctorado) de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante regular del Posgrados en Historia (Maestría y/o Doctorado) de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0294",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante pregrado de diseño industrial",
+              "texto_original": "Estudiante pregrado de diseño industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0293",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en nutrición o especializaciones afines con profesión de nutrición y dietética.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría en nutrición o especializaciones afines con profesión de nutrición y dietética.",
+              "texto_original": "Estudiante de maestría en nutrición o especializaciones afines con profesión de nutrición y dietética."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0292",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de nutrición y dietética de la universidad nacional de Colombia que haya cursado el 70% de la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa de nutrición y dietética de la universidad nacional de Colombia que haya cursado el 70% de la carrera.",
+              "texto_original": "Estudiante activo del programa de nutrición y dietética de la universidad nacional de Colombia que haya cursado el 70% de la carrera."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0291",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Universidad Nacional de Colombia con un avance superior al 70% en la carrera, en alguno de los siguientes programas: ingeniería industrial o ingeniería de sistemas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la Universidad Nacional de Colombia con un avance superior al 70% en la carrera, en alguno de los siguientes programas: ingeniería industrial o ingeniería de sistemas.",
+              "texto_original": "Estudiante activo de la Universidad Nacional de Colombia con un avance superior al 70% en la carrera, en alguno de los siguientes programas: ingeniería industrial o ingeniería de sistemas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0290",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la maestría en ingeniería industrial con profesión en ingeniería industrial, administración, economía, ingeniería de sistemas, electrónica u afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la maestría en ingeniería industrial con profesión en ingeniería industrial, administración, economía, ingeniería de sistemas, electrónica u afines",
+              "texto_original": "Estudiante activo de la maestría en ingeniería industrial con profesión en ingeniería industrial, administración, economía, ingeniería de sistemas, electrónica u afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0289",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de contaduría de la Universidad Nacional de Colombia con un avance de carrera superior al 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de contaduría de la Universidad Nacional de Colombia con un avance de carrera superior al 80%",
+              "texto_original": "Estudiante del programa de contaduría de la Universidad Nacional de Colombia con un avance de carrera superior al 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0288",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Universidad Nacional de Colombia de los programas de ingeniería Agrícola, ingeniería Agronómica, ingeniería Química o Química pura, con 80% de avance en la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la Universidad Nacional de Colombia de los programas de ingeniería Agrícola, ingeniería Agronómica, ingeniería Química o Química pura, con 80% de avance en la carrera.",
+              "texto_original": "Estudiante activo de la Universidad Nacional de Colombia de los programas de ingeniería Agrícola, ingeniería Agronómica, ingeniería Química o Química pura, con 80% de avance en la carrera."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0287",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de enfermería con un porcentaje de avance de carrera mayor al 80% .",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de enfermería con un porcentaje de avance de carrera mayor al 80% .",
+              "texto_original": "Estudiante de pregrado de enfermería con un porcentaje de avance de carrera mayor al 80% ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0286",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Sociología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado en Sociología.",
+              "texto_original": "Estudiante del pregrado en Sociología."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0285",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante profesional en trabajo social con maestría en familia y redes sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante profesional en trabajo social con maestría en familia y redes sociales",
+              "texto_original": "Estudiante profesional en trabajo social con maestría en familia y redes sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0284",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Doctorado en Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del Doctorado en Biología",
+              "texto_original": "Estudiante del Doctorado en Biología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0283",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Psicología",
+              "texto_original": "Estudiante de Psicología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0282",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Química",
+              "texto_original": "Estudiante de Pregrado en Química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0281",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa Curricular: Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa Curricular: Derecho.",
+              "texto_original": "Programa Curricular: Derecho."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0280",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ciencias Económicas de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0279",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes ACTIVO (A) del pregrado en Farmacia de la Facultad de Ciencias de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes ACTIVO (A) del pregrado en Farmacia de la Facultad de Ciencias de la Universidad Nacional de Colombia, sede Bogotá.",
+              "texto_original": "Estudiantes ACTIVO (A) del pregrado en Farmacia de la Facultad de Ciencias de la Universidad Nacional de Colombia, sede Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0278",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes ACTIVOS (AS) del pregrado en Farmacia de la Facultad de Ciencias de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes ACTIVOS (AS) del pregrado en Farmacia de la Facultad de Ciencias de la Universidad Nacional de Colombia, sede Bogotá.",
+              "texto_original": "Estudiantes ACTIVOS (AS) del pregrado en Farmacia de la Facultad de Ciencias de la Universidad Nacional de Colombia, sede Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0277",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado de la Sede Bogotá",
+              "texto_original": "Estudiante activo de pregrado de la Sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0276",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la maestría en ciencias físicas - Investigación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la maestría en ciencias físicas - Investigación",
+              "texto_original": "Estudiante de la maestría en ciencias físicas - Investigación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0275",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de Ingeniería Civil",
+              "texto_original": "Estudiante del programa de Ingeniería Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0274",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Ingeniería Civil.",
+              "texto_original": "Estudiante de la carrera de Ingeniería Civil."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

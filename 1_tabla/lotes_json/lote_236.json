@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1778",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de alguno de los programas de pregrado de la Facultad de Ciencias Humanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de alguno de los programas de pregrado de la Facultad de Ciencias Humanas.",
+              "texto_original": "Estudiante de alguno de los programas de pregrado de la Facultad de Ciencias Humanas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1777",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener un pregrado en Ciencia Política y estar cursando alguno de los posgrados ofertados por el Departamento de Ciencia Política.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener un pregrado en Ciencia Política y estar cursando alguno de los posgrados ofertados por el Departamento de Ciencia Política.",
+              "texto_original": "Tener un pregrado en Ciencia Política y estar cursando alguno de los posgrados ofertados por el Departamento de Ciencia Política."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1776",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la Universidad Nacional de Colombia - Bogotá en Trabajo social, Antropología o carreras afines.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado de la Universidad Nacional de Colombia - Bogotá en Trabajo social, Antropología o carreras afines.",
+              "texto_original": "Ser estudiante de pregrado de la Universidad Nacional de Colombia - Bogotá en Trabajo social, Antropología o carreras afines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1775",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Música Instrumental-piano",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa de Música Instrumental-piano",
+              "texto_original": "Estudiante activo del programa de Música Instrumental-piano"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1774",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de carrera de Filología e idiomas con el 30 % de avance del plan curricular.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de carrera de Filología e idiomas con el 30 % de avance del plan curricular.",
+              "texto_original": "Ser estudiante activo de carrera de Filología e idiomas con el 30 % de avance del plan curricular."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1773",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado, con un avance en su plan de estudios mínimo del 70% o de doble titulación que ya hayan completado el 100% de avance en uno de sus planes de estudio.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado, con un avance en su plan de estudios mínimo del 70% o de doble titulación que ya hayan completado el 100% de avance en uno de sus planes de estudio.",
+              "texto_original": "Estudiantes de pregrado, con un avance en su plan de estudios mínimo del 70% o de doble titulación que ya hayan completado el 100% de avance en uno de sus planes de estudio."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1772",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia. Estudiante de pregrado de la Facultad de Medicina Veterinaria y de Zootecnia, con al menos primer semestre cursado y aprobado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de la Universidad Nacional de Colombia. Estudiante de pregrado de la Facultad de Medicina Veterinaria y de Zootecnia, con al menos primer semestre cursado y aprobado",
+              "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia. Estudiante de pregrado de la Facultad de Medicina Veterinaria y de Zootecnia, con al menos primer semestre cursado y aprobado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1771",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes del programa de Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes del programa de Enfermería",
+              "texto_original": "Estudiantes del programa de Enfermería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1770",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de la Facultad de Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de la Facultad de Enfermería",
+              "texto_original": "Ser estudiante de la Facultad de Enfermería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1769",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de posgrado, con pregrado en la Universidad Nacional de Colombia. Conocimiento en trámites académico-administrativos en la Universidad.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de posgrado, con pregrado en la Universidad Nacional de Colombia. Conocimiento en trámites académico-administrativos en la Universidad.",
+              "texto_original": "Estudiantes de posgrado, con pregrado en la Universidad Nacional de Colombia. Conocimiento en trámites académico-administrativos en la Universidad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1768",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia. Estudiante de posgrado de la Facultad de Medicina Veterinaria y de Zootecnia, con al menos segundo semestre cursado y aprobado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de la Universidad Nacional de Colombia. Estudiante de posgrado de la Facultad de Medicina Veterinaria y de Zootecnia, con al menos segundo semestre cursado y aprobado.",
+              "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia. Estudiante de posgrado de la Facultad de Medicina Veterinaria y de Zootecnia, con al menos segundo semestre cursado y aprobado."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1767",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de ingeniería eléctrica o electrónica",
+              "texto_original": "Estudiante de ingeniería eléctrica o electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1766",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante De pregrado de ingeniería o medicina veterinaria con un avance de carrera entre el 20 y el 40 %",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante De pregrado de ingeniería o medicina veterinaria con un avance de carrera entre el 20 y el 40 %",
+              "texto_original": "Estudiante De pregrado de ingeniería o medicina veterinaria con un avance de carrera entre el 20 y el 40 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1765",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del Pregrado en Trabajo Social y haber cursado el 80% de la carrera de Trabajo Social.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante del Pregrado en Trabajo Social y haber cursado el 80% de la carrera de Trabajo Social.",
+              "texto_original": "Ser estudiante del Pregrado en Trabajo Social y haber cursado el 80% de la carrera de Trabajo Social."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1764",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar cursando la asignatura Prácticas integradas 11° semestre Haber rotado por el laboratorio clínico FMVZ",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estar cursando la asignatura Prácticas integradas 11° semestre Haber rotado por el laboratorio clínico FMVZ",
+              "texto_original": "Estar cursando la asignatura Prácticas integradas 11° semestre Haber rotado por el laboratorio clínico FMVZ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1763",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá con cupos a vincular de la siguiente manera: ● 9 estudiantes beneficiarios del programa Generación E. ● 9 estudiantes de admisión especial PAES. ● 9 estudiantes de admisión especial PEAMA. ● 16 estudiantes de admisión regular.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá con cupos a vincular de la siguiente manera: ● 9 estudiantes beneficiarios del programa Generación E. ● 9 estudiantes de admisión especial PAES. ● 9 estudiantes de admisión especial PEAMA. ● 16 estudiantes de admisión regular.",
+              "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá con cupos a vincular de la siguiente manera: ● 9 estudiantes beneficiarios del programa Generación E. ● 9 estudiantes de admisión especial PAES. ● 9 estudiantes de admisión especial PEAMA. ● 16 estudiantes de admisión regular."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1762",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá con 40% de avance del plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá con 40% de avance del plan de estudios.",
+              "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá con 40% de avance del plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1761",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de Ciencia Política o Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de Ciencia Política o Derecho.",
+              "texto_original": "Tener la calidad de estudiante de Ciencia Política o Derecho."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1760",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de Maestría en Estudios Políticos, Maestría en Estudios Políticos Latinoamericanos o Maestría en Políticas Públicas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de Maestría en Estudios Políticos, Maestría en Estudios Políticos Latinoamericanos o Maestría en Políticas Públicas.",
+              "texto_original": "Tener la calidad de estudiante de Maestría en Estudios Políticos, Maestría en Estudios Políticos Latinoamericanos o Maestría en Políticas Públicas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1759",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la carrera de Geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la carrera de Geología",
+              "texto_original": "Estudiante activo de la carrera de Geología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1758",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería.",
+              "texto_original": "Estudiante de Pregrado en Ingeniería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1757",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de la Maestría en Salud y Seguridad en el Trabajo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de la Maestría en Salud y Seguridad en el Trabajo",
+              "texto_original": "Ser estudiante activo de la Maestría en Salud y Seguridad en el Trabajo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1756",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del prgrama de Ingenieria.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del prgrama de Ingenieria.",
+              "texto_original": "Estudiante del prgrama de Ingenieria."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1755",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Química que haya cursado en el plan de estudios la asignatura Principios de Análisis Químico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Química que haya cursado en el plan de estudios la asignatura Principios de Análisis Químico",
+              "texto_original": "Estudiante de la carrera de Química que haya cursado en el plan de estudios la asignatura Principios de Análisis Químico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1754",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Universidad Nacional, de la facultad de ingeniería, ciencias, ciencias económicas o artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la Universidad Nacional, de la facultad de ingeniería, ciencias, ciencias económicas o artes.",
+              "texto_original": "Estudiante activo de la Universidad Nacional, de la facultad de ingeniería, ciencias, ciencias económicas o artes."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

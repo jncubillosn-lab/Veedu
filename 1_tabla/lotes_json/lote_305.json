@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0046",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencia Política",
+              "texto_original": "Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0045",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Diseño Industrial",
+              "texto_original": "Diseño Industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0044",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Antropología, Sociología, Filosofía, Estudios Literarios, Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Antropología, Sociología, Filosofía, Estudios Literarios, Derecho.",
+              "texto_original": "Antropología, Sociología, Filosofía, Estudios Literarios, Derecho."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0043",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Diseño Gráfico",
+              "texto_original": "Diseño Gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0042",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Geología de sexto semestre en adelante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Geología de sexto semestre en adelante",
+              "texto_original": "Estudiante de Geología de sexto semestre en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0041",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Medicina",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Medicina",
+              "texto_original": "Estudiante Medicina"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0040",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante en áreas biomédicas posgrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante en áreas biomédicas posgrado de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante en áreas biomédicas posgrado de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0039",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Cine y televisión e Ingeniería de sistemas y computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Cine y televisión e Ingeniería de sistemas y computación",
+              "texto_original": "Cine y televisión e Ingeniería de sistemas y computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0038",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Mecánica",
+              "texto_original": "Estudiante de Ingeniería Mecánica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0037",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: Ingeniería Química",
+              "texto_original": "Área de formación o programa curricular: Ingeniería Química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0036",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: Química",
+              "texto_original": "Área de formación o programa curricular: Química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0035",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Geografía, con un avance mínimo de carrera del 75%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Geografía, con un avance mínimo de carrera del 75%.",
+              "texto_original": "Estudiante de Geografía, con un avance mínimo de carrera del 75%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0034",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: FARMACIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: FARMACIA",
+              "texto_original": "Área de formación o programa curricular: FARMACIA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0033",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de ingeniería Eléctrica con avance entre 70% y 80%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de ingeniería Eléctrica con avance entre 70% y 80%.",
+              "texto_original": "Estudiante de Pregrado de ingeniería Eléctrica con avance entre 70% y 80%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0032",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado en Ciencias Agrarias, énfasis Genética y Fitomejoramiento",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrado en Ciencias Agrarias, énfasis Genética y Fitomejoramiento",
+              "texto_original": "Estudiante de Posgrado en Ciencias Agrarias, énfasis Genética y Fitomejoramiento"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0031",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes en Biología o Agronomía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes en Biología o Agronomía",
+              "texto_original": "Estudiantes en Biología o Agronomía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0030",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado adscritos a la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado adscritos a la Facultad de Ingeniería",
+              "texto_original": "Estudiantes de pregrado adscritos a la Facultad de Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0029",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Derecho de la Universidad Nacional de Colombia, preferiblemente de doble titulación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado en Derecho de la Universidad Nacional de Colombia, preferiblemente de doble titulación.",
+              "texto_original": "Estudiante del pregrado en Derecho de la Universidad Nacional de Colombia, preferiblemente de doble titulación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0028",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: Farmacia",
+              "texto_original": "Área de formación o programa curricular: Farmacia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0027",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: Química y/o Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: Química y/o Farmacia",
+              "texto_original": "Área de formación o programa curricular: Química y/o Farmacia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0026",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de sistemas y computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería de sistemas y computación",
+              "texto_original": "Estudiante de pregrado en Ingeniería de sistemas y computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0025",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la carrera de Ingeniería Química con un avance igual o superior al 80% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de la carrera de Ingeniería Química con un avance igual o superior al 80% de su programa académico",
+              "texto_original": "Estudiante de Pregrado de la carrera de Ingeniería Química con un avance igual o superior al 80% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0024",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrado de la sede Bogotá",
+              "texto_original": "Estudiante de Posgrado de la sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0023",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0022",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

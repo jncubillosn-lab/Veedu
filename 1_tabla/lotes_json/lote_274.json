@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0823",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de Diseño Industrial de la Facultad de Artes de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado de Diseño Industrial de la Facultad de Artes de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante activo de pregrado de Diseño Industrial de la Facultad de Artes de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0822",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas",
+              "texto_original": "Estudiante de Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0821",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas",
+              "texto_original": "Estudiante de Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0820",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Agronómica matriculado en el semestre I de 2024, mínimo con el 80% de avance en el programa académico y que haya cursado la asignatura de Entomología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería Agronómica matriculado en el semestre I de 2024, mínimo con el 80% de avance en el programa académico y que haya cursado la asignatura de Entomología.",
+              "texto_original": "Estudiante de pregrado en Ingeniería Agronómica matriculado en el semestre I de 2024, mínimo con el 80% de avance en el programa académico y que haya cursado la asignatura de Entomología."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0819",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de maestría en Ciencias Agrarias con énfasis en fitopatología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de maestría en Ciencias Agrarias con énfasis en fitopatología",
+              "texto_original": "Estudiante del programa de maestría en Ciencias Agrarias con énfasis en fitopatología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0818",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública y/o de Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Contaduría Pública y/o de Estadística",
+              "texto_original": "Estudiante de Contaduría Pública y/o de Estadística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0817",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de pregrado en Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa de pregrado en Ciencia Política",
+              "texto_original": "Estudiante activo del programa de pregrado en Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0816",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Maestría en Políticas Públicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa de Maestría en Políticas Públicas",
+              "texto_original": "Estudiante activo del programa de Maestría en Políticas Públicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0815",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de la Facultad de Artes, haber cursado el 50% de las materias, preferiblemente con un Promedio Aritmético Ponderado Acumulado –P.A.P.A. igual o superior 3.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia de la Facultad de Artes, haber cursado el 50% de las materias, preferiblemente con un Promedio Aritmético Ponderado Acumulado –P.A.P.A. igual o superior 3.0",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de la Facultad de Artes, haber cursado el 50% de las materias, preferiblemente con un Promedio Aritmético Ponderado Acumulado –P.A.P.A. igual o superior 3.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0814",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del Doctorado en Estudios Políticos y Relaciones Internacionales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del Doctorado en Estudios Políticos y Relaciones Internacionales",
+              "texto_original": "Estudiante activo del Doctorado en Estudios Políticos y Relaciones Internacionales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0813",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Contaduría Pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 80%",
+              "texto_original": "Estudiante de Contaduría Pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0812",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes pertenecientes a la Línea de Admisión Especial Directa para el Fortalecimiento de la Permanencia de egresados de Instituciones Educativas Distritales (Línea Permanencia) del Programa Jóvenes a la U quinta convocatoria (JU5) quienes fueron admitidos en el periodo 2023-2, de cualquier programa curricular de pregrado de la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes pertenecientes a la Línea de Admisión Especial Directa para el Fortalecimiento de la Permanencia de egresados de Instituciones Educativas Distritales (Línea Permanencia) del Programa Jóvenes a la U quinta convocatoria (JU5) quienes fueron admitidos en el periodo 2023-2, de cualquier programa curricular de pregrado de la Sede Bogotá.",
+              "texto_original": "Estudiantes pertenecientes a la Línea de Admisión Especial Directa para el Fortalecimiento de la Permanencia de egresados de Instituciones Educativas Distritales (Línea Permanencia) del Programa Jóvenes a la U quinta convocatoria (JU5) quienes fueron admitidos en el periodo 2023-2, de cualquier programa curricular de pregrado de la Sede Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0811",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes pertenecientes a la Línea de Admisión Especial Directa para el Fortalecimiento de la Permanencia de egresados de Instituciones Educativas Distritales (Línea Permanencia) del Programa Jóvenes a la U cuarta convocatoria (JU4) quienes fueron admitidos en el periodo 2023-1, de cualquier programa curricular de pregrado de la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes pertenecientes a la Línea de Admisión Especial Directa para el Fortalecimiento de la Permanencia de egresados de Instituciones Educativas Distritales (Línea Permanencia) del Programa Jóvenes a la U cuarta convocatoria (JU4) quienes fueron admitidos en el periodo 2023-1, de cualquier programa curricular de pregrado de la Sede Bogotá.",
+              "texto_original": "Estudiantes pertenecientes a la Línea de Admisión Especial Directa para el Fortalecimiento de la Permanencia de egresados de Instituciones Educativas Distritales (Línea Permanencia) del Programa Jóvenes a la U cuarta convocatoria (JU4) quienes fueron admitidos en el periodo 2023-1, de cualquier programa curricular de pregrado de la Sede Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0810",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes pertenecientes a la Línea de Admisión Especial Directa para el Fortalecimiento de la Permanencia de egresados de Instituciones Educativas Distritales (Línea Permanencia) del Programa Jóvenes a la U tercera convocatoria (JU3) quienes fueron admitidos en el periodo 2022-2, de cualquier programa curricular de pregrado de la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes pertenecientes a la Línea de Admisión Especial Directa para el Fortalecimiento de la Permanencia de egresados de Instituciones Educativas Distritales (Línea Permanencia) del Programa Jóvenes a la U tercera convocatoria (JU3) quienes fueron admitidos en el periodo 2022-2, de cualquier programa curricular de pregrado de la Sede Bogotá.",
+              "texto_original": "Estudiantes pertenecientes a la Línea de Admisión Especial Directa para el Fortalecimiento de la Permanencia de egresados de Instituciones Educativas Distritales (Línea Permanencia) del Programa Jóvenes a la U tercera convocatoria (JU3) quienes fueron admitidos en el periodo 2022-2, de cualquier programa curricular de pregrado de la Sede Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0809",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de último semestre de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de último semestre de Diseño Gráfico",
+              "texto_original": "Estudiante de último semestre de Diseño Gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0808",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales",
+              "texto_original": "Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0807",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+              "texto_original": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0806",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado del programa de Antropología de la sede Bogotá de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado del programa de Antropología de la sede Bogotá de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de Pregrado del programa de Antropología de la sede Bogotá de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0805",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante vigente de la Facultad de Ciencias o Ciencias Humanas con un avance igual o superior al 75%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante vigente de la Facultad de Ciencias o Ciencias Humanas con un avance igual o superior al 75%",
+              "texto_original": "Estudiante vigente de la Facultad de Ciencias o Ciencias Humanas con un avance igual o superior al 75%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0804",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser profesional de núcleo básico en Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser profesional de núcleo básico en Zootecnia",
+              "texto_original": "Ser profesional de núcleo básico en Zootecnia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0803",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber realizado el curso de protección Radiológica de la Maestría en Física Médica de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber realizado el curso de protección Radiológica de la Maestría en Física Médica de la Universidad Nacional de Colombia",
+              "texto_original": "Haber realizado el curso de protección Radiológica de la Maestría en Física Médica de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0802",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante maestría en odontología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante maestría en odontología",
+              "texto_original": "Estudiante maestría en odontología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0801",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura de la electiva Gramsci (Curso de Contexto «Antonio Gramsci: Subalternidad, hegemonía y autonomía»)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura de la electiva Gramsci (Curso de Contexto «Antonio Gramsci: Subalternidad, hegemonía y autonomía»)",
+              "texto_original": "Haber cursado y aprobado la asignatura de la electiva Gramsci (Curso de Contexto «Antonio Gramsci: Subalternidad, hegemonía y autonomía»)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0800",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura de la electiva Gramsci (Curso de Contexto «Antonio Gramsci: Subalternidad, hegemonía y autonomía»)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura de la electiva Gramsci (Curso de Contexto «Antonio Gramsci: Subalternidad, hegemonía y autonomía»)",
+              "texto_original": "Haber cursado y aprobado la asignatura de la electiva Gramsci (Curso de Contexto «Antonio Gramsci: Subalternidad, hegemonía y autonomía»)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0799",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, sede Bogotá, con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 80%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, sede Bogotá, con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 80%.",
+              "texto_original": "Estudiante del pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, sede Bogotá, con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 80%."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

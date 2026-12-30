@@ -1,0 +1,475 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0151",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del Doctorado en Agroecología de la Facultad de Ciencias Agrarias - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del Doctorado en Agroecología",
+              "texto_original": "Ser estudiante activo del Doctorado en Agroecología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Ciencias Agrarias",
+              "texto_original": "de la Facultad de Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0150",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de noveno o décimo semestre del Pregrado de Odontología Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Odontología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de noveno o décimo semestre",
+              "texto_original": "Estudiante de noveno o décimo semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0149",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "a. Tener la calidad de estudiante de la Universidad Nacional de Colombia. b. Si las actividades a desarrollar están relacionadas con docencia, el estudiante deberá tener un Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 3.5. para estudiantes de pregrado, e igual o superior a 4.0 para estudiantes de posgrado. c. Si las actividades a desarrollar están relacionadas con investigación, extensión, bienestar universitario o de gestión administrativa el estudiante deberá tener un Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 3.0. para estudiantes de pregrado, e igual o superior a 4.0 para estudiantes de posgrado. d. No ostentar la calidad de monitor académico o becario, salvo para aquellos estudiantes que obtuvieron la beca de posgrado por la distinción de Grado de Honor de la Universidad Nacional de Colombia. e. No tener calidad de funcionario público (administrativo o docente de planta) de la Universidad Nacional de Colombia. f. Durante el periodo lectivo el Estudiante Auxiliar debe mantener la calidad de estudiante e inscrita al menos la carga mínima exigida por el Estatuto Estudiantil. g. No haber tenido sanciones disciplinarias.",
+          "abierto_a_todos": "Tener la calidad de estudiante de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "requisitos de PAPA, actividades y sanciones",
+              "texto_original": "b. Si las actividades a desarrollar están relacionadas con docencia, el estudiante deberá tener un Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 3.5. para estudiantes de pregrado, e igual o superior a 4.0 para estudiantes de posgrado. c. Si las actividades a desarrollar están relacionadas con investigación, extensión, bienestar universitario o de gestión administrativa el estudiante deberá tener un Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 3.0. para estudiantes de pregrado, e igual o superior a 4.0 para estudiantes de posgrado. d. No ostentar la calidad de monitor académico o becario, salvo para aquellos estudiantes que obtuvieron la beca de posgrado por la distinción de Grado de Honor de la Universidad Nacional de Colombia. e. No tener calidad de funcionario público (administrativo o docente de planta) de la Universidad Nacional de Colombia. f. Durante el periodo lectivo el Estudiante Auxiliar debe mantener la calidad de estudiante e inscrita al menos la carga mínima exigida por el Estatuto Estudiantil. g. No haber tenido sanciones disciplinarias."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0148",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "a. Tener la calidad de estudiante de la Universidad Nacional de Colombia. b. Si las actividades a desarrollar están relacionadas con docencia, el estudiante deberá tener un Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 3.5. para estudiantes de pregrado, e igual o superior a 4.0 para estudiantes de posgrado. c. Si las actividades a desarrollar están relacionadas con investigación, extensión, bienestar universitario o de gestión administrativa el estudiante deberá tener un Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 3.0. para estudiantes de pregrado, e igual o superior a 4.0 para estudiantes de posgrado. d. No ostentar la calidad de monitor académico o becario, salvo para aquellos estudiantes que obtuvieron la beca de posgrado por la distinción de Grado de Honor de la Universidad Nacional de Colombia. e. No tener calidad de funcionario público (administrativo o docente de planta) de la Universidad Nacional de Colombia. f. Durante el periodo lectivo el Estudiante Auxiliar debe mantener la calidad de estudiante e inscrita al menos la carga mínima exigida por el Estatuto Estudiantil. g. No haber tenido sanciones disciplinarias",
+          "abierto_a_todos": "Tener la calidad de estudiante de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "requisitos de PAPA, actividades y sanciones",
+              "texto_original": "b. Si las actividades a desarrollar están relacionadas con docencia, el estudiante deberá tener un Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 3.5. para estudiantes de pregrado, e igual o superior a 4.0 para estudiantes de posgrado. c. Si las actividades a desarrollar están relacionadas con investigación, extensión, bienestar universitario o de gestión administrativa el estudiante deberá tener un Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 3.0. para estudiantes de pregrado, e igual o superior a 4.0 para estudiantes de posgrado. d. No ostentar la calidad de monitor académico o becario, salvo para aquellos estudiantes que obtuvieron la beca de posgrado por la distinción de Grado de Honor de la Universidad Nacional de Colombia. e. No tener calidad de funcionario público (administrativo o docente de planta) de la Universidad Nacional de Colombia. f. Durante el periodo lectivo el Estudiante Auxiliar debe mantener la calidad de estudiante e inscrita al menos la carga mínima exigida por el Estatuto Estudiantil. g. No haber tenido sanciones disciplinarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0147",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Ingeniería agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0146",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0145",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Derecho (Especialización, Maestría o Doctorado). Matriculado en un programa como: Derecho Constitucional, Derechos Humanos y Derecho Administrativo).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en Derecho",
+              "texto_original": "Estudiante de posgrado en Derecho"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Derecho Constitucional, Derechos Humanos y Derecho Administrativo",
+              "texto_original": "Derecho Constitucional, Derechos Humanos y Derecho Administrativo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0144",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Cine y televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0143",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en ingeniería mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría en ingeniería mecánica",
+              "texto_original": "Estudiante de maestría en ingeniería mecánica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0142",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de uno de los programas de posgrado ofertados por el Departamento de Ingeniería Química y Ambiental.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de uno de los programas de posgrado ofertados por el Departamento de Ingeniería Química y Ambiental",
+              "texto_original": "Estudiante de uno de los programas de posgrado ofertados por el Departamento de Ingeniería Química y Ambiental"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0141",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado del Programa de anestesiología y reanimación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado del Programa de anestesiología y reanimación",
+              "texto_original": "Estudiante de posgrado del Programa de anestesiología y reanimación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0140",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de administración de empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0139",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en estadística o sociología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística",
+            "Sociología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0138",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0137",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ingeniería",
+              "texto_original": "ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0136",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería electrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0135",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de administración de empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0134",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0133",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0132",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de Ingeniería Química de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0131",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la facultad de Artes de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "facultad de Artes",
+              "texto_original": "facultad de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0130",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0129",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Contaduría publica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0128",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "\"Estudiante de Pregrado de la facultad de Ingeniería - Industrial sede Bogotá de la Universidad Nacional de Colombia\"",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería - Industrial",
+              "texto_original": "Ingeniería - Industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0127",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de los programas de Ingenieria de Sistemas y Computacion de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 70% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con un avance igual o superior al 70% de su programa académico",
+              "texto_original": "con un avance igual o superior al 70% de su programa académico"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

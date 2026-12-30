@@ -1,0 +1,593 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2285",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) del pregrado en Farmacia de Ciencias de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo(a) del pregrado en",
+              "texto_original": "Estudiante activo(a) del pregrado en"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de Ciencias de la Universidad Nacional de Colombia",
+              "texto_original": "de Ciencias de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2284",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Sede Bogotá que haya cursado como mínimo el 40% de los créditos académicos de su programa, preferiblemente de la Facultad de Ciencias Económicas.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Sede Bogotá",
+              "texto_original": "Estudiante de pregrado de Sede Bogotá"
+            },
+            {
+              "tipo": "avance",
+              "valor": "que haya cursado como mínimo el 40% de los créditos académicos de su programa",
+              "texto_original": "que haya cursado como mínimo el 40% de los créditos académicos de su programa"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente de la Facultad de Ciencias Económicas",
+              "texto_original": "preferiblemente de la Facultad de Ciencias Económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2283",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del Conservatorio de Música, estudiante de la maestría en Interpretación y Pedagogía Instrumental del Conservatorio de Música, o estudiante de pregrado de la sede Bogotá realizando doble titulación en música.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del Conservatorio de Música",
+              "texto_original": "Estudiante de pregrado del Conservatorio de Música"
+            },
+            {
+              "tipo": "otro",
+              "valor": "estudiante de la maestría en Interpretación y Pedagogía Instrumental del Conservatorio de Música",
+              "texto_original": "estudiante de la maestría en Interpretación y Pedagogía Instrumental del Conservatorio de Música"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o estudiante de pregrado de la sede Bogotá realizando doble titulación en música",
+              "texto_original": "o estudiante de pregrado de la sede Bogotá realizando doble titulación en música"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2282",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del Conservatorio de Música, o estudiante de pregrado de la sede Bogotá realizando doble titulación en música, o estudiante de la maestría en Interpretación y Pedagogía Instrumental del Conservatorio de Música.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del Conservatorio de Música",
+              "texto_original": "Estudiante de pregrado del Conservatorio de Música"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o estudiante de pregrado de la sede Bogotá realizando doble titulación en música",
+              "texto_original": "o estudiante de pregrado de la sede Bogotá realizando doble titulación en música"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o estudiante de la maestría en Interpretación y Pedagogía Instrumental del Conservatorio de Música",
+              "texto_original": "o estudiante de la maestría en Interpretación y Pedagogía Instrumental del Conservatorio de Música"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2281",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del Conservatorio de Música, o estudiante de pregrado de la sede Bogotá realizando doble titulación en música; o estudiante de la maestría en Interpretación y Pedagogía Instrumental del Conservatorio de Música",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del Conservatorio de Música",
+              "texto_original": "Estudiante de pregrado del Conservatorio de Música"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o estudiante de pregrado de la sede Bogotá realizando doble titulación en música",
+              "texto_original": "o estudiante de pregrado de la sede Bogotá realizando doble titulación en música"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o estudiante de la maestría en Interpretación y Pedagogía Instrumental del Conservatorio de Música",
+              "texto_original": "o estudiante de la maestría en Interpretación y Pedagogía Instrumental del Conservatorio de Música"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2280",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de los programas de la Facultad de Medicina - Sede Bogotá, de las Maestrías en Neurociencias, Fisiología, Fisioterapia de Actividad Física y el Deporte o Salud Pública.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Medicina"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de los programas de la",
+              "texto_original": "Estudiante de posgrado de los programas de la"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de las Maestrías en Neurociencias, Fisiología, Fisioterapia de Actividad Física y el Deporte o Salud Pública",
+              "texto_original": "de las Maestrías en Neurociencias, Fisiología, Fisioterapia de Actividad Física y el Deporte o Salud Pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2279",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2278",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la",
+              "texto_original": "Estudiante de pregrado de la"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2277",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Doctorado en Salud Pública.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del Doctorado en Salud Pública.",
+              "texto_original": "Estudiante del Doctorado en Salud Pública."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2276",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería Civil o Agrícola con un avance igual o superior al 70% de su programa",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de ingeniería Civil o Agrícola",
+              "texto_original": "Estudiante de pregrado de ingeniería Civil o Agrícola"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance igual o superior al 70% de su programa",
+              "texto_original": "con un avance igual o superior al 70% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2275",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Derecho, Ciencias Políticas y Sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Pregrado en Derecho, Ciencias Políticas y Sociales",
+              "texto_original": "Pregrado en Derecho, Ciencias Políticas y Sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2274",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado - 60% de avance en plan de estudios de pregrado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado",
+              "texto_original": "Estudiante de pregrado"
+            },
+            {
+              "tipo": "avance",
+              "valor": "60% de avance en plan de estudios de pregrado",
+              "texto_original": "60% de avance en plan de estudios de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2273",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ciencias sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ciencias sociales",
+              "texto_original": "Estudiante de pregrado en ciencias sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2272",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ciencias sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ciencias sociales",
+              "texto_original": "Estudiante de pregrado en ciencias sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2271",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2270",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería de Sistemas e industrial, mecánica o mecatrónica de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería de Sistemas e industrial, mecánica o mecatrónica de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de pregrado de Ingeniería de Sistemas e industrial, mecánica o mecatrónica de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2269",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de maestría con posgrado en planeación urbana y regional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de maestría con posgrado en planeación urbana y regional",
+              "texto_original": "Estudiante activo de maestría con posgrado en planeación urbana y regional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2268",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Miembro del grupo Micelio",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Miembro del grupo Micelio",
+              "texto_original": "Miembro del grupo Micelio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2267",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes activos(as) del pregrado en Farmacia de Ciencias de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes activos(as) del pregrado en",
+              "texto_original": "Estudiantes activos(as) del pregrado en"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de Ciencias de la Universidad Nacional de Colombia",
+              "texto_original": "de Ciencias de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2266",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes activos(as) del pregrado de Farmacia de la Facultad de Ciencias de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes activos(as) del pregrado de Farmacia de la",
+              "texto_original": "Estudiantes activos(as) del pregrado de Farmacia de la"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2265",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2264",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2263",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Ciencias Humanas o de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la",
+              "texto_original": "Estudiante de posgrado de la"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o de la",
+              "texto_original": "o de la"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2262",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Trabajo Social.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2261",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Avance superior al 80% Experiencia en semilleros y grupos de investigación Experiencia en síntesis y/o caracterización de polímeros",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "Avance superior al 80%",
+              "texto_original": "Avance superior al 80%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Experiencia en semilleros y grupos de investigación",
+              "texto_original": "Experiencia en semilleros y grupos de investigación"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Experiencia en síntesis y/o caracterización de polímeros",
+              "texto_original": "Experiencia en síntesis y/o caracterización de polímeros"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

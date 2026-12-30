@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1325",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Ingeniería de Sistemas o Industrial, civil o agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Ingeniería de Sistemas o Industrial, civil o agrícola",
+              "texto_original": "Estudiante Ingeniería de Sistemas o Industrial, civil o agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1324",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de enfermería",
+              "texto_original": "Estudiante de pregrado de la Facultad de enfermería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1323",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia, con formación básica en enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la Universidad Nacional de Colombia, con formación básica en enfermería",
+              "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia, con formación básica en enfermería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1322",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener un avance de carrera del 10% en el programa de Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener un avance de carrera del 10% en el programa de Derecho.",
+              "texto_original": "Tener un avance de carrera del 10% en el programa de Derecho."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1321",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de los programas de Economía o Administración de Empresas de la sede Bogotá con interés en economía ambiental y política fiscal",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de los programas de Economía o Administración de Empresas de la sede Bogotá con interés en economía ambiental y política fiscal",
+              "texto_original": "Estudiante de los programas de Economía o Administración de Empresas de la sede Bogotá con interés en economía ambiental y política fiscal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1320",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de ingeniería civil.",
+              "texto_original": "Estudiante de pregrado de ingeniería civil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1319",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de ingeniería civil.",
+              "texto_original": "Estudiante de pregrado de ingeniería civil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1318",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de ingeniería civil.",
+              "texto_original": "Estudiante de pregrado de ingeniería civil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1317",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiantes de pregrado en Ingeniería Agrícola, Ingeniería Civil, Ingeniería de Sistemas y Computación, Ingeniería Eléctrica, Ingeniería Electrónica, Ingeniería Industrial, Ingeniería Mecánica, Ingeniería Mecatrónica o Ingeniería Química de la sede Bogotá con porcentaje de avance del plan de estudios (cursado y aprobado) entre el 30% - 40% de la sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "-Estudiantes de pregrado en Ingeniería Agrícola, Ingeniería Civil, Ingeniería de Sistemas y Computación, Ingeniería Eléctrica, Ingeniería Electrónica, Ingeniería Industrial, Ingeniería Mecánica, Ingeniería Mecatrónica o Ingeniería Química de la sede Bogotá con porcentaje de avance del plan de estudios (cursado y aprobado) entre el 30% - 40% de la sede Bogotá.",
+              "texto_original": "-Estudiantes de pregrado en Ingeniería Agrícola, Ingeniería Civil, Ingeniería de Sistemas y Computación, Ingeniería Eléctrica, Ingeniería Electrónica, Ingeniería Industrial, Ingeniería Mecánica, Ingeniería Mecatrónica o Ingeniería Química de la sede Bogotá con porcentaje de avance del plan de estudios (cursado y aprobado) entre el 30% - 40% de la sede Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1316",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial o mecánica o mecatrónica con un avance de carrera igual o mayor al 50% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas o Industrial o mecánica o mecatrónica con un avance de carrera igual o mayor al 50% de su programa académico",
+              "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial o mecánica o mecatrónica con un avance de carrera igual o mayor al 50% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1315",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Maestría en Políticas Públicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la Maestría en Políticas Públicas",
+              "texto_original": "Estudiante activo de la Maestría en Políticas Públicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1314",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Diseñador Industrial, estudiante de posgrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Diseñador Industrial, estudiante de posgrado de la Facultad de Artes",
+              "texto_original": "Diseñador Industrial, estudiante de posgrado de la Facultad de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1313",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial, Eléctrica o Electrónica de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas o Industrial, Eléctrica o Electrónica de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial, Eléctrica o Electrónica de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1312",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ingeniería",
+              "texto_original": "Estudiante de pregrado en ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1311",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de posgrado de Maestría en ingeniería de sistemas y computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular de posgrado de Maestría en ingeniería de sistemas y computación",
+              "texto_original": "Estudiante del programa curricular de posgrado de Maestría en ingeniería de sistemas y computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1310",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la facultad de Ingeniería Industrial sede Bogotá de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de la facultad de Ingeniería Industrial sede Bogotá de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de Pregrado de la facultad de Ingeniería Industrial sede Bogotá de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1309",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería Sede Bogotá de la Universidad Nacional de Colombia con un avance entre el 70 y 90%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería Sede Bogotá de la Universidad Nacional de Colombia con un avance entre el 70 y 90%.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería Sede Bogotá de la Universidad Nacional de Colombia con un avance entre el 70 y 90%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1308",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en economía, con avance en la carrera mínimo del 80%, preferiblemente con experiencia en proyectos del sector textil y economía popular",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en economía, con avance en la carrera mínimo del 80%, preferiblemente con experiencia en proyectos del sector textil y economía popular",
+              "texto_original": "Estudiante de pregrado en economía, con avance en la carrera mínimo del 80%, preferiblemente con experiencia en proyectos del sector textil y economía popular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1307",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Diseñador Industrial, estudiante de posgrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Diseñador Industrial, estudiante de posgrado de la Facultad de Artes",
+              "texto_original": "Diseñador Industrial, estudiante de posgrado de la Facultad de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1306",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de últimos semestres de química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de últimos semestres de química",
+              "texto_original": "Ser estudiante de últimos semestres de química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1305",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante pregrado de la Facultad de Ciencias Económicas",
+              "texto_original": "Estudiante pregrado de la Facultad de Ciencias Económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1304",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería o Ciencias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería o Ciencias",
+              "texto_original": "Estudiante de Ingeniería o Ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1303",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Arquitectura",
+              "texto_original": "Estudiante de Arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1302",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de los programas curriculares de pregrado en Artes Plásticas y Visuales o Música de la Facultad de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de los programas curriculares de pregrado en Artes Plásticas y Visuales o Música de la Facultad de Artes.",
+              "texto_original": "Estudiante de los programas curriculares de pregrado en Artes Plásticas y Visuales o Música de la Facultad de Artes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1301",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Lingüística o Español y Filología Clásica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de Lingüística o Español y Filología Clásica",
+              "texto_original": "Estudiante del programa de Lingüística o Español y Filología Clásica"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

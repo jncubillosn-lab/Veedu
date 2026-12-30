@@ -1,0 +1,544 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1954",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Facultad de Artes.",
+          "abierto_a_todos": "Estudiante activo",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1953",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Facultad de Artes.",
+          "abierto_a_todos": "Estudiante activo",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1952",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante que debe estar cursando maestría en ciencias agrarias de la Facultad de Ciencias Agrarias de la sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias Agrarias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en ciencias agrarias",
+              "texto_original": "maestría en ciencias agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1951",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del pregrado de Ciencia Política la Universidad Nacional de Colombia, sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1950",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Gráfico o de carreras afines a los conocimientos solicitados con mínimo un 50% de avance en la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "carreras afines a los conocimientos solicitados",
+              "texto_original": "carreras afines a los conocimientos solicitados"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo un 50%",
+              "texto_original": "con mínimo un 50% de avance en la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1949",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de alguno de los programas curriculares de la Facultad de Ciencias Económicas con un P.A.P.A. igual o superior a 3.5 y que tenga mínimo el 50% de avance en el plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "alguno de los programas curriculares",
+              "texto_original": "alguno de los programas curriculares"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con un P.A.P.A. igual o superior a 3.5",
+              "texto_original": "con un P.A.P.A. igual o superior a 3.5"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 50%",
+              "texto_original": "que tenga mínimo el 50% de avance en el plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1948",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado del programa de Enfermería de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1947",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de ingeniería orientada a sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de ingeniería orientada a sistemas",
+              "texto_original": "Área de ingeniería orientada a sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1946",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes, Cine y Televisión o de carreras afines a los conocimientos solicitados con mínimo un 60% de avance en la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Cine y Televisión",
+              "texto_original": "Cine y Televisión"
+            },
+            {
+              "tipo": "otro",
+              "valor": "carreras afines a los conocimientos solicitados",
+              "texto_original": "carreras afines a los conocimientos solicitados"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo un 60%",
+              "texto_original": "con mínimo un 60% de avance en la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1945",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Filosofía de la Universidad Nacional.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Filosofía",
+              "texto_original": "Maestría en Filosofía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1944",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Se requiere un o una estudiante de pregrado del programa de Derecho que tenga interés en afianzar sus conocimientos en Derecho de Familia e Infancia y Adolescencia, con disposición para el trabajo en equipo, alto grado de responsabilidad, seriedad y honestidad. Además, deberá cumplir con los siguientes requisitos:",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "un o una estudiante",
+              "texto_original": "Se requiere un o una estudiante"
+            },
+            {
+              "tipo": "otro",
+              "valor": "tener interés en afianzar sus conocimientos en Derecho de Familia e Infancia y Adolescencia",
+              "texto_original": "que tenga interés en afianzar sus conocimientos en Derecho de Familia e Infancia y Adolescencia"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "disposición para el trabajo en equipo, alto grado de responsabilidad, seriedad y honestidad",
+              "texto_original": "con disposición para el trabajo en equipo, alto grado de responsabilidad, seriedad y honestidad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1943",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Administración de Empresas de la sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1942",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería mecánica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1941",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de los programas de Ingeniería de sistemas, Ingeniería industrial, Estadística o Matemáticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial",
+            "Estadística",
+            "Matemáticas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de sistemas",
+              "texto_original": "Ingeniería de sistemas"
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "texto_original": "Habilidades blandas como atención al detalle, organización, trabajo en equipo, responsabilidad y compromiso",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "atención al detalle, organización, trabajo en equipo, responsabilidad y compromiso",
+              "texto_original": "Habilidades blandas como atención al detalle, organización, trabajo en equipo, responsabilidad y compromiso"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1940",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería civil o agrícola de la sede de Bogotá de la Universidad Nacional de Colombia, con un avance mínimo al 60% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "agrícola",
+              "texto_original": "agrícola"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo al 60%",
+              "texto_original": "con un avance mínimo al 60% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1939",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la facultad de Ingeniería - Industrial sede Bogotá de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería - Industrial",
+              "texto_original": "Ingeniería - Industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1938",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1937",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría o Doctorado de la Facultad de Derecho, Ciencias Políticas y Sociales.",
+          "abierto_a_todos": "Estudiante de Maestría o Doctorado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1936",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero agrícola",
+              "texto_original": "Ingeniero agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1935",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero Civil",
+              "texto_original": "Ingeniero Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1934",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de posgrado de las Facultades de Ciencias Humanas; Derecho, Ciencias Políticas y Sociales, Artes o Ingeniería,",
+          "abierto_a_todos": "Estudiantes de posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Derecho, Ciencias Políticas y Sociales",
+            "Facultad de Artes",
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1933",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "(i) estudiante de pregrado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1932",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la carrera de Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1931",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1930",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Ingeniería Agronómica con más de 80% de avance.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más de 80%",
+              "texto_original": "con más de 80% de avance"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

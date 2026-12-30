@@ -1,0 +1,465 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1428",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1427",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Ingeniería de Sistemas o de Ingeniería Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Estudiante activo del programa de Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1426",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante PEAMA o PAES de programas de pregrado de la Facultad de Ingeniería.",
+          "abierto_a_todos": "Estudiante PEAMA o PAES de programas de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "PEAMA o PAES",
+              "texto_original": "Estudiante PEAMA o PAES"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1425",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1424",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ciencia política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1423",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la maestría en ciencias económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en ciencias económicas",
+              "texto_original": "Estudiante de posgrado de la maestría en ciencias económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1422",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de ciencias políticas",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ciencias políticas",
+              "texto_original": "Estudiantes de pregrado de ciencias políticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1421",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Mecatrónica y /o Ingeniería Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1420",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de Ingeniería Química de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1419",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Sede Bogotá",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1418",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las Facultades de Medicina, Enfermería o Ciencias Humanas que haya cursado y aprobado mínimo el 70% de las asignaturas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina",
+            "Facultad de Enfermería",
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 70% de las asignaturas",
+              "texto_original": "que haya cursado y aprobado mínimo el 70% de las asignaturas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1417",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Arquitectura y/o Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1416",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Contabilidad y Finanzas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Contabilidad y Finanzas",
+              "texto_original": "Maestría en Contabilidad y Finanzas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1415",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ciencias de la Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1414",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Ciencias Humanas o de la Facultad de Ciencias Económicas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1413",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1412",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1411",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Ingeniería - Recursos Hidráulicos de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería - Recursos Hidráulicos",
+              "texto_original": "la Maestría en Ingeniería - Recursos Hidráulicos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1410",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Ingeniería Civil o Ingeniería Agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil",
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1409",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Maestría de Economía, o Estadística, o Matemáticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría de Economía, o Estadística, o Matemáticas",
+              "texto_original": "Estudiantes de Maestría de Economía, o Estadística, o Matemáticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1408",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ciencia Política o estudiante de cualquier Pregrado que esté adelantando Derecho como su segundo programa.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "cualquier Pregrado que esté adelantando Derecho como su segundo programa",
+              "texto_original": "estudiante de cualquier Pregrado que esté adelantando Derecho como su segundo programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1407",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Sociología, Trabajo Social o Historia en doble titulación con Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología",
+            "Trabajo Social",
+            "Historia",
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "doble titulación con Derecho",
+              "texto_original": "en doble titulación con Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1406",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa de Lingüística.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1405",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante programa curricular de estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1404",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en contaduría pública.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

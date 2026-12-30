@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1048",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de un posgrado de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de un posgrado de Ciencias Humanas",
+              "texto_original": "Estudiante activo de un posgrado de Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1047",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa Curricular: Especialización en Transporte, Diseño y Seguridad Vial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa Curricular: Especialización en Transporte, Diseño y Seguridad Vial",
+              "texto_original": "Programa Curricular: Especialización en Transporte, Diseño y Seguridad Vial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1046",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de las áreas del conocimiento de Ingenierías, estadística, ciencias económicas o ciencia política.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de las áreas del conocimiento de Ingenierías, estadística, ciencias económicas o ciencia política.",
+              "texto_original": "Estudiante de pregrado de las áreas del conocimiento de Ingenierías, estadística, ciencias económicas o ciencia política."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1045",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar cursando primera o segunda matricula del programa de Ciencia Política.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estar cursando primera o segunda matricula del programa de Ciencia Política.",
+              "texto_original": "Estar cursando primera o segunda matricula del programa de Ciencia Política."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1044",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa Curricular: Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa Curricular: Ingeniería Civil",
+              "texto_original": "Programa Curricular: Ingeniería Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1043",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar cursando el programa de Música Instrumental",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estar cursando el programa de Música Instrumental",
+              "texto_original": "Estar cursando el programa de Música Instrumental"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1042",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado en Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de pregrado en Psicología",
+              "texto_original": "Ser estudiante activo de pregrado en Psicología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1041",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Mecánica",
+              "texto_original": "Estudiante de pregrado de Ingeniería Mecánica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1040",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de diseño gráfico o industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de diseño gráfico o industrial.",
+              "texto_original": "Estudiante de pregrado de diseño gráfico o industrial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1039",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Química",
+              "texto_original": "Estudiante de Ingeniería Química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1038",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Universidad Nacional de Colombia (sede Bogotá).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado de la Universidad Nacional de Colombia (sede Bogotá).",
+              "texto_original": "Estudiante activo de pregrado de la Universidad Nacional de Colombia (sede Bogotá)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1037",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en Química Farmacéutica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en Química Farmacéutica.",
+              "texto_original": "Profesional en Química Farmacéutica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1036",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN FARMACIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE PREGRADO EN FARMACIA",
+              "texto_original": "ESTUDIANTE DE PREGRADO EN FARMACIA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1035",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Activo de la Universidad Nacional de Colombia de pregrado en Ingeniería de sistemas y computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Activo de la Universidad Nacional de Colombia de pregrado en Ingeniería de sistemas y computación",
+              "texto_original": "Estudiante Activo de la Universidad Nacional de Colombia de pregrado en Ingeniería de sistemas y computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1034",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia, con formación básica en enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la Universidad Nacional de Colombia, con formación básica en enfermería",
+              "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia, con formación básica en enfermería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1033",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado con formación de pregrado en ingeniería, Ciencias ambientales, matemáticas, estadística o carreras afines, con el objetivo de apoyar aspectos de diseño metodológico, sistematización y procesamiento estadístico del estudio de Apropiación Social de la Tecnología (AST) en acciones de la Universidad Nacional con comunidades para 2022 a 2024.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado con formación de pregrado en ingeniería, Ciencias ambientales, matemáticas, estadística o carreras afines, con el objetivo de apoyar aspectos de diseño metodológico, sistematización y procesamiento estadístico del estudio de Apropiación Social de la Tecnología (AST) en acciones de la Universidad Nacional con comunidades para 2022 a 2024.",
+              "texto_original": "Estudiante de posgrado con formación de pregrado en ingeniería, Ciencias ambientales, matemáticas, estadística o carreras afines, con el objetivo de apoyar aspectos de diseño metodológico, sistematización y procesamiento estadístico del estudio de Apropiación Social de la Tecnología (AST) en acciones de la Universidad Nacional con comunidades para 2022 a 2024."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1032",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de química con conocimientos en calidad de agua y en gestión del recurso hídrico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de química con conocimientos en calidad de agua y en gestión del recurso hídrico.",
+              "texto_original": "Estudiante de pregrado de química con conocimientos en calidad de agua y en gestión del recurso hídrico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1031",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Maestría en Ambiente y Desarrollo.",
+              "texto_original": "Estudiante de la Maestría en Ambiente y Desarrollo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1030",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Preferentemente ser estudiante de Posgrado en Estudios Literarios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Preferentemente ser estudiante de Posgrado en Estudios Literarios",
+              "texto_original": "Preferentemente ser estudiante de Posgrado en Estudios Literarios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1029",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ciencias políticas de último semestre con el 90% de avance en su programa curricular.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ciencias políticas de último semestre con el 90% de avance en su programa curricular.",
+              "texto_original": "Estudiante de Ciencias políticas de último semestre con el 90% de avance en su programa curricular."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1028",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante pregrado de la Facultad de Ciencias Económicas",
+              "texto_original": "Estudiante pregrado de la Facultad de Ciencias Económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1027",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría de la Facultad de Ciencias Económicas",
+              "texto_original": "Estudiante de Maestría de la Facultad de Ciencias Económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1026",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Farmacia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Farmacia.",
+              "texto_original": "Estudiante de la carrera de Farmacia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1025",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Trabajo Social o Antropología que haya cursado por lo menos el 60% de su correspondiente plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Trabajo Social o Antropología que haya cursado por lo menos el 60% de su correspondiente plan de estudios.",
+              "texto_original": "Estudiante de pregrado de Trabajo Social o Antropología que haya cursado por lo menos el 60% de su correspondiente plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1024",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Antropología o Trabajo Social que haya cursado por lo menos el 60% de su correspondiente plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Antropología o Trabajo Social que haya cursado por lo menos el 60% de su correspondiente plan de estudios.",
+              "texto_original": "Estudiante de pregrado de Antropología o Trabajo Social que haya cursado por lo menos el 60% de su correspondiente plan de estudios."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C2275", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de pregrado de últimos semestres del programa de Ingeniería de Sistemas y Computación de la Sede Bogotá de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Ingeniería de Sistemas y Computación"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "últimos semestres", "texto_original": "de últimos semestres"}]}]},
+    {"numero": "2026-C2274", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de pregrado de últimos semestres del programa de Ingeniería de Sistemas y Computación de la Sede Bogotá de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Ingeniería de Sistemas y Computación"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "últimos semestres", "texto_original": "de últimos semestres"}]}]},
+    {"numero": "2026-C2273", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Farmacia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Farmacia"], "datos_adicionales": []}]},
+    {"numero": "2026-C2272", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en derecho", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho"], "datos_adicionales": []}]},
+    {"numero": "2026-C2271", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Maestría en Estudios Culturales con un desempeño académico sobresaliente.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Estudios Culturales"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "desempeño académico sobresaliente", "texto_original": "con un desempeño académico sobresaliente"}]}]},
+    {"numero": "2026-C2270", "perfiles": [
+      {"orden": 1, "texto_original": "Profesional de Medicina Veterinaria", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Medicina Veterinaria"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Profesional", "texto_original": "Profesional"}]}]},
+    {"numero": "2026-C2269", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado con avance mayor al 60 % de Estudios Literarios", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Estudios Literarios"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance mayor al 60 %", "texto_original": "con avance mayor al 60 %"}]}]},
+    {"numero": "2026-C2268", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante Activo del Departamento de Psicología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Departamento de Psicología", "texto_original": "Departamento de Psicología"}]}]},
+    {"numero": "2026-C2267", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado del programa académico de Ingeniería Civil.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Civil"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "programa académico", "texto_original": "programa académico"}]}]},
+    {"numero": "2026-C2266", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de pregrado de 5 semestre del programa de Ingeniería de Sistemas y Computación de la Sede Bogotá de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Ingeniería de Sistemas y Computación"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "5 semestre", "texto_original": "de 5 semestre"}]}]},
+    {"numero": "2026-C2265", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programas de Ingeniería Electrónica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Electrónica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2264", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de los programas de Ingeniería Electrica, Electrónica, Mecatrónica, Mecánica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Eléctrica", "Ingeniería Electrónica", "Ingeniería Mecatrónica", "Ingeniería Mecánica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2263", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas (Administración de Empresas, Contaduría Pública o Economía).", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Económicas"], "carreras": ["Administración de Empresas", "Contaduría Pública", "Economía"], "datos_adicionales": []}]},
+    {"numero": "2026-C2262", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de maestría en ingeniería química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ingeniería Química"], "datos_adicionales": []}]},
+    {"numero": "2026-C2261", "perfiles": [
+      {"orden": 1, "texto_original": "QUIMICO, PREFERIBLEMENTE CON MAESTRÍA, ESTUDIANTE DE POSGRADO EN QUÍMICA O AFINES", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Química"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "QUIMICO", "texto_original": "QUIMICO"},
+        {"tipo": "otro", "valor": "preferiblemente con maestría", "texto_original": "PREFERIBLEMENTE CON MAESTRÍA"},
+        {"tipo": "otro", "valor": "afines", "texto_original": "O AFINES"}]}]},
+    {"numero": "2026-C2260", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de Ingeniería de Sistemas, Ingeniería Industrial o carreras afines, que se encuentre cursando quinto semestre en adelante.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería de Sistemas", "Ingeniería Industrial"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "carreras afines", "texto_original": "o carreras afines"},
+        {"tipo": "otro", "valor": "cursando quinto semestre en adelante", "texto_original": "que se encuentre cursando quinto semestre en adelante."}]}]},
+    {"numero": "2026-C2259", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Ingeniería Mecánica con un porcentaje de avance superior al 70 % del plan de estudios.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Mecánica"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "porcentaje de avance superior al 70 % del plan de estudios", "texto_original": "con un porcentaje de avance superior al 70 % del plan de estudios"}]}]},
+    {"numero": "2026-C2258", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del programa de pregrado en Filosofía", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filosofía"], "datos_adicionales": []}]},
+    {"numero": "2026-C2257", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Maestría en Psicología Plan Investigación con un P.A.P.A. igual o superior a 4.0.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Psicología"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Plan Investigación", "texto_original": "Plan Investigación"},
+        {"tipo": "otro", "valor": "P.A.P.A. igual o superior a 4.0", "texto_original": "con un P.A.P.A. igual o superior a 4.0."}]}]},
+    {"numero": "2026-C2256", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa académico de Maestría en Ingeniería – Ingeniería de Sistemas y Computación.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ingeniería – Ingeniería de Sistemas y Computación"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "programa académico", "texto_original": "programa académico"}]}]},
+    {"numero": "2026-C2255", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Carrera de Farmacia con mínimo 70 % de créditos aprobados.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Farmacia"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "mínimo 70 % de créditos aprobados", "texto_original": "con mínimo 70 % de créditos aprobados"}]}]},
+    {"numero": "2026-C2254", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Ingeniería Civil", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Civil"], "datos_adicionales": []}]},
+    {"numero": "2026-C2253", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de Ingeniería Industrial.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Industrial"], "datos_adicionales": []}]},
+    {"numero": "2026-C2252", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería de Sistemas y Computación"], "datos_adicionales": []}]},
+    {"numero": "2026-C2251", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Facultad de Medicina Veterinaria y de Zootecnia de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": ["Medicina Veterinaria y de Zootecnia"], "carreras": [], "datos_adicionales": []}]}
+  ]
+}

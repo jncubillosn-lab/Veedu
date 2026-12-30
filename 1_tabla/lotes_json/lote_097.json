@@ -1,0 +1,531 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0050",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Escuela de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Escuela de Cine y Televisión",
+              "texto_original": "Escuela de Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0049",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Haber cursado mínimo el 60 % de avance de un pregrado en Facultad Ciencias Humanas, de la Universidad Nacional de Colombia - Tener habilidades de comunicación efectiva y orientada al servicio.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 60 % de avance de un pregrado",
+              "texto_original": "Haber cursado mínimo el 60 % de avance de un pregrado"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades de comunicación efectiva y orientada al servicio",
+              "texto_original": "Tener habilidades de comunicación efectiva y orientada al servicio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0048",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser profesional de la salud",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "profesional de la salud",
+              "texto_original": "profesional de la salud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0047",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Medicina Veterinaria y de Zootecnia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de la Facultad de Medicina Veterinaria y de Zootecnia",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina Veterinaria y de Zootecnia"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0046",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0045",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de Pregrado del Programa de Ingeniería Electrónica. Porcentaje de avance de la carrera superior al 85%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 85%",
+              "texto_original": "Porcentaje de avance de la carrera superior al 85%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0044",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "2 Estudiante del programa de Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "2 Estudiante",
+              "texto_original": "2 Estudiante"
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "texto_original": "1 Estudiante del programa de Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "1 Estudiante",
+              "texto_original": "1 Estudiante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0043",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Educación Artística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Educación Artística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0042",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del Programa de pregrado de la Facultad de Ingeniería civil, sistemas o industrial, con un avance igual o superior al 80% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Ingeniería Civil",
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "sistemas",
+              "texto_original": "sistemas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 80%",
+              "texto_original": "con un avance igual o superior al 80% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0041",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0040",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del Programas de pregrado de la Facultad de Ingeniería, Ciencias o del Departamento de Lenguas Extranjeras de la Facultad de Ciencias Humanas, con un avance igual o superior al 70% de su programa académico.",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería",
+            "Facultad de Ciencias",
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Departamento de Lenguas Extranjeras",
+              "texto_original": "del Departamento de Lenguas Extranjeras"
+            },
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 70%",
+              "texto_original": "con un avance igual o superior al 70% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0039",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Licenciatura en Filología e Idiomas – inglés que cuente con un nivel de suficiencia mínimo de C1, acreditado mediante certificado de un examen estandarizado reconocido nacional o internacionalmente o reporte de horas de aprendizaje. Se valorará positivamente a estudiantes con experiencia relacionada (con soportes) con las actividades a desarrollar.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Licenciatura en Filología e Idiomas – inglés",
+              "texto_original": "Licenciatura en Filología e Idiomas – inglés"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "nivel de suficiencia mínimo de C1",
+              "texto_original": "que cuente con un nivel de suficiencia mínimo de C1"
+            },
+            {
+              "tipo": "otro",
+              "valor": "acreditado mediante certificado de un examen estandarizado reconocido nacional o internacionalmente o reporte de horas de aprendizaje",
+              "texto_original": "acreditado mediante certificado de un examen estandarizado reconocido nacional o internacionalmente o reporte de horas de aprendizaje"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Se valorará positivamente a estudiantes con experiencia relacionada (con soportes) con las actividades a desarrollar",
+              "texto_original": "Se valorará positivamente a estudiantes con experiencia relacionada (con soportes) con las actividades a desarrollar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0038",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de PREGRADO de la FACULTAD DE MEDICINA VETERINARIA Y DE ZOOTECNIA de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina Veterinaria y de Zootecnia"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0037",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Sede Bogotá",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0036",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del Programa de pregrado de la Facultad de Ingeniería civil, con un avance igual o superior al 80% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 80%",
+              "texto_original": "con un avance igual o superior al 80% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0035",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería mecatronica de la sede de Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 80% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 80%",
+              "texto_original": "con un avance igual o superior al 80% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0034",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Música",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Música"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0033",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de los programas de Ingeniería Civil o Ingeniería Agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil",
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0032",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de pregrado de la Facultad de Ingeniería.",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Ingeniería",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0031",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Ingeniería de Sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa de Ingeniería de Sistemas",
+              "texto_original": "Programa de Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0030",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de Posgrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0029",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Música Instrumental de la Universidad Nacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Música Instrumental"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0028",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la maestría en Ingeniería ambiental",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en Ingeniería ambiental",
+              "texto_original": "maestría en Ingeniería ambiental"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0027",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ingeniería Ambiental o Geomática",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería Ambiental"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Geomática",
+              "texto_original": "Geomática"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0026",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Civil-Facultad de Minas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Minas"
+          ],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

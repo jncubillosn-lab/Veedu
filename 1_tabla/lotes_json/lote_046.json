@@ -1,0 +1,477 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C1325",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Diseño Industrial de la universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1324",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante postgrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante postgrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1323",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la Facultad de Derecho, Ciencias Politicas y Sociales que haya cursado y aprobado como minimo el 45% del plan de estudios del respectivo programa curricular, con P.A.P.A igual o superior a 4.3.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como minimo el 45% del plan de estudios",
+              "texto_original": "que haya cursado y aprobado como minimo el 45% del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A igual o superior a 4.3",
+              "texto_original": "con P.A.P.A igual o superior a 4.3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1322",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Doctorado en Ciencias - Bioquímica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Ciencias - Bioquímica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1321",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Mecánica o Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1320",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "estudiantes de Antropología, Ciencias Políticas de la Universidad Nacional sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Antropología",
+            "Ciencias Políticas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1319",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Lingüística. Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística",
+            "Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1318",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular Diseño gráfico o Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1317",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular Diseño gráfico o Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1316",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de los posgrados en estudios de género",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrados en estudios de género",
+              "texto_original": "posgrados en estudios de género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1315",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Medicina Veterinaria o Diseño Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1314",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado, con un avance en su plan de estudios mínimo del 70% o de doble titulación que ya hayan completado el 100% de avance en uno de sus planes de estudio.",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 70%",
+              "texto_original": "con un avance en su plan de estudios mínimo del 70%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "doble titulación que ya hayan completado el 100% de avance en uno de sus planes de estudio",
+              "texto_original": "de doble titulación que ya hayan completado el 100% de avance en uno de sus planes de estudio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1313",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa de pregrado con disponibilidad para realizar actividades presenciales semanales en la Sede Bogotá.",
+          "abierto_a_todos": "Estudiantes de cualquier programa de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "disponibilidad para realizar actividades presenciales semanales",
+              "texto_original": "con disponibilidad para realizar actividades presenciales semanales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1312",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Diseño Grafico, MINIMO DE 7 SEMESTRE, de la facultad de Artes de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "MINIMO DE 7 SEMESTRE",
+              "texto_original": "MINIMO DE 7 SEMESTRE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1311",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1310",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar cursando o haber cursado 6 semestres de la carrera de arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "cursando o haber cursado 6 semestres",
+              "texto_original": "Estar cursando o haber cursado 6 semestres"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1309",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Pregrado en Ingeniería",
+              "texto_original": "Pregrado en Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1308",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1307",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en Bioinformática",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Bioinformática"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1306",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Diseño Gráfico de la Facultad de Artes de la Universidad Nacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1305",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la carrera de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1304",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado matriculado en alguno de los programas curriculares de la Universidad Nacional de Colombia – Sede Bogotá.",
+          "abierto_a_todos": "Estudiante de pregrado matriculado en alguno de los programas curriculares de la Universidad Nacional de Colombia",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1303",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Mecatrónica con un P.A.P.A. igual o superior a 3.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. igual o superior a 3.0",
+              "texto_original": "con un P.A.P.A. igual o superior a 3.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1302",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Ingeniería Mecánica de la universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1301",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica Haber cursado y aprobado al menos el 50% del plan de estudios correspondiente.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "al menos el 50% del plan de estudios",
+              "texto_original": "Haber cursado y aprobado al menos el 50% del plan de estudios"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0375",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingenieria Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0374",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado matriculado en programas curriculares de Diseño Gráfico, Diseño Industrial, Artes Plásticas u otros programas de pregrado afines a la creación visual y audiovisual.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial",
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "u otros programas de pregrado afines a la creación visual y audiovisual",
+              "texto_original": "u otros programas de pregrado afines a la creación visual y audiovisual"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0373",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional vinculada actualmente a la Maestría de Profundización en Psicología Clínica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría de Profundización en Psicología Clínica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional vinculada actualmente",
+              "texto_original": "Profesional vinculada actualmente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0372",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería electrónica (más del 80% de avance)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 80%",
+              "texto_original": "más del 80% de avance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0371",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la carrera de Derecho con avance de carrera igual o superior a 50%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior a 50%",
+              "texto_original": "con avance de carrera igual o superior a 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0370",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado matriculado en programas curriculares de Administración de Empresas, Ingeniería (Industrial, de Sistemas o afines) u otros programas de posgrado relacionados con gestión, análisis de información o procesos organizacionales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería (Industrial, de Sistemas o afines)",
+              "texto_original": "Ingeniería (Industrial, de Sistemas o afines)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "u otros programas de posgrado relacionados con gestión, análisis de información o procesos organizacionales",
+              "texto_original": "u otros programas de posgrado relacionados con gestión, análisis de información o procesos organizacionales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0369",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del pregrado de Odontología de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Odontología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0368",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del pregrado de Odontología de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Odontología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0367",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Diseño Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0366",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de tercer semestre en adelante",
+              "texto_original": "de tercer semestre en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0365",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa Doctorado en Ingeniería - Ingeniería Civil. Porcentaje de avance en el plan de estudios igual o superior al 17% Haber cursado la asignatura Materiales para carreteras",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Ingeniería - Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 17%",
+              "texto_original": "Porcentaje de avance en el plan de estudios igual o superior al 17%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado la asignatura Materiales para carreteras",
+              "texto_original": "Haber cursado la asignatura Materiales para carreteras"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0364",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de tercer semestre en adelante",
+              "texto_original": "de tercer semestre en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0363",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Eléctrica o Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0362",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de tercer semestre en adelante",
+              "texto_original": "de tercer semestre en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0361",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante programa de Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0360",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Derecho, Ciencias Políticas y Sociales, Economía, Sociología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Economía",
+            "Sociología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Políticas y Sociales",
+              "texto_original": "Ciencias Políticas y Sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0359",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de tercer semestre en adelante",
+              "texto_original": "de tercer semestre en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0358",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de segundo semestre de especialización y/o tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de segundo semestre de especialización y/o tercer semestre en adelante",
+              "texto_original": "de segundo semestre de especialización y/o tercer semestre en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0357",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Contaduría Pública de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0356",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Ingeniería - Transporte",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería - Transporte"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0355",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Ingeniería",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0354",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Sede Bogotá",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0353",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de los programas de Ingeniería Agronómica, Geografía, Ingeniería de Sistemas, Agrícola, Ingeniería Civil, Ingeniería Mecatrónica, Ingeniería Electrónica, Geología o Ingeniería Química.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica",
+            "Geografía",
+            "Ingeniería Civil",
+            "Ingeniería Mecatrónica",
+            "Ingeniería Electrónica",
+            "Geología",
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Agrícola",
+              "texto_original": "Agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0352",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0351",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN INGENIERÍA QUÍMICA DE 8° SEMESTRE EN ADELANTE.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "8° semestre en adelante",
+              "texto_original": "DE 8° SEMESTRE EN ADELANTE"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

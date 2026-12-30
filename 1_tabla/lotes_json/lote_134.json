@@ -1,0 +1,555 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1628",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en administración con pregrado en diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrado en administración",
+              "texto_original": "Estudiante de posgrado en administración"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1627",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculado en Pregrado en Derecho 2025-2S",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "2025-2S",
+              "texto_original": "Estudiante matriculado en Pregrado en Derecho 2025-2S"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1626",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de la carrera Artes Plásticas, Diseño Gráfico y/o Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas",
+            "Diseño Gráfico",
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1625",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de segundo semestre en adelante de posgrado con pregrado en ingeniería eléctrica, mecánica, química o afines.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Mecánica",
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "segundo semestre en adelante",
+              "texto_original": "Estudiante de segundo semestre en adelante"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o afines",
+              "texto_original": "o afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1624",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de alguno de los programas de pregrado de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1623",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la Facultad de Ciencias Humanas o Facultad de Derecho de la Sede Bogotá, de tercer (3) semestre en adelante y con disponibilidad de tiempo para una misma jornada durante toda la semana, incluidos algunos fines de semana según programación. Horarios requeridos: 08:00 a 12:00 horas (1 estudiante) o 13:00 a 17:00 horas (1 estudiante)",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de tercer (3) semestre en adelante",
+              "texto_original": "de tercer (3) semestre en adelante"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Derecho de la Sede Bogotá",
+              "texto_original": "Facultad de Derecho de la Sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1622",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculado en Pregrado en Derecho 2025-2S",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "2025-2S",
+              "texto_original": "Estudiante matriculado en Pregrado en Derecho 2025-2S"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1621",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Tener calidad de estudiante de pregrado de la Universidad Nacional de Colombia. - Haber ingresado a través del programa PEAMA - Se requiere de un porcentaje de avance en el plan de estudios superior al 60%. - La experiencia y afinidad con los temas de la investigación serán positivamente valoradas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber ingresado a través del programa PEAMA",
+              "texto_original": "Haber ingresado a través del programa PEAMA"
+            },
+            {
+              "tipo": "avance",
+              "valor": "superior al 60%",
+              "texto_original": "Se requiere de un porcentaje de avance en el plan de estudios superior al 60%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "La experiencia y afinidad con los temas de la investigación serán positivamente valoradas",
+              "texto_original": "La experiencia y afinidad con los temas de la investigación serán positivamente valoradas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1620",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Enfermería con avance de desarrollo de la carrera mayor a 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor a 60%",
+              "texto_original": "con avance de desarrollo de la carrera mayor a 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1619",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de: Biología, Ingeniería Química, Química y/o Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología",
+            "Ingeniería Química",
+            "Química",
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1618",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Pregrado de la carrera de Estudios Literarios de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estudios Literarios"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1617",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Haber cursado mínimo el 30% de avance de un pregrado en Facultad Ciencias Humanas, Medicina e Ingeniería de la Universidad Nacional de Colombia. - Tener habilidades de comunicación efectiva y orientada al servicio. - Capacidad para seguir instrucciones Actitud y disposición hacia el aprendizaje y mejoramiento de procesos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo 30%",
+              "texto_original": "Haber cursado mínimo el 30% de avance de un pregrado"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "comunicación efectiva y orientada al servicio",
+              "texto_original": "Tener habilidades de comunicación efectiva y orientada al servicio"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Capacidad para seguir instrucciones Actitud y disposición hacia el aprendizaje y mejoramiento de procesos",
+              "texto_original": "Capacidad para seguir instrucciones Actitud y disposición hacia el aprendizaje y mejoramiento de procesos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1616",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Habilidades, gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje",
+              "texto_original": "Habilidades, gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1615",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Habilidades, gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje",
+              "texto_original": "Habilidades, gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1614",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante en estado activo de la Maestría en Discapacidad e Inclusión Social de la sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Discapacidad e Inclusión Social",
+              "texto_original": "Maestría en Discapacidad e Inclusión Social"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1613",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Facultad de Derecho,  Ciencias Políticas y Sociales o de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales",
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1612",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) del pregrado en Farmacia de Ciencias de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1611",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1610",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de Maestría de Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría de Ingeniería eléctrica",
+              "texto_original": "Maestría de Ingeniería eléctrica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1609",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de Sociología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrado",
+              "texto_original": "Estudiante de posgrado de Sociología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1608",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de Diseño Gráfico de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1607",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber participado en al menos 2 convocatorias como estudiante auxiliar",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "al menos 2 convocatorias como estudiante auxiliar",
+              "texto_original": "Haber participado en al menos 2 convocatorias como estudiante auxiliar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1606",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado el 60% de las asignaturas del plan de estudio de Cine y TV. P.A.P.A. superior o igual a 3,0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Cine y TV",
+              "texto_original": "plan de estudio de Cine y TV"
+            },
+            {
+              "tipo": "avance",
+              "valor": "el 60% de las asignaturas del plan de estudio",
+              "texto_original": "Haber cursado y aprobado el 60% de las asignaturas del plan de estudio"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. superior o igual a 3,0",
+              "texto_original": "P.A.P.A. superior o igual a 3,0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1605",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado el 70% del programa académico de diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "el 70% del programa académico",
+              "texto_original": "Haber cursado el 70% del programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1604",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las carreras de trabajo social, historia, sociología, derecho, ciencia política, filosofía, economía y administración con el 60% de avance de su plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social",
+            "Historia",
+            "Sociología",
+            "Derecho",
+            "Ciencia Política",
+            "Filosofía",
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "administración",
+              "texto_original": "carreras de trabajo social, historia, sociología, derecho, ciencia política, filosofía, economía y administración"
+            },
+            {
+              "tipo": "avance",
+              "valor": "60% de avance de su plan de estudios",
+              "texto_original": "con el 60% de avance de su plan de estudios"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

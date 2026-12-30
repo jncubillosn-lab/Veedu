@@ -1,0 +1,446 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0025",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes Diseño Gráfico y de Diseño Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0024",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de sistemas y computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0023",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0022",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0021",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE ULTIMO SEMESTRE DE ARQUITECTURA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "ULTIMO SEMESTRE",
+              "texto_original": "ULTIMO SEMESTRE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0020",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ciencias Agrarias, énfasis Fitopatología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en Ciencias Agrarias",
+              "texto_original": "Estudiante de posgrado en Ciencias Agrarias"
+            },
+            {
+              "tipo": "otro",
+              "valor": "énfasis Fitopatología",
+              "texto_original": "énfasis Fitopatología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0019",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0018",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0017",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería Eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0016",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0015",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0014",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Sociología con la menos 75% de avance en la carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con la menos 75% de avance en la carrera",
+              "texto_original": "con la menos 75% de avance en la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0013",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingenieria civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0012",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0011",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0010",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0009",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0008",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en Ingeniería Sanitaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en Ingeniería Sanitaria",
+              "texto_original": "Profesional en Ingeniería Sanitaria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0007",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0006",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0005",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0004",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0003",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional, estudiante de posgrado de la Facultad de Ingeniería de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional, estudiante de posgrado",
+              "texto_original": "Profesional, estudiante de posgrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0002",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Eléctrica, electrónica, con avance de más del 60% de la carrera, con conocimientos y estudios de Conversión electromagnética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "electrónica",
+              "texto_original": "electrónica"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con avance de más del 60% de la carrera",
+              "texto_original": "con avance de más del 60% de la carrera"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos y estudios de Conversión electromagnética",
+              "texto_original": "con conocimientos y estudios de Conversión electromagnética"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2712",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "a. Tener la calidad de estudiante de la Universidad Nacional de Colombia. b. Si las actividades a desarrollar están relacionadas con docencia, el estudiante deberá tener un Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 3.5. para estudiantes de pregrado, e igual o superior a 4.0 para estudiantes de posgrado. c. Si las actividades a desarrollar están relacionadas con investigación, extensión, bienestar universitario o de gestión administrativa el estudiante deberá tener un Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 3.0. para estudiantes de pregrado, e igual o superior a 4.0 para estudiantes de posgrado. d. No ostentar la calidad de monitor académico o becario, salvo para aquellos estudiantes que obtuvieron la beca de posgrado por la distinción de Grado de Honor de la Universidad Nacional de Colombia. e. No tener calidad de funcionario público (administrativo o docente de planta) de la Universidad Nacional de Colombia. f. Durante el periodo lectivo el Estudiante Auxiliar debe mantener la calidad de estudiante e inscrita al menos la carga mínima exigida por el Estatuto Estudiantil. g. No haber tenido sanciones disciplinarias.",
+          "abierto_a_todos": "Tener la calidad de estudiante de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "requisitos de PAPA, actividades y sanciones",
+              "texto_original": "b. Si las actividades a desarrollar están relacionadas con docencia, el estudiante deberá tener un Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 3.5. para estudiantes de pregrado, e igual o superior a 4.0 para estudiantes de posgrado. c. Si las actividades a desarrollar están relacionadas con investigación, extensión, bienestar universitario o de gestión administrativa el estudiante deberá tener un Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 3.0. para estudiantes de pregrado, e igual o superior a 4.0 para estudiantes de posgrado. d. No ostentar la calidad de monitor académico o becario, salvo para aquellos estudiantes que obtuvieron la beca de posgrado por la distinción de Grado de Honor de la Universidad Nacional de Colombia. e. No tener calidad de funcionario público (administrativo o docente de planta) de la Universidad Nacional de Colombia. f. Durante el periodo lectivo el Estudiante Auxiliar debe mantener la calidad de estudiante e inscrita al menos la carga mínima exigida por el Estatuto Estudiantil. g. No haber tenido sanciones disciplinarias."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,533 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2310",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Especialización en Derechos Humanos y Derecho Internacional Humanitario.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Especialización en Derechos Humanos y Derecho Internacional Humanitario.",
+              "texto_original": "Estudiante de Especialización en Derechos Humanos y Derecho Internacional Humanitario."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2309",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ciencias Politicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Politicas",
+              "texto_original": "Ciencias Politicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2308",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Especialización en Justicia, Víctimas y Construcción de paz",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Especialización en Justicia, Víctimas y Construcción de paz",
+              "texto_original": "Estudiante de Especialización en Justicia, Víctimas y Construcción de paz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2307",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Derecho",
+              "texto_original": "Estudiante de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2306",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Derecho, Ciencia Política, Diseño Industrial o Diseño Gráfico de la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial",
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Derecho, Ciencia Política",
+              "texto_original": "Estudiante de pregrado en Derecho, Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2305",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de los programas de Ingeniería de Sistemas y Computación de la sede Bogotá de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de los programas de",
+              "texto_original": "Estudiante de Pregrado de los programas de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2304",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de administración de empresas o contaduría pública.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2303",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "o electrónica",
+              "texto_original": "o electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2302",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2301",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS CON 70% DE AVANCE EN ADELANTE.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS",
+              "texto_original": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS"
+            },
+            {
+              "tipo": "avance",
+              "valor": "CON 70% DE AVANCE EN ADELANTE",
+              "texto_original": "CON 70% DE AVANCE EN ADELANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2300",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en Enfermería con Magister en Salud pública.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en Enfermería con Magister en Salud pública",
+              "texto_original": "Profesional en Enfermería con Magister en Salud pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2299",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería de sistemas y computación sede Bogotá de la Universidad Nacional de Colombia con un avance igual o superior al 70%",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en",
+              "texto_original": "Estudiante de Pregrado en"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance igual o superior al 70%",
+              "texto_original": "con un avance igual o superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2298",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Ingeniería Eléctrica o Ingeniería Electrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa de",
+              "texto_original": "Estudiante activo del programa de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2297",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Humanidades y/o ciencias sociales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Humanidades y/o ciencias sociales.",
+              "texto_original": "Humanidades y/o ciencias sociales."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2296",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en Licenciatura en Filología e Idiomas – inglés o posgrado afín que cuente con un nivel mínimo de C1 (Certificado o reporte de horas de aprendizaje). Se valorará positivamente a los estudiantes con experiencia relacionada con las actividades a desarrollar",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado en Licenciatura en Filología e Idiomas – inglés o posgrado afín",
+              "texto_original": "Estudiante activo de pregrado en Licenciatura en Filología e Idiomas – inglés o posgrado afín"
+            },
+            {
+              "tipo": "avance",
+              "valor": "que cuente con un nivel mínimo de C1 (Certificado o reporte de horas de aprendizaje)",
+              "texto_original": "que cuente con un nivel mínimo de C1 (Certificado o reporte de horas de aprendizaje)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Se valorará positivamente a los estudiantes con experiencia relacionada con las actividades a desarrollar",
+              "texto_original": "Se valorará positivamente a los estudiantes con experiencia relacionada con las actividades a desarrollar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2295",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2294",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Contaduría Pública, Administración de Empresas o Economía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública",
+            "Administración de Empresas",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2293",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en geofísica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría en geofísica.",
+              "texto_original": "Estudiante de maestría en geofísica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2292",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en geofísica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría en geofísica.",
+              "texto_original": "Estudiante de maestría en geofísica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2291",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado Licenciatura en Filología e Idiomas o posgrado afín que domine inglés en un nivel C1 (Certificado o reporte de horas de aprendizaje). En el proceso de selección, se dará prelación a estudiantes o graduados del programa curricular de Filología e Idiomas..",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado Licenciatura en Filología e Idiomas o posgrado afín que domine inglés en un nivel C1 (Certificado o reporte de horas de aprendizaje)",
+              "texto_original": "Estudiante activo de pregrado Licenciatura en Filología e Idiomas o posgrado afín que domine inglés en un nivel C1 (Certificado o reporte de horas de aprendizaje)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "En el proceso de selección, se dará prelación a estudiantes o graduados del programa curricular de Filología e Idiomas",
+              "texto_original": "En el proceso de selección, se dará prelación a estudiantes o graduados del programa curricular de Filología e Idiomas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2290",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingenieria Agronomica, con conocimientos en desarollo Web y espacios digitales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingenieria Agronomica",
+              "texto_original": "Estudiante de Ingenieria Agronomica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con conocimientos en desarollo Web y espacios digitales",
+              "texto_original": "con conocimientos en desarollo Web y espacios digitales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2289",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ciencias Agrarias",
+              "texto_original": "Estudiante de Maestría en Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2288",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado Ingenieria agronomica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante pregrado Ingenieria agronomica",
+              "texto_original": "Estudiante pregrado Ingenieria agronomica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2287",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Lingüística o Español y Filología Clásica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de Lingüística o Español y Filología Clásica.",
+              "texto_original": "Estudiante del programa de Lingüística o Español y Filología Clásica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2286",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la sede Bogotá.",
+          "abierto_a_todos": "Estudiante activo de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

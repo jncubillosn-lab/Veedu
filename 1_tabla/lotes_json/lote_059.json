@@ -1,0 +1,452 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C1000",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de los Programas de Ingeniería de Sistemas y Computación o Ingeniería Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación",
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0999",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en Ingeniería Agronómica con avance mínimo 48%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo 48%",
+              "texto_original": "con avance mínimo 48%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0998",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perteneciente al pregrado Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0997",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Ambiente y Desarrollo o en Derecgo perfil investigativo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Derecgo",
+              "texto_original": "Derecgo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "perfil investigativo",
+              "texto_original": "perfil investigativo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0996",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo, de la Maestría en Soberanía y Seguridad Alimentaria y Nutricional o de la Maestría en Medio Ambiente y Desarrollo, mínimo que esté cursando segundo semestre",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Soberanía y Seguridad Alimentaria y Nutricional",
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "mínimo que esté cursando segundo semestre",
+              "texto_original": "mínimo que esté cursando segundo semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0995",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0994",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Agronómica de la sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0993",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0992",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0991",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de la Facultad de Artes",
+          "abierto_a_todos": "Ser estudiante activo de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0990",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Física sede Medellín",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Física"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0989",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Agrícola sede Medellín",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0988",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Agronómica sede Medellín",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0987",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado vinculado al programa de Cine y Televisión de la Facultad de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0986",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Ambiental sede Medellín",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Ambiental"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0985",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Agronómica sede Medellín",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0984",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Agronómica sede Medellín",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0983",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de alguno de los Posgrados de la Facultad de Derecho, Ciencias Políticas y Sociales de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Tener la calidad de estudiante de alguno de los Posgrados de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0982",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0981",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería Eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0980",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0979",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) del Pregrado en Derecho o Ciencias Políticas de la Universidad Nacional de Colombia - Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Ciencias Políticas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0978",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) del pregrado en Farmacia de la Facultad de Ciencias de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0977",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de alguno de los Posgrados de la Facultad de Derecho, Ciencias Políticas y Sociales de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Tener la calidad de estudiante de alguno de los Posgrados de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0976",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

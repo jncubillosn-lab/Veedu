@@ -1,0 +1,70 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C2375", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado con un avance del 80% en el plan de estudios, pertenecer a la línea de investigación Cuidado de enfermería a la familia y el recién nacido prematuro y bajo peso al nacer en Programa Madre Canguro minimo 1 año", "abierto_a_todos": "Estudiante de pregrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance del 80% en el plan de estudios", "texto_original": "con un avance del 80% en el plan de estudios"},
+        {"tipo": "otro", "valor": "línea de investigación Cuidado de enfermería a la familia y el recién nacido prematuro y bajo peso al nacer en Programa Madre Canguro minimo 1 año", "texto_original": "pertenecer a la línea de investigación Cuidado de enfermería a la familia y el recién nacido prematuro y bajo peso al nacer en Programa Madre Canguro minimo 1 año"},
+        {"tipo": "otro", "valor": "haber cursado y aprobado la asignatura enfermeria materno perinatal", "texto_original": "haber cursado y aprobado la asignatura enfermeria materno perinatal"},
+        {"tipo": "habilidad", "valor": "habilidades para tejer", "texto_original": "tener habilidades para tejer"},
+        {"tipo": "otro", "valor": "P.A.P.A. mayor a 3.0", "texto_original": "P.A.P.A. mayor a 3.0"}]}]},
+    {"numero": "2026-C2374", "perfiles": [
+      {"orden": 1, "texto_original": "Ser Ingeniero(a) Mecánico(a)", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniero Mecánico"], "datos_adicionales": []}]},
+    {"numero": "2026-C2373", "perfiles": [
+      {"orden": 1, "texto_original": "ESTUDIANTE DE MEDICINA VETERINARIA, QUE HAYA CURSADO Y APROBADO MEDICINA INTERNA EQUINOS, MEDICINA INTERNA DE RUMIANTES Y CLÍNICAS", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Medicina Veterinaria"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "que haya cursado y aprobado medicina interna equinos, medicina interna de rumiantes y clínicas", "texto_original": "QUE HAYA CURSADO Y APROBADO MEDICINA INTERNA EQUINOS, MEDICINA INTERNA DE RUMIANTES Y CLÍNICAS"}]}]},
+    {"numero": "2026-C2372", "perfiles": [
+      {"orden": 1, "texto_original": "Ingeniería Mecánica o Mecatrónica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Mecánica", "Ingeniería Mecatrónica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2371", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de los programas de Ingeniería de la Sede Bogotá. (Agrícola, Agronómica, Civil, Eléctrica, Electrónica, Industrial, Mecánica, Mecatrónica, Química, Sistemas)", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Ingeniería Agrícola", "Ingeniería Agronómica", "Ingeniería Civil", "Ingeniería Eléctrica", "Ingeniería Electrónica", "Ingeniería Industrial", "Ingeniería Mecánica", "Ingeniería Mecatrónica", "Ingeniería Química", "Ingeniería de Sistemas"], "datos_adicionales": []}]},
+    {"numero": "2026-C2370", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de los programas de Ingeniería , Ingeniería de Sistemas, Civil, Mecatrónica o Industrial.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería de Sistemas", "Ingeniería Civil", "Ingeniería Mecatrónica", "Ingeniería Industrial"], "datos_adicionales": []}]},
+    {"numero": "2026-C2369", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de pregrado en Ingenieria Agronomica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2368", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de posgrado de Ingeniería Eléctrica o Mecánica, con título de pregrado en Ingeniería Mecánica o Eléctrica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Eléctrica", "Ingeniería Mecánica"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "título de pregrado en Ingeniería Mecánica o Eléctrica", "texto_original": "con título de pregrado en Ingeniería Mecánica o Eléctrica"}]}]},
+    {"numero": "2026-C2367", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del Programa académico: Derecho", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Programa académico", "texto_original": "Programa académico"}]}]},
+    {"numero": "2026-C2366", "perfiles": [
+      {"orden": 1, "texto_original": "haber cursado y aprobado la asignatura medicina de rumiantes", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "haber cursado y aprobado la asignatura medicina de rumiantes", "texto_original": "haber cursado y aprobado la asignatura medicina de rumiantes"}]}]},
+    {"numero": "2026-C2365", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante del Pregrado en Trabajo Social y haber cursado el 70% de la carrera de Trabajo Social", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Trabajo Social"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "haber cursado el 70% de la carrera", "texto_original": "y haber cursado el 70% de la carrera de Trabajo Social"}]}]},
+    {"numero": "2026-C2364", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de pregado en Ingenieria Agronomica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2363", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante del Pregrado en Trabajo Social y haber cursado el 70% de la carrera de Trabajo Social.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Trabajo Social"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "haber cursado el 70% de la carrera", "texto_original": "y haber cursado el 70% de la carrera de Trabajo Social"}]}]},
+    {"numero": "2026-C2362", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Pregrado de Ingeniería de Sistemas y Computación", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería de Sistemas y Computación"], "datos_adicionales": []}]},
+    {"numero": "2026-C2361", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante del pregrado de Trabajo Social y haber cursado el 70% de la carrera de Trabajo Social", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Trabajo Social"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "haber cursado el 70% de la carrera", "texto_original": "y haber cursado el 70% de la carrera de Trabajo Social"}]}]},
+    {"numero": "2026-C2360", "perfiles": [
+      {"orden": 1, "texto_original": "Programa de Maestria en Física", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Física"], "datos_adicionales": []}]},
+    {"numero": "2026-C2359", "perfiles": [
+      {"orden": 1, "texto_original": "Maestría en psicología plan investigación.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Psicología"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "plan investigación", "texto_original": "plan investigación."}]}]},
+    {"numero": "2026-C2358", "perfiles": [
+      {"orden": 1, "texto_original": "Programa de Maestria en Física", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Física"], "datos_adicionales": []}]},
+    {"numero": "2026-C2357", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa de física", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Física"], "datos_adicionales": []}]},
+    {"numero": "2026-C2356", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo(a) del pregrado en Ingeniería Mecatrónica.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Mecatrónica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2355", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería", "abierto_a_todos": null, "sedes": [], "facultades": ["Ingeniería"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2354", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del Programa académico: Ingeniería Química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Química"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Programa académico", "texto_original": "Programa académico"}]}]},
+    {"numero": "2026-C2353", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa académico de Maestría en Ingeniería - Ingeniería de Biosistemas", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ingeniería - Ingeniería de Biosistemas"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "programa académico", "texto_original": "programa académico"}]}]},
+    {"numero": "2026-C2352", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa académico de Maestría en Ingeniería - Ingeniería de Biosistemas", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ingeniería - Ingeniería de Biosistemas"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "programa académico", "texto_original": "programa académico"}]}]},
+    {"numero": "2026-C2351", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Pregrado de Ingeniería Agronómica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": []}]}
+  ]
+}

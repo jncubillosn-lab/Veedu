@@ -1,0 +1,621 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0876",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Administración de Empresas, Contaduría Pública o Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0875",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Nutrición y Dietética perteneciente al PEAMA que haya cursado y aprobado mínimo el 50% y máximo el 65% de las asignaturas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "PEAMA",
+              "texto_original": "PEAMA"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 50% y máximo el 65% de las asignaturas",
+              "texto_original": "haya cursado y aprobado mínimo el 50% y máximo el 65% de las asignaturas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0874",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0873",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0872",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Habilidades, gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "Habilidades, gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje",
+              "texto_original": "Habilidades, gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0871",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0870",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado Licenciatura en Filología e Idiomas o posgrado afín que domine inglés en un nivel C1 (Certificado o reporte de horas de aprendizaje). En el proceso de selección, se dará prelación a estudiantes o graduados del programa curricular de Filología e Idiomas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filología e Idiomas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrado afín",
+              "texto_original": "posgrado afín"
+            },
+            {
+              "tipo": "otro",
+              "valor": "domine inglés en un nivel C1",
+              "texto_original": "domine inglés en un nivel C1"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Certificado o reporte de horas de aprendizaje",
+              "texto_original": "Certificado o reporte de horas de aprendizaje"
+            },
+            {
+              "tipo": "otro",
+              "valor": "prelación a estudiantes o graduados del programa curricular de Filología e Idiomas",
+              "texto_original": "se dará prelación a estudiantes o graduados del programa curricular de Filología e Idiomas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0869",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería Eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0868",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de fonoaudiología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Fonoaudiología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0867",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "electrónica",
+              "texto_original": "electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0866",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de la Sede Bogotá de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0865",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Economía, administración o contaduría pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía",
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "administración",
+              "texto_original": "administración"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0864",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "CUALQUIER PROGRAMA DE LA FACULTAD DE ARTES",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0863",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Medicina Veterinaria o de Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria",
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0862",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ADENDA 2025-C0862-1 del 3/04/2025 Por la cual se modifica el primer ítem del perfil así: 1. Ser estudiante de pregrado de las Facultades de: Ingeniería; Ciencias Humanas; Derecho, Ciencias Políticas y Sociales o Artes, con un porcentaje de avance de carrera igual o superior al 70%.. 2. Contar con experiencia como monitor o estudiante auxiliar en Cátedras virtuales de Sede o Nacionales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un porcentaje de avance de carrera igual o superior al 70%",
+              "texto_original": "con un porcentaje de avance de carrera igual o superior al 70%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Facultades de: Ingeniería; Ciencias Humanas; Derecho, Ciencias Políticas y Sociales o Artes",
+              "texto_original": "Facultades de: Ingeniería; Ciencias Humanas; Derecho, Ciencias Políticas y Sociales o Artes"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia como monitor o estudiante auxiliar en Cátedras virtuales de Sede o Nacionales",
+              "texto_original": "Contar con experiencia como monitor o estudiante auxiliar en Cátedras virtuales de Sede o Nacionales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0861",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0860",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ADENDA 2025-C0860-1 del 28/03/2025 Por la cual se corrige el nivel en el perfil: ● Estudiantes de pregrado de las Facultad de Artes con un porcentaje de avance de carrera igual o superior al 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un porcentaje de avance de carrera igual o superior al 70%",
+              "texto_original": "con un porcentaje de avance de carrera igual o superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0859",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con un 80% de avance en su carrera y un promedio superior a 4.0. El estudiante debe contar con experiencia en temas de divulgación de la facultad de Ciencias, gestión de redes sociales, transmisiones en vivo y edición de contenido audiovisual. El estudiante deberá poseer habilidades en la redacción de textos comunicativos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con un 80% de avance en su carrera",
+              "texto_original": "con un 80% de avance en su carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "promedio superior a 4.0",
+              "texto_original": "un promedio superior a 4.0"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en temas de divulgación",
+              "texto_original": "experiencia en temas de divulgación"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "gestión de redes sociales",
+              "texto_original": "gestión de redes sociales"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "transmisiones en vivo y edición de contenido audiovisual",
+              "texto_original": "transmisiones en vivo y edición de contenido audiovisual"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades en la redacción de textos comunicativos",
+              "texto_original": "poseer habilidades en la redacción de textos comunicativos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0858",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en diseño gráfico con un 80% de avance en su carrera y un promedio superior a 4.0. El estudiante debe contar con experiencia en el manejo específico de los programas Illustrator y Photoshop. Se requiere que sea un ilustrador versátil y creativo para adaptarse a los requerimientos del área, además debe tener conocimientos en ilustración digital vectorial para apoyo en página web y redes sociales. Es necesario para la convocatoria adjuntar portafolio del estudiante.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con un 80% de avance en su carrera",
+              "texto_original": "con un 80% de avance en su carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "promedio superior a 4.0",
+              "texto_original": "un promedio superior a 4.0"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "manejo específico de los programas Illustrator y Photoshop",
+              "texto_original": "el manejo específico de los programas Illustrator y Photoshop"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos en ilustración digital vectorial",
+              "texto_original": "tener conocimientos en ilustración digital vectorial"
+            },
+            {
+              "tipo": "otro",
+              "valor": "adjuntar portafolio del estudiante",
+              "texto_original": "adjuntar portafolio del estudiante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0857",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Geología y / o Biología, que haya cursado el 80% de la carrera, con habilidades comunicativas, de redacción y con conocimiento del manejo de tecnologías de la información y herramientas comunicativas, para el apoyo en la labor de divulgación en eventos en los que participa el Museo y la actualización de las redes sociales del museo, disponibilidad de tiempo de 10 horas a la semana y con posibilidad de viajar a Villa de Leyva en cronograma acordado para participar en eventos del Museo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Geología",
+              "texto_original": "Geología"
+            },
+            {
+              "tipo": "avance",
+              "valor": "haya cursado el 80% de la carrera",
+              "texto_original": "que haya cursado el 80% de la carrera"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades comunicativas, de redacción",
+              "texto_original": "habilidades comunicativas, de redacción"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimiento del manejo de tecnologías de la información y herramientas comunicativas",
+              "texto_original": "conocimiento del manejo de tecnologías de la información y herramientas comunicativas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de tiempo de 10 horas a la semana",
+              "texto_original": "disponibilidad de tiempo de 10 horas a la semana"
+            },
+            {
+              "tipo": "otro",
+              "valor": "posibilidad de viajar a Villa de Leyva en cronograma acordado",
+              "texto_original": "con posibilidad de viajar a Villa de Leyva en cronograma acordado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0856",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Biología que haya cursado y aprobado al menos el 20% de su carrera. Tener habilidades comunicativas y de redacción. Manejo de tecnologías de la información y herramientas básicas para apoyo en Museo Disponibilidad de tiempo en horas de la mañana.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "haya cursado y aprobado al menos el 20% de su carrera",
+              "texto_original": "que haya cursado y aprobado al menos el 20% de su carrera"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades comunicativas y de redacción",
+              "texto_original": "Tener habilidades comunicativas y de redacción"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Manejo de tecnologías de la información y herramientas básicas",
+              "texto_original": "Manejo de tecnologías de la información y herramientas básicas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Disponibilidad de tiempo en horas de la mañana",
+              "texto_original": "Disponibilidad de tiempo en horas de la mañana"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0855",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Departamento de Psicología en posgrado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Departamento de Psicología en posgrado",
+              "texto_original": "Departamento de Psicología en posgrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0854",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier programa de la Facultad de Ciencias que haya cursado el 50% de la carrera y tenga una P.A.P.A igual o superior a 3,5",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "haya cursado el 50% de la carrera",
+              "texto_original": "que haya cursado el 50% de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A igual o superior a 3,5",
+              "texto_original": "P.A.P.A igual o superior a 3,5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0853",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de alguna de las carreras de la Facultad de Ciencias, que haya cursado asignaturas que oferta el Observatorio Astronómico Nacional, que tenga experiencia en conferencias divulgativas de astronomía y ciencia, en particular de la historia de la astronomía en nuestro país, con conocimiento en el idioma inglés, con disponibilidad de dos mañanas por semana.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "asignaturas que oferta el Observatorio Astronómico Nacional",
+              "texto_original": "que haya cursado asignaturas que oferta el Observatorio Astronómico Nacional"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en conferencias divulgativas de astronomía y ciencia",
+              "texto_original": "que tenga experiencia en conferencias divulgativas de astronomía y ciencia"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimiento en el idioma inglés",
+              "texto_original": "con conocimiento en el idioma inglés"
+            },
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de dos mañanas por semana",
+              "texto_original": "con disponibilidad de dos mañanas por semana"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0852",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Administración de empresas, contaduría pública o economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0775",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Administración de Empresas, preferiblemente a partir de semestres intermedios (40% del programa aprobado o superior).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente a partir de semestres intermedios",
+              "texto_original": "preferiblemente a partir de semestres intermedios"
+            },
+            {
+              "tipo": "avance",
+              "valor": "40% del programa aprobado o superior",
+              "texto_original": "(40% del programa aprobado o superior)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0774",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales o de otras Facultades de la Universidad Nacional de Colombia que haya cursado y aprobado el programa Curricular de Derecho de pregrado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado",
+              "texto_original": "Estudiante de posgrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de la Facultad de Derecho, Ciencias Políticas y Sociales o de otras Facultades",
+              "texto_original": "de la Facultad de Derecho, Ciencias Políticas y Sociales o de otras Facultades"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado y aprobado el programa Curricular de Derecho de pregrado",
+              "texto_original": "que haya cursado y aprobado el programa Curricular de Derecho de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0773",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Administración",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Administración"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0772",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado de Geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0771",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Doctorado en Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Ciencias Agrarias"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0770",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Doctorado en Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Ciencias Agrarias"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0769",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Doctorado en Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Ciencias Agrarias"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0768",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería Civil de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 80% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 80% de su programa académico",
+              "texto_original": "con un avance igual o superior al 80% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0767",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Facultad de Artes de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0766",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de derecho que ya haya cursado investigación 1 y 2",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que ya haya cursado investigación 1 y 2",
+              "texto_original": "que ya haya cursado investigación 1 y 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0765",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la carrera de Derecho con avance de carrera igual o superior a 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior a 70%",
+              "texto_original": "con avance de carrera igual o superior a 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0764",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado del programa de Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0763",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa de Ingeniería de Sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa de Ingeniería de Sistemas",
+              "texto_original": "Programa de Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0762",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de Diseño Gráfico de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0761",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Facultad de Ciencias Humanas del Departamento de Sociología que haya cursado las especialidades de sociología de la educación y sociología de la escuela.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado las especialidades de sociología de la educación y sociología de la escuela",
+              "texto_original": "que haya cursado las especialidades de sociología de la educación y sociología de la escuela"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0760",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Escuela de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Escuela de Cine y Televisión",
+              "texto_original": "Escuela de Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0759",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0758",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa académico de Ingeniería Civil con avance mínimo del 50%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 50%",
+              "texto_original": "con avance mínimo del 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0757",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la maestria en ingenieria electrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0756",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa académico de Ingeniería Civil con avance mínimo del 85%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 85%",
+              "texto_original": "con avance mínimo del 85%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0755",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa académico de Especialización en Tránsito, Diseño y Seguridad vial o Maestría en Ingeniería - Transporte",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Especialización en Tránsito, Diseño y Seguridad vial",
+            "Maestría en Ingeniería - Transporte"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0754",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de los programas de Ingeniería Civil, Mecatrónica o Estadística.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil",
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Mecatrónica",
+              "texto_original": "Mecatrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0753",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional de las ciencias sociales, psicología, trabajo social, licenciaturas, artes o comunicación social, estudiante ACTIVA/O DE POSGRADO DE LA ESCUELA DE ESTUDIOS DE GÉNERO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología",
+            "Trabajo Social",
+            "Comunicación Social"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional de las ciencias sociales",
+              "texto_original": "Profesional de las ciencias sociales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "licenciaturas, artes",
+              "texto_original": "licenciaturas, artes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE ACTIVA/O DE POSGRADO DE LA ESCUELA DE ESTUDIOS DE GÉNERO",
+              "texto_original": "estudiante ACTIVA/O DE POSGRADO DE LA ESCUELA DE ESTUDIOS DE GÉNERO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0752",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional de las ciencias sociales, económicas, humanas, políticas, licenciaturas, áreas de la salud, derecho, artes o comunicación social, estudiante ACTIVA/O DEl POSGRADO DE LA ESCUELA DE ESTUDIOS DE GÉNERO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional de las ciencias sociales, económicas, humanas, políticas, licenciaturas, áreas de la salud, derecho, artes o comunicación social",
+              "texto_original": "Profesional de las ciencias sociales, económicas, humanas, políticas, licenciaturas, áreas de la salud, derecho, artes o comunicación social"
+            },
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE ACTIVA/O DEl POSGRADO DE LA ESCUELA DE ESTUDIOS DE GÉNERO",
+              "texto_original": "estudiante ACTIVA/O DEl POSGRADO DE LA ESCUELA DE ESTUDIOS DE GÉNERO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0751",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en disciplinas de las ciencias sociales, económicas, humanas o políticas, licenciaturas, artes o comunicación social, que ostente la calidad de estudiante activa(o) de posgrado de la ESCUELA DE ESTUDIOS DE GÉNERO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en disciplinas de las ciencias sociales, económicas, humanas o políticas, licenciaturas, artes o comunicación social",
+              "texto_original": "Profesional en disciplinas de las ciencias sociales, económicas, humanas o políticas, licenciaturas, artes o comunicación social"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que ostente la calidad de estudiante activa(o) de posgrado de la ESCUELA DE ESTUDIOS DE GÉNERO",
+              "texto_original": "que ostente la calidad de estudiante activa(o) de posgrado de la ESCUELA DE ESTUDIOS DE GÉNERO"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,594 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2056",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en matemáticas o estadística, con porcentaje mínimo de avance del 75%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas",
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en",
+              "texto_original": "Estudiante de pregrado en"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con porcentaje mínimo de avance del 75%",
+              "texto_original": "con porcentaje mínimo de avance del 75%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2055",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la facultad de artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la facultad de artes",
+              "texto_original": "Estudiante de pregrado de la facultad de artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2054",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2053",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2052",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Artes plásticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2051",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2050",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2049",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de música o música instrumental",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de música o música instrumental",
+              "texto_original": "Estudiante de música o música instrumental"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2048",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ADENDA 2024-C2048-1 DEL 27/09/2024 \"Estudiante de Ingeniería Química.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ADENDA 2024-C2048-1 DEL 27/09/2024",
+              "texto_original": "ADENDA 2024-C2048-1 DEL 27/09/2024"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Química.",
+              "texto_original": "Estudiante de Ingeniería Química."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2047",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de Antropología de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de",
+              "texto_original": "Tener la calidad de estudiante de pregrado de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2045",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado del programa de Ingeniería Química de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 80% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado del programa de",
+              "texto_original": "Estudiante de Pregrado del programa de"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance igual o superior al 80% de su programa académico",
+              "texto_original": "con un avance igual o superior al 80% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2042",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería Agrícola con un avance igual o superior al 70% de su programa",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de",
+              "texto_original": "Estudiante de pregrado de"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance igual o superior al 70% de su programa",
+              "texto_original": "con un avance igual o superior al 70% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2041",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de de sistemas o industrial o agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de de sistemas o industrial o agrícola",
+              "texto_original": "Estudiante de de sistemas o industrial o agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2040",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo/a de pregrado de la",
+              "texto_original": "Estudiante activo/a de pregrado de la"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2039",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Maestría en Lingüística, Maestría en Comunicación y Medios o Maestría en Estadística.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Maestría en Lingüística",
+              "texto_original": "Estudiantes de Maestría en Lingüística"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Comunicación y Medios",
+              "texto_original": "Maestría en Comunicación y Medios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Estadística",
+              "texto_original": "Maestría en Estadística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2038",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Sede de La Paz",
+          "abierto_a_todos": null,
+          "sedes": [
+            "La Paz"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Sede de La Paz",
+              "texto_original": "Estudiante de pregrado de la Sede de La Paz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2037",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Conocimientos en sistemas cuánticos abiertos de baja dimensionalidad fuera del equilibrio Conocimientos en funciones de Green-Keldysh para el estudio de sistemas cuánticos abiertos. Estudiante de pregrado en Física",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Conocimientos en sistemas cuánticos abiertos de baja dimensionalidad fuera del equilibrio",
+              "texto_original": "Conocimientos en sistemas cuánticos abiertos de baja dimensionalidad fuera del equilibrio"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimientos en funciones de Green-Keldysh para el estudio de sistemas cuánticos abiertos",
+              "texto_original": "Conocimientos en funciones de Green-Keldysh para el estudio de sistemas cuánticos abiertos"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en",
+              "texto_original": "Estudiante de pregrado en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2036",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2035",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Ingeniería de Sistemas o Industrial, civil o agrícola.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Ingeniería de Sistemas o Industrial, civil o agrícola",
+              "texto_original": "Estudiante Ingeniería de Sistemas o Industrial, civil o agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2034",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado del programa de Ingeniería Eléctrica de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 60% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado del programa de",
+              "texto_original": "Estudiante de Pregrado del programa de"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance igual o superior al 60% de su programa académico",
+              "texto_original": "con un avance igual o superior al 60% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2033",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Mecatrónica o de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica",
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o de",
+              "texto_original": "o de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2032",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de",
+              "texto_original": "Estudiante del programa de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2031",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Con base de pregrado en programas de Administración, Ingeniería Industrial, Economía, Ciencias de la Computación, o áreas afines.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Con base de pregrado en programas de Administración, Ingeniería Industrial, Economía, Ciencias de la Computación, o áreas afines",
+              "texto_original": "Con base de pregrado en programas de Administración, Ingeniería Industrial, Economía, Ciencias de la Computación, o áreas afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2030",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Salud o Producción Animal con formación de pregrado en Zootecnia o Medicina Veterinaria proactivo y con alta capacidad y experiencia comprobable en comunicación verbal y escrita de contenidos científicos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Salud o Producción Animal con formación de pregrado en Zootecnia o Medicina Veterinaria proactivo y con alta capacidad y experiencia comprobable en comunicación verbal y escrita de contenidos científicos",
+              "texto_original": "Estudiante de Maestría en Salud o Producción Animal con formación de pregrado en Zootecnia o Medicina Veterinaria proactivo y con alta capacidad y experiencia comprobable en comunicación verbal y escrita de contenidos científicos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2029",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de postgrado o maestría de la Facultad de Derecho, Ciencias Políticas y Sociales de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de postgrado o maestría de la",
+              "texto_original": "Ser estudiante de postgrado o maestría de la"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1904",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Farmacia que haya cursado al menos el 85% de la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Farmacia",
+              "texto_original": "Farmacia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "al menos el 85%",
+              "texto_original": "que haya cursado al menos el 85% de la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1903",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de la carrera de Programa de filología e idiomas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa de filología e idiomas",
+              "texto_original": "Programa de filología e idiomas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1902",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante el programa de Enfermería del Programa de Admisión Especial con Enfoque Territorial Sede Orinoquía que resida en la ciudad de Arauca",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Orinoquía"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa de Admisión Especial con Enfoque Territorial",
+              "texto_original": "del Programa de Admisión Especial con Enfoque Territorial"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que resida en la ciudad de Arauca",
+              "texto_original": "que resida en la ciudad de Arauca"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1901",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1900",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Ciencias Astronomía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ciencias Astronomía",
+              "texto_original": "Maestría en Ciencias Astronomía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1899",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Facultad de Derecho, Ciencias Políticas y Sociales o de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": "Estudiante activo",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales",
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1898",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Facultad de Derecho, Ciencias Políticas y Sociales o de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": "Estudiante activo",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales",
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1897",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1896",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1895",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1894",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1893",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante posgrado de la facultad de Ciencias Económicas",
+          "abierto_a_todos": "Estudiante posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1892",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Ingeniería Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería Electrónica",
+              "texto_original": "Maestría en Ingeniería Electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1891",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias",
+              "texto_original": "Ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1890",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias",
+              "texto_original": "Ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1889",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes de la Universidad Nacional de Colombia, preferiblemente diseño.",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente diseño",
+              "texto_original": "preferiblemente diseño"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1888",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá con cupos a vincular de la siguiente manera:",
+          "abierto_a_todos": "Estudiantes de cualquier programa curricular de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        },
+        {
+          "orden": 2,
+          "texto_original": "9 estudiantes beneficiarios del programa Generación E",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "9 estudiantes",
+              "texto_original": "9 estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "beneficiarios del programa Generación E",
+              "texto_original": "beneficiarios del programa Generación E"
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "texto_original": "9 estudiantes de admisión especial PAES",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "9 estudiantes",
+              "texto_original": "9 estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de admisión especial PAES",
+              "texto_original": "de admisión especial PAES"
+            }
+          ]
+        },
+        {
+          "orden": 4,
+          "texto_original": "9 estudiantes de admisión especial PEAMA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "9 estudiantes",
+              "texto_original": "9 estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de admisión especial PEAMA",
+              "texto_original": "de admisión especial PEAMA"
+            }
+          ]
+        },
+        {
+          "orden": 5,
+          "texto_original": "20 estudiantes de admisión regular",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "20 estudiantes",
+              "texto_original": "20 estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de admisión regular",
+              "texto_original": "de admisión regular"
+            }
+          ]
+        },
+        {
+          "orden": 6,
+          "texto_original": "Con un avance mayor o igual al 30% al momento de su postulación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor o igual al 30%",
+              "texto_original": "Con un avance mayor o igual al 30% al momento de su postulación."
+            }
+          ]
+        },
+        {
+          "orden": 7,
+          "texto_original": "Si es estudiante de doble titulación, debe tener un avance mayor o igual al 30% en alguno de los 2 programas académicos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor o igual al 30% en alguno de los 2 programas académicos",
+              "texto_original": "debe tener un avance mayor o igual al 30% en alguno de los 2 programas académicos."
+            }
+          ]
+        },
+        {
+          "orden": 8,
+          "texto_original": "(Se puede redistribuir los cupos en caso que no hayan suficientes postulantes por categoría y/o por falta de cumplimiento requisitos según convocatoria y normativa).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Se puede redistribuir los cupos en caso que no hayan suficientes postulantes por categoría y/o por falta de cumplimiento requisitos según convocatoria y normativa",
+              "texto_original": "Se puede redistribuir los cupos en caso que no hayan suficientes postulantes por categoría y/o por falta de cumplimiento requisitos según convocatoria y normativa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1887",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de un programa de áreas de la salud de la UNAL, haber cursado y aprobado el 50% del plan de estudios correspondiente.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "un programa de áreas de la salud de la UNAL",
+              "texto_original": "de un programa de áreas de la salud de la UNAL"
+            },
+            {
+              "tipo": "avance",
+              "valor": "el 50% del plan de estudios correspondiente",
+              "texto_original": "haber cursado y aprobado el 50% del plan de estudios correspondiente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1886",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa Ingeniería de Sistemas o Ingeniería Agrícola, de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 65% de su programa",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería Agrícola",
+              "texto_original": "Ingeniería Agrícola"
+            },
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 65%",
+              "texto_original": "con un avance igual o superior al 65% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1885",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa Ingeniería Mecánica, de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 50% de su programa",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 50%",
+              "texto_original": "con un avance igual o superior al 50% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1884",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de ingeniería civil de la sede Bogotá de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1883",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Título de psicólogo/a",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Título de psicólogo/a",
+              "texto_original": "Título de psicólogo/a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1882",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1881",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de derecho o ciencias políticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ciencias políticas",
+              "texto_original": "ciencias políticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1880",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del Doctorado en Agroecología de la Facultad de Ciencias Agrarias - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias Agrarias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Agroecología",
+              "texto_original": "Doctorado en Agroecología"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

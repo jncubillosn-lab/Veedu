@@ -1,0 +1,469 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C1025",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Gestión Cultural y Comunicativa, matriculados en la sede La Paz, con un porcentaje de avance en su plan de estudios superior al 65%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "La Paz"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Gestión Cultural y Comunicativa"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance en su plan de estudios superior al 65%",
+              "texto_original": "con un porcentaje de avance en su plan de estudios superior al 65%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1024",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Gestión Cultural y Comunicativa, matriculado en la sede Manizales, con un porcentaje de avance en su plan de estudios superior al 40%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Manizales"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Gestión Cultural y Comunicativa"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance en su plan de estudios superior al 40%",
+              "texto_original": "con un porcentaje de avance en su plan de estudios superior al 40%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1023",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado - Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1022",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1021",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1020",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de Posgrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1019",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de los programas de Ingeniería Civil o Ingeniería Agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil",
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1018",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "*Estudiante de la carrera de Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1017",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Ingeniería de Sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1016",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Farmacia (avance mínimo del 68% del total de créditos del plan cursados)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 68% del total de créditos del plan cursados",
+              "texto_original": "avance mínimo del 68% del total de créditos del plan cursados"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1015",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Farmacia (avance mínimo del 80% del total de créditos del plan cursados)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 80% del total de créditos del plan cursados",
+              "texto_original": "avance mínimo del 80% del total de créditos del plan cursados"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1014",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado en Derecho en el semestre 2026-1S",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en el semestre 2026-1S",
+              "texto_original": "en el semestre 2026-1S"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1013",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas",
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1012",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas",
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1011",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Ciencias Económicas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1010",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1009",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1008",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1007",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en áreas afines a Computación, Ingeniería, Ciencia de Datos, Matemáticas Aplicadas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en áreas afines a Computación, Ingeniería, Ciencia de Datos, Matemáticas Aplicadas",
+              "texto_original": "maestría en áreas afines a Computación, Ingeniería, Ciencia de Datos, Matemáticas Aplicadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1006",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado matriculado en el programa curricular de INGENIERÍA AGRÍCOLA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1005",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de las carreras de Ingeniería de Sistemas, Ciencias de la computación, Matemáticas, Física con un porcentaje superior al 60 % del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas",
+            "Ciencias de la Computación",
+            "Matemáticas",
+            "Física"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "porcentaje superior al 60 % del plan de estudios",
+              "texto_original": "con un porcentaje superior al 60 % del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1004",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1003",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiantes de Pregrado de la Sede Bogotá preferiblemente con experiencia en acompañamiento estudiantil y espacios de asesoría y guía en el proceso de admisión.",
+          "abierto_a_todos": "Estudiantes de Pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente con experiencia en acompañamiento estudiantil y espacios de asesoría y guía en el proceso de admisión",
+              "texto_original": "preferiblemente con experiencia en acompañamiento estudiantil y espacios de asesoría y guía en el proceso de admisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1002",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo 2026-1 del programa de Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "2026-1",
+              "texto_original": "2026-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1001",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en maestría en ingeniería/ transporte",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en ingeniería/ transporte",
+              "texto_original": "maestría en ingeniería/ transporte"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

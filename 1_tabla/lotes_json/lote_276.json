@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0773",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de la Facultad de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante pregrado de la Facultad de Artes.",
+              "texto_original": "Estudiante pregrado de la Facultad de Artes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0772",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Historia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Historia",
+              "texto_original": "Estudiante de pregrado en Historia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0771",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de las carreras de Contaduría Pública o Administración de empresas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de las carreras de Contaduría Pública o Administración de empresas.",
+              "texto_original": "Estudiante de pregrado de las carreras de Contaduría Pública o Administración de empresas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0770",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la maestría en Ingeniería de Sistemas y Computación con pregrado en Estadística.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la maestría en Ingeniería de Sistemas y Computación con pregrado en Estadística.",
+              "texto_original": "Estudiante de la maestría en Ingeniería de Sistemas y Computación con pregrado en Estadística."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0769",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de Administración de Empresas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de Administración de Empresas.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de Administración de Empresas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0768",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de Administración de Empresas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de Administración de Empresas.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de Administración de Empresas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0767",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Eléctrica y/o Electrónica, con un avance de carrera igual o superior al 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Eléctrica y/o Electrónica, con un avance de carrera igual o superior al 70%.",
+              "texto_original": "Estudiante de Ingeniería Eléctrica y/o Electrónica, con un avance de carrera igual o superior al 70%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0766",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en el programa de Ingeniería de Sistemas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en el programa de Ingeniería de Sistemas.",
+              "texto_original": "Estudiante de pregrado en el programa de Ingeniería de Sistemas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0765",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes o Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Facultad de Artes o Ciencias Humanas",
+              "texto_original": "Estudiante de la Facultad de Artes o Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0764",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en un programa académico acorde al área del lenguaje: Lingüística, Licenciatura en español y filología clásica, Fonoaudiología. Puede estar haciendo doble titulación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en un programa académico acorde al área del lenguaje: Lingüística, Licenciatura en español y filología clásica, Fonoaudiología. Puede estar haciendo doble titulación.",
+              "texto_original": "Estudiante de pregrado en un programa académico acorde al área del lenguaje: Lingüística, Licenciatura en español y filología clásica, Fonoaudiología. Puede estar haciendo doble titulación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0763",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Psicología, preferiblemente con profundización en psicología clínica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Psicología, preferiblemente con profundización en psicología clínica",
+              "texto_original": "Estudiante de Maestría en Psicología, preferiblemente con profundización en psicología clínica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0762",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Ingeniería agrícola con conocimientos en gestión integral del agua, cultura ambiental y conocimiento básicos de hidrología y sistemas de riego.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de Ingeniería agrícola con conocimientos en gestión integral del agua, cultura ambiental y conocimiento básicos de hidrología y sistemas de riego.",
+              "texto_original": "Estudiante de Pregrado de Ingeniería agrícola con conocimientos en gestión integral del agua, cultura ambiental y conocimiento básicos de hidrología y sistemas de riego."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0761",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria.",
+              "texto_original": "Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0760",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la carrera de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la carrera de Derecho",
+              "texto_original": "Estudiante de pregrado de la carrera de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0759",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante con 80% o más en avance de carrera (Pregrado en Enfermería)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante con 80% o más en avance de carrera (Pregrado en Enfermería)",
+              "texto_original": "Estudiante con 80% o más en avance de carrera (Pregrado en Enfermería)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0758",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de Arquitectura de la Facultad de Artes de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado de Arquitectura de la Facultad de Artes de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante activo de pregrado de Arquitectura de la Facultad de Artes de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0757",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de primeros semestres.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de primeros semestres.",
+              "texto_original": "Estudiante de pregrado de primeros semestres."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0756",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado del programa curricular de Cine y Televisión de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado del programa curricular de Cine y Televisión de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado del programa curricular de Cine y Televisión de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0755",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de uno de los programas de posgrado ofertados por el Departamento de Ingeniería Química y Ambiental.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de uno de los programas de posgrado ofertados por el Departamento de Ingeniería Química y Ambiental.",
+              "texto_original": "Estudiante de uno de los programas de posgrado ofertados por el Departamento de Ingeniería Química y Ambiental."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0754",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante con formación académica en cualquiera de las áreas de, Ingenierías, estadística o afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante con formación académica en cualquiera de las áreas de, Ingenierías, estadística o afines",
+              "texto_original": "Estudiante con formación académica en cualquiera de las áreas de, Ingenierías, estadística o afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0753",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la Universidad Nacional de Colombia Sede Manizales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado de la Universidad Nacional de Colombia Sede Manizales.",
+              "texto_original": "Ser estudiante de pregrado de la Universidad Nacional de Colombia Sede Manizales."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0752",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con formación académica en cualquiera de las áreas del conocimiento ciencias económicas, ciencias humanas, ciencias sociales, ingeniería, educación, cultura, relaciones internacionales o afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado con formación académica en cualquiera de las áreas del conocimiento ciencias económicas, ciencias humanas, ciencias sociales, ingeniería, educación, cultura, relaciones internacionales o afines",
+              "texto_original": "Estudiante de pregrado con formación académica en cualquiera de las áreas del conocimiento ciencias económicas, ciencias humanas, ciencias sociales, ingeniería, educación, cultura, relaciones internacionales o afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0751",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de postgrado en un programa de posgrado en Enfermería y/o áreas afines a Ciencias Humanas (maestría-doctorado) (maestría-doctorado)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de postgrado en un programa de posgrado en Enfermería y/o áreas afines a Ciencias Humanas (maestría-doctorado) (maestría-doctorado)",
+              "texto_original": "Tener la calidad de estudiante de postgrado en un programa de posgrado en Enfermería y/o áreas afines a Ciencias Humanas (maestría-doctorado) (maestría-doctorado)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0750",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado del Maestría en Ingeniería de Transporte de la Sede Bogotá de la Universidad Nacional de Colombia con un avance superior al 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrado del Maestría en Ingeniería de Transporte de la Sede Bogotá de la Universidad Nacional de Colombia con un avance superior al 70%",
+              "texto_original": "Estudiante de Posgrado del Maestría en Ingeniería de Transporte de la Sede Bogotá de la Universidad Nacional de Colombia con un avance superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0749",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante vigente de la Facultad de Ciencias Humanas, de Psicología o de Ciencias económicas con un avance del 70% en adelante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante vigente de la Facultad de Ciencias Humanas, de Psicología o de Ciencias económicas con un avance del 70% en adelante",
+              "texto_original": "Estudiante vigente de la Facultad de Ciencias Humanas, de Psicología o de Ciencias económicas con un avance del 70% en adelante"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

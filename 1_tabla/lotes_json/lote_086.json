@@ -1,0 +1,500 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0325",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Economía de la Faculta de Ciencias Económicas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Faculta de Ciencias Económicas",
+              "texto_original": "Faculta de Ciencias Económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0324",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia que pertenezcan a alguno de los programas de especialización o maestría ofrecidos por la facultad de ciencias humanas y ciencias económicas",
+          "abierto_a_todos": "Estudiante de posgrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "programas de especialización o maestría",
+              "texto_original": "programas de especialización o maestría"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0323",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil sede de Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 80% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 80%",
+              "texto_original": "con un avance igual o superior al 80% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0322",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil sede de Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 80% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 80%",
+              "texto_original": "con un avance igual o superior al 80% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0321",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de pregrado de la facultad de Ciencias Humanas",
+          "abierto_a_todos": "Estudiante de pregrado de la facultad de Ciencias Humanas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0320",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ciencia Política de la Sede de Bogotá con un porcentaje de avance en su plan de estudios superior al 60%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 60%",
+              "texto_original": "con un porcentaje de avance en su plan de estudios superior al 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0319",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Ingeniería de Sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa de Ingeniería de Sistemas",
+              "texto_original": "Programa de Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0318",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Sociología de la Sede de Bogotá, con un porcentaje de avance en su plan de estudios superior a 70%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior a 70%",
+              "texto_original": "con un porcentaje de avance en su plan de estudios superior a 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0317",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0316",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante de pregrado de la Universidad Nacional de Colombia de Facultad de Derecho, Ingeniería y/o ciencias humanas.",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales",
+            "Facultad de Ingeniería",
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Derecho, Ingeniería y/o ciencias humanas",
+              "texto_original": "Facultad de Derecho, Ingeniería y/o ciencias humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0315",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de los posgrados de la maestría en Administración de Empresas, Ingeniería de sistemas y/o Ingeniería industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de sistemas y/o Ingeniería industrial",
+              "texto_original": "Ingeniería de sistemas y/o Ingeniería industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0314",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular actual de formación en Ciencias Sociales y/o Humanidades.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular actual de formación en Ciencias Sociales y/o Humanidades",
+              "texto_original": "Área de formación o programa curricular actual de formación en Ciencias Sociales y/o Humanidades"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0313",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Medicina de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0312",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de economía y/o administración.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "y/o administración",
+              "texto_original": "y/o administración"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0311",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del posgrado de la maestría en Ingeniería industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0310",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante Artes Plásticas, Diseño Gráfico y/o Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas",
+            "Diseño Gráfico",
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0309",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en estadística, matemáticas, ingeniería, administración o contaduría. Avance en créditos del plan de estudios: Mayor al 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística",
+            "Matemáticas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ingeniería, administración o contaduría",
+              "texto_original": "ingeniería, administración o contaduría"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Mayor al 60%",
+              "texto_original": "Avance en créditos del plan de estudios: Mayor al 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0308",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Diseño Gráfico o Cine y Televisión de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0307",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en psicología, trabajo social, estudios literarios, ciencias políticas o sociología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología",
+            "Trabajo Social",
+            "Estudios Literarios",
+            "Ciencia Política",
+            "Sociología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0306",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de derecho o ciencias políticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0305",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0304",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de nutrición y dietética.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0303",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de: Biología, Ingeniería Química, Química y/o Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología",
+            "Ingeniería Química",
+            "Química",
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0302",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0301",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

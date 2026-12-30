@@ -1,0 +1,656 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1578",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la Facultad de Ciencias, preferiblemente de Química, con un avance mínimo del 40% de la carrera. En lo posible que tenga experiencia en educación con niños o jóvenes, o que haya sido mediador en talleres de ciencias con grupos de distintas edades, o experiencia en comunicación de las ciencias o que haya sido promotor de convivencia en un museo de la facultad de ciencias. Si es posible que haya tomado el curso de contexto museos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 40% de la carrera",
+              "texto_original": "con un avance mínimo del 40% de la carrera"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en educación con niños o jóvenes",
+              "texto_original": "que tenga experiencia en educación con niños o jóvenes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "curso de contexto museos",
+              "texto_original": "haya tomado el curso de contexto museos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1577",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Diseño Gráfico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1576",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de Biología que haya cursado y aprobado al menos el 20% de su carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "al menos el 20% de su carrera",
+              "texto_original": "que haya cursado y aprobado al menos el 20% de su carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1575",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener buen nivel de escritura de textos académicos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "buen nivel de escritura de textos académicos",
+              "texto_original": "Tener buen nivel de escritura de textos académicos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1574",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Arquitectura, que haya aprobado el énfasis de proyecto arquitectónico I.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "el énfasis de proyecto arquitectónico I",
+              "texto_original": "que haya aprobado el énfasis de proyecto arquitectónico I"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1573",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado ingeniería de sistemas y computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1572",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado de cualquier programa de la Facultad de Ciencias con experiencia demostrable en gestión documental",
+          "abierto_a_todos": "Estudiantes de Pregrado de cualquier programa",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia demostrable en gestión documental",
+              "texto_original": "con experiencia demostrable en gestión documental"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1571",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de alguna de las carreras de Pregrado de la Facultad de Ciencias, que haya cursado asignaturas que oferta el Observatorio Astronómico Nacional, que tenga experiencia en conferencias divulgativas de astronomía y ciencia, en particular de la historia de la astronomía en nuestro país, con conocimiento en el idioma inglés, con disponibilidad de tres franjas horarias por semana (los viernes en la mañana y las demás a convenir). Manejo de herramientas de ofimática, con el fin de llevar el registro de la información de los asistentes y remitir los soportes de pago a la dependencia correspondiente.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado asignaturas que oferta el Observatorio Astronómico Nacional",
+              "texto_original": "que haya cursado asignaturas que oferta el Observatorio Astronómico Nacional"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en conferencias divulgativas de astronomía y ciencia",
+              "texto_original": "que tenga experiencia en conferencias divulgativas de astronomía y ciencia"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimiento en el idioma inglés",
+              "texto_original": "con conocimiento en el idioma inglés"
+            },
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de tres franjas horarias por semana",
+              "texto_original": "con disponibilidad de tres franjas horarias por semana"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1570",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en ingeniería de Biosistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en ingeniería de Biosistemas",
+              "texto_original": "Estudiante de maestría en ingeniería de Biosistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1569",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en química (2519), que haya aprobado los laboratorios de últimos semestres del programa de Química o en defecto deberá estar cursando los laboratorios en el semestre 2025-2",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "2519",
+              "texto_original": "química (2519)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya aprobado los laboratorios de últimos semestres del programa de Química",
+              "texto_original": "que haya aprobado los laboratorios de últimos semestres del programa de Química"
+            },
+            {
+              "tipo": "otro",
+              "valor": "estar cursando los laboratorios en el semestre 2025-2",
+              "texto_original": "estar cursando los laboratorios en el semestre 2025-2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1568",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de las carreras de Matemáticas y Ciencias de la Computación, que hayan cursado al menos el 60% del plan de estudios. • PAPA igual o superior a 3.5 • No ostentar la calidad de monitor o becario de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas",
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "al menos el 60% del plan de estudios",
+              "texto_original": "que hayan cursado al menos el 60% del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "PAPA igual o superior a 3.5",
+              "texto_original": "PAPA igual o superior a 3.5"
+            },
+            {
+              "tipo": "otro",
+              "valor": "No ostentar la calidad de monitor o becario de la Universidad Nacional de Colombia",
+              "texto_original": "No ostentar la calidad de monitor o becario de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1567",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geología. - Haber cursado y aprobado las asignaturas: Petrografía Ígnea; Petrografía Metamórfica; Sedimentología, todas con nota igual o mayor a 4.0. - Disponibilidad de tiempo en los horarios en los cuales se desarrollan los laboratorios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Petrografía Ígnea; Petrografía Metamórfica; Sedimentología, todas con nota igual o mayor a 4.0",
+              "texto_original": "Haber cursado y aprobado las asignaturas: Petrografía Ígnea; Petrografía Metamórfica; Sedimentología, todas con nota igual o mayor a 4.0"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Disponibilidad de tiempo en los horarios en los cuales se desarrollan los laboratorios",
+              "texto_original": "Disponibilidad de tiempo en los horarios en los cuales se desarrollan los laboratorios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1566",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geología. - Haber cursado y aprobado las asignaturas: Petrografía Ígnea (con nota igual o mayor a 4.2), Petrografía Metamórfica (con nota igual o mayor a 4.0) y Campo III (con nota igual o mayor a 4.2). - Promedio igual o mayor a 4.2. - Disponibilidad de tiempo en los horarios en los cuales se desarrollan los laboratorios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Petrografía Ígnea (con nota igual o mayor a 4.2)",
+              "texto_original": "Petrografía Ígnea (con nota igual o mayor a 4.2)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Petrografía Metamórfica (con nota igual o mayor a 4.0)",
+              "texto_original": "Petrografía Metamórfica (con nota igual o mayor a 4.0)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Campo III (con nota igual o mayor a 4.2)",
+              "texto_original": "Campo III (con nota igual o mayor a 4.2)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Promedio igual o mayor a 4.2",
+              "texto_original": "Promedio igual o mayor a 4.2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1565",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante activo del programa de Geología. - Quinto semestre o superior. - Haber cursado y aprobado la asignatura Geología Estructural. - Disponibilidad de tiempo en los horarios en los cuales se desarrollan los laboratorios (miércoles todo el día).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "Quinto semestre o superior",
+              "texto_original": "Quinto semestre o superior"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Geología Estructural",
+              "texto_original": "Haber cursado y aprobado la asignatura Geología Estructural"
+            },
+            {
+              "tipo": "otro",
+              "valor": "miércoles todo el día",
+              "texto_original": "(miércoles todo el día)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1564",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Física. - Avance en la carrera en Física de mínimo el 50% - Disponibilidad de tiempo de 10 horas a la semana - Habilidades computacionales, comunicativas y organizativas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 50%",
+              "texto_original": "Avance en la carrera en Física de mínimo el 50%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "10 horas a la semana",
+              "texto_original": "Disponibilidad de tiempo de 10 horas a la semana"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "computacionales, comunicativas y organizativas",
+              "texto_original": "Habilidades computacionales, comunicativas y organizativas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1563",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Farmacia que haya cursado al menos el 85% de la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "al menos el 85% de la carrera",
+              "texto_original": "que haya cursado al menos el 85% de la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1562",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Farmacia que haya cursado al menos el 60% de la carrera y tener un P.A.P.A. igual o superior a 3.0. pregrado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "al menos el 60% de la carrera",
+              "texto_original": "que haya cursado al menos el 60% de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. igual o superior a 3.0",
+              "texto_original": "P.A.P.A. igual o superior a 3.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1561",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Farmacia que haya cursado al menos el 60% de la carrera y tener un P.A.P.A. igual o superior a 3.0, pregrado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "al menos el 60% de la carrera",
+              "texto_original": "que haya cursado al menos el 60% de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. igual o superior a 3.0",
+              "texto_original": "P.A.P.A. igual o superior a 3.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1560",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular de la Carrera de Estadística con mínimo el 50% de avance en el plan de estudio. El porcentaje de avance debe incluir la totalidad de los créditos exigidos en las Agrupaciones Fundamentación Matemático-Estadística, Programación y Guarda y Flujo de Datos y los créditos correspondientes a las asignaturas obligatorias de la Agrupación Núcleo Estadístico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 50% de avance en el plan de estudio",
+              "texto_original": "con mínimo el 50% de avance en el plan de estudio"
+            },
+            {
+              "tipo": "otro",
+              "valor": "las Agrupaciones Fundamentación Matemático-Estadística, Programación y Guarda y Flujo de Datos",
+              "texto_original": "las Agrupaciones Fundamentación Matemático-Estadística, Programación y Guarda y Flujo de Datos"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Agrupación Núcleo Estadístico",
+              "texto_original": "obligatorias de la Agrupación Núcleo Estadístico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1559",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Biología, que haya cursado taxonomía animal",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado taxonomía animal",
+              "texto_original": "que haya cursado taxonomía animal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1558",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Biología, que haya cursado taxonomía animal, con experiencia de campo o colecciones biológicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado taxonomía animal",
+              "texto_original": "que haya cursado taxonomía animal"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia de campo o colecciones biológicas",
+              "texto_original": "con experiencia de campo o colecciones biológicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1557",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Biología que haya cursado la asignatura de Taxonomía Animal y cuente con experiencia en el manejo de colecciones biológicas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Taxonomía Animal",
+              "texto_original": "la asignatura de Taxonomía Animal"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en el manejo de colecciones biológicas",
+              "texto_original": "cuente con experiencia en el manejo de colecciones biológicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1556",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Biología, con más del 80 % de asignaturas cursadas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 80 % de asignaturas cursadas",
+              "texto_original": "con más del 80 % de asignaturas cursadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1555",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Biología, con más del 80 % de asignaturas cursadas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 80 % de asignaturas cursadas",
+              "texto_original": "con más del 80 % de asignaturas cursadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1554",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Biología, con más del 80% de asignaturas cursadas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 80% de asignaturas cursadas",
+              "texto_original": "con más del 80% de asignaturas cursadas"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

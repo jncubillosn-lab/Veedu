@@ -1,0 +1,76 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C1675", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de pregrado de ingeniería de sistemas de la Sede Bogotá con el 35% de avance en su plan de estudios", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Ingeniería de Sistemas"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "el 35% de avance en su plan de estudios", "texto_original": "con el 35% de avance en su plan de estudios"}]}]},
+    {"numero": "2026-C1674", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de pregrado de la facultad de Ciencias Humanas, Derecho y Ciencia Política con el 35% de avance en su plan de estudios", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humanas"], "carreras": ["Derecho", "Ciencia Política"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "el 35% de avance en su plan de estudios", "texto_original": "con el 35% de avance en su plan de estudios"}]}]},
+    {"numero": "2026-C1673", "perfiles": [
+      {"orden": 1, "texto_original": "Programa Académico al que está vinculado: Antropología PAET", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Antropología"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "PAET", "texto_original": "PAET"}]}]},
+    {"numero": "2026-C1672", "perfiles": [
+      {"orden": 1, "texto_original": "Programa Académico: estudiante de pregrado en programas de Ingeniería o Administración.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería", "Administración"], "datos_adicionales": []}]},
+    {"numero": "2026-C1671", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del Programa de Contaduría Pública, Facultad de Ciencias Económicas", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Económicas"], "carreras": ["Contaduría Pública"], "datos_adicionales": []}]},
+    {"numero": "2026-C1670", "perfiles": [
+      {"orden": 1, "texto_original": "Programa académico. Maestría en Medio Ambiente y Desarrollo. Semestre", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Medio Ambiente y Desarrollo"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Semestre", "texto_original": "Semestre"}]}]},
+    {"numero": "2026-C1669", "perfiles": [
+      {"orden": 1, "texto_original": "Programa Académico al que está vinculado: Maestría en Ingeniería Ambiental", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ingeniería Ambiental"], "datos_adicionales": []}]},
+    {"numero": "2026-C1668", "perfiles": [
+      {"orden": 1, "texto_original": "Programa académico. Geografía, Biología, Gestión Cultural Semestre 5 o superior. No estar cursando asignaturas de trabajo de grado o trabajo de campo", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geografía", "Biología", "Gestión Cultural"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Semestre 5 o superior", "texto_original": "Semestre 5 o superior"},
+        {"tipo": "otro", "valor": "No estar cursando asignaturas de trabajo de grado o trabajo de campo", "texto_original": "No estar cursando asignaturas de trabajo de grado o trabajo de campo"}]}]},
+    {"numero": "2026-C1667", "perfiles": [
+      {"orden": 1, "texto_original": "Tener la calidad de estudiante de pregrado o postgrado de la Universidad Nacional de Colombia.", "abierto_a_todos": "Tener la calidad de estudiante de pregrado o postgrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1666", "perfiles": [
+      {"orden": 1, "texto_original": "Cualquier de los programas de pregrado de las facultades de Ciencias Humanas; Derecho, Ciencias Políticas y Sociales o Artes", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humanas", "Derecho, Ciencias Políticas y Sociales", "Artes"], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Cualquier de los programas de pregrado", "texto_original": "Cualquier de los programas de pregrado"}]}]},
+    {"numero": "2026-C1665", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Filología e Idiomas - Inglés con avance superior al 90 % del plan de estudios", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filología e Idiomas - Inglés"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance superior al 90 % del plan de estudios", "texto_original": "con avance superior al 90 % del plan de estudios"}]}]},
+    {"numero": "2026-C1664", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Filología e Idiomas - Francés con avance superior al 85 % del plan de estudios", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filología e Idiomas - Francés"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance superior al 85 % del plan de estudios", "texto_original": "con avance superior al 85 % del plan de estudios"}]}]},
+    {"numero": "2026-C1663", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante regular del programa curricular de Filología e idiomas, de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filología e idiomas"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ser estudiante regular", "texto_original": "Ser estudiante regular"}]}]},
+    {"numero": "2026-C1662", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante regular del programa curricular de Filología e idiomas, de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filología e idiomas"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ser estudiante regular", "texto_original": "Ser estudiante regular"}]}]},
+    {"numero": "2026-C1661", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante regular del programa curricular de Filología e idiomas, de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filología e idiomas"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ser estudiante regular", "texto_original": "Ser estudiante regular"}]}]},
+    {"numero": "2026-C1660", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante regular del Programa Curricular de Filología e idiomas, de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filología e idiomas"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ser estudiante regular", "texto_original": "Ser estudiante regular"}]}]},
+    {"numero": "2026-C1659", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante regular del Programa Curricular de Filología e idiomas, de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filología e idiomas"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ser estudiante regular", "texto_original": "Ser estudiante regular"}]}]},
+    {"numero": "2026-C1658", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante regular del programa curricular de Filología e idiomas, de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filología e idiomas"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ser estudiante regular", "texto_original": "Ser estudiante regular"}]}]},
+    {"numero": "2026-C1657", "perfiles": [
+      {"orden": 1, "texto_original": "Haber cursado mínimo el 20% de avance en la carrera de Filosofía de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filosofía"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "Haber cursado mínimo el 20% de avance en la carrera", "texto_original": "Haber cursado mínimo el 20% de avance en la carrera"},
+        {"tipo": "habilidad", "valor": "habilidades de comunicación efectiva y orientada al servicio", "texto_original": "Tener habilidades de comunicación efectiva y orientada al servicio."}]}]},
+    {"numero": "2026-C1656", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante regular del programa curricular de Filología e idiomas, de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filología e idiomas"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ser estudiante regular", "texto_original": "Ser estudiante regular"}]}]},
+    {"numero": "2026-C1655", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante regular del Programa Curricular de Filología e idiomas, de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filología e idiomas"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ser estudiante regular", "texto_original": "Ser estudiante regular"}]}]},
+    {"numero": "2026-C1654", "perfiles": [
+      {"orden": 1, "texto_original": "Programa de Geografía", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geografía"], "datos_adicionales": []}]},
+    {"numero": "2026-C1653", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en psicología de sexta matrícula en adelante y un P.A.P.A. igual o superior a 3.0.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Psicología"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "de sexta matrícula en adelante", "texto_original": "de sexta matrícula en adelante"},
+        {"tipo": "otro", "valor": "P.A.P.A. igual o superior a 3.0", "texto_original": "un P.A.P.A. igual o superior a 3.0."}]}]},
+    {"numero": "2026-C1652", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de Filología e Idiomas-Inglés con un avance de carrera mínimo de 65%", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filología e Idiomas-Inglés"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance de carrera mínimo de 65%", "texto_original": "con un avance de carrera mínimo de 65%"}]}]},
+    {"numero": "2026-C1651", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería.", "abierto_a_todos": null, "sedes": [], "facultades": ["Ingeniería"], "carreras": [], "datos_adicionales": []}]}
+  ]
+}

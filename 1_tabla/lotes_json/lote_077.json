@@ -1,0 +1,567 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0550",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de pregrado de cualquier carrera de la Universidad Nacional sede Bogotá",
+          "abierto_a_todos": "cualquier carrera",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0549",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Ser estudiante del Pregrado de: Cine y Televisión, Arquitectura, o Estudios Literarios o Filosofía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión",
+            "Arquitectura",
+            "Estudios Literarios",
+            "Filosofía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0548",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Economía, Estadística, Ingeniería o programas afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía",
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería o programas afines",
+              "texto_original": "Ingeniería o programas afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0547",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de posgrado de la Facultad de Artes o Ciencias Humanas",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes",
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0546",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil: - Tener la calidad de estudiante de pregrado en Derecho de la Universidad Nacional de Colombia - Tener un Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener un Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 4.0",
+              "texto_original": "Tener un Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0545",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil: - Tener la calidad de estudiante de pregrado en Derecho de la Universidad Nacional de Colombia - Tener un Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 4.0 - Haber cursado y aprobado al menos dos de las asignaturas Derecho Internacional de los Derechos Humanos, Sistema Interamericano de Derechos Humanos, Derecho Internacional Humanitario, Derechos Humanos Integrales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener un Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 4.0",
+              "texto_original": "Tener un Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 4.0"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado al menos dos de las asignaturas Derecho Internacional de los Derechos Humanos, Sistema Interamericano de Derechos Humanos, Derecho Internacional Humanitario, Derechos Humanos Integrales",
+              "texto_original": "Haber cursado y aprobado al menos dos de las asignaturas Derecho Internacional de los Derechos Humanos, Sistema Interamericano de Derechos Humanos, Derecho Internacional Humanitario, Derechos Humanos Integrales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0544",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Haber cursado mínimo el 75% de la carrera, preferiblemente de Arquitectura.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 75%",
+              "texto_original": "Haber cursado mínimo el 75% de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente de Arquitectura",
+              "texto_original": "preferiblemente de Arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0543",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del doctorado en Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0542",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes del programa de derecho, y de programas de ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "programas de ingeniería",
+              "texto_original": "de programas de ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0541",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Activo del Departamento de Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0540",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa curricular: Maestría en Medio Ambiente y Desarrollo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0539",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "MAESTRÍA EN EPIDEMOLOGÍA CLÍNICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "MAESTRÍA EN EPIDEMOLOGÍA CLÍNICA",
+              "texto_original": "MAESTRÍA EN EPIDEMOLOGÍA CLÍNICA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0538",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Ser estudiante activo de pregrado de la Universidad Nacional de Colombia sede Bogotá",
+          "abierto_a_todos": "Ser estudiante activo de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0537",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia - Facultad de Ciencias Humanas de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "estudiante regular",
+              "texto_original": "estudiante regular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0536",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Enfermería con avance de desarrollo de la carrera mayor a 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor a 80%",
+              "texto_original": "con avance de desarrollo de la carrera mayor a 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0535",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculo en el pregrado en Derecho en el semestre 2026-1S Perfil: - Estudiante de la Carrera de Derecho matriculado en el 2026-1s Preferible, haber sido antes monitor, o auxiliar docente. - 70% de avance del plan de estudios - Haber cursado y aprobado las asignaturas de Derecho de las Relaciones Laborales y Seguridad social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "matriculo en el pregrado en Derecho en el semestre 2026-1S",
+              "texto_original": "Estudiante matriculo en el pregrado en Derecho en el semestre 2026-1S"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Preferible, haber sido antes monitor, o auxiliar docente",
+              "texto_original": "Preferible, haber sido antes monitor, o auxiliar docente."
+            },
+            {
+              "tipo": "avance",
+              "valor": "70% de avance del plan de estudios",
+              "texto_original": "70% de avance del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado las asignaturas de Derecho de las Relaciones Laborales y Seguridad social",
+              "texto_original": "Haber cursado y aprobado las asignaturas de Derecho de las Relaciones Laborales y Seguridad social"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0534",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Economía de la Facultad de Ciencias Económicas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0533",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Facultad de Artes",
+          "abierto_a_todos": "Estudiante activo de pregrado de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0532",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculado en el pregrado en Derecho en el semestre 2026-1S PERFIL 1) Haber cursado y aprobado las siguientes asignaturas, con la calificación final mínima que se indica en casa caso:",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Teoría Constitucional: 4.5",
+              "texto_original": "Teoría Constitucional: 4.5"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Teoría y Filosofía del Derecho: 4.5",
+              "texto_original": "Teoría y Filosofía del Derecho: 4.5"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Derecho Constitucional Colombiano: 4.5",
+              "texto_original": "Derecho Constitucional Colombiano: 4.5"
+            },
+            {
+              "tipo": "avance",
+              "valor": "minimo 40%",
+              "texto_original": "Porcentaje de avance de carrera minimo: 40%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A mínimo: 4.5",
+              "texto_original": "P.A.P.A mínimo: 4.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0531",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Cuatro (4) estudiantes de programas de pregrado de Ingeniería de admisión regular - (Deportes, cultura, PGP y gestión y fomento)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "4",
+              "texto_original": "Cuatro (4) estudiantes de programas de pregrado de Ingeniería de admisión regular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Deportes, cultura, PGP y gestión y fomento",
+              "texto_original": "(Deportes, cultura, PGP y gestión y fomento)"
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "texto_original": "Dos (2) estudiantes del programas de pregrado de Ingeniería de admisión especial (PAES, PEAMA, victimas del conflicto) - (Acompañamiento integral estudiantes foráneos)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "2",
+              "texto_original": "Dos (2) estudiantes del programas de pregrado de Ingeniería de admisión especial"
+            },
+            {
+              "tipo": "otro",
+              "valor": "PAES, PEAMA, victimas del conflicto",
+              "texto_original": "(PAES, PEAMA, victimas del conflicto)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Acompañamiento integral estudiantes foráneos",
+              "texto_original": "(Acompañamiento integral estudiantes foráneos)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0530",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Ser estudiante activo de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0529",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculado en el pregrado en Derecho en el semestre 2026-1S",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con disposición para el trabajo en equipo, alto grado de responsabilidad, seriedad y honestidad",
+              "texto_original": "con disposición para el trabajo en equipo, alto grado de responsabilidad, seriedad y honestidad"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado con una nota final igual o superior a 3.5 el curso de Políticas Públicas de Familia",
+              "texto_original": "Haber cursado con una nota final igual o superior a 3.5 el curso de Políticas Públicas de Familia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "los días jueves y viernes de 7:00 a 9:00 a.m.",
+              "texto_original": "los días jueves y viernes de 7:00 a 9:00 a.m."
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener un P.A.P.A igual o superior a 3.5",
+              "texto_original": "Tener un P.A.P.A igual o superior a 3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0528",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de la Facultad de Artes",
+          "abierto_a_todos": "Ser estudiante activo de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0527",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de la Facultad de Artes",
+          "abierto_a_todos": "Ser estudiante activo de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0526",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

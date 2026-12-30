@@ -1,0 +1,510 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0750",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ciencias Humanas, Ciencias de la Salud o Ciencias Económicas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "pregrado de Ciencias Humanas, Ciencias de la Salud o Ciencias Económicas",
+              "texto_original": "Estudiante de pregrado de Ciencias Humanas, Ciencias de la Salud o Ciencias Económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0749",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de Ciencias Humanas o Ciencias de la Salud.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrado de Ciencias Humanas o Ciencias de la Salud",
+              "texto_original": "Estudiante de posgrado de Ciencias Humanas o Ciencias de la Salud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0748",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ciencia Política de la Sede de Bogotá, con un porcentaje de avance en su plan de estudios superior al 70%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 70%",
+              "texto_original": "con un porcentaje de avance en su plan de estudios superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0747",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en áreas relacionadas con la Estadística, Matemáticas o la Psicometría",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrado en áreas relacionadas con la Estadística, Matemáticas o la Psicometría",
+              "texto_original": "posgrado en áreas relacionadas con la Estadística, Matemáticas o la Psicometría"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0746",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa académico de Ingeniería Civil con avance mínimo del 50%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 50%",
+              "texto_original": "con avance mínimo del 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0745",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa curricular Maestría en Derecho de la facultad de Derecho Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "facultad de Derecho",
+              "texto_original": "de la facultad de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0744",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier programa de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 50% de su programa",
+          "abierto_a_todos": "cualquier programa",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 50% de su programa",
+              "texto_original": "con un avance igual o superior al 50% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0743",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero Agronomo (a), estudiante de la Maestria en Ciencias Agrarias.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias Agrarias"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero Agronomo (a)",
+              "texto_original": "Ingeniero Agronomo (a)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0742",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado de Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado de Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0741",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0740",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ciencias - Geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ciencias - Geología",
+              "texto_original": "Maestría en Ciencias - Geología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0739",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del programa de Maestría Interdisciplinar en Teatro y Artes Vivas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría Interdisciplinar en Teatro y Artes Vivas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0738",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: estudiantes de Antropología, Ciencias Políticas de la Universidad Nacional sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular",
+              "texto_original": "Área de formación o programa curricular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Políticas",
+              "texto_original": "Ciencias Políticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0737",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional vinculada actualmente a la Maestría de Profundización en Psicología Clínica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría de Profundización en Psicología Clínica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional vinculada actualmente",
+              "texto_original": "Profesional vinculada actualmente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0736",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la especialización en animación, UNAL, Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Especialización en Animación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0735",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la especialización en animación, UNAL, Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Especialización en Animación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0734",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la Facultad de Artes de Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0733",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0732",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "medicina veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0731",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0730",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de mínimo 85 % de avance en un pregrado de la Facultad de Ciencias Humanas que no estén haciendo doble titulación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo 85 %",
+              "texto_original": "de mínimo 85 % de avance"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que no estén haciendo doble titulación",
+              "texto_original": "que no estén haciendo doble titulación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0729",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en los programas de Química, Farmacia, Medicina Veterinaria, Odontología o Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química",
+            "Farmacia",
+            "Medicina Veterinaria",
+            "Odontología",
+            "Enfermería"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0728",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de Ingeniería Ambiental, programa PAET de la sede Amazonia.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Amazonia"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Ambiental"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "programa PAET",
+              "texto_original": "programa PAET"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0727",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de Ingeniería Agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0726",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia - Facultad de Ciencias Humanas de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "estudiante regular",
+              "texto_original": "estudiante regular"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

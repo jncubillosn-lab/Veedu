@@ -1,0 +1,73 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C2100", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de Pregrado, preferiblemente con experiencia en eventos de divulgación, manejo de grupos, actividades de recorridos guiados, Feria Internacional del Libro, Evento Open Campus.", "abierto_a_todos": "Estudiantes de Pregrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "preferiblemente con experiencia en eventos de divulgación, manejo de grupos, actividades de recorridos guiados, Feria Internacional del Libro, Evento Open Campus", "texto_original": "preferiblemente con experiencia en eventos de divulgación, manejo de grupos, actividades de recorridos guiados, Feria Internacional del Libro, Evento Open Campus."}]}]},
+    {"numero": "2026-C2099", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del programa de Maestría en Diseño", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Diseño"], "datos_adicionales": []}]},
+    {"numero": "2026-C2098", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Ingeniería de sistemas y computación", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería de Sistemas y Computación"], "datos_adicionales": []}]},
+    {"numero": "2026-C2097", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo y matriculado con habilidades de base en piano, guitarra y teoría musical.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "habilidad", "valor": "habilidades de base en piano, guitarra y teoría musical", "texto_original": "con habilidades de base en piano, guitarra y teoría musical."},
+        {"tipo": "otro", "valor": "Estudiante activo y matriculado", "texto_original": "Estudiante activo y matriculado"}]}]},
+    {"numero": "2026-C2096", "perfiles": [
+      {"orden": 1, "texto_original": "Experiencia certificada en pedagogía en danzas.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "habilidad", "valor": "Experiencia certificada en pedagogía en danzas", "texto_original": "Experiencia certificada en pedagogía en danzas."}]}]},
+    {"numero": "2026-C2095", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Facultad de Artes con un avance del 87.3% en en el plan de estudios", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes"], "carreras": [], "datos_adicionales": [
+        {"tipo": "avance", "valor": "un avance del 87.3% en en el plan de estudios", "texto_original": "con un avance del 87.3% en en el plan de estudios"}]}]},
+    {"numero": "2026-C2094", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de pregrado de la facultad de Ciencias Humanas, Derecho y Artes con avance superior al 45% de su proceso académico.", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humanas", "Artes"], "carreras": ["Derecho"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance superior al 45% de su proceso académico", "texto_original": "con avance superior al 45% de su proceso académico."}]}]},
+    {"numero": "2026-C2093", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo(a) del pregrado de Farmacia de la Facultad de Ciencias de la Universidad Nacional de Colombia - Sede Bogotá", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": ["Ciencias"], "carreras": ["Farmacia"], "datos_adicionales": []}]},
+    {"numero": "2026-C2092", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Maestría en Producción Animal de la línea de investigación en Nutrición animal, con conocimientos en estadística, y experiencia en el análisis e interpretación de datos relacionados con producción porcina.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Producción Animal"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "línea de investigación en Nutrición animal", "texto_original": "de la línea de investigación en Nutrición animal"},
+        {"tipo": "habilidad", "valor": "conocimientos en estadística", "texto_original": "con conocimientos en estadística"},
+        {"tipo": "habilidad", "valor": "experiencia en el análisis e interpretación de datos relacionados con producción porcina", "texto_original": "y experiencia en el análisis e interpretación de datos relacionados con producción porcina."}]}]},
+    {"numero": "2026-C2091", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Maestría en Salud Animal, Médico(a) Veterinario(a) con experiencia en el desarrollo de técnicas de biología molecular y análisis bioinformático.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Salud Animal"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Médico(a) Veterinario(a)", "texto_original": "Médico(a) Veterinario(a)"},
+        {"tipo": "habilidad", "valor": "experiencia en el desarrollo de técnicas de biología molecular y análisis bioinformático", "texto_original": "con experiencia en el desarrollo de técnicas de biología molecular y análisis bioinformático."}]}]},
+    {"numero": "2026-C2090", "perfiles": [
+      {"orden": 1, "texto_original": "Ingeniero químico", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ingeniero químico", "texto_original": "Ingeniero químico"}]}]},
+    {"numero": "2026-C2089", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Posgrado de la Universidad Nacional con matrícula activa para el período 2026-2S, en áreas afines a Biología Molecular y Bioinformática", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "matrícula activa para el período 2026-2S", "texto_original": "con matrícula activa para el período 2026-2S"},
+        {"tipo": "otro", "valor": "áreas afines a Biología Molecular y Bioinformática", "texto_original": "en áreas afines a Biología Molecular y Bioinformática"}]}]},
+    {"numero": "2026-C2088", "perfiles": [
+      {"orden": 1, "texto_original": "Licenciada en química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Licenciada en química", "texto_original": "Licenciada en química"}]}]},
+    {"numero": "2026-C2087", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante Filología e Idiomas- Inglés", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filología e Idiomas- Inglés"], "datos_adicionales": []}]},
+    {"numero": "2026-C2086", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Filología e idiomas - Inglés", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filología e idiomas - Inglés"], "datos_adicionales": []}]},
+    {"numero": "2026-C2085", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Filología e idiomas - Inglés", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filología e idiomas - Inglés"], "datos_adicionales": []}]},
+    {"numero": "2026-C2084", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Filología e idiomas - Inglés", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filología e idiomas - Inglés"], "datos_adicionales": []}]},
+    {"numero": "2026-C2083", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante de pregrado de Administración de Empresas de la Universidad Nacional de Colombia, sede Bogotá.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Administración de Empresas"], "datos_adicionales": []}]},
+    {"numero": "2026-C2082", "perfiles": [
+      {"orden": 1, "texto_original": "Ingeniería civil", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Civil"], "datos_adicionales": []}]},
+    {"numero": "2026-C2081", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Maestría en Ingeniería - Ingeniería Electrónica o estudiante de Maestría en Ingeniería - Automatización Industrial", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ingeniería - Ingeniería Electrónica", "Maestría en Ingeniería - Automatización Industrial"], "datos_adicionales": []}]},
+    {"numero": "2026-C2080", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa académico de Ingeniería Electrónica de últimos semestres.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Electrónica"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "de últimos semestres", "texto_original": "de últimos semestres"}]}]},
+    {"numero": "2026-C2079", "perfiles": [
+      {"orden": 1, "texto_original": "Biología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Biología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2078", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de alguno de los programas curriculares definidos como pertinentes para la convocatoria de la Sede Orinoquía: Administración de Empresas, Administración de Sistemas Informáticos, Antropología, Arquitectura, Construcción, Derecho, Diseño Industrial, Estadística, Gestión Cultural y Comunicativa, Ingeniería Administrativa, Ingeniería Ambiental, Ingeniería Civil, Ingeniería de Control, Ingeniería de Sistemas e Informática, Ingeniería Eléctrica, Ingeniería Industrial, Ciencia Política, Ciencias de la Computación, Geografía y Sociología.", "abierto_a_todos": null, "sedes": ["Orinoquía"], "facultades": [], "carreras": ["Administración de Empresas", "Administración de Sistemas Informáticos", "Antropología", "Arquitectura", "Construcción", "Derecho", "Diseño Industrial", "Estadística", "Gestión Cultural y Comunicativa", "Ingeniería Administrativa", "Ingeniería Ambiental", "Ingeniería Civil", "Ingeniería de Control", "Ingeniería de Sistemas e Informática", "Ingeniería Eléctrica", "Ingeniería Industrial", "Ciencia Política", "Ciencias de la Computación", "Geografía y Sociología"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "programas curriculares definidos como pertinentes para la convocatoria", "texto_original": "programas curriculares definidos como pertinentes para la convocatoria"}]}]},
+    {"numero": "2026-C2077", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de alguno de los programas curriculares definidos como pertinentes para la convocatoria de la Sede Caribe: Administración de Empresas, Administración de Sistemas Informáticos, Antropología, Arquitectura, Construcción, Derecho, Diseño Industrial, Estadística, Gestión Cultural y Comunicativa, Ingeniería Ambiental, Ingeniería Civil, Ingeniería Eléctrica, Ingeniería Industrial, Ciencia Política, Geografía y Sociología.", "abierto_a_todos": null, "sedes": ["Caribe"], "facultades": [], "carreras": ["Administración de Empresas", "Administración de Sistemas Informáticos", "Antropología", "Arquitectura", "Construcción", "Derecho", "Diseño Industrial", "Estadística", "Gestión Cultural y Comunicativa", "Ingeniería Ambiental", "Ingeniería Civil", "Ingeniería Eléctrica", "Ingeniería Industrial", "Ciencia Política", "Geografía y Sociología"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "programas curriculares definidos como pertinentes para la convocatoria", "texto_original": "programas curriculares definidos como pertinentes para la convocatoria"}]}]},
+    {"numero": "2026-C2076", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de alguno de los programas curriculares definidos como pertinentes para la convocatoria de la Sede Tumaco: Administración de Empresas, Administración de Sistemas Informáticos, Antropología, Arquitectura, Construcción, Derecho, Diseño Industrial, Estadística, Gestión Cultural y Comunicativa, Ingeniería Administrativa, Ingeniería Civil, Ingeniería de Control, Ingeniería de Sistemas e Informática, Ingeniería Eléctrica, Ingeniería Industrial y Diseño Industrial", "abierto_a_todos": null, "sedes": ["Tumaco"], "facultades": [], "carreras": ["Administración de Empresas", "Administración de Sistemas Informáticos", "Antropología", "Arquitectura", "Construcción", "Derecho", "Diseño Industrial", "Estadística", "Gestión Cultural y Comunicativa", "Ingeniería Administrativa", "Ingeniería Civil", "Ingeniería de Control", "Ingeniería de Sistemas e Informática", "Ingeniería Eléctrica", "Ingeniería Industrial"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "programas curriculares definidos como pertinentes para la convocatoria", "texto_original": "programas curriculares definidos como pertinentes para la convocatoria"}]}]}
+  ]
+}

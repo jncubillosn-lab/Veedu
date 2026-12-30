@@ -1,0 +1,72 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C2350", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Trabajo Social de la UNAL, con título de licenciado, preferiblemente en artes.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Trabajo Social"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "con título de licenciado, preferiblemente en artes", "texto_original": "con título de licenciado, preferiblemente en artes."}]}]},
+    {"numero": "2026-C2349", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado del programa de Filología e Idiomas - Inglés.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filología e Idiomas - Inglés"], "datos_adicionales": []}]},
+    {"numero": "2026-C2348", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de pregrado de Cine y Televisión", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Cine y Televisión"], "datos_adicionales": []}]},
+    {"numero": "2026-C2347", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de pregrado de Nutrición y Dietética", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Nutrición y Dietética"], "datos_adicionales": []}]},
+    {"numero": "2026-C2346", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregado de la Carrera de Nutrición y Dietética", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Nutrición y Dietética"], "datos_adicionales": []}]},
+    {"numero": "2026-C2345", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del Programa de Terapia Ocupacional", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Terapia Ocupacional"], "datos_adicionales": []}]},
+    {"numero": "2026-C2344", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Farmacia, con avance mínimo del 60% del total de créditos del plan cursados.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Farmacia"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance mínimo del 60% del total de créditos del plan cursados", "texto_original": "con avance mínimo del 60% del total de créditos del plan cursados."},
+        {"tipo": "habilidad", "valor": "organización, capacidad de análisis crítico, atención al detalle, responsabilidad, compromiso y confidencialidad", "texto_original": "Habilidades blandas: organización, capacidad de análisis crítico, atención al detalle, responsabilidad, compromiso y confidencialidad."}]}]},
+    {"numero": "2026-C2343", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Trabajo Social, Ciencia Política, Psicología, Medicina, Sociología, Historia, Terapia Ocupacional, Fisioterapia, Fonoaudiología o Derecho.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Trabajo Social", "Ciencia Política", "Psicología", "Medicina", "Sociología", "Historia", "Terapia Ocupacional", "Fisioterapia", "Fonoaudiología", "Derecho"], "datos_adicionales": []}]},
+    {"numero": "2026-C2342", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Maestría en Hábitat", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Hábitat"], "datos_adicionales": []}]},
+    {"numero": "2026-C2341", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de cualquier programa de Pregrado de la Sede Bogotá, con un avance de carrera superior al 30% y menor al 85% de su plan de estudios.", "abierto_a_todos": "cualquier programa de Pregrado", "sedes": ["Bogotá"], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance de carrera superior al 30% y menor al 85% de su plan de estudios", "texto_original": "con un avance de carrera superior al 30% y menor al 85% de su plan de estudios"},
+        {"tipo": "otro", "valor": "disponibilidad de tiempo para una misma jornada durante toda la semana", "texto_original": "Debe contar con disponibilidad de tiempo para una misma jornada durante toda la semana."},
+        {"tipo": "otro", "valor": "Horarios requeridos 08:00 a 12:00 horas o 13:00 a 17:00 horas", "texto_original": "Horarios requeridos: 08:00 a 12:00 horas (9 estudiantes) o 13:00 a 17:00 horas (8 estudiantes)"},
+        {"tipo": "cupos", "valor": "9", "texto_original": "(9 estudiantes)"},
+        {"tipo": "cupos", "valor": "8", "texto_original": "(8 estudiantes)"},
+        {"tipo": "otro", "valor": "disponibilidad de tiempo algunos fines de semana según programación", "texto_original": "Adicionalmente, se requiere disponibilidad de tiempo algunos fines de semana según programación."}]}]},
+    {"numero": "2026-C2340", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa curricular de Cine y Televisión", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Cine y Televisión"], "datos_adicionales": []}]},
+    {"numero": "2026-C2339", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de pregrado en Odontología de la Univesidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Odontología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2338", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de pregrado de cualquier programa académico de la Universidad Nacional de Colombia, con un avance académico igual o superior al 70 % de su plan de estudios y buen desempeño académico.", "abierto_a_todos": "cualquier programa académico", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance académico igual o superior al 70 % de su plan de estudios", "texto_original": "con un avance académico igual o superior al 70 % de su plan de estudios"},
+        {"tipo": "otro", "valor": "buen desempeño académico", "texto_original": "buen desempeño académico"}]}]},
+    {"numero": "2026-C2337", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de Arquitectura", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Arquitectura"], "datos_adicionales": []}]},
+    {"numero": "2026-C2336", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante Maestría en escritura creativa o en Maestría en Comunicación y medios o Maestría en Lingüística o Maestría en Estudios Culturales.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Escritura Creativa", "Maestría en Comunicación y Medios", "Maestría en Lingüística", "Maestría en Estudios Culturales"], "datos_adicionales": []}]},
+    {"numero": "2026-C2335", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería de Sistemas y Computación"], "datos_adicionales": []}]},
+    {"numero": "2026-C2334", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de la Maestría en Ciencias Agrarias de la Facultad de Ciencias Agrarias – Sede Bogotá", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": ["Ciencias Agrarias"], "carreras": ["Maestría en Ciencias Agrarias"], "datos_adicionales": []}]},
+    {"numero": "2026-C2333", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Odontología, Nutrición y Dietética, Fisioterapia, Terapia Ocupacional o Fonoaudiología.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Odontología", "Nutrición y Dietética", "Fisioterapia", "Terapia Ocupacional", "Fonoaudiología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2332", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado del Programas de Ciencias de la Computación de la Facultad de Ciencias, con un avance mayor o igual al 70% de su programa académico.", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias"], "carreras": ["Ciencias de la Computación"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance mayor o igual al 70% de su programa académico", "texto_original": "con un avance mayor o igual al 70% de su programa académico"}]}]},
+    {"numero": "2026-C2331", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de posgrado del programa académico: Maestría en Ingeniería - Geotecnia.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ingeniería - Geotecnia"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "programa académico", "texto_original": "programa académico"}]}]},
+    {"numero": "2026-C2330", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de pregrado, preferiblemente de programas académicos de las Facultades de: Ingeniería, Ciencias Humanas o Derecho, Ciencias Políticas y Sociales, sede Bogotá.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": ["Ingeniería", "Ciencias Humanas", "Derecho, Ciencias Políticas y Sociales"], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "preferiblemente de programas académicos", "texto_original": "preferiblemente de programas académicos"}]}]},
+    {"numero": "2026-C2329", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de posgrado: maestría o doctorado, preferiblemente de programas académicos de las Facultades de: Ingeniería o Ciencias Humanas, sede Bogotá.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": ["Ingeniería", "Ciencias Humanas"], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "preferiblemente de programas académicos", "texto_original": "preferiblemente de programas académicos"}]}]},
+    {"numero": "2026-C2328", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del pregrado en arquitectura", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Arquitectura"], "datos_adicionales": []}]},
+    {"numero": "2026-C2327", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado del programa curricular de Medicina Veterinaria de la Universidad Nacional de Colombia, Sede Bogotá, admitido mediante el PEAMA Sumapaz, que se encuentre desarrollando su trabajo de grado en la localidad 20 y acredite un avance académico superior al 88%.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Medicina Veterinaria"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "admitido mediante el PEAMA Sumapaz", "texto_original": "admitido mediante el PEAMA Sumapaz"},
+        {"tipo": "otro", "valor": "desarrollando su trabajo de grado en la localidad 20", "texto_original": "que se encuentre desarrollando su trabajo de grado en la localidad 20"},
+        {"tipo": "avance", "valor": "avance académico superior al 88%", "texto_original": "acredite un avance académico superior al 88%"}]}]},
+    {"numero": "2026-C2326", "perfiles": [
+      {"orden": 1, "texto_original": "Derecho", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho"], "datos_adicionales": []}]}
+  ]
+}

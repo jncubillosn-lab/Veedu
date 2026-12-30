@@ -1,0 +1,67 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C1850", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del programa de Ciencia Política", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencia Política"], "datos_adicionales": []}]},
+    {"numero": "2026-C1849", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del programa de Ciencia Política", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencia Política"], "datos_adicionales": []}]},
+    {"numero": "2026-C1848", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del programa de Ciencia Política", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencia Política"], "datos_adicionales": []}]},
+    {"numero": "2026-C1847", "perfiles": [
+      {"orden": 1, "texto_original": "Ciencia Política y/o Derecho", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencia Política", "Derecho"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "y/o", "texto_original": "y/o"}]}]},
+    {"numero": "2026-C1846", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del programa de Ciencia Política", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencia Política"], "datos_adicionales": []}]},
+    {"numero": "2026-C1845", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo en un programa de pregrado en el área de la salud, ciencias humanas y sociales o de ciencias.", "abierto_a_todos": "Ser estudiante activo en un programa de pregrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "en el área de la salud, ciencias humanas y sociales o de ciencias", "texto_original": "en el área de la salud, ciencias humanas y sociales o de ciencias."}]}]},
+    {"numero": "2026-C1844", "perfiles": [
+      {"orden": 1, "texto_original": "Profesional en Química, Posgrado en Maestría en Ciencias - Microbiología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ciencias - Microbiología"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Profesional en Química", "texto_original": "Profesional en Química"}]}]},
+    {"numero": "2026-C1843", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del programa Ciencia Política", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencia Política"], "datos_adicionales": []}]},
+    {"numero": "2026-C1842", "perfiles": [
+      {"orden": 1, "texto_original": "Admitido/a a la Especialización en Animación 2026-2S (Admisión Regular o Admisión Anticipada)", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Especialización en Animación"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Admitido/a", "texto_original": "Admitido/a"},
+        {"tipo": "otro", "valor": "2026-2S", "texto_original": "2026-2S"},
+        {"tipo": "otro", "valor": "Admisión Regular o Admisión Anticipada", "texto_original": "Admisión Regular o Admisión Anticipada"}]}]},
+    {"numero": "2026-C1841", "perfiles": [
+      {"orden": 1, "texto_original": "Se estudiante activo de los programas de pregrado Ciencia Política o Derecho", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencia Política", "Derecho"], "datos_adicionales": []}]},
+    {"numero": "2026-C1840", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de Biología con matrícula vigente en el periodo 2026-II", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Biología"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "con matrícula vigente en el periodo 2026-II", "texto_original": "con matrícula vigente en el periodo 2026-II"}]}]},
+    {"numero": "2026-C1839", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Facultad de Ciencias Humanas", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humanas"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1838", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de pregrado del Programa Curricular de Química de la Universidad Nacional de Colombia, con matrícula vigente durante el periodo correspondiente a la vinculación.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Química"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "con matrícula vigente durante el periodo correspondiente a la vinculación", "texto_original": "con matrícula vigente durante el periodo correspondiente a la vinculación."}]}]},
+    {"numero": "2026-C1837", "perfiles": [
+      {"orden": 1, "texto_original": "Zootecnia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Zootecnia"], "datos_adicionales": []}]},
+    {"numero": "2026-C1836", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa curricular de Cine y Televisión", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Cine y Televisión"], "datos_adicionales": []}]},
+    {"numero": "2026-C1835", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de los programas: Arquitectura, Diseño Grafico o Diseño Industrial", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Arquitectura", "Diseño Grafico", "Diseño Industrial"], "datos_adicionales": []}]},
+    {"numero": "2026-C1834", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa curricular de Cine y Televisión", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Cine y Televisión"], "datos_adicionales": []}]},
+    {"numero": "2026-C1833", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de los programas: Arquitectura, Diseño Grafico o Diseño Industrial", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Arquitectura", "Diseño Grafico", "Diseño Industrial"], "datos_adicionales": []}]},
+    {"numero": "2026-C1832", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de pregrado de la Facultad de Artes", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1831", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa Curricular de Cine y Televisión.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Cine y Televisión"], "datos_adicionales": []}]},
+    {"numero": "2026-C1830", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia - Facultad de Ciencias Humanas de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humanas"], "carreras": ["Historia"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ser estudiante regular", "texto_original": "Ser estudiante regular"}]}]},
+    {"numero": "2026-C1829", "perfiles": [
+      {"orden": 1, "texto_original": "ESTUDIANTE DE POSGRADO DE LA FACULTAD DE CIENCIAS HUMANAS", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humanas"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1828", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante vinculado a la carrera de Ingeniería Agronómica, con un avance mínimo del 80%", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance mínimo del 80%", "texto_original": "con un avance mínimo del 80%"},
+        {"tipo": "otro", "valor": "Estudiante vinculado", "texto_original": "Estudiante vinculado"}]}]},
+    {"numero": "2026-C1827", "perfiles": [
+      {"orden": 1, "texto_original": "Área de formación o programa curricular: FARMACIA", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Farmacia"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Área de formación o programa curricular", "texto_original": "Área de formación o programa curricular"}]}]},
+    {"numero": "2026-C1826", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y sociales del programa académico de Derecho o de doble titulación con Derecho.", "abierto_a_todos": null, "sedes": [], "facultades": ["Derecho, Ciencias Políticas y sociales"], "carreras": ["Derecho"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "o de doble titulación con Derecho", "texto_original": "o de doble titulación con Derecho."}]}]}
+  ]
+}

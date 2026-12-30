@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0248",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de carrera de Artes, Ciencias, Ciencias Humanas, Derecho, Ciencias Económicas, Ciencias Políticas, Medicina o Ingenierías.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de carrera de Artes, Ciencias, Ciencias Humanas, Derecho, Ciencias Económicas, Ciencias Políticas, Medicina o Ingenierías.",
+              "texto_original": "Estudiante de pregrado de carrera de Artes, Ciencias, Ciencias Humanas, Derecho, Ciencias Económicas, Ciencias Políticas, Medicina o Ingenierías."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0247",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado o posgrado de carreras de Artes, Ciencias, Ciencias Humanas, Derecho, Ciencias Económicas, Ciencias Políticas, Medicina o Ingenierías.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado o posgrado de carreras de Artes, Ciencias, Ciencias Humanas, Derecho, Ciencias Económicas, Ciencias Políticas, Medicina o Ingenierías.",
+              "texto_original": "Estudiante de pregrado o posgrado de carreras de Artes, Ciencias, Ciencias Humanas, Derecho, Ciencias Económicas, Ciencias Políticas, Medicina o Ingenierías."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0246",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de enfermería",
+              "texto_original": "Estudiante de pregrado de enfermería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0245",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería de sistemas o ingeniería mecatrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de sistemas o ingeniería mecatrónica.",
+              "texto_original": "Ingeniería de sistemas o ingeniería mecatrónica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0244",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas UNAL.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ciencias Económicas UNAL.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas UNAL."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0243",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ciencias Económicas",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0242",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del departamento de Trabajo Social que se encuentre cursando su trabajo de grado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del departamento de Trabajo Social que se encuentre cursando su trabajo de grado.",
+              "texto_original": "Estudiante del departamento de Trabajo Social que se encuentre cursando su trabajo de grado."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0241",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Filología e Idiomas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Filología e Idiomas",
+              "texto_original": "Filología e Idiomas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0240",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de estadística con al menos el 50% de avance en la carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de estadística con al menos el 50% de avance en la carrera",
+              "texto_original": "Estudiante de estadística con al menos el 50% de avance en la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0239",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de estadística con al menos el 50% de avance en la carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de estadística con al menos el 50% de avance en la carrera",
+              "texto_original": "Estudiante de estadística con al menos el 50% de avance en la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0238",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública con al menos el 50% de avance en la carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Contaduría Pública con al menos el 50% de avance en la carrera",
+              "texto_original": "Estudiante de Contaduría Pública con al menos el 50% de avance en la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0237",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de estadística con al menos el 50% de avance en la carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de estadística con al menos el 50% de avance en la carrera",
+              "texto_original": "Estudiante de estadística con al menos el 50% de avance en la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0236",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0235",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Administración de Empresas, Contaduría Pública o Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Administración de Empresas, Contaduría Pública o Economía",
+              "texto_original": "Estudiante de Administración de Empresas, Contaduría Pública o Economía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0234",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Administración de Empresas, Contaduría Pública o Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Administración de Empresas, Contaduría Pública o Economía",
+              "texto_original": "Estudiante de Administración de Empresas, Contaduría Pública o Economía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0233",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 1 – Programación Orientada a Objetos (4) Perfil 2 – Programación de Computadores (4) Perfil 3 - Finanzas (2) Perfil 4 – Ingeniería Económica (2)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Perfil 1 – Programación Orientada a Objetos (4) Perfil 2 – Programación de Computadores (4) Perfil 3 - Finanzas (2) Perfil 4 – Ingeniería Económica (2)",
+              "texto_original": "Perfil 1 – Programación Orientada a Objetos (4) Perfil 2 – Programación de Computadores (4) Perfil 3 - Finanzas (2) Perfil 4 – Ingeniería Económica (2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0232",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas y Computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas y Computación.",
+              "texto_original": "Estudiante de Ingeniería de Sistemas y Computación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0231",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas y Computación o Ingeniería Mecatrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas y Computación o Ingeniería Mecatrónica.",
+              "texto_original": "Estudiante de Ingeniería de Sistemas y Computación o Ingeniería Mecatrónica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0230",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero Químico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero Químico",
+              "texto_original": "Ingeniero Químico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0229",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería agronómica",
+              "texto_original": "Estudiante de Ingeniería agronómica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0228",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas",
+              "texto_original": "Estudiante de Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0227",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Ingeniería Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa de Ingeniería Electrónica",
+              "texto_original": "Estudiante activo del programa de Ingeniería Electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0226",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Ingeniería de Sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa de Ingeniería de Sistemas",
+              "texto_original": "Estudiante activo del programa de Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0225",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa de Diseño Gráfico",
+              "texto_original": "Estudiante activo del programa de Diseño Gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0224",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la carrera de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la carrera de Cine y Televisión",
+              "texto_original": "Estudiante activo de la carrera de Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

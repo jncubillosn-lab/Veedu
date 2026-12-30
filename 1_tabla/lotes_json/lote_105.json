@@ -1,0 +1,572 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C2354",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO en Derecho, biología, química farmacéutica, agronomía o afines a criterio del docente para el periodo académico 2025-2S",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "química farmacéutica, agronomía o afines a criterio del docente para el periodo académico 2025-2S",
+              "texto_original": "química farmacéutica, agronomía o afines a criterio del docente para el periodo académico 2025-2S"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2353",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Ser estudiante de pregrado del programa de nutrición y dietética, sociología, trabajo social o antropología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética",
+            "Sociología",
+            "Trabajo Social",
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2352",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de enfermería de la sede Bogotá de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2351",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante posgrado de la facultad de Ciencias Económicas",
+          "abierto_a_todos": "Estudiante posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2350",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Universidad Nacional de Colombia del programa de Ingeniería de Sistemas y computación- Sede Bogotá – con un avance superior al 75% de su carrera.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 75%",
+              "texto_original": "con un avance superior al 75% de su carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2349",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Ingeniería Química con más de ocho matrículas cursadas, que haya recibido cursos de pregrado en ciencia y tecnología de alimentos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con más de ocho matrículas cursadas",
+              "texto_original": "con más de ocho matrículas cursadas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya recibido cursos de pregrado en ciencia y tecnología de alimentos",
+              "texto_original": "que haya recibido cursos de pregrado en ciencia y tecnología de alimentos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2348",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2347",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación en artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación en artes",
+              "texto_original": "Área de formación en artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2346",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del programa Curricular de diseño gráfico y/o de psicología, de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2345",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Maestría en Urbanismo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Urbanismo",
+              "texto_original": "Maestría en Urbanismo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2344",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Doctorado en Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Ciencias Agrarias",
+              "texto_original": "Doctorado en Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2343",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante en estado activo y haber ingresado por el Programa Especial de Admisión y Movilidad Académica (PEAMA) de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Ser estudiante en estado activo",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "haber ingresado por el Programa Especial de Admisión y Movilidad Académica (PEAMA)",
+              "texto_original": "haber ingresado por el Programa Especial de Admisión y Movilidad Académica (PEAMA)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2342",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante que esté cursando Ingeniería Eléctrica, que esté cursando o haya aprobado TRANSMISIÓN Y DISTRIBUCIÓN e INSTALACIONES ELÉCTRICAS.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "TRANSMISIÓN Y DISTRIBUCIÓN e INSTALACIONES ELÉCTRICAS",
+              "texto_original": "que esté cursando o haya aprobado TRANSMISIÓN Y DISTRIBUCIÓN e INSTALACIONES ELÉCTRICAS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2341",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Haber cursado mínimo el 38% de avance de un pregrado de la Facultad de Ciencias Humanas de la Universidad Nacional de Colombia. - Tener habilidades de comunicación efectiva y orientada al servicio. - Capacidad para seguir instrucciones Actitud y disposición hacia el aprendizaje y mejoramiento de procesos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 38% de avance de un pregrado",
+              "texto_original": "Haber cursado mínimo el 38% de avance de un pregrado"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades de comunicación efectiva y orientada al servicio",
+              "texto_original": "Tener habilidades de comunicación efectiva y orientada al servicio"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Capacidad para seguir instrucciones",
+              "texto_original": "Capacidad para seguir instrucciones"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Actitud y disposición hacia el aprendizaje y mejoramiento de procesos",
+              "texto_original": "Actitud y disposición hacia el aprendizaje y mejoramiento de procesos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2340",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Medio Ambiente y Desarrollo que haya cursado y aprobado la asignatura Cultura, Ambiente y Sociedad (Cód. 2019510).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado y aprobado la asignatura Cultura, Ambiente y Sociedad (Cód. 2019510)",
+              "texto_original": "que haya cursado y aprobado la asignatura Cultura, Ambiente y Sociedad (Cód. 2019510)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2339",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas, Ingeniería, Estadística o programas afines.",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas",
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "programas afines",
+              "texto_original": "programas afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2338",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado el 70% del programa académico de diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "el 70% del programa académico",
+              "texto_original": "Haber cursado el 70% del programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2337",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado el 60% de las asignaturas de su plan de estudio",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "el 60% de las asignaturas de su plan de estudio",
+              "texto_original": "Haber cursado y aprobado el 60% de las asignaturas de su plan de estudio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2336",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado en Ciencias Agrarias, énfasis en Fitopatología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Posgrado en Ciencias Agrarias",
+              "texto_original": "Posgrado en Ciencias Agrarias"
+            },
+            {
+              "tipo": "otro",
+              "valor": "énfasis en Fitopatología",
+              "texto_original": "énfasis en Fitopatología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2335",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiantes de mínimo 60% de avance en la carrera de cualquier pregrado que no estén haciendo doble titulación. - Conocimientos básicos en programas de edición y diseño: Capcut y Canva PRO.",
+          "abierto_a_todos": "cualquier pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo 60%",
+              "texto_original": "de mínimo 60% de avance en la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que no estén haciendo doble titulación",
+              "texto_original": "que no estén haciendo doble titulación"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Conocimientos básicos en programas de edición y diseño: Capcut y Canva PRO",
+              "texto_original": "Conocimientos básicos en programas de edición y diseño: Capcut y Canva PRO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2334",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Haber cursado mínimo el 90% de avance de un pregrado en Lingüística de la Universidad Nacional de Colombia. - Tener habilidades de comunicación efectiva y orientada al servicio. - Capacidad para seguir instrucciones. Actitud y disposición hacia el aprendizaje y mejoramiento de procesos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 90% de avance de un pregrado",
+              "texto_original": "Haber cursado mínimo el 90% de avance de un pregrado en Lingüística"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades de comunicación efectiva y orientada al servicio",
+              "texto_original": "Tener habilidades de comunicación efectiva y orientada al servicio"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Capacidad para seguir instrucciones",
+              "texto_original": "Capacidad para seguir instrucciones"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Actitud y disposición hacia el aprendizaje y mejoramiento de procesos",
+              "texto_original": "Actitud y disposición hacia el aprendizaje y mejoramiento de procesos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2333",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Doctorado en Ingeniería Eléctrica, con Maestría en Automatización Industrial y título profesional de Ingeniera de Sistemas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con Maestría en Automatización Industrial y título profesional de Ingeniera de Sistemas",
+              "texto_original": "con Maestría en Automatización Industrial y título profesional de Ingeniera de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2332",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Filosofía con un avance del 40%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filosofía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "del 40%",
+              "texto_original": "con un avance del 40%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2331",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Activo del Pregrado en Filosofía con un avance del 40%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filosofía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "del 40%",
+              "texto_original": "con un avance del 40%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2330",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado en Filosofía, con un avance cursado del 40%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filosofía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "del 40%",
+              "texto_original": "con un avance cursado del 40%"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

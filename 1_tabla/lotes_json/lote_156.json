@@ -1,0 +1,584 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1078",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculado en el pregrado de ingeniería civil, con avance de carrera del 85% o mayor",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "avance de carrera del 85% o mayor",
+              "texto_original": "con avance de carrera del 85% o mayor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1077",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculado en el pregrado de ingeniería electrónica, con avance de carrera del 85% o mayor",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "avance de carrera del 85% o mayor",
+              "texto_original": "con avance de carrera del 85% o mayor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1076",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculado en el pregrado de ingeniería civil, con avance de carrera del 85% o mayor.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "avance de carrera del 85% o mayor",
+              "texto_original": "con avance de carrera del 85% o mayor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1075",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa Curricular de Maestría en Historia de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Historia",
+              "texto_original": "Maestría en Historia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1074",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de pregrado de ingeniería química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1073",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de pregrado de ingeniería química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1072",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Medicina Veterinaria y de Zootecnia, con al menos primer semestre cursado y aprobado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina Veterinaria y de Zootecnia"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "al menos primer semestre cursado y aprobado",
+              "texto_original": "con al menos primer semestre cursado y aprobado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1071",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de Ingeniería de Sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Estudiante de Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1070",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de Ingeniería de Sistemas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Estudiante de Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1069",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de estadística, con avance en plan de estudios superior o igual al 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con avance en plan de estudios superior o igual al 60%",
+              "texto_original": "con avance en plan de estudios superior o igual al 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1068",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura Problemas internacionales, con una nota mínima de 4.5",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "asignatura Problemas internacionales",
+              "texto_original": "la asignatura Problemas internacionales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "nota mínima de 4.5",
+              "texto_original": "con una nota mínima de 4.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1067",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ser estudiante activo de la Especializacion en Derecho Laboral (Facultad de Derecho y C.P), Especializacion en Seguridad social (Facultad de Derecho y C.P) Especializacion de Seguridad y Salud en el Trabajo (Facultad de Enfermeria), Maestria en Derecho laboral (Facultad de Derecho y CP), Maestria en Seguridad y Salud en el Trabajo (Facultad de Enfermeria), con conocimientos en derecho procesal laboral y seguridad y salud en el trabajo (se requiere para actualizar y reconstruir el programa de la asignatura)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Enfermería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Especializacion en Derecho Laboral",
+              "texto_original": "Especializacion en Derecho Laboral"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Especializacion en Seguridad social",
+              "texto_original": "Especializacion en Seguridad social"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Especializacion de Seguridad y Salud en el Trabajo",
+              "texto_original": "Especializacion de Seguridad y Salud en el Trabajo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestria en Derecho laboral",
+              "texto_original": "Maestria en Derecho laboral"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestria en Seguridad y Salud en el Trabajo",
+              "texto_original": "Maestria en Seguridad y Salud en el Trabajo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Derecho y C.P",
+              "texto_original": "Facultad de Derecho y C.P"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "derecho procesal laboral y seguridad y salud en el trabajo",
+              "texto_original": "con conocimientos en derecho procesal laboral y seguridad y salud en el trabajo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "actualizar y reconstruir el programa de la asignatura",
+              "texto_original": "se requiere para actualizar y reconstruir el programa de la asignatura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1066",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería mecánica de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1065",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestria en Derecho (preferiblemente Estudiante MAESTRÍA EN DERECHO AP DERECHO ADMINISTRATIVO)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestria en Derecho",
+              "texto_original": "Estudiante de Maestria en Derecho"
+            },
+            {
+              "tipo": "otro",
+              "valor": "MAESTRÍA EN DERECHO AP DERECHO ADMINISTRATIVO",
+              "texto_original": "MAESTRÍA EN DERECHO AP DERECHO ADMINISTRATIVO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1064",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser profesional en Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1063",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Título de abogada/o y estudiante de posgrado (especialización, maestría o doctorado) de la Facultad de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Título de abogada/o",
+              "texto_original": "Título de abogada/o"
+            },
+            {
+              "tipo": "otro",
+              "valor": "estudiante de posgrado (especialización, maestría o doctorado)",
+              "texto_original": "estudiante de posgrado (especialización, maestría o doctorado)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Derecho",
+              "texto_original": "Facultad de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1062",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1061",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas (1 de Estudios Literarios, 1 de Filología e Idiomas: Alemán, 1 de Filología e Idiomas: Francés, 1 de Filología e Idiomas: Inglés, 1 de Español y Filología Clásica, 1 de Psicología, 1 de Geografía, 1 de Filosofía, 1 de Historia, 1 de Lingüística, 1 de Sociología, 1 de Antropología, 1 de Trabajo Social).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Filología e Idiomas",
+            "Español y Filología Clásica",
+            "Filosofía",
+            "Historia",
+            "Lingüística",
+            "Sociología",
+            "Trabajo Social"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudios Literarios",
+              "texto_original": "Estudios Literarios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Psicología",
+              "texto_original": "Psicología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Geografía",
+              "texto_original": "Geografía"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Antropología",
+              "texto_original": "Antropología"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "1 por cada programa listado",
+              "texto_original": "1 de Estudios Literarios, 1 de Filología e Idiomas: Alemán, 1 de Filología e Idiomas: Francés, 1 de Filología e Idiomas: Inglés, 1 de Español y Filología Clásica, 1 de Psicología, 1 de Geografía, 1 de Filosofía, 1 de Historia, 1 de Lingüística, 1 de Sociología, 1 de Antropología, 1 de Trabajo Social"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1060",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de Estudiante de Médicina Veterinaria de la Universidad Nacional de Colombia- Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Médicina Veterinaria",
+              "texto_original": "Estudiante de Médicina Veterinaria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1059",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ingeniería - Recursos Hidráulicos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería - Recursos Hidráulicos",
+              "texto_original": "Estudiante de Maestría en Ingeniería - Recursos Hidráulicos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1058",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la maestría de ingeniería industrial y/o de sistemas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría de ingeniería industrial y/o de sistemas",
+              "texto_original": "la maestría de ingeniería industrial y/o de sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1057",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Geografía, con un avance mínimo de carrera del 30%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Geografía",
+              "texto_original": "Estudiante de Geografía"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo de carrera del 30%",
+              "texto_original": "con un avance mínimo de carrera del 30%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1056",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1055",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de enfermería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "enfermería",
+              "texto_original": "Estudiante de pregrado del programa de enfermería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1054",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de ingeniería industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

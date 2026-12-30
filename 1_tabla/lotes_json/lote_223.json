@@ -1,0 +1,571 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2107",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de los programas Curriculares de Pregrado de Artes Plásticas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de los programas Curriculares de Pregrado de",
+              "texto_original": "Estudiante de los programas Curriculares de Pregrado de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2106",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingenieria de Sistemas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingenieria de Sistemas.",
+              "texto_original": "Estudiante de Ingenieria de Sistemas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2105",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo en el pregrado en Ingeniería Química - Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo en el pregrado en",
+              "texto_original": "Estudiante activo en el pregrado en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2104",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestria en Gestión y Desarrollo Rural",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Maestria en Gestión y Desarrollo Rural",
+              "texto_original": "Estudiante de la Maestria en Gestión y Desarrollo Rural"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2103",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Mestria de Gestión y Desarrollo Rural.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Mestria de Gestión y Desarrollo Rural.",
+              "texto_original": "Estudiante de la Mestria de Gestión y Desarrollo Rural."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2101",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en Ingeniería Eléctrica o Ingeniería Electrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado en",
+              "texto_original": "Estudiante activo de pregrado en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2100",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Ceincias Económicas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Facultad de Ceincias Económicas.",
+              "texto_original": "Estudiante de la Facultad de Ceincias Económicas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2099",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro",
+              "texto_original": "Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o experiencia en eventos logísticos",
+              "texto_original": "o experiencia en eventos logísticos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2098",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro",
+              "texto_original": "Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o experiencia en eventos logísticos",
+              "texto_original": "o experiencia en eventos logísticos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2097",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Ingenieria Eléctrica,",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de Ingenieria Eléctrica",
+              "texto_original": "Estudiante de Pregrado de Ingenieria Eléctrica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2096",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Pregrado en Psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del Pregrado en",
+              "texto_original": "Estudiante del Pregrado en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2095",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Posgrado en Psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del Posgrado en Psicología.",
+              "texto_original": "Estudiante del Posgrado en Psicología."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2094",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: Maestría en Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: Maestría en Psicología",
+              "texto_original": "Área de formación o programa curricular: Maestría en Psicología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2093",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Farmacia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del Programa de",
+              "texto_original": "Estudiante del Programa de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2092",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado con avance en su carrera mayor al 80 % del Programa Curricular de Odontología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado",
+              "texto_original": "Estudiantes de pregrado"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con avance en su carrera mayor al 80 %",
+              "texto_original": "con avance en su carrera mayor al 80 %"
+            },
+            {
+              "tipo": "otro",
+              "valor": "del Programa Curricular de Odontología",
+              "texto_original": "del Programa Curricular de Odontología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2091",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante ACTIVO(A) del posgrado en Maestría en Ingeniería - Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante ACTIVO(A) del posgrado en Maestría en Ingeniería - Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante ACTIVO(A) del posgrado en Maestría en Ingeniería - Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2090",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado con avance en su carrera mayor al 80 % de los Programas curriculares de Ciencia Política y/o Estadística.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado con avance en su carrera mayor al 80 % de los Programas curriculares de Ciencia Política y/o Estadística",
+              "texto_original": "Estudiantes de pregrado con avance en su carrera mayor al 80 % de los Programas curriculares de Ciencia Política y/o Estadística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2089",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pertenecer a cualquier Programa Curricular de Posgrado de la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Pertenecer a cualquier Programa Curricular de Posgrado de la",
+              "texto_original": "Pertenecer a cualquier Programa Curricular de Posgrado de la"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2088",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa Curricular de Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa Curricular de",
+              "texto_original": "Estudiante del programa Curricular de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2087",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular en Arquitectura.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular en",
+              "texto_original": "Estudiante del programa curricular en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2086",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Geografía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en",
+              "texto_original": "Estudiante de pregrado en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2085",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Geografía o Gestión Cultural, perteneciente a la sede La Paz.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "La Paz"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de",
+              "texto_original": "Estudiante del programa de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o Gestión Cultural, perteneciente a la sede La Paz",
+              "texto_original": "o Gestión Cultural, perteneciente a la sede La Paz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2084",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Estadística perteneciente a la sede La Paz.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "La Paz"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de",
+              "texto_original": "Estudiante del programa de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "perteneciente a la sede La Paz",
+              "texto_original": "perteneciente a la sede La Paz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2083",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Soberanía y Seguridad Alimentaria y Nutricional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Maestría en Soberanía y Seguridad Alimentaria y Nutricional",
+              "texto_original": "Estudiante de la Maestría en Soberanía y Seguridad Alimentaria y Nutricional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2082",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado el 70% del programa académico de diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado el 70% del programa académico de",
+              "texto_original": "Haber cursado el 70% del programa académico de"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C1300",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1299",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Licenciatura en Filología e Idiomas – inglés que cuente con un nivel de suficiencia mínimo de C1, acreditado mediante certificado de un examen estandarizado reconocido nacional o internacionalmente o reporte de horas de aprendizaje.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filología e Idiomas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "nivel de suficiencia mínimo de C1",
+              "texto_original": "que cuente con un nivel de suficiencia mínimo de C1"
+            },
+            {
+              "tipo": "otro",
+              "valor": "acreditado mediante certificado de un examen estandarizado reconocido nacional o internacionalmente o reporte de horas de aprendizaje",
+              "texto_original": "acreditado mediante certificado de un examen estandarizado reconocido nacional o internacionalmente o reporte de horas de aprendizaje"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1298",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en Ingeniería de Sistemas o Ciencias de la Computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas",
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1297",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa académico de Maestría en Ingeniería - Ingeniería de Biosistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería - Ingeniería de Biosistemas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1296",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado activo de la Facultad de Derecho, Ciencias Políticas y Sociales en los programas de Derecho o Ciencia Política (preferiblemente con doble programa en Derecho-Ciencia Política).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [
+            "Derecho",
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente con doble programa en Derecho-Ciencia Política",
+              "texto_original": "preferiblemente con doble programa en Derecho-Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1295",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante activo de los posgrados en estudios de género",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrados en estudios de género",
+              "texto_original": "posgrados en estudios de género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1294",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1293",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de alguna de las carreras de la Facultad de Ciencias, con mas de 30% de avance en la carrera, que haya cursado asignaturas que oferta el Observatorio Astronómico Nacional",
+          "abierto_a_todos": "Estudiantes de alguna de las carreras de la Facultad de Ciencias",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mas de 30% de avance en la carrera",
+              "texto_original": "con mas de 30% de avance en la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado asignaturas que oferta el Observatorio Astronómico Nacional",
+              "texto_original": "que haya cursado asignaturas que oferta el Observatorio Astronómico Nacional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1292",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado del Departamento Psicología y haber cursado mínimo el 40% del plan de estudio",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 40% del plan de estudio",
+              "texto_original": "haber cursado mínimo el 40% del plan de estudio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1291",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Trabajo Social de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1290",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Filología e idiomas de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filología e Idiomas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1289",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la carrera de Trabajo Social de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1288",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del Programas de pregrado de la Facultad de Ingeniería, Ciencias o del Departamento de Lenguas Extranjeras de la Facultad de Ciencias Humanas, con un avance igual o superior al 70% de su programa académico.",
+          "abierto_a_todos": "Estudiante de pregrado del Programas de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería",
+            "Facultad de Ciencias",
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Departamento de Lenguas Extranjeras",
+              "texto_original": "Departamento de Lenguas Extranjeras"
+            },
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 70% de su programa académico",
+              "texto_original": "con un avance igual o superior al 70% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1287",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Ciencias Económicas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1286",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Ciencias Económicas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1285",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Ciencias Económicas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1284",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del pregrado en Derecho de la Universidad Nacional de Colombia, sede Bogotá, que tenga un avance de carrera mayor al 70% en su programa curricular y un promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 3.0",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor al 70% en su programa curricular",
+              "texto_original": "que tenga un avance de carrera mayor al 70% en su programa curricular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "un promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 3.0",
+              "texto_original": "un promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 3.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1283",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Diseño Gráfico de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1282",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "FACULTAD DE CIENCIAS HUMANAS",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1281",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Haber cursado mínimo el 20 % de avance de un pregrado en lingüística de la Universidad Nacional de Colombia - Tener habilidades de comunicación efectiva y orientada al servicio",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 20 % de avance de un pregrado",
+              "texto_original": "Haber cursado mínimo el 20 % de avance de un pregrado"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades de comunicación efectiva y orientada al servicio",
+              "texto_original": "Tener habilidades de comunicación efectiva y orientada al servicio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1280",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiantes de pregrado de los programas de: Administración de Empresas, Contaduría Pública, Ingeniería de Sistemas y Computación, Ingeniería Industrial o Estadística.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Ingeniería de Sistemas y Computación",
+            "Ingeniería Industrial",
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1279",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar cursando o haber cursado 6 semestres de la carrera de arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "cursando o haber cursado 6 semestres",
+              "texto_original": "Estar cursando o haber cursado 6 semestres"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1278",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en el área de la salud, con un avance académico igual o superior al 90%.",
+          "abierto_a_todos": "Estudiante activo de pregrado en el área de la salud",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 90%",
+              "texto_original": "con un avance académico igual o superior al 90%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1277",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en Estadística, Matemáticas, Ingeniería de Sistemas y Computación, Ingeniería Industrial, Economía, Sociología y Antropología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística",
+            "Matemáticas",
+            "Ingeniería de Sistemas y Computación",
+            "Ingeniería Industrial",
+            "Economía",
+            "Sociología",
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1276",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado en ingeniería agronómica con interés en investigación aplicada y trabajo en territorio.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "interés en investigación aplicada y trabajo en territorio",
+              "texto_original": "con interés en investigación aplicada y trabajo en territorio"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

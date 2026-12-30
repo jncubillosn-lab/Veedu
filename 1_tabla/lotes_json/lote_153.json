@@ -1,0 +1,617 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1153",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Enfermería con avance de desarrollo de la carrera mayor a 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Enfermería",
+              "texto_original": "Estudiante de pregrado en Enfermería"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mayor a 60%",
+              "texto_original": "con avance de desarrollo de la carrera mayor a 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1152",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Matemáticas de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1151",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de quinta matrícula en adelante de la Facultad de Ciencias Económicas, Ciencias o Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de quinta matrícula en adelante",
+              "texto_original": "de quinta matrícula en adelante"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ciencias o Ingeniería",
+              "texto_original": "Ciencias o Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1150",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Derecho Administrativo II en pregrado; para estudiante de posgrado estar cursando la maestría en profundización de Derecho administrativo y haber aprobado el primer semestre; tema del escrito: responsabilidad patrimonial del Estado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Derecho Administrativo II",
+              "texto_original": "Derecho Administrativo II en pregrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "maestría en profundización de Derecho administrativo",
+              "texto_original": "la maestría en profundización de Derecho administrativo"
+            },
+            {
+              "tipo": "avance",
+              "valor": "haber aprobado el primer semestre",
+              "texto_original": "haber aprobado el primer semestre"
+            },
+            {
+              "tipo": "otro",
+              "valor": "tema del escrito: responsabilidad patrimonial del Estado",
+              "texto_original": "tema del escrito: responsabilidad patrimonial del Estado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1149",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Historia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1148",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de la Escuela de Estudios de Género",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Escuela de Estudios de Género",
+              "texto_original": "Escuela de Estudios de Género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1147",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales o de la Facultad de Ciencias Humanas, Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales",
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1146",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener un avance de carrera mayor del 40% en los programas de postgrado: Maestría en Medio Ambiente y Desarrollo, Maestría de Estudios Latinoamericanos u otros postgrados en que hayan realizado algunos de los siguientes cursos: “Retos del Antropoceno: Justicia ambiental y política ecológica” y /o “Cartografías de los conflictos socioambientales en el Caribe: Ecología Política e Historia Ambiental”, y / o “Pensamiento Ambiental Latinoamericano”, y/o “Cultura, Ambiente y Sociedad”,",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor del 40%",
+              "texto_original": "Tener un avance de carrera mayor del 40%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Medio Ambiente y Desarrollo",
+              "texto_original": "Maestría en Medio Ambiente y Desarrollo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría de Estudios Latinoamericanos",
+              "texto_original": "Maestría de Estudios Latinoamericanos"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Retos del Antropoceno: Justicia ambiental y política ecológica",
+              "texto_original": "Retos del Antropoceno: Justicia ambiental y política ecológica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Cartografías de los conflictos socioambientales en el Caribe: Ecología Política e Historia Ambiental",
+              "texto_original": "Cartografías de los conflictos socioambientales en el Caribe: Ecología Política e Historia Ambiental"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Pensamiento Ambiental Latinoamericano",
+              "texto_original": "Pensamiento Ambiental Latinoamericano"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Cultura, Ambiente y Sociedad",
+              "texto_original": "Cultura, Ambiente y Sociedad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1145",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener un avance de carrera mayor del 75 % en los programas de PREGRADO en Derecho y Ciencias Políticas (Sede Bogotá) y Gestión Cultural y Comunicativa (Sede Manizales) o Áreas afines, que hayan realizado alguno de los siguientes cursos: “Ecologías Políticas desde el Sur” o “Contexto en Pensamiento Ambiental”, o “Naturalezas y Culturas” o “Expresiones Artísticas” o Expresiones y Creatividad” o Introducción a la Investigación en temas afines.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá",
+            "Manizales"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor del 75 %",
+              "texto_original": "Tener un avance de carrera mayor del 75 %"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Políticas",
+              "texto_original": "Derecho y Ciencias Políticas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Gestión Cultural y Comunicativa",
+              "texto_original": "Gestión Cultural y Comunicativa"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ecologías Políticas desde el Sur",
+              "texto_original": "Ecologías Políticas desde el Sur"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Contexto en Pensamiento Ambiental",
+              "texto_original": "Contexto en Pensamiento Ambiental"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Naturalezas y Culturas",
+              "texto_original": "Naturalezas y Culturas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Expresiones Artísticas",
+              "texto_original": "Expresiones Artísticas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Expresiones y Creatividad",
+              "texto_original": "Expresiones y Creatividad"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Introducción a la Investigación en temas afines",
+              "texto_original": "Introducción a la Investigación en temas afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1144",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Maestría en Urbanismo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Urbanismo",
+              "texto_original": "Maestría en Urbanismo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1143",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Maestría en Diseño Urbano",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Diseño Urbano",
+              "texto_original": "Maestría en Diseño Urbano"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1142",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura Problemas internacionales, con una nota mínima de 4.5",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "asignatura Problemas internacionales",
+              "texto_original": "la asignatura Problemas internacionales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "nota mínima de 4.5",
+              "texto_original": "con una nota mínima de 4.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1141",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ingeniería Industrial ",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería Industrial",
+              "texto_original": "Estudiante de Maestría en Ingeniería Industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1140",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Eléctrica o Electrónica que haya cursado y aprobado la asignatura \"Campos Electromagnéticos\"",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería Eléctrica o Electrónica",
+              "texto_original": "Ingeniería Eléctrica o Electrónica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Campos Electromagnéticos",
+              "texto_original": "la asignatura \"Campos Electromagnéticos\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1139",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Anatomía Comparada",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Anatomía Comparada",
+              "texto_original": "Anatomía Comparada"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1138",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes ACTIVOS (AS) del posgrado en Maestría en Ingeniería - Ingeniería de sistemas y computación y Maestría en Estudios Sociales de la Ciencia de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería - Ingeniería de sistemas y computación",
+              "texto_original": "Maestría en Ingeniería - Ingeniería de sistemas y computación"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Estudios Sociales de la Ciencia",
+              "texto_original": "Maestría en Estudios Sociales de la Ciencia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1137",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado en Derecho y Ciencia Política con avance de carrera del 28% o más en su programa, preferiblemente beneficiarios de programas especiales de admisión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "del 28% o más en su programa",
+              "texto_original": "con avance de carrera del 28% o más en su programa"
+            },
+            {
+              "tipo": "otro",
+              "valor": "beneficiarios de programas especiales de admisión",
+              "texto_original": "preferiblemente beneficiarios de programas especiales de admisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1136",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Economía o Administración de Empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía",
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1135",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa de pregrado de la Sede Bogotá.",
+          "abierto_a_todos": "Estudiantes de cualquier programa de pregrado de la Sede Bogotá",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1134",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Ingeniería Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería Electrónica",
+              "texto_original": "Maestría en Ingeniería Electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1133",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Ciencias Humanas o de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1132",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante en estado activo del programa curricular de Gestión Cultural y Comunicativa, de la sede Manizales o de la sede de La Paz.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Manizales",
+            "La Paz"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Gestión Cultural y Comunicativa",
+              "texto_original": "Gestión Cultural y Comunicativa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1131",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante en estado activo de los programas curriculares de Sociología o Estudios Literarios de la sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudios Literarios",
+              "texto_original": "Estudios Literarios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1130",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado en estado activo en la Facultad de Derecho, Ciencias Políticas y Sociales de la sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1129",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes Carrera Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

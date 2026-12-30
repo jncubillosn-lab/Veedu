@@ -1,0 +1,544 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1253",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Filología e idiomas – Estudios Literarios – Lingüística – Español y Filología Clásica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filología e Idiomas",
+            "Lingüística",
+            "Español y Filología Clásica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudios Literarios",
+              "texto_original": "Estudios Literarios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1252",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado de la sede Tumaco de la Universidad Nacional en Ingeniería Electrónica, Ingeniería Mecatrónica, Ingeniería Civil, Ingeniería Mecánica y/o Economía.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Tumaco"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica",
+            "Ingeniería Mecatrónica",
+            "Ingeniería Civil",
+            "Ingeniería Mecánica",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1251",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1250",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de geología y tener un avance académico superior al 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "geología",
+              "texto_original": "pregrado de geología"
+            },
+            {
+              "tipo": "avance",
+              "valor": "un avance académico superior al 80%",
+              "texto_original": "tener un avance académico superior al 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1249",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia del programa de ingeniería sistemas y computación sede Bogotá con un avance superior al 75% de su carrera",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ingeniería sistemas y computación",
+              "texto_original": "ingeniería sistemas y computación"
+            },
+            {
+              "tipo": "avance",
+              "valor": "superior al 75% de su carrera",
+              "texto_original": "con un avance superior al 75% de su carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1248",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública y/o de Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Contaduría Pública",
+              "texto_original": "Contaduría Pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1247",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de contaduría o administración de empresas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "contaduría",
+              "texto_original": "contaduría"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1246",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de enfermería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "enfermería",
+              "texto_original": "enfermería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1245",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1244",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de nutrición y dietética.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "nutrición y dietética",
+              "texto_original": "nutrición y dietética"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1243",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de posgrado de los programas de Ingeniería Industrial, o sistemas o administración.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "programas de Ingeniería Industrial, o sistemas o administración",
+              "texto_original": "los programas de Ingeniería Industrial, o sistemas o administración"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1242",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener calidad de estudiante de pregrado en el programa curricular de Derecho sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1241",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1240",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingenieria Quimica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1239",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener calidad de estudiante de pregrado de la Facultad de Ciencias Humanas sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1238",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de los programas de Ingeniería Mecánica o Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1237",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1236",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo con un avance de carrera mayor a 60% de la Facultad de Ciencias Humanas, preferiblemente de los siguientes programas: o Estudios literarios o Filosofía o Lingüística o Filología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Filosofía",
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor a 60%",
+              "texto_original": "un avance de carrera mayor a 60%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudios literarios",
+              "texto_original": "Estudios literarios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Filología",
+              "texto_original": "Filología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1235",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener un avance de carrera de mínimo 20% o segunda matrícula.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo 20%",
+              "texto_original": "un avance de carrera de mínimo 20%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "segunda matrícula",
+              "texto_original": "segunda matrícula"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1234",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1233",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado de la Sede Bogotá, de tercer (3) semestre en adelante y con disponibilidad de tiempo para una misma jornada durante toda la semana, incluidos algunos fines de semana según programación. Horarios requeridos: 08:00 a 12:00 horas (9 estudiantes) o 13:00 a 17:00 horas (9 estudiantes). Con conocimientos en gestión de comunicaciones por correo electrónico, con habilidades en comunicación verbal y escrita y atención al usuario de manera presencial, telefónica y virtual.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de tercer (3) semestre en adelante",
+              "texto_original": "de tercer (3) semestre en adelante"
+            },
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de tiempo para una misma jornada durante toda la semana, incluidos algunos fines de semana según programación",
+              "texto_original": "con disponibilidad de tiempo para una misma jornada durante toda la semana, incluidos algunos fines de semana según programación"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Horarios requeridos: 08:00 a 12:00 horas (9 estudiantes) o 13:00 a 17:00 horas (9 estudiantes)",
+              "texto_original": "Horarios requeridos: 08:00 a 12:00 horas (9 estudiantes) o 13:00 a 17:00 horas (9 estudiantes)"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "gestión de comunicaciones por correo electrónico, con habilidades en comunicación verbal y escrita y atención al usuario de manera presencial, telefónica y virtual",
+              "texto_original": "Con conocimientos en gestión de comunicaciones por correo electrónico, con habilidades en comunicación verbal y escrita y atención al usuario de manera presencial, telefónica y virtual"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1232",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de PREGRADO activo de la Universidad Nacional de Colombia. con un avance igual o superior al 10% de su programa académico.",
+          "abierto_a_todos": "Tener la calidad de estudiante de PREGRADO activo de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 10% de su programa académico",
+              "texto_original": "con un avance igual o superior al 10% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1231",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Medicina veterinaria, zootecnia o biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria",
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "zootecnia",
+              "texto_original": "zootecnia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1230",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Se requiere un o una estudiante de pregrado del programa de Derecho que tenga interés en afianzar sus conocimientos en Derecho de Familia e Infancia y Adolescencia, con disposición para el trabajo en equipo, alto grado de responsabilidad, seriedad y honestidad. Además, deberá cumplir con los siguientes requisitos:",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Derecho de Familia e Infancia y Adolescencia",
+              "texto_original": "Derecho de Familia e Infancia y Adolescencia"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "disposición para el trabajo en equipo, alto grado de responsabilidad, seriedad y honestidad",
+              "texto_original": "con disposición para el trabajo en equipo, alto grado de responsabilidad, seriedad y honestidad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1229",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ADENDA 2025-C1229-1 del 7/06/2025 Por la cual se modifica el programa de los estudiantes requeridos Estudiante de posgrado de Antropología, Sociología o Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Antropología, Sociología",
+              "texto_original": "Antropología, Sociología"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

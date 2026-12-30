@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1603",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Carrera Geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Carrera Geología",
+              "texto_original": "Estudiante de Carrera Geología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1602",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa académico: Economía, Administración de Empresas, Contaduría",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa académico: Economía, Administración de Empresas, Contaduría",
+              "texto_original": "Programa académico: Economía, Administración de Empresas, Contaduría"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1601",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS CON 50% DE AVANCE EN ADELANTE",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS CON 50% DE AVANCE EN ADELANTE",
+              "texto_original": "ESTUDIANTE DE LA FACULTAD DE CIENCIAS ECONÓMICAS CON 50% DE AVANCE EN ADELANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1600",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Administración de Empresas con más de 60% de avance del programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Administración de Empresas con más de 60% de avance del programa académico.",
+              "texto_original": "Estudiante de Administración de Empresas con más de 60% de avance del programa académico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1599",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Derecho Conocimientos en normativa de la universidad, extensión o investigación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Derecho Conocimientos en normativa de la universidad, extensión o investigación",
+              "texto_original": "Derecho Conocimientos en normativa de la universidad, extensión o investigación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1598",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de últimos semestres de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante pregrado de últimos semestres de Ingeniería Mecánica",
+              "texto_original": "Estudiante pregrado de últimos semestres de Ingeniería Mecánica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1597",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de Diseño industrial de la Sede Palmira Estar cursando séptima matrícula o superior",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de Diseño industrial de la Sede Palmira Estar cursando séptima matrícula o superior",
+              "texto_original": "Tener la calidad de estudiante de pregrado de Diseño industrial de la Sede Palmira Estar cursando séptima matrícula o superior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1596",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado en construcción con título profesional de Ingeniería civil y/o arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrado en construcción con título profesional de Ingeniería civil y/o arquitectura",
+              "texto_original": "Estudiante de Posgrado en construcción con título profesional de Ingeniería civil y/o arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1595",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Ingeniería Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa de Ingeniería Electrónica",
+              "texto_original": "Estudiante activo del programa de Ingeniería Electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1594",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante activo de pregrado de la Facultad de Ciencias Humanas, Facultad de Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "-Estudiante activo de pregrado de la Facultad de Ciencias Humanas, Facultad de Ciencias Económicas",
+              "texto_original": "-Estudiante activo de pregrado de la Facultad de Ciencias Humanas, Facultad de Ciencias Económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1593",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Pregrado en Geografía de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de Pregrado en Geografía de la Sede Bogotá",
+              "texto_original": "Estudiante del programa de Pregrado en Geografía de la Sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1592",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional, estudiante de posgrado de la Facultad de Ingeniería de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional, estudiante de posgrado de la Facultad de Ingeniería de la Universidad Nacional de Colombia.",
+              "texto_original": "Profesional, estudiante de posgrado de la Facultad de Ingeniería de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1591",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del pregrado de Música de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo del pregrado de Música de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante activo del pregrado de Música de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1590",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del pregrado de Música de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo del pregrado de Música de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante activo del pregrado de Música de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1589",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo del programa de Ciencia Política",
+              "texto_original": "Ser estudiante activo del programa de Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1588",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ciencias Humanas o Ciencias de la Salud",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ciencias Humanas o Ciencias de la Salud",
+              "texto_original": "Estudiante de pregrado de Ciencias Humanas o Ciencias de la Salud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1587",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de tercer semestre de la Maestría en Gestión y Desarrollo Rural",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de tercer semestre de la Maestría en Gestión y Desarrollo Rural",
+              "texto_original": "Estudiante de tercer semestre de la Maestría en Gestión y Desarrollo Rural"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1586",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante activo de pregrado en Derecho de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante activo de pregrado en Derecho de la Universidad Nacional de Colombia",
+              "texto_original": "Tener la calidad de estudiante activo de pregrado en Derecho de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1585",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de las Facultades de: Ciencias Humanas o Derecho, Ciencias Políticas y Sociales de la sede Bogotá con porcentaje de avance del plan de estudios (cursado y aprobado) igual o mayor al 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de las Facultades de: Ciencias Humanas o Derecho, Ciencias Políticas y Sociales de la sede Bogotá con porcentaje de avance del plan de estudios (cursado y aprobado) igual o mayor al 80%",
+              "texto_original": "Estudiante de pregrado de las Facultades de: Ciencias Humanas o Derecho, Ciencias Políticas y Sociales de la sede Bogotá con porcentaje de avance del plan de estudios (cursado y aprobado) igual o mayor al 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1584",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de diseño gráfico",
+              "texto_original": "Estudiante de diseño gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1583",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del Pregrado de Cine y Televisión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo del Pregrado de Cine y Televisión.",
+              "texto_original": "Ser estudiante activo del Pregrado de Cine y Televisión."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1582",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería industrial, sistemas, economía, física, estadística o carreras afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería industrial, sistemas, economía, física, estadística o carreras afines",
+              "texto_original": "Ingeniería industrial, sistemas, economía, física, estadística o carreras afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1581",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante del programa de Gestión Cultural y comunicativa de la sede de La Paz",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "-Estudiante del programa de Gestión Cultural y comunicativa de la sede de La Paz",
+              "texto_original": "-Estudiante del programa de Gestión Cultural y comunicativa de la sede de La Paz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1580",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Diseño Gráfico de Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de Diseño Gráfico de Sede Bogotá",
+              "texto_original": "Estudiante del programa de Diseño Gráfico de Sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1579",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales.",
+              "texto_original": "Estudiante de Posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0148",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en ciencias humanas o relacionadas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en ciencias humanas o relacionadas",
+              "texto_original": "Estudiante de posgrado en ciencias humanas o relacionadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0147",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estadística",
+              "texto_original": "Estadística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0146",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes Facultad de Ciencias Humanas",
+              "texto_original": "Estudiantes Facultad de Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0145",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Enfermería",
+              "texto_original": "Estudiante de la carrera de Enfermería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0144",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular Biología",
+              "texto_original": "Estudiante del programa curricular Biología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0143",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ciencias humanas - filología e idiomas francés",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ciencias humanas - filología e idiomas francés",
+              "texto_original": "Estudiante de Ciencias humanas - filología e idiomas francés"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0142",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en filología e idiomas - Alemán.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en filología e idiomas - Alemán.",
+              "texto_original": "Estudiante de pregrado en filología e idiomas - Alemán."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0141",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ingeniería.",
+              "texto_original": "Estudiante de pregrado en ingeniería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0140",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Derecho",
+              "texto_original": "Estudiante de pregrado en Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0139",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante ACTIVO (A) del pregrado en Ciencias de la Computación de la Facultad de Ciencias o Ingeniería de Sistemas de la facultad de Ingeniería de la Universidad Nacional de Colombia , sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante ACTIVO (A) del pregrado en Ciencias de la Computación de la Facultad de Ciencias o Ingeniería de Sistemas de la facultad de Ingeniería de la Universidad Nacional de Colombia , sede Bogotá.",
+              "texto_original": "Estudiante ACTIVO (A) del pregrado en Ciencias de la Computación de la Facultad de Ciencias o Ingeniería de Sistemas de la facultad de Ingeniería de la Universidad Nacional de Colombia , sede Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0138",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 1. (2) Estudiantes de Medicina Veterinaria, entre V y X semestre, proactivos, con alta capacidad de comunicación, con amplios conocimientos de la Universidad, los planes de estudio, el reglamento estudiantil, de programas de bienestar y de gestión académica. Que conozcan y tengan experiencia en el programa de padrinazgo y que conozcan las actividades de la inducción de estudiantes admitidos, deseable que se hayan postulado como voluntarios a la misma. Perfil 2. (2) Estudiantes de Zootecnia entre V y IX semestre, proactivos, con alta capacidad de comunicación, con amplios conocimientos de la Universidad, de los planes de estudio, del reglamento estudiantil, de programas de bienestar y gestión académica. Que conozcan y tengan experiencia en el programa de padrinazgo y que conozcan las actividades de la inducción de estudiantes admitidos, deseable que se hayan postulado como voluntarios a la misma.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Perfil 1. (2) Estudiantes de Medicina Veterinaria, entre V y X semestre, proactivos, con alta capacidad de comunicación, con amplios conocimientos de la Universidad, los planes de estudio, el reglamento estudiantil, de programas de bienestar y de gestión académica. Que conozcan y tengan experiencia en el programa de padrinazgo y que conozcan las actividades de la inducción de estudiantes admitidos, deseable que se hayan postulado como voluntarios a la misma. Perfil 2. (2) Estudiantes de Zootecnia entre V y IX semestre, proactivos, con alta capacidad de comunicación, con amplios conocimientos de la Universidad, de los planes de estudio, del reglamento estudiantil, de programas de bienestar y gestión académica. Que conozcan y tengan experiencia en el programa de padrinazgo y que conozcan las actividades de la inducción de estudiantes admitidos, deseable que se hayan postulado como voluntarios a la misma.",
+              "texto_original": "Perfil 1. (2) Estudiantes de Medicina Veterinaria, entre V y X semestre, proactivos, con alta capacidad de comunicación, con amplios conocimientos de la Universidad, los planes de estudio, el reglamento estudiantil, de programas de bienestar y de gestión académica. Que conozcan y tengan experiencia en el programa de padrinazgo y que conozcan las actividades de la inducción de estudiantes admitidos, deseable que se hayan postulado como voluntarios a la misma. Perfil 2. (2) Estudiantes de Zootecnia entre V y IX semestre, proactivos, con alta capacidad de comunicación, con amplios conocimientos de la Universidad, de los planes de estudio, del reglamento estudiantil, de programas de bienestar y gestión académica. Que conozcan y tengan experiencia en el programa de padrinazgo y que conozcan las actividades de la inducción de estudiantes admitidos, deseable que se hayan postulado como voluntarios a la misma."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0137",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de la Facultad de Ciencias Humanas",
+              "texto_original": "Estudiantes de la Facultad de Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0136",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la sede Bogotá Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la sede Bogotá Universidad Nacional de Colombia",
+              "texto_original": "Estudiante activo de la sede Bogotá Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0135",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado del área de ingeniería que se encuentre cursando tercer semestre en adelante.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado del área de ingeniería que se encuentre cursando tercer semestre en adelante.",
+              "texto_original": "Estudiante de posgrado del área de ingeniería que se encuentre cursando tercer semestre en adelante."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0134",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de administración de empresas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de administración de empresas.",
+              "texto_original": "Estudiante de administración de empresas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0133",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de doctorado en estudios ambientales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de doctorado en estudios ambientales",
+              "texto_original": "Estudiante de doctorado en estudios ambientales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0132",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de administración de empresas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de administración de empresas.",
+              "texto_original": "Estudiante de administración de empresas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0131",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular de la Carrera de Filología e idiomas, de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular de la Carrera de Filología e idiomas, de la Universidad Nacional de Colombia.",
+              "texto_original": "Ser estudiante regular de la Carrera de Filología e idiomas, de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0130",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia -Sede Bogotá, de la Facultad de Derecho, Ciencias Políticas y Sociales, Programa de Derecho, que haya o esté cursando tercera matrícula.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia -Sede Bogotá, de la Facultad de Derecho, Ciencias Políticas y Sociales, Programa de Derecho, que haya o esté cursando tercera matrícula.",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia -Sede Bogotá, de la Facultad de Derecho, Ciencias Políticas y Sociales, Programa de Derecho, que haya o esté cursando tercera matrícula."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0129",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Filología e Idiomas (Inglés, Francés y Alemán)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Filología e Idiomas (Inglés, Francés y Alemán)",
+              "texto_original": "Estudiante de la carrera de Filología e Idiomas (Inglés, Francés y Alemán)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0128",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de: Biología, Ingeniería Química, Química y/o farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de: Biología, Ingeniería Química, Química y/o farmacia",
+              "texto_original": "Estudiante de: Biología, Ingeniería Química, Química y/o farmacia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0127",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Nutrición y Dietética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Nutrición y Dietética",
+              "texto_original": "Estudiante de la carrera de Nutrición y Dietética"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0124",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Artes",
+              "texto_original": "Facultad de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0123",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de derecho",
+              "texto_original": "Estudiante de derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0122",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante ACTIVO (A) del pregrado en Ingeniería agronómica de la Facultad de Ingeniería de la Universidad Nacional de Colombia , sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante ACTIVO (A) del pregrado en Ingeniería agronómica de la Facultad de Ingeniería de la Universidad Nacional de Colombia , sede Bogotá.",
+              "texto_original": "Estudiante ACTIVO (A) del pregrado en Ingeniería agronómica de la Facultad de Ingeniería de la Universidad Nacional de Colombia , sede Bogotá."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

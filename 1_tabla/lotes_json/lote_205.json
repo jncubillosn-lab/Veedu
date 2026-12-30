@@ -1,0 +1,507 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2560",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser profesional de núcleo básico en Bacteriología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser profesional de núcleo básico en Bacteriología",
+              "texto_original": "Ser profesional de núcleo básico en Bacteriología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2559",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "MEDICINA VETERINARIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2558",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES / DISEÑO GRÁFICO O DISEÑO INDUSTRIAL",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "FACULTAD DE ARTES",
+              "texto_original": "FACULTAD DE ARTES"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2557",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Especialización Justicia, Víctimas y Construcción de Paz.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Especialización Justicia, Víctimas y Construcción de Paz",
+              "texto_original": "Estudiante de Especialización Justicia, Víctimas y Construcción de Paz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2556",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2555",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Química (2519), que haya aprobado los laboratorios de últimos semestres del programa de Química o en defecto deberá estar cursando los laboratorios en el semestre 2024-2",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "(2519)",
+              "texto_original": "(2519)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya aprobado los laboratorios de últimos semestres del programa de Química",
+              "texto_original": "que haya aprobado los laboratorios de últimos semestres del programa de Química"
+            },
+            {
+              "tipo": "otro",
+              "valor": "deberá estar cursando los laboratorios en el semestre 2024-2",
+              "texto_original": "deberá estar cursando los laboratorios en el semestre 2024-2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2554",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado de cualquier programa de la Facultad de Ciencias, con conocimiento en actividades administrativas, que tenga una P.A.P.A igual o superior a 3,5.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "con conocimiento en actividades administrativas",
+              "texto_original": "con conocimiento en actividades administrativas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A igual o superior a 3,5",
+              "texto_original": "P.A.P.A igual o superior a 3,5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2553",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Trabajo Social o Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social",
+            "Enfermería"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2552",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Antropología, línea de Antropología Social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "línea de Antropología Social",
+              "texto_original": "línea de Antropología Social"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2551",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de las Maestrías de Ciencias Agrarias o de Agroecología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de las Maestrías de Ciencias Agrarias o de Agroecología",
+              "texto_original": "Estudiante de posgrado de las Maestrías de Ciencias Agrarias o de Agroecología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2550",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de Antropología de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2549",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2548",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería de Sistemas / Ingeniería Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2547",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado, con avance mínimo de carrera del 50%, preferiblemente con conocimientos o experiencia en trabajo en campo (toma de datos), elaboración de documentos técnicos, preferiblemente del área ambiental y manejo de herramientas ofimáticas y medios electrónicos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con avance mínimo de carrera del 50%",
+              "texto_original": "con avance mínimo de carrera del 50%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente con conocimientos o experiencia en trabajo en campo (toma de datos), elaboración de documentos técnicos, preferiblemente del área ambiental y manejo de herramientas ofimáticas y medios electrónicos",
+              "texto_original": "preferiblemente con conocimientos o experiencia en trabajo en campo (toma de datos), elaboración de documentos técnicos, preferiblemente del área ambiental y manejo de herramientas ofimáticas y medios electrónicos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2546",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería CIVIL",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2545",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de: Biología, Ingeniería Química, Química y/o Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología",
+            "Ingeniería Química",
+            "Química",
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2544",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero (a) Civil - Especialista en Estructuras",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero (a) Civil",
+              "texto_original": "Ingeniero (a) Civil"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Especialista en Estructuras",
+              "texto_original": "Especialista en Estructuras"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2543",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2542",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Maestría en Diseño Urbano ó haber cursado asignaturas como trabajo de grado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la Maestría en Diseño Urbano",
+              "texto_original": "Estudiante activo de la Maestría en Diseño Urbano"
+            },
+            {
+              "tipo": "otro",
+              "valor": "haber cursado asignaturas como trabajo de grado",
+              "texto_original": "haber cursado asignaturas como trabajo de grado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2541",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2540",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2539",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa Curricular de Historia FCH",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "FCH",
+              "texto_original": "FCH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2538",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2537",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Ciencias de la Computación, Matemáticas, Física o Biología de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación",
+            "Matemáticas",
+            "Física",
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2536",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Gráfico o Cine y Televisión, de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0500",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes del programa de pregrado Ingeniería de Sistemas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0499",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en ingeniería",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en ingeniería",
+              "texto_original": "en ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0498",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Física, que haya hecho su pregrado en Física",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Física",
+            "Física"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0497",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado Facultad de Ciencias Económicas.",
+          "abierto_a_todos": "Estudiante activo de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0496",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas (1 de Estudios Literarios, 1 de Filología e Idiomas: Alemán, 1 de Filología e Idiomas: Francés, 1 de Filología e Idiomas: Inglés, 1 de Español y Filología Clásica, 1 de Psicología, 1 de Geografía, 1 de Filosofía, 1 de Historia, 1 de Lingüística, 1 de Sociología, 1 de Antropología, 1 de Trabajo Social).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Estudios Literarios",
+            "Español y Filología Clásica",
+            "Psicología",
+            "Geografía",
+            "Filosofía",
+            "Historia",
+            "Lingüística",
+            "Sociología",
+            "Antropología",
+            "Trabajo Social"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "1 de Estudios Literarios",
+              "texto_original": "1 de Estudios Literarios, 1 de Filología e Idiomas: Alemán, 1 de Filología e Idiomas: Francés, 1 de Filología e Idiomas: Inglés, 1 de Español y Filología Clásica, 1 de Psicología, 1 de Geografía, 1 de Filosofía, 1 de Historia, 1 de Lingüística, 1 de Sociología, 1 de Antropología, 1 de Trabajo Social"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Filología e Idiomas: Alemán, Francés, Inglés",
+              "texto_original": "1 de Filología e Idiomas: Alemán, 1 de Filología e Idiomas: Francés, 1 de Filología e Idiomas: Inglés"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0495",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas de Admisión PAES o PEAMA.",
+          "abierto_a_todos": "Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de Admisión PAES o PEAMA",
+              "texto_original": "de Admisión PAES o PEAMA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0494",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del Doctorado en Agroecología de la Facultad de Ciencias Agrarias - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias Agrarias"
+          ],
+          "carreras": [
+            "Doctorado en Agroecología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0493",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0492",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0491",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería de Diseño Industrial de la sede Bogotá de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0490",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de posgrado en historia de la Universidad Nacional de Colombia, Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrado en historia",
+              "texto_original": "posgrado en historia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0489",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la Universidad Nacional de Colombia, Bogotá",
+          "abierto_a_todos": "Ser estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0488",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería o ciencias, con un avance mínimo del 70 % en su plan de estudios, o estudiante de doble titulación que haya completado el 100 % de avance en uno de sus programas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en ingeniería o ciencias",
+              "texto_original": "en ingeniería o ciencias"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 70 %",
+              "texto_original": "con un avance mínimo del 70 % en su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "estudiante de doble titulación que haya completado el 100 % de avance en uno de sus programas",
+              "texto_original": "estudiante de doble titulación que haya completado el 100 % de avance en uno de sus programas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0487",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con más del 60% de avance en el programa de pregrado",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 60%",
+              "texto_original": "con más del 60% de avance en el programa de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0486",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Maestría en psicología preferiblemente de profundización en psicología clínica o línea investigación psicología de la salud.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente de profundización en psicología clínica o línea investigación psicología de la salud",
+              "texto_original": "preferiblemente de profundización en psicología clínica o línea investigación psicología de la salud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0485",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Física",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0484",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Ser estudiante activo del programa de pregrado en Derecho 2025-2 - Haber cursado y aprobado la asignatura de Derecho Procesal Administrativo - Tener disponibilidad horaria los días martes de 14 a 17h.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo del programa de pregrado en Derecho 2025-2",
+              "texto_original": "Ser estudiante activo del programa de pregrado en Derecho 2025-2"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura de Derecho Procesal Administrativo",
+              "texto_original": "Haber cursado y aprobado la asignatura de Derecho Procesal Administrativo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener disponibilidad horaria los días martes de 14 a 17h",
+              "texto_original": "Tener disponibilidad horaria los días martes de 14 a 17h"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0483",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN INGENIERÍA DE SISTEMAS O INDUSTRIAL DE 8º SEMESTRE EN ADELANTE.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "INGENIERÍA DE SISTEMAS"
+            },
+            {
+              "tipo": "avance",
+              "valor": "8º semestre en adelante",
+              "texto_original": "DE 8º SEMESTRE EN ADELANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0482",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN INGENIERÍA ELÉCTRICA O ELECTRÓNICA DE 8º SEMESTRE EN ADELANTE.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "8º semestre en adelante",
+              "texto_original": "DE 8º SEMESTRE EN ADELANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0481",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0480",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de pregrado en diseño gráfico de la Facultad de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0479",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con avance mayor al 60 % de Estudios Literarios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estudios Literarios"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor al 60 %",
+              "texto_original": "con avance mayor al 60 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0478",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Facultad de Artes.",
+          "abierto_a_todos": "Estudiante activo de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0477",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería",
+              "texto_original": "Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0476",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Realizar la búsqueda, selección y adecuación de textos para la antología de artículos de número monográfico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Realizar la búsqueda, selección y adecuación de textos para la antología de artículos de número monográfico",
+              "texto_original": "Realizar la búsqueda, selección y adecuación de textos para la antología de artículos de número monográfico."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

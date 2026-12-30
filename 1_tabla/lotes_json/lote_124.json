@@ -1,0 +1,464 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1879",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Derecho o doble titulación con Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "doble titulación con Derecho",
+              "texto_original": "doble titulación con Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1878",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1877",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ciencias Agrarias (Maestría) que se encuentre mínimo en segunda matrícula (anexar reporte de SIA).",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en Ciencias Agrarias (Maestría)",
+              "texto_original": "en Ciencias Agrarias (Maestría)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que se encuentre mínimo en segunda matrícula (anexar reporte de SIA)",
+              "texto_original": "que se encuentre mínimo en segunda matrícula (anexar reporte de SIA)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1876",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1875",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Se requiere un estudiante de pregrado en economía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "un estudiante",
+              "texto_original": "un estudiante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1874",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado ingeniería mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1873",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudios Literarios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudios Literarios",
+              "texto_original": "Estudios Literarios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1872",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1871",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1870",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Ingenieria Agronomica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1869",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1868",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1867",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de la carrera de filología e idiomas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "filología e idiomas",
+              "texto_original": "filología e idiomas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1866",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa en Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Cine y Televisión",
+              "texto_original": "Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1865",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado.",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1864",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa de pregrado de la Sede Bogotá.",
+          "abierto_a_todos": "Estudiantes de cualquier programa de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1863",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1862",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la facultad de Artes",
+          "abierto_a_todos": "Estudiante activo",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1861",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Contaduría Pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1860",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en el programa de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1859",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de medicina veterinaria aprobado mínimo sexto semestre de la carrera. Conocimientos de manejo de Excel, Word, Power Point, interés por el trabajo con comunidades, procesos pedagógicos sociales y el bienestar animal.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "aprobado mínimo sexto semestre de la carrera",
+              "texto_original": "aprobado mínimo sexto semestre de la carrera"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Conocimientos de manejo de Excel, Word, Power Point",
+              "texto_original": "Conocimientos de manejo de Excel, Word, Power Point"
+            },
+            {
+              "tipo": "otro",
+              "valor": "interés por el trabajo con comunidades, procesos pedagógicos sociales y el bienestar animal",
+              "texto_original": "interés por el trabajo con comunidades, procesos pedagógicos sociales y el bienestar animal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1858",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Pregrado en Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1857",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1856",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado perteneciente al programa de Trabajo Social.",
+          "abierto_a_todos": "Estudiante activo/a de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1855",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en Química, Farmacia, Medicina Veterinaria, Odontología o Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria",
+            "Odontología",
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Química",
+              "texto_original": "Química"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Farmacia",
+              "texto_original": "Farmacia"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

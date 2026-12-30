@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0373",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "estudiantes de cualquier carrera de pregrado de la U. Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "estudiantes de cualquier carrera de pregrado de la U. Nacional de Colombia",
+              "texto_original": "estudiantes de cualquier carrera de pregrado de la U. Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0372",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de cualquier carrera",
+              "texto_original": "Estudiante de pregrado de cualquier carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0371",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante de pregrado de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0370",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante de pregrado de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0369",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en estudios de género",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en estudios de género",
+              "texto_original": "Estudiante de Maestría en estudios de género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0368",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "MAESTRÍA EN ODONTOLOGÍA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "MAESTRÍA EN ODONTOLOGÍA",
+              "texto_original": "MAESTRÍA EN ODONTOLOGÍA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0367",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la escuela de Cine y Televisión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la escuela de Cine y Televisión.",
+              "texto_original": "Estudiante de la escuela de Cine y Televisión."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0366",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa curricular de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa curricular de Diseño Gráfico",
+              "texto_original": "Estudiante activo del programa curricular de Diseño Gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0365",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Disponibilidad de tiempo en los horarios de la Cátedra (11:00 - 13:00 los días martes y jueves durante todo el semestre) y de atención a estudiantes en horarios acordados.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Disponibilidad de tiempo en los horarios de la Cátedra (11:00 - 13:00 los días martes y jueves durante todo el semestre) y de atención a estudiantes en horarios acordados.",
+              "texto_original": "Disponibilidad de tiempo en los horarios de la Cátedra (11:00 - 13:00 los días martes y jueves durante todo el semestre) y de atención a estudiantes en horarios acordados."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0364",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de la carrera de historia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de la carrera de historia de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante de la carrera de historia de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0363",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de la carrera de Diseño Industrial de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de la carrera de Diseño Industrial de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante de la carrera de Diseño Industrial de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0362",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de la carrera de Diseño Gráfico de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de la carrera de Diseño Gráfico de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante de la carrera de Diseño Gráfico de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0361",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ciencias Humanas en la carrera de sociología. Con avance en su carrera del 70% y P.A.P.A mayor o igual a 3.5.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ciencias Humanas en la carrera de sociología. Con avance en su carrera del 70% y P.A.P.A mayor o igual a 3.5.",
+              "texto_original": "Estudiante de pregrado de Ciencias Humanas en la carrera de sociología. Con avance en su carrera del 70% y P.A.P.A mayor o igual a 3.5."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0360",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado que haya cursado y aprobado el 50% del avance de carrera en los programas académicos de la Facultad de Ciencias Agrarias.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado que haya cursado y aprobado el 50% del avance de carrera en los programas académicos de la Facultad de Ciencias Agrarias.",
+              "texto_original": "Estudiante activo de pregrado que haya cursado y aprobado el 50% del avance de carrera en los programas académicos de la Facultad de Ciencias Agrarias."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0359",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE LA MAESTRÍA EN EPIDEMIOLOGIA CLÍNICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE LA MAESTRÍA EN EPIDEMIOLOGIA CLÍNICA",
+              "texto_original": "ESTUDIANTE DE LA MAESTRÍA EN EPIDEMIOLOGIA CLÍNICA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0358",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: FACULTAD DE ARTES",
+              "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0357",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de alguno de los programas de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales o de la Facultad de Ciencias Humanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de alguno de los programas de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales o de la Facultad de Ciencias Humanas.",
+              "texto_original": "Ser estudiante activo de alguno de los programas de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales o de la Facultad de Ciencias Humanas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0356",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Lingüística que haya cursado las asignaturas: Fonética, Fonética y Fonología Española y Fonología con resultado igual o mayor a 4.3 en cada una.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Lingüística que haya cursado las asignaturas: Fonética, Fonética y Fonología Española y Fonología con resultado igual o mayor a 4.3 en cada una.",
+              "texto_original": "Estudiante de Lingüística que haya cursado las asignaturas: Fonética, Fonética y Fonología Española y Fonología con resultado igual o mayor a 4.3 en cada una."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0355",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura de la electiva Gramsci (Curso de Contexto «Antonio Gramsci: Subalternidad, hegemonía y autonomía»)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura de la electiva Gramsci (Curso de Contexto «Antonio Gramsci: Subalternidad, hegemonía y autonomía»)",
+              "texto_original": "Haber cursado y aprobado la asignatura de la electiva Gramsci (Curso de Contexto «Antonio Gramsci: Subalternidad, hegemonía y autonomía»)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0354",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante ACTIVO de alguno de los programas de POSGRADO de Ciencia Política y/o Derecho (aplica también para especializaciones).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante ACTIVO de alguno de los programas de POSGRADO de Ciencia Política y/o Derecho (aplica también para especializaciones).",
+              "texto_original": "Ser estudiante ACTIVO de alguno de los programas de POSGRADO de Ciencia Política y/o Derecho (aplica también para especializaciones)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0353",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Trabajo Social de la Universidad Nacional de Colombia con avance mínimo del 75%, Ideal conocimientos en temas contractuales y Gestión de Proyectos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Trabajo Social de la Universidad Nacional de Colombia con avance mínimo del 75%, Ideal conocimientos en temas contractuales y Gestión de Proyectos",
+              "texto_original": "Estudiante de pregrado en Trabajo Social de la Universidad Nacional de Colombia con avance mínimo del 75%, Ideal conocimientos en temas contractuales y Gestión de Proyectos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0352",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE ECONOMÍA DE LA FACULTAD DE CIENCIAS ECONÓMICAS",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE ECONOMÍA DE LA FACULTAD DE CIENCIAS ECONÓMICAS",
+              "texto_original": "ESTUDIANTE DE ECONOMÍA DE LA FACULTAD DE CIENCIAS ECONÓMICAS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0351",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "LINGÜÍSTICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "LINGÜÍSTICA",
+              "texto_original": "LINGÜÍSTICA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0350",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Geografía con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Geografía con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación.",
+              "texto_original": "Estudiante de pregrado en Geografía con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0349",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

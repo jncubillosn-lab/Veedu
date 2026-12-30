@@ -1,0 +1,486 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0251",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Derecho de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0250",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la Facultad de Medicina",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0249",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en fisioterapia, fonoaudiologia, terapia ocupacional o nutrición y dietética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Fisioterapia",
+            "Fonoaudiología",
+            "Terapia Ocupacional",
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0248",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de fonoaudiología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Fonoaudiología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0247",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería electrónica o industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "industrial",
+              "texto_original": "industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0246",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Medicina",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0245",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de administración de empresas o contaduría pública.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0244",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiantes con experiencia en custodia de exámenes de inglés presenciales o virtuales realizados por la División de Registro, o vinculaciones anteriores con la División de Registro en otras pruebas. Tendrán mejor puntaje aquellos estudiantes: a) Que hayan custodiado pruebas de inglés en años anteriores, ya sea virtual o presencial, bajo la modalidad de la plataforma Oxford University. b). Que tenga disponibilidad horaria en las horas requeridas con base en el horario actual. Tendrán más puntaje los que tengan más disponibilidad en las franjas establecidas para la prueba c) Que no tengan otras vinculaciones de estudiantes auxiliares o becarios. d) Que hayan tenido buen comportamiento, responsabilidad y ejecución en las pruebas anteriores. No podrán participar estudiantes que hayan abandonado pruebas anteriores con la División sin motivos de fuerza mayor y que estén en la lista de excluidos. e) Contar con el tercero creado ante tesorería (actualización de información personal en el Sistema de Gestión Financiera ) Si no lo tiene creado, el estudiante debe gestionar la creación de cuenta bancaria en el Sistema de Gestión Financiera QUIPU de la Universidad a través de la aplicación ubicada en el portal financiero, opción Banco de Terceros: https://portalfinancierocloud.unal.edu.co/Portal/#/Home ingresando con su cuenta de correo institucional. Se le presenta el siguiente video de cómo realizar, paso a paso, el ingreso y radicación de trámites en el Banco de Terceros: https://gerencia.unal.edu.co/fileadmin/user_upload/BANCO_DE_TERCEROS_JM_ENE12_BAJA.mp4 .",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en custodia de exámenes de inglés presenciales o virtuales realizados por la División de Registro",
+              "texto_original": "Estudiantes con experiencia en custodia de exámenes de inglés presenciales o virtuales realizados por la División de Registro, o vinculaciones anteriores con la División de Registro en otras pruebas."
+            },
+            {
+              "tipo": "otro",
+              "valor": "criterios de selección, requisitos y vinculación",
+              "texto_original": "Tendrán mejor puntaje aquellos estudiantes: a) Que hayan custodiado pruebas de inglés en años anteriores, ya sea virtual o presencial, bajo la modalidad de la plataforma Oxford University. b). Que tenga disponibilidad horaria en las horas requeridas con base en el horario actual. Tendrán más puntaje los que tengan más disponibilidad en las franjas establecidas para la prueba c) Que no tengan otras vinculaciones de estudiantes auxiliares o becarios. d) Que hayan tenido buen comportamiento, responsabilidad y ejecución en las pruebas anteriores. No podrán participar estudiantes que hayan abandonado pruebas anteriores con la División sin motivos de fuerza mayor y que estén en la lista de excluidos. e) Contar con el tercero creado ante tesorería (actualización de información personal en el Sistema de Gestión Financiera ) Si no lo tiene creado, el estudiante debe gestionar la creación de cuenta bancaria en el Sistema de Gestión Financiera QUIPU de la Universidad a través de la aplicación ubicada en el portal financiero, opción Banco de Terceros: https://portalfinancierocloud.unal.edu.co/Portal/#/Home ingresando con su cuenta de correo institucional. Se le presenta el siguiente video de cómo realizar, paso a paso, el ingreso y radicación de trámites en el Banco de Terceros: https://gerencia.unal.edu.co/fileadmin/user_upload/BANCO_DE_TERCEROS_JM_ENE12_BAJA.mp4 ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0243",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante ACTIVO (A) del posgrado en Maestría en Comunicación y Medios, Maestría en Estudios sociales de la ciencia o Maestría en Diseño de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante ACTIVO (A) del posgrado en Maestría en Comunicación y Medios, Maestría en Estudios sociales de la ciencia o Maestría en Diseño",
+              "texto_original": "Estudiante ACTIVO (A) del posgrado en Maestría en Comunicación y Medios, Maestría en Estudios sociales de la ciencia o Maestría en Diseño"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0242",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0241",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0240",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de Pregrado en Ingeniería de Sistemas y Computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0239",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Ser estudiante regular del programa Curricular de psicología de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0238",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Ser estudiante regular del programa Curricular de Psicología, de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0237",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del programa Curricular de diseño gráfico de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0236",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0235",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del programa Curricular de ciencias de la computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0234",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de doctorado en psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de doctorado en psicología",
+              "texto_original": "Estudiante de doctorado en psicología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0233",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Se requiere 1 estudiante de pregrado del programa de Diseño gráfico de la Facultad de Artes de la Sede Bogotá́",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "Se requiere 1 estudiante",
+              "texto_original": "Se requiere 1 estudiante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0232",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Se requieren 4 estudiantes de pregrado de la Sede Bogotá́ (Solo se realizará selección de un estudiante por facultad que se presente.)",
+          "abierto_a_todos": "estudiantes de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "Se requieren 4 estudiantes",
+              "texto_original": "Se requieren 4 estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Solo se realizará selección de un estudiante por facultad que se presente",
+              "texto_original": "(Solo se realizará selección de un estudiante por facultad que se presente.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0231",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Gráfico con avance en su carrera mínimo del 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "avance en su carrera mínimo del 70%",
+              "texto_original": "con avance en su carrera mínimo del 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0230",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de maestría en ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de maestría en ingeniería industrial",
+              "texto_original": "Estudiante del programa de maestría en ingeniería industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0229",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Gráfico o de carreras afines a los conocimientos solicitados con mínimo un 50% de avance en la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con mínimo un 50% de avance en la carrera",
+              "texto_original": "con mínimo un 50% de avance en la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "carreras afines a los conocimientos solicitados",
+              "texto_original": "de carreras afines a los conocimientos solicitados"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0228",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0227",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes, Cine y Televisión o de carreras afines a los conocimientos solicitados con mínimo un 40% de avance en la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con mínimo un 40% de avance en la carrera",
+              "texto_original": "con mínimo un 40% de avance en la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "carreras afines a los conocimientos solicitados",
+              "texto_original": "o de carreras afines a los conocimientos solicitados"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

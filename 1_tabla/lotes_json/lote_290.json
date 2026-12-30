@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0423",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, con experiencia en el manejo de lenguajes de programación Python y Javascript, preferiblemente con conocimiento en NodeJS y/o ReactJS, análisis y diseño de sistemas de información.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, con experiencia en el manejo de lenguajes de programación Python y Javascript, preferiblemente con conocimiento en NodeJS y/o ReactJS, análisis y diseño de sistemas de información.",
+              "texto_original": "Estudiante de pregrado de Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, con experiencia en el manejo de lenguajes de programación Python y Javascript, preferiblemente con conocimiento en NodeJS y/o ReactJS, análisis y diseño de sistemas de información."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0422",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa: Estudiante de pregrado de las Sedes Bogotá, Medellín o la Paz",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa: Estudiante de pregrado de las Sedes Bogotá, Medellín o la Paz",
+              "texto_original": "Programa: Estudiante de pregrado de las Sedes Bogotá, Medellín o la Paz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0421",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Ingeniería - Transporte",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería - Transporte",
+              "texto_original": "Maestría en Ingeniería - Transporte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0420",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Bioinformática con título en Biología o campos afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Bioinformática con título en Biología o campos afines",
+              "texto_original": "Estudiante de Maestría en Bioinformática con título en Biología o campos afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0419",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular del Programa Curricular Pregrado en Historia de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0418",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Eléctrica o Electrónica, para realizar su proyecto de grado en el tema \"\"Desarrollo de herramienta de simulación para la optimización de microrredes eléctricas\"",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Eléctrica o Electrónica, para realizar su proyecto de grado en el tema \"\"Desarrollo de herramienta de simulación para la optimización de microrredes eléctricas\"",
+              "texto_original": "Estudiante de pregrado de Ingeniería Eléctrica o Electrónica, para realizar su proyecto de grado en el tema \"\"Desarrollo de herramienta de simulación para la optimización de microrredes eléctricas\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0417",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de Programa de Fisioterapia con experiencia en educación para la salud a través de redes sociales y/o con experiencia en la dirección de actividades lúdicas de boxeo para la promoción de la actividad física.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante auxiliar de Programa de Fisioterapia con experiencia en educación para la salud a través de redes sociales y/o con experiencia en la dirección de actividades lúdicas de boxeo para la promoción de la actividad física.",
+              "texto_original": "Estudiante auxiliar de Programa de Fisioterapia con experiencia en educación para la salud a través de redes sociales y/o con experiencia en la dirección de actividades lúdicas de boxeo para la promoción de la actividad física."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0416",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado con conocimiento y experiencia en actividades recreo deportivas y juzgamiento principalmente de baloncesto, voleibol, fútbol y futbol de salón.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante auxiliar de pregrado con conocimiento y experiencia en actividades recreo deportivas y juzgamiento principalmente de baloncesto, voleibol, fútbol y futbol de salón.",
+              "texto_original": "Estudiante auxiliar de pregrado con conocimiento y experiencia en actividades recreo deportivas y juzgamiento principalmente de baloncesto, voleibol, fútbol y futbol de salón."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0415",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes auxiliares de pregrado en Diseño Gráfico con experiencia en diseño de contenido, manejo y administración de Redes sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes auxiliares de pregrado en Diseño Gráfico con experiencia en diseño de contenido, manejo y administración de Redes sociales",
+              "texto_original": "Estudiantes auxiliares de pregrado en Diseño Gráfico con experiencia en diseño de contenido, manejo y administración de Redes sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0414",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado con conocimiento, experiencia e interés en actividades lúdicas y deportivas. Abierto a todas las carreras de pregrado – Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante auxiliar de pregrado con conocimiento, experiencia e interés en actividades lúdicas y deportivas. Abierto a todas las carreras de pregrado – Sede Bogotá",
+              "texto_original": "Estudiante auxiliar de pregrado con conocimiento, experiencia e interés en actividades lúdicas y deportivas. Abierto a todas las carreras de pregrado – Sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0413",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado en Fisioterapia u otras ciencias de la Salud",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante auxiliar de pregrado en Fisioterapia u otras ciencias de la Salud",
+              "texto_original": "Estudiante auxiliar de pregrado en Fisioterapia u otras ciencias de la Salud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0412",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de cualquier programa de pregrado de la Facultad de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de cualquier programa de pregrado de la Facultad de Artes.",
+              "texto_original": "Estudiante de cualquier programa de pregrado de la Facultad de Artes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0411",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas (1 de Antropología, 1 de Español y Filología Clásica, 1 de Estudios Literarios, 1 de Filología e Idiomas: Alemán, 1 de Filología e Idiomas: Francés, 1 de Filología e Idiomas: Inglés, 1 de Filosofía, 1 de Geografía, 1 de Historia, 1 de Lingüística, 1 de Sociología, 1 de Psicología, 1 Trabajo Social).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ciencias Humanas (1 de Antropología, 1 de Español y Filología Clásica, 1 de Estudios Literarios, 1 de Filología e Idiomas: Alemán, 1 de Filología e Idiomas: Francés, 1 de Filología e Idiomas: Inglés, 1 de Filosofía, 1 de Geografía, 1 de Historia, 1 de Lingüística, 1 de Sociología, 1 de Psicología, 1 Trabajo Social).",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas (1 de Antropología, 1 de Español y Filología Clásica, 1 de Estudios Literarios, 1 de Filología e Idiomas: Alemán, 1 de Filología e Idiomas: Francés, 1 de Filología e Idiomas: Inglés, 1 de Filosofía, 1 de Geografía, 1 de Historia, 1 de Lingüística, 1 de Sociología, 1 de Psicología, 1 Trabajo Social)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0410",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Experiencia demostrable (certificado curso, reporte SIA, otro) en el manejo de dos o más de los siguientes softwares o paquetes estadísticos: EndNote, Atlas Ti, ArcGIS, Excell avanzado, R, MatLab.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "-Experiencia demostrable (certificado curso, reporte SIA, otro) en el manejo de dos o más de los siguientes softwares o paquetes estadísticos: EndNote, Atlas Ti, ArcGIS, Excell avanzado, R, MatLab.",
+              "texto_original": "-Experiencia demostrable (certificado curso, reporte SIA, otro) en el manejo de dos o más de los siguientes softwares o paquetes estadísticos: EndNote, Atlas Ti, ArcGIS, Excell avanzado, R, MatLab."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0409",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de posgrado de Maestría en ingeniería de sistemas y computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular de posgrado de Maestría en ingeniería de sistemas y computación",
+              "texto_original": "Estudiante del programa curricular de posgrado de Maestría en ingeniería de sistemas y computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0408",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Cine y Televisión",
+              "texto_original": "Estudiante de Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0407",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Sociología y de Estadística.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Sociología y de Estadística.",
+              "texto_original": "Estudiantes de Sociología y de Estadística."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0406",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de posgrado de la Facultad de Ciencias Humanas (se priorizará programas afines con las actividades del Proyecto: Maestría en Psicología, Maestría en Psicoanálisis, Especialización en Acción sin Daño y Construcción de paz, etc.)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo/a de posgrado de la Facultad de Ciencias Humanas (se priorizará programas afines con las actividades del Proyecto: Maestría en Psicología, Maestría en Psicoanálisis, Especialización en Acción sin Daño y Construcción de paz, etc.)",
+              "texto_original": "Estudiante activo/a de posgrado de la Facultad de Ciencias Humanas (se priorizará programas afines con las actividades del Proyecto: Maestría en Psicología, Maestría en Psicoanálisis, Especialización en Acción sin Daño y Construcción de paz, etc.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0405",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Eléctrica o Electrónica de 8o semestre en adelante.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Eléctrica o Electrónica de 8o semestre en adelante.",
+              "texto_original": "Estudiante de pregrado en Eléctrica o Electrónica de 8o semestre en adelante."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0404",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Civil de 8o semestre en adelante.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería Civil de 8o semestre en adelante.",
+              "texto_original": "Estudiante de pregrado en Ingeniería Civil de 8o semestre en adelante."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0403",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Mecatrónica de 8o semestre en adelante.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería Mecatrónica de 8o semestre en adelante.",
+              "texto_original": "Estudiante de pregrado en Ingeniería Mecatrónica de 8o semestre en adelante."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0402",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Química de 8o semestre en adelante.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería Química de 8o semestre en adelante.",
+              "texto_original": "Estudiante de pregrado en Ingeniería Química de 8o semestre en adelante."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0401",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa curricular de ingeniería agrícola.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del programa curricular de ingeniería agrícola.",
+              "texto_original": "Estudiante de pregrado del programa curricular de ingeniería agrícola."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0400",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la universidad nacional de Colombia en carreras relacionadas con el lenguaje, Lingüística, Licenciatura en Español y Filología Clásica, Filología e idiomas o Literatura con un porcentaje de avance de carrera entre el 60 % y el 80% .",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la universidad nacional de Colombia en carreras relacionadas con el lenguaje, Lingüística, Licenciatura en Español y Filología Clásica, Filología e idiomas o Literatura con un porcentaje de avance de carrera entre el 60 % y el 80% .",
+              "texto_original": "Estudiante de pregrado de la universidad nacional de Colombia en carreras relacionadas con el lenguaje, Lingüística, Licenciatura en Español y Filología Clásica, Filología e idiomas o Literatura con un porcentaje de avance de carrera entre el 60 % y el 80% ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0399",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de enfermería con un porcentaje de avance de carrera entre el 60% y el 80% .",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de enfermería con un porcentaje de avance de carrera entre el 60% y el 80% .",
+              "texto_original": "Estudiante de pregrado de enfermería con un porcentaje de avance de carrera entre el 60% y el 80% ."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

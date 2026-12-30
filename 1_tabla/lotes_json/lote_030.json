@@ -1,0 +1,523 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C1725",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado de la Universidad Nacional de Colombia - sede de La Paz",
+          "abierto_a_todos": "Estudiantes de Pregrado",
+          "sedes": [
+            "La Paz"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1724",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Ambiental (PEAMA o PAET), oriundo de la sede Tumaco",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Tumaco"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Ambiental"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "(PEAMA o PAET)",
+              "texto_original": "(PEAMA o PAET)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1723",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado de la Universidad Nacional de Colombia - sede de La Paz",
+          "abierto_a_todos": "Estudiantes de Pregrado",
+          "sedes": [
+            "La Paz"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        },
+        {
+          "orden": 2,
+          "texto_original": "Tener un P.A.P.A igual o superior a 3.5",
+          "abierto_a_todos": null,
+          "sedes": [
+            "La Paz"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener un P.A.P.A igual o superior a 3.5",
+              "texto_original": "Tener un P.A.P.A igual o superior a 3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1722",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Sociología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1721",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia, Sede de La Paz.",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [
+            "La Paz"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1720",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante en estado activo de la Maestría en Discapacidad e Inclusión Social de la sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Discapacidad e Inclusión Social"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante en estado activo",
+              "texto_original": "Ser estudiante en estado activo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1719",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la sede Tumaco en cualquier Ingeniería, Química, Biología, o de otro programa académico afín.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Tumaco"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería",
+            "Química",
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "cualquier Ingeniería",
+              "texto_original": "cualquier Ingeniería"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o de otro programa académico afín",
+              "texto_original": "o de otro programa académico afín"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1718",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante en estado activo de la Maestría en Discapacidad e Inclusión Social de la sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Discapacidad e Inclusión Social"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante en estado activo",
+              "texto_original": "Ser estudiante en estado activo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1717",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) de pregrado de Biología o Ingeniería Biológica de la Universidad Nacional de Colombia, que con un porcentaje de avance de carrera igual o superior del 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología",
+            "Ingeniería Biológica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance de carrera igual o superior del 70%",
+              "texto_original": "con un porcentaje de avance de carrera igual o superior del 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1716",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Cine y Televisión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1715",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas (1 de Estudios Literarios, 1 de Filología e Idiomas: Alemán, 1 de Filología e Idiomas: Francés, 1 de Filología e Idiomas: Inglés, 1 de Español y Filología Clásica, 1 de Psicología, 1 de Geografía, 1 de Filosofía, 1 de Historia, 1 de Lingüística, 1 de Sociología, 1 de Antropología, 1 de Trabajo Social).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Ciencias Humanas"
+          ],
+          "carreras": [
+            "Estudios Literarios",
+            "Filología e Idiomas: Alemán",
+            "Filología e Idiomas: Francés",
+            "Filología e Idiomas: Inglés",
+            "Español y Filología Clásica",
+            "Psicología",
+            "Geografía",
+            "Filosofía",
+            "Historia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1714",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Sede Tumaco en los programas de Ingeniería Ambiental, Ingeniería Agrícola, Ingeniería Agroindustrial, Ingeniería Agronómica o de otro programa académico perteneciente al área de las ciencias naturales o afín.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Tumaco"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Ambiental",
+            "Ingeniería Agrícola",
+            "Ingeniería Agroindustrial",
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "o de otro programa académico perteneciente al área de las ciencias naturales o afín",
+              "texto_original": "o de otro programa académico perteneciente al área de las ciencias naturales o afín."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1713",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Arquitectura.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1712",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN INGENIERÍA CIVIL DE 7° SEMESTRE EN ADELANTE.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "DE 7° SEMESTRE EN ADELANTE",
+              "texto_original": "DE 7° SEMESTRE EN ADELANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1711",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Administración de Empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1710",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN INGENIERÍA QUÍMICA DE 7° SEMESTRE EN ADELANTE.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "DE 7° SEMESTRE EN ADELANTE",
+              "texto_original": "DE 7° SEMESTRE EN ADELANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1709",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de los programas de Ingeniería agronómica o ingeniería agrícola de la sede Palmira",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Palmira"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica",
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1708",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado con conocimiento y experiencia en actividades recreo deportivas y juzgamiento principalmente de baloncesto, voleibol, fútbol y futbol de salón.",
+          "abierto_a_todos": "Estudiante auxiliar de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "conocimiento y experiencia en actividades recreo deportivas y juzgamiento principalmente de baloncesto, voleibol, fútbol y futbol de salón",
+              "texto_original": "con conocimiento y experiencia en actividades recreo deportivas y juzgamiento principalmente de baloncesto, voleibol, fútbol y futbol de salón."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1707",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado en Diseño Gráfico con experiencia en diseño de contenido, manejo y administración de redes sociales para a la División de Actividad Física y Deporte",
+          "abierto_a_todos": "Estudiante auxiliar de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en diseño de contenido, manejo y administración de redes sociales",
+              "texto_original": "con experiencia en diseño de contenido, manejo y administración de redes sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1706",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado en cualquier programa curricular para realizar apoyo de actividades en los programas de la División de Actividad Física y Deporte.",
+          "abierto_a_todos": "cualquier programa curricular",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1705",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado con conocimiento, experiencia e interés en actividades lúdicas y deportivas",
+          "abierto_a_todos": "Estudiante auxiliar de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "conocimiento, experiencia e interés en actividades lúdicas y deportivas",
+              "texto_original": "con conocimiento, experiencia e interés en actividades lúdicas y deportivas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1704",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado en carrera con núcleo de conocimiento en CIENCIAS DE LA SALUD, con el fin de realizar apoyo en las actividades de los programas de la División de Actividad Física y Deporte",
+          "abierto_a_todos": "Estudiante auxiliar de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "carrera con núcleo de conocimiento en CIENCIAS DE LA SALUD",
+              "texto_original": "en carrera con núcleo de conocimiento en CIENCIAS DE LA SALUD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1703",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ciencias, estudiante del programa de Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Ciencias"
+          ],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1702",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1701",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE DOCTORADO EN INGENIERÍA QUÍMICA, MAESTRÍA EN INGENIERÍA QUÍMICA O MAESTRÍA EN INGENIERÍA AMBIENTAL.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Ingeniería Química",
+            "Maestría en Ingeniería Química",
+            "Maestría en Ingeniería Ambiental"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

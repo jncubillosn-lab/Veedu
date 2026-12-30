@@ -1,0 +1,506 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0625",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Doctorado o Maestría en Filosofía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Filosofía",
+            "Maestría en Filosofía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0624",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado adscritos a la Facultad de Ingeniería",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "adscritos a la Facultad de Ingeniería",
+              "texto_original": "adscritos a la Facultad de Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0623",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Facultad de Artes",
+          "abierto_a_todos": "Estudiante activo de pregrado de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0622",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Administración de empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0621",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del programa de Maestría Interdisciplinar en Teatro y Artes Vivas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría Interdisciplinar en Teatro y Artes Vivas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0620",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado de Derecho del Programa PAET – Sede Tumaco",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Tumaco"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa PAET",
+              "texto_original": "Programa PAET"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0619",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0618",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Agronómica. Estudiante de posgrado Maestría en Ciencias Agrarias- Línea Entomología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica",
+            "Maestría en Ciencias Agrarias"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Línea Entomología",
+              "texto_original": "Línea Entomología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0617",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Facultad de Ciencias Agrarias",
+          "abierto_a_todos": "Estudiante activo de pregrado de la Facultad de Ciencias Agrarias",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Agrarias"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0616",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ciencias Agrarias (Maestría) Geomática (Maestría) Desarrollo Rural (Maestría) que se encuentre mínimo en segunda matrícula (anexar reporte de SIA).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrado en Ciencias Agrarias (Maestría)",
+              "texto_original": "posgrado en Ciencias Agrarias (Maestría)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Geomática (Maestría)",
+              "texto_original": "Geomática (Maestría)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Desarrollo Rural (Maestría)",
+              "texto_original": "Desarrollo Rural (Maestría)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que se encuentre mínimo en segunda matrícula",
+              "texto_original": "que se encuentre mínimo en segunda matrícula"
+            },
+            {
+              "tipo": "otro",
+              "valor": "anexar reporte de SIA",
+              "texto_original": "anexar reporte de SIA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0615",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE PREGRADO EN TRABAJO DE GRADO EN ARQUITECTURA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en trabajo de grado",
+              "texto_original": "EN TRABAJO DE GRADO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0614",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de cine y televisión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0613",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa Curricular de Cine y Televisión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0612",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0611",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE MEDICINA, VETERNARIA, ZOOTECNIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "MEDICINA, VETERNARIA, ZOOTECNIA",
+              "texto_original": "MEDICINA, VETERNARIA, ZOOTECNIA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0610",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión Estudiante que haya cursado las siguientes asignaturas: Tecnología del Audiovisual, Cinefotografia I y II, Taller de Producción y Realización V",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado las siguientes asignaturas: Tecnología del Audiovisual, Cinefotografia I y II, Taller de Producción y Realización V",
+              "texto_original": "que haya cursado las siguientes asignaturas: Tecnología del Audiovisual, Cinefotografia I y II, Taller de Producción y Realización V"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0609",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Agrícola, Ingeniería Agronómica, Biología, Geología, Geografía o afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agrícola",
+            "Ingeniería Agronómica",
+            "Biología",
+            "Geología",
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "o afines",
+              "texto_original": "o afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0608",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0607",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante medico de la Maestría en Genética Humana",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Genética Humana"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "medico",
+              "texto_original": "medico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0606",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0605",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Maestría en Educación Artística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Educación Artística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0604",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado (especialización, maestría o doctorado) de la Facultad de Derecho",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "especialización, maestría o doctorado",
+              "texto_original": "(especialización, maestría o doctorado)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0603",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0602",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Ingeniería Civil o Ingeniería Agrícola o Ingeniería de Sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil",
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0601",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Ingeniería, a partir de segundo semestre, con formación de pregrado en Ingeniería Química, Civil o Agrícola.",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "a partir de segundo semestre",
+              "texto_original": "a partir de segundo semestre"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con formación de pregrado en Ingeniería Química, Civil o Agrícola",
+              "texto_original": "con formación de pregrado en Ingeniería Química, Civil o Agrícola"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

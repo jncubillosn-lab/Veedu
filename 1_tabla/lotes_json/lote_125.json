@@ -1,0 +1,567 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1854",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1853",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas de Admisión PAES o PEAMA.",
+          "abierto_a_todos": "Estudiante activo/a de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de Admisión PAES o PEAMA",
+              "texto_original": "de Admisión PAES o PEAMA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1852",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Ciencia y Tecnología de Alimentos en Modalidad Investigación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ciencia y Tecnología de Alimentos en Modalidad Investigación",
+              "texto_original": "Maestría en Ciencia y Tecnología de Alimentos en Modalidad Investigación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1851",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería química o química o farmacia, que haya cursado y aprobado el 50 % o más del plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "química",
+              "texto_original": "química"
+            },
+            {
+              "tipo": "otro",
+              "valor": "farmacia",
+              "texto_original": "farmacia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "el 50 % o más del plan de estudios",
+              "texto_original": "que haya cursado y aprobado el 50 % o más del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1850",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1849",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1848",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en el programa de Ingeniería de Sistemas, matriculado en el semestre II de 2025.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "matriculado en el semestre II de 2025",
+              "texto_original": "matriculado en el semestre II de 2025"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1847",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería civil, agrícola o disciplinas afines.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "agrícola o disciplinas afines",
+              "texto_original": "agrícola o disciplinas afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1846",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1845",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        },
+        {
+          "orden": 2,
+          "texto_original": "1 de Estudios Literarios, 1 de Filología e Idiomas: Alemán, 1 de Filología e Idiomas: Francés, 1 de Filología e Idiomas: Inglés, 1 de Español y Filología Clásica, 1 de Psicología, 1 de Geografía, 1 de Filosofía, 1 de Historia, 1 de Lingüística, 1 de Sociología, 1 de Antropología, 1 de Trabajo Social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología",
+            "Geografía",
+            "Filosofía",
+            "Historia",
+            "Lingüística",
+            "Sociología",
+            "Antropología",
+            "Trabajo Social"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "1",
+              "texto_original": "1 de Estudios Literarios, 1 de Filología e Idiomas: Alemán, 1 de Filología e Idiomas: Francés, 1 de Filología e Idiomas: Inglés, 1 de Español y Filología Clásica, 1 de Psicología, 1 de Geografía, 1 de Filosofía, 1 de Historia, 1 de Lingüística, 1 de Sociología, 1 de Antropología, 1 de Trabajo Social"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudios Literarios",
+              "texto_original": "Estudios Literarios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Filología e Idiomas: Alemán",
+              "texto_original": "Filología e Idiomas: Alemán"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Filología e Idiomas: Francés",
+              "texto_original": "Filología e Idiomas: Francés"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Filología e Idiomas: Inglés",
+              "texto_original": "Filología e Idiomas: Inglés"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Español y Filología Clásica",
+              "texto_original": "Español y Filología Clásica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1844",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de cualquier programa de posgrado de la universidad nacional de Colombia a nivel nacional",
+          "abierto_a_todos": "Ser estudiante activo de cualquier programa de posgrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1843",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado perteneciente a los programas de Filología e Idiomas o Lingüística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Filología e Idiomas",
+              "texto_original": "Filología e Idiomas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1842",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del proyecto curricular de Ingeniería Agrícola o Ingeniería Agronómica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería Agrícola",
+              "texto_original": "Ingeniería Agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1841",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Nutrición y Dietética que haya cursado y aprobado la asignatura Práctica en servicios de alimentación y nutrición.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado y aprobado la asignatura Práctica en servicios de alimentación y nutrición",
+              "texto_original": "que haya cursado y aprobado la asignatura Práctica en servicios de alimentación y nutrición"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1840",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado perteneciente a los programas de Estudios Literarios o Español y Filología Clásica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudios Literarios",
+              "texto_original": "Estudios Literarios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Español y Filología Clásica",
+              "texto_original": "Español y Filología Clásica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1839",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la facultad de Ingeniería o ciencias afines con avance de su plan de estudios superior al 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ciencias afines",
+              "texto_original": "ciencias afines"
+            },
+            {
+              "tipo": "avance",
+              "valor": "superior al 70%",
+              "texto_original": "con avance de su plan de estudios superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1838",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la facultad de Ciencias Humanas con avance de su plan de estudios superior al 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 70%",
+              "texto_original": "con avance de su plan de estudios superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1837",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de cualquier programa de la universidad nacional de Colombia de la sede Bogotá",
+          "abierto_a_todos": "Ser estudiante activo de cualquier programa",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1836",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1835",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1834",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de último semestre de Ingeniería Industrial o administración.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "último semestre",
+              "texto_original": "último semestre"
+            },
+            {
+              "tipo": "otro",
+              "valor": "administración",
+              "texto_original": "administración"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1833",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1832",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa Ingeniería Mecatrónica de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1831",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en Ciencias Agrarias con énfasis en fitopatología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en Ciencias Agrarias",
+              "texto_original": "maestría en Ciencias Agrarias"
+            },
+            {
+              "tipo": "otro",
+              "valor": "énfasis en fitopatología",
+              "texto_original": "énfasis en fitopatología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1830",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en Ciencias Agrarias con énfasis en fitopatología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en Ciencias Agrarias",
+              "texto_original": "maestría en Ciencias Agrarias"
+            },
+            {
+              "tipo": "otro",
+              "valor": "énfasis en fitopatología",
+              "texto_original": "énfasis en fitopatología"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

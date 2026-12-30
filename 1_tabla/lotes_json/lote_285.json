@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0548",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de Ingeniería de Sistemas y Computación",
+              "texto_original": "Estudiante de Pregrado de Ingeniería de Sistemas y Computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0547",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de postgrado (Especialización, Maestría o Doctorado), vinculado activamente a un Grupo de Investigación (anexando certificación actual) de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de postgrado (Especialización, Maestría o Doctorado), vinculado activamente a un Grupo de Investigación (anexando certificación actual) de la Facultad de Derecho, Ciencias Políticas y Sociales",
+              "texto_original": "Estudiante de postgrado (Especialización, Maestría o Doctorado), vinculado activamente a un Grupo de Investigación (anexando certificación actual) de la Facultad de Derecho, Ciencias Políticas y Sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0546",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la Facultad de Medicina",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado de la Facultad de Medicina",
+              "texto_original": "Ser estudiante de pregrado de la Facultad de Medicina"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0545",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Se solicita estudiante con formación en el campo penal, con experiencia en proyectos de investigación y procesos de comunicación oral efectiva.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Se solicita estudiante con formación en el campo penal, con experiencia en proyectos de investigación y procesos de comunicación oral efectiva.",
+              "texto_original": "Se solicita estudiante con formación en el campo penal, con experiencia en proyectos de investigación y procesos de comunicación oral efectiva."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0544",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, con experiencia en el manejo de lenguajes de programación Python y Javascript, preferiblemente con conocimiento en NodeJS y/o ReactJS, análisis y diseño de sistemas de información.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, con experiencia en el manejo de lenguajes de programación Python y Javascript, preferiblemente con conocimiento en NodeJS y/o ReactJS, análisis y diseño de sistemas de información.",
+              "texto_original": "Estudiante de pregrado de Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, con experiencia en el manejo de lenguajes de programación Python y Javascript, preferiblemente con conocimiento en NodeJS y/o ReactJS, análisis y diseño de sistemas de información."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0543",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Contaduría Pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Contaduría Pública",
+              "texto_original": "Estudiante de pregrado en Contaduría Pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0542",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ingeniería - Recursos Hidráulicos de la UNAL y profesional en Ingeniería civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ingeniería - Recursos Hidráulicos de la UNAL y profesional en Ingeniería civil.",
+              "texto_original": "Estudiante de Maestría en Ingeniería - Recursos Hidráulicos de la UNAL y profesional en Ingeniería civil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0541",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ingeniería - Recursos Hidráulicos de la UNAL y profesional en Ingeniería civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ingeniería - Recursos Hidráulicos de la UNAL y profesional en Ingeniería civil.",
+              "texto_original": "Estudiante de Maestría en Ingeniería - Recursos Hidráulicos de la UNAL y profesional en Ingeniería civil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0540",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Título de abogada/o y estudiante de posgrado (especialización, maestría o doctorado) de la Facultad de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Título de abogada/o y estudiante de posgrado (especialización, maestría o doctorado) de la Facultad de Derecho",
+              "texto_original": "Título de abogada/o y estudiante de posgrado (especialización, maestría o doctorado) de la Facultad de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0539",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, con experiencia en el manejo de lenguajes de programación Python y Javascript, preferiblemente con conocimiento en NodeJS y/o ReactJS, análisis y diseño de sistemas de información.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, con experiencia en el manejo de lenguajes de programación Python y Javascript, preferiblemente con conocimiento en NodeJS y/o ReactJS, análisis y diseño de sistemas de información.",
+              "texto_original": "Estudiante de pregrado de Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, con experiencia en el manejo de lenguajes de programación Python y Javascript, preferiblemente con conocimiento en NodeJS y/o ReactJS, análisis y diseño de sistemas de información."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0538",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Agronómica",
+              "texto_original": "Estudiante de pregrado de Ingeniería Agronómica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0537",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener conocimientos en la asignatura MICROECONOMIA III",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener conocimientos en la asignatura MICROECONOMIA III",
+              "texto_original": "Tener conocimientos en la asignatura MICROECONOMIA III"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0536",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del programa Curricular de diseño gráfico o de psicología, de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular del programa Curricular de diseño gráfico o de psicología, de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante regular del programa Curricular de diseño gráfico o de psicología, de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0535",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Especialización en Derecho (Preferiblemente del programa Especialización en Instituciones Jurídico Procesales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Especialización en Derecho (Preferiblemente del programa Especialización en Instituciones Jurídico Procesales",
+              "texto_original": "Estudiante de Especialización en Derecho (Preferiblemente del programa Especialización en Instituciones Jurídico Procesales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0534",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante ingeniería eléctrica",
+              "texto_original": "Estudiante ingeniería eléctrica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0533",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica",
+              "texto_original": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0532",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Diseño Gráfico o Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Diseño Gráfico o Diseño Industrial",
+              "texto_original": "Diseño Gráfico o Diseño Industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0531",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa curricular de ingeniería agrícola o de ingeniería eléctrica o economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del programa curricular de ingeniería agrícola o de ingeniería eléctrica o economía",
+              "texto_original": "Estudiante de pregrado del programa curricular de ingeniería agrícola o de ingeniería eléctrica o economía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0530",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado de la facultad de Artes , con un porcentaje de avance del programa mínimo de 45%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del pregrado de la facultad de Artes , con un porcentaje de avance del programa mínimo de 45%",
+              "texto_original": "Estudiante activo del pregrado de la facultad de Artes , con un porcentaje de avance del programa mínimo de 45%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0529",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser profesional en cualquier área del conocimiento",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser profesional en cualquier área del conocimiento",
+              "texto_original": "Ser profesional en cualquier área del conocimiento"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0528",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Se requiere un estudiante de posgrado con formación de pregrado en economía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Se requiere un estudiante de posgrado con formación de pregrado en economía.",
+              "texto_original": "Se requiere un estudiante de posgrado con formación de pregrado en economía."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0527",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "MAESTRIA EN INGENIERIA INDUSTRIAL",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "MAESTRIA EN INGENIERIA INDUSTRIAL",
+              "texto_original": "MAESTRIA EN INGENIERIA INDUSTRIAL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0526",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Nutrición y Dietética.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Nutrición y Dietética.",
+              "texto_original": "Estudiante de Nutrición y Dietética."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0525",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Industrial",
+              "texto_original": "Estudiante de Ingeniería Industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0524",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Doctorado en Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del Doctorado en Ciencias Económicas",
+              "texto_original": "Estudiante del Doctorado en Ciencias Económicas"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0600",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Ingeniería Agrícola.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0599",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0598",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0597",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado de quinto semestre de la Facultad de Ciencias Económicas de admisión PAES o PEAMA",
+          "abierto_a_todos": "Estudiante activo/a de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de quinto semestre",
+              "texto_original": "de quinto semestre"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de admisión PAES o PEAMA",
+              "texto_original": "de admisión PAES o PEAMA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0596",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Ingeniería Química de la sede Bogotá de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0595",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de PREGRADO en la Facultad de Artes de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de PREGRADO en la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0594",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Matemáticas con al menos 7 semestres cursados.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "al menos 7 semestres cursados",
+              "texto_original": "con al menos 7 semestres cursados"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0593",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ciencias de la Computación con al menos 8 semestres cursados.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "al menos 8 semestres cursados",
+              "texto_original": "con al menos 8 semestres cursados"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0592",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0591",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0590",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0589",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiantes de pregrado de Ciencias Humanas y Artes, con avance superior al 50%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Humanas y Artes",
+              "texto_original": "de Ciencias Humanas y Artes"
+            },
+            {
+              "tipo": "avance",
+              "valor": "superior al 50%",
+              "texto_original": "con avance superior al 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0588",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en fisioterapia o terapia ocupacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Fisioterapia",
+            "Terapia Ocupacional"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0587",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0586",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes del programa de pregrado de Derecho con avance igual o superior del 50%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior del 50%",
+              "texto_original": "con avance igual o superior del 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0585",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de los programas de Ingeniería Civil, Electrónica, Mecatrónica o Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil",
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Electrónica",
+              "texto_original": "Electrónica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Mecatrónica",
+              "texto_original": "Mecatrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0584",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "(i) estudiante de pregrado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0583",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0582",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado de Ciencias Humanas, preferiblemente de Sociología, Antropología o Trabajo Social. 40% Porcentaje de avance en el plan de estudios. Disponibilidad horaria preferible los miércoles 4pm a 8pm y los viernes 7am a 8pm",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de Pregrado de Ciencias Humanas",
+              "texto_original": "de Pregrado de Ciencias Humanas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente de Sociología, Antropología o Trabajo Social",
+              "texto_original": "preferiblemente de Sociología, Antropología o Trabajo Social"
+            },
+            {
+              "tipo": "avance",
+              "valor": "40%",
+              "texto_original": "40% Porcentaje de avance en el plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Disponibilidad horaria preferible los miércoles 4pm a 8pm y los viernes 7am a 8pm",
+              "texto_original": "Disponibilidad horaria preferible los miércoles 4pm a 8pm y los viernes 7am a 8pm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0581",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Facultad de Artes",
+          "abierto_a_todos": "Estudiante activo de pregrado de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0580",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Facultad de Artes",
+          "abierto_a_todos": "Estudiante activo de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0579",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de Administración de empresas, Antropología, Cine y Televisión y de la Carrera de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Antropología",
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de la Carrera de Artes",
+              "texto_original": "de la Carrera de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0578",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de pregrado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0577",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0576",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero (a) Químico (a), estudiante de Maestría en Ciencia y Tecnología de Alimentos - Modalidad Investigación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencia y Tecnología de Alimentos"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero (a) Químico (a)",
+              "texto_original": "Ingeniero (a) Químico (a)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Modalidad Investigación",
+              "texto_original": "Modalidad Investigación"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

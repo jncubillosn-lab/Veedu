@@ -1,0 +1,490 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0200",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo en la Maestría en Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias Agrarias"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0199",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa en Maestría en Medio Ambiente y Desarrollo de la Universidad Nacional de Colombia Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0198",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia UNAL",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0197",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Eléctrica, Electrónica, Mecatrónica ó Sistemas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Sistemas",
+              "texto_original": "Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0196",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de la Facultad de Ciencias con mínimo el 50% de avance en su plan de estudios para apoyar las actividades logísticas, de comunicación y difusión del proyecto FoCo SAE - Fortalecimiento Colectivo del Sistema de Acompañamiento Estudiantil, preferiblemente con experiencia como estudiante auxiliar en actividades relacionadas a la presente convocatoria.",
+          "abierto_a_todos": "Estudiantes de pregrado de la Facultad de Ciencias",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 50% de avance en su plan de estudios",
+              "texto_original": "con mínimo el 50% de avance en su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "para apoyar las actividades logísticas, de comunicación y difusión del proyecto FoCo SAE - Fortalecimiento Colectivo del Sistema de Acompañamiento Estudiantil",
+              "texto_original": "para apoyar las actividades logísticas, de comunicación y difusión del proyecto FoCo SAE - Fortalecimiento Colectivo del Sistema de Acompañamiento Estudiantil"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente con experiencia como estudiante auxiliar en actividades relacionadas a la presente convocatoria",
+              "texto_original": "preferiblemente con experiencia como estudiante auxiliar en actividades relacionadas a la presente convocatoria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0195",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0194",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de ingeniería mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0193",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Doctorado en Salud Pública.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Salud Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0192",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado del programa de nutrición y dietética, enfermería, sociología, trabajo social o antropología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética",
+            "Enfermería",
+            "Sociología",
+            "Trabajo Social",
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0191",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pertenecer a cualquier Programa Curricular de Posgrado de la Facultad de Ingeniería.",
+          "abierto_a_todos": "Pertenecer a cualquier Programa Curricular de Posgrado de la Facultad de Ingeniería",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0190",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería de Sistemas o afín, o en diseño gráfico o afín.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ingeniería de Sistemas o afín",
+              "texto_original": "ingeniería de Sistemas o afín"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0189",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de las Facultades de Medicina y/o de Ciencias Humanas",
+          "abierto_a_todos": "Estudiante de Posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina",
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0188",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0187",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0186",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de alguna de las siguientes áreas de conocimiento: Ingeniería, Ciencias Humanas, Administración de Empresas, Ciencias de la Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería",
+              "texto_original": "Ingeniería"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Humanas",
+              "texto_original": "Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0185",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Español y filología clásica, Filología e idiomas, Estudios literarios o Lingüística de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estudios Literarios",
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Español y filología clásica",
+              "texto_original": "Español y filología clásica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Filología e idiomas",
+              "texto_original": "Filología e idiomas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0184",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de Diseño Gráfico, Diseño Industrial o Artes Plásticas de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial",
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0183",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Bioquímica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Bioquímica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0182",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0181",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de los programas de Trabajo Social, Antropología, Lingüística o Sociología de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social",
+            "Antropología",
+            "Lingüística",
+            "Sociología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0180",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "• Estudiante de Doctorado de programas curriculares de Ciencias Sociales de la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "programas curriculares de Ciencias Sociales",
+              "texto_original": "programas curriculares de Ciencias Sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0179",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante del pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, sede Bogotá, con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 65%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior del 65%",
+              "texto_original": "con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 65%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0178",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría de Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría de Ciencias Agrarias",
+              "texto_original": "Maestría de Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0177",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1-Estudiante activo del pregrado de la carrera en Estudios Literarios de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estudios Literarios"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0176",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Especialización en Animación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Especialización en Animación",
+              "texto_original": "Especialización en Animación"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

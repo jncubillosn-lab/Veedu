@@ -1,0 +1,558 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0975",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa curricular: Estudiante activo adscrito a los programas curriculares de derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa curricular",
+              "texto_original": "Programa curricular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0974",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado en la Facultad de Ciencias Agrarias",
+          "abierto_a_todos": "Estudiantes de Pregrado en la Facultad de Ciencias Agrarias",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Agrarias"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0973",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Derecho perfil investigativo o Maestría en Ambiente y Desarrollo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Derecho",
+            "Maestría en Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "perfil investigativo",
+              "texto_original": "perfil investigativo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0972",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0971",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo con avance mayor a la 8 matricula en la carrera de Derecho Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "avance mayor a la 8 matricula",
+              "texto_original": "con avance mayor a la 8 matricula"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0970",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de administración de empresas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0969",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante activo(a) del programa de Diseño Industrial de la Universidad Nacional de Colombia, sede Bogotá, con un porcentaje de avance (cursado y aprobado) igual o superior al 65% del plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance (cursado y aprobado) igual o superior al 65% del plan de estudios",
+              "texto_original": "con un porcentaje de avance (cursado y aprobado) igual o superior al 65% del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0968",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en sociología, con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación",
+              "texto_original": "con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0967",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE DOCTORADO EN CIENCIAS",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "DOCTORADO EN CIENCIAS",
+              "texto_original": "DOCTORADO EN CIENCIAS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0966",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0965",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante de Ingeniería de Sistemas y Computación con un avance superior al 40% de la carrera. (Historia Académica).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 40% de la carrera",
+              "texto_original": "con un avance superior al 40% de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Historia Académica",
+              "texto_original": "(Historia Académica)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0964",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Que hayan cursado o estén cursando asignaturas relacionadas con estudios sociales de la ciencia, estudios sociales de la tecnología, estudios sociales de la medicina, arte y ciencia, tecnología y sociedad, naturaleza y cultura, entre otras asignaturas afines (aquí está incluida la electiva ofertada por la EEG de Pensamiento Textil)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "asignaturas relacionadas con estudios sociales de la ciencia, estudios sociales de la tecnología, estudios sociales de la medicina, arte y ciencia, tecnología y sociedad, naturaleza y cultura, entre otras asignaturas afines",
+              "texto_original": "Que hayan cursado o estén cursando asignaturas relacionadas con estudios sociales de la ciencia, estudios sociales de la tecnología, estudios sociales de la medicina, arte y ciencia, tecnología y sociedad, naturaleza y cultura, entre otras asignaturas afines"
+            },
+            {
+              "tipo": "otro",
+              "valor": "aquí está incluida la electiva ofertada por la EEG de Pensamiento Textil",
+              "texto_original": "(aquí está incluida la electiva ofertada por la EEG de Pensamiento Textil)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0963",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0962",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Miembro activo del Grupo de Investigación Micelio",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Miembro activo del Grupo de Investigación Micelio",
+              "texto_original": "Miembro activo del Grupo de Investigación Micelio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0961",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero de Sistemas, matriculado en el programa curricular de MATEMÁTICAS",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero de Sistemas",
+              "texto_original": "Ingeniero de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0960",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de últimos semestres de ingeniería civil con interés en el análisis y levantamiento de información de infraestructura física y edificaciones.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de últimos semestres",
+              "texto_original": "de últimos semestres"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "interés en el análisis y levantamiento de información de infraestructura física y edificaciones",
+              "texto_original": "con interés en el análisis y levantamiento de información de infraestructura física y edificaciones"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0959",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Medicina Veterinaria o de Zootecnia quinto semestre en adelante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria",
+            "Zootecnia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "quinto semestre en adelante",
+              "texto_original": "quinto semestre en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0958",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Medicina Veterinaria o de Zootecnia de séptimo semestre en adelante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria",
+            "Zootecnia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "séptimo semestre en adelante",
+              "texto_original": "de séptimo semestre en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0957",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Medicina Veterinaria noveno semestre en adelante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "noveno semestre en adelante",
+              "texto_original": "noveno semestre en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0956",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional vinculada actualmente a la Maestría de Profundización en Psicología Clínica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría de Profundización en Psicología Clínica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional vinculada actualmente",
+              "texto_original": "Profesional vinculada actualmente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0955",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Conocimientos en manejo de sistemas, bases de datos y estadística. Interés en Ciencias de la Salud. Habilidades en interpretación de indicadores, correlación de variables y redacción de propuestas para programas académicos universitarios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "manejo de sistemas, bases de datos y estadística",
+              "texto_original": "Conocimientos en manejo de sistemas, bases de datos y estadística"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Interés en Ciencias de la Salud",
+              "texto_original": "Interés en Ciencias de la Salud"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "interpretación de indicadores, correlación de variables y redacción de propuestas para programas académicos universitarios",
+              "texto_original": "Habilidades en interpretación de indicadores, correlación de variables y redacción de propuestas para programas académicos universitarios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0954",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Estudios Amazónicos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Estudios Amazónicos"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0953",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes con un avance del 70% en en el plan de estudios con interés por el mundo de los museos, el arte y la cultura",
+          "abierto_a_todos": "Estudiante de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "del 70% en el plan de estudios",
+              "texto_original": "con un avance del 70% en en el plan de estudios"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "interés por el mundo de los museos, el arte y la cultura",
+              "texto_original": "con interés por el mundo de los museos, el arte y la cultura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0952",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Cine y Televisión con un avance del 70% del plan de estudio con interés por el mundo de los museos, el arte y la cultura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "del 70% del plan de estudio",
+              "texto_original": "con un avance del 70% del plan de estudio"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "interés por el mundo de los museos, el arte y la cultura",
+              "texto_original": "con interés por el mundo de los museos, el arte y la cultura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0951",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Industrial o Diseño Gráfico con un avance del 70% del plan de estudio con interés por el mundo de los museos, el arte y la cultura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial",
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "del 70% del plan de estudio",
+              "texto_original": "con un avance del 70% del plan de estudio"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "interés por el mundo de los museos, el arte y la cultura",
+              "texto_original": "con interés por el mundo de los museos, el arte y la cultura"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

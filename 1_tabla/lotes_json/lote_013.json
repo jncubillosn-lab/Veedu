@@ -1,0 +1,71 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C2150", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado del Área Curricular de Farmacia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Área Curricular de Farmacia", "texto_original": "Área Curricular de Farmacia"}]}]},
+    {"numero": "2026-C2149", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de los posgrados del Área Curricular de Farmacia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Área Curricular de Farmacia", "texto_original": "Área Curricular de Farmacia"}]}]},
+    {"numero": "2026-C2148", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de los posgrados del Área Curricular de Farmacia con formación de pregrado como: Químico farmacéutico, químico o ingeniero químico", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Área Curricular de Farmacia", "texto_original": "Área Curricular de Farmacia"},
+        {"tipo": "otro", "valor": "formación de pregrado como: Químico farmacéutico, químico o ingeniero químico", "texto_original": "con formación de pregrado como: Químico farmacéutico, químico o ingeniero químico"}]}]},
+    {"numero": "2026-C2147", "perfiles": [
+      {"orden": 1, "texto_original": "Área de formación o programa curricular= Química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Química"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Área de formación o programa curricular", "texto_original": "Área de formación o programa curricular="}]}]},
+    {"numero": "2026-C2146", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante Programa curricular Ingeniería mecatrónica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Mecatrónica"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Programa curricular", "texto_original": "Programa curricular"}]}]},
+    {"numero": "2026-C2145", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante de pregrado de Estudios Literarios, Lingüística y español y Filología Clásica de la Universidad Nacional de Colombia, sede Bogotá.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Estudios Literarios", "Lingüística y español", "Filología Clásica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2144", "perfiles": [
+      {"orden": 1, "texto_original": "Geología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2143", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humanas"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2142", "perfiles": [
+      {"orden": 1, "texto_original": "Ingeniería Agrícola", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agrícola"], "datos_adicionales": []}]},
+    {"numero": "2026-C2141", "perfiles": [
+      {"orden": 1, "texto_original": "Título de Pregrado en Ingeniería.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Título de Pregrado en Ingeniería", "texto_original": "Título de Pregrado en Ingeniería."}]}]},
+    {"numero": "2026-C2140", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa académico de Ingeniería Electrónica de últimos semestres.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Electrónica"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "de últimos semestres", "texto_original": "de últimos semestres"}]}]},
+    {"numero": "2026-C2139", "perfiles": [
+      {"orden": 1, "texto_original": "Profesional de algún pregrado de Ciencias Humanas, con experiencia en la coordinación de Cátedras similares y que preferiblemente sea estudiante de la Maestría en Educación de la Universidad Nacional o tenga estudios de Maestría en áreas relacionadas con investigación de nuevas pedagogías.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Profesional de algún pregrado de Ciencias Humanas", "texto_original": "Profesional de algún pregrado de Ciencias Humanas"},
+        {"tipo": "habilidad", "valor": "experiencia en la coordinación de Cátedras similares", "texto_original": "con experiencia en la coordinación de Cátedras similares"},
+        {"tipo": "otro", "valor": "preferiblemente sea estudiante de la Maestría en Educación", "texto_original": "preferiblemente sea estudiante de la Maestría en Educación de la Universidad Nacional"},
+        {"tipo": "otro", "valor": "tenga estudios de Maestría en áreas relacionadas con investigación de nuevas pedagogías", "texto_original": "tenga estudios de Maestría en áreas relacionadas con investigación de nuevas pedagogías."}]}]},
+    {"numero": "2026-C2138", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Filología e idiomas - Inglés", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filología e idiomas - Inglés"], "datos_adicionales": []}]},
+    {"numero": "2026-C2137", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Facultad de Artes - carrera Artes Platicas", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes"], "carreras": ["Artes Platicas"], "datos_adicionales": []}]},
+    {"numero": "2026-C2136", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Enfermería con PAPA igual o superior a 3,0, con porcentaje de avance de carrera igual o superior al 80%, que tenga experiencia demostrada en educación a cuidadores familiares de personas con cáncer.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Enfermería"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "PAPA igual o superior a 3,0", "texto_original": "con PAPA igual o superior a 3,0"},
+        {"tipo": "avance", "valor": "porcentaje de avance de carrera igual o superior al 80%", "texto_original": "con porcentaje de avance de carrera igual o superior al 80%"},
+        {"tipo": "habilidad", "valor": "experiencia demostrada en educación a cuidadores familiares de personas con cáncer", "texto_original": "que tenga experiencia demostrada en educación a cuidadores familiares de personas con cáncer."}]}]},
+    {"numero": "2026-C2135", "perfiles": [
+      {"orden": 1, "texto_original": "(i) Estudiante de pregrado en Derecho.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho"], "datos_adicionales": []}]},
+    {"numero": "2026-C2134", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la carrera de biología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Biología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2133", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Zootecnia de sexto semestre en adelante", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Zootecnia"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "de sexto semestre en adelante", "texto_original": "de sexto semestre en adelante"}]}]},
+    {"numero": "2026-C2132", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa de arquitectura", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Arquitectura"], "datos_adicionales": []}]},
+    {"numero": "2026-C2131", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del programa curricular de Ingeniería Agronómica .", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2130", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de pregrado en ciencias o ingeniería", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "ciencias o ingeniería", "texto_original": "en ciencias o ingeniería"}]}]},
+    {"numero": "2026-C2129", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del programa curricular de Ingeniería Agronómic.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agronómic"], "datos_adicionales": []}]},
+    {"numero": "2026-C2128", "perfiles": [
+      {"orden": 1, "texto_original": "Ingeniería Agronómica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2127", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del programa curricular de Ingeniería Agronómica de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2126", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa de Geología.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geología"], "datos_adicionales": []}]}
+  ]
+}

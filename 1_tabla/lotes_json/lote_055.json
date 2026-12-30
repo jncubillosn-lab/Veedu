@@ -1,0 +1,496 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C1100",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia - Facultad de Ciencias Humanas de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1099",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Ciencias Económicas o ingeniería industrial - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Pregrado en Ciencias Económicas",
+              "texto_original": "Pregrado en Ciencias Económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1098",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo(a) de Maestría en Ingeniería Química enfoque investigación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "enfoque investigación",
+              "texto_original": "enfoque investigación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1097",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Doctorado en Salud Pública.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Salud Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1096",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de historia con un porcentaje de avance superior al 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance superior al 70%",
+              "texto_original": "con un porcentaje de avance superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1095",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de geografía con un porcentaje de avance superior al 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance superior al 70%",
+              "texto_original": "con un porcentaje de avance superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1094",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de antropología con un porcentaje de avance superior al 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance superior al 70%",
+              "texto_original": "con un porcentaje de avance superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1093",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Artes Plásticas de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1092",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1091",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 85% del plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como mínimo el 85% del plan de estudios",
+              "texto_original": "que haya cursado y aprobado como mínimo el 85% del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1090",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado perteneciente a los programas de Lingüística o Español y Filología Clásica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística",
+            "Español y Filología Clásica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1089",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Ingeniería",
+          "abierto_a_todos": "Estudiante de la Facultad de Ingeniería",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1088",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo con avance mayor al 70% en la carrera de Derecho Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor al 70% en la carrera",
+              "texto_original": "con avance mayor al 70% en la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1087",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias Económicas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1086",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa académico de Maestría en Ingeniería - Transporte",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería - Transporte"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1085",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante sordo/a usuario/a de la Lengua de Señas Colombiana (LSC).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante sordo/a usuario/a de la Lengua de Señas Colombiana (LSC)",
+              "texto_original": "Ser estudiante sordo/a usuario/a de la Lengua de Señas Colombiana (LSC)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1084",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de programas de pregrado de la Facultad de Ingeniería, con un avance igual o superior al 70% de su programa académico.",
+          "abierto_a_todos": "Estudiante de programas de pregrado de la Facultad de Ingeniería",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 70% de su programa académico",
+              "texto_original": "con un avance igual o superior al 70% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1083",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "INGENIERO QUÍMICO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "INGENIERO QUÍMICO",
+              "texto_original": "INGENIERO QUÍMICO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1082",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Haber cursado mínimo el 20 % de avance de un pregrado en Ingeniería Industrial de la Universidad Nacional de Colombia - Tener habilidades de comunicación efectiva y orientada al servicio.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 20 % de avance de un pregrado",
+              "texto_original": "Haber cursado mínimo el 20 % de avance de un pregrado"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades de comunicación efectiva y orientada al servicio",
+              "texto_original": "Tener habilidades de comunicación efectiva y orientada al servicio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1081",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en arquitectura, estudiante de la maestría en Conservación del Patrimonio Cultural Inmueble",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Conservación del Patrimonio Cultural Inmueble"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en arquitectura",
+              "texto_original": "Profesional en arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1080",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Abogado con tarjeta profesional.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Abogado con tarjeta profesional",
+              "texto_original": "Abogado con tarjeta profesional."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1079",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Doctorado en Ciencias Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Ciencias Biología",
+              "texto_original": "Doctorado en Ciencias Biología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1078",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Biología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1077",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Biología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1076",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de PREGRADO activo de la Universidad Nacional de Colombia. con un avance igual o superior al 40% de su programa académico",
+          "abierto_a_todos": "Tener la calidad de estudiante de PREGRADO activo de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 40% de su programa académico",
+              "texto_original": "con un avance igual o superior al 40% de su programa académico"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

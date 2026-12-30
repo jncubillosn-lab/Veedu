@@ -1,0 +1,765 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C2029",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la facultad de Ingeniería Agrícola sede Bogotá de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería Agrícola",
+              "texto_original": "Ingeniería Agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2028",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa Curicular: Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2027",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Cine y Televisión",
+              "texto_original": "Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2026",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ciencias Agrarias en la Facultad de Ciencias Agrarias, Línea Entomología; que haya aprobado el curso de Entomología de pregrado y aprobado los cursos de posgrado Taxonomía de Insectos, Morfología de Insectos y Acarología por encima de 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Agrarias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ciencias Agrarias",
+              "texto_original": "Maestría en Ciencias Agrarias"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Línea Entomología",
+              "texto_original": "Línea Entomología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya aprobado el curso de Entomología de pregrado y aprobado los cursos de posgrado Taxonomía de Insectos, Morfología de Insectos y Acarología por encima de 4.0",
+              "texto_original": "que haya aprobado el curso de Entomología de pregrado y aprobado los cursos de posgrado Taxonomía de Insectos, Morfología de Insectos y Acarología por encima de 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2025",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2024",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Ser estudiante activo de un posgrado impartido en la sede Bogotá 2. Contar con pregrado en Trabajo Social o Psicología 3. Tener disponibilidad 8:00 a.m. a 5:00 p.m. de lunes a sábado 4. Conocimiento en el manejo de la suite de office, diferentes herramientas. 5. Con disponibilidad de 15 horas semanales de lunes a sábado.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social",
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de un posgrado impartido en la sede Bogotá",
+              "texto_original": "Ser estudiante activo de un posgrado impartido en la sede Bogotá"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener disponibilidad 8:00 a.m. a 5:00 p.m. de lunes a sábado",
+              "texto_original": "Tener disponibilidad 8:00 a.m. a 5:00 p.m. de lunes a sábado"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Conocimiento en el manejo de la suite de office, diferentes herramientas",
+              "texto_original": "Conocimiento en el manejo de la suite de office, diferentes herramientas."
+            },
+            {
+              "tipo": "otro",
+              "valor": "Con disponibilidad de 15 horas semanales de lunes a sábado",
+              "texto_original": "Con disponibilidad de 15 horas semanales de lunes a sábado."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2023",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Medicina Veterinaria, zootecnia o biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria",
+            "Zootecnia",
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2022",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de primer semestre de la maestría en ciencias farmacología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "primer semestre",
+              "texto_original": "primer semestre"
+            },
+            {
+              "tipo": "otro",
+              "valor": "maestría en ciencias farmacología",
+              "texto_original": "maestría en ciencias farmacología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2021",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Farmacia, con avance de carrera de mínimo 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Farmacia",
+              "texto_original": "Farmacia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo 60%",
+              "texto_original": "con avance de carrera de mínimo 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2020",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de alguno de los programas curriculares de la Facultad de Ciencias Económicas con un P.A.P.A. igual o superior a 4.0 y que tenga mínimo el 50% de avance en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "alguno de los programas curriculares",
+              "texto_original": "alguno de los programas curriculares"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con un P.A.P.A. igual o superior a 4.0",
+              "texto_original": "con un P.A.P.A. igual o superior a 4.0"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 50%",
+              "texto_original": "que tenga mínimo el 50% de avance en el plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2019",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier programa de la facultad de ingeniería con un avance igual o superior al 70% de su programa.",
+          "abierto_a_todos": "Estudiante de pregrado de cualquier programa",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 70%",
+              "texto_original": "con un avance igual o superior al 70% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2018",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener un Promedio Aritmético Ponderado Acumulado- P.A.P.A Igual o superior a 3.5",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Promedio Aritmético Ponderado Acumulado- P.A.P.A Igual o superior a 3.5",
+              "texto_original": "Promedio Aritmético Ponderado Acumulado- P.A.P.A Igual o superior a 3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2017",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Sede Bogotá de programas como: Ciencias de la Computación, Diseño Industrial e Ingeniería de Sistemas y Computación. O estudiante de la Sede Medellín de programas como: Ciencias de la Computación e Ingeniería de Sistemas e Informática.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá",
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial",
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias de la Computación",
+              "texto_original": "Ciencias de la Computación"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas e Informática",
+              "texto_original": "Ingeniería de Sistemas e Informática"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2016",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Medio Ambiente y Desarrollo que esté cursando o que haya aprobado la asignatura Ecología y Ambiente (Cód. 2019514).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Medio Ambiente y Desarrollo",
+              "texto_original": "Maestría en Medio Ambiente y Desarrollo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que esté cursando o que haya aprobado la asignatura Ecología y Ambiente (Cód. 2019514)",
+              "texto_original": "que esté cursando o que haya aprobado la asignatura Ecología y Ambiente (Cód. 2019514)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2015",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Medio Ambiente y Desarrollo que haya cursado y aprobado la asignatura Economía Ecológica y de preferencia, las demás asignaturas de la línea de investigación en Economía, Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Medio Ambiente y Desarrollo",
+              "texto_original": "Maestría en Medio Ambiente y Desarrollo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado y aprobado la asignatura Economía Ecológica",
+              "texto_original": "que haya cursado y aprobado la asignatura Economía Ecológica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de preferencia, las demás asignaturas de la línea de investigación en Economía, Ambiente y Desarrollo",
+              "texto_original": "de preferencia, las demás asignaturas de la línea de investigación en Economía, Ambiente y Desarrollo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2014",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las 11 facultades de la Sede Bogotá.",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de las 11 facultades",
+              "texto_original": "de las 11 facultades"
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "texto_original": "Disponibilidad de 12 horas semanales para la realización de las actividades de forma presencial durante el periodo académico de la siguiente manera: 3 horas todos los martes de 9 a.m. a 12 m. para reuniones presenciales de equipo. Contar con flexibilidad horaria para el cumplimiento de las 9 horas restantes en franjas de la mañana o tarde.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Disponibilidad de 12 horas semanales para la realización de las actividades de forma presencial durante el periodo académico",
+              "texto_original": "Disponibilidad de 12 horas semanales para la realización de las actividades de forma presencial durante el periodo académico"
+            },
+            {
+              "tipo": "otro",
+              "valor": "3 horas todos los martes de 9 a.m. a 12 m. para reuniones presenciales de equipo",
+              "texto_original": "3 horas todos los martes de 9 a.m. a 12 m. para reuniones presenciales de equipo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Contar con flexibilidad horaria para el cumplimiento de las 9 horas restantes en franjas de la mañana o tarde",
+              "texto_original": "Contar con flexibilidad horaria para el cumplimiento de las 9 horas restantes en franjas de la mañana o tarde"
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "texto_original": "Habilidades y capacidad para empatizar e identificar necesidades de acompañamiento académico en las trayectorias diversas de otros estudiantes de la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "Habilidades y capacidad para empatizar e identificar necesidades de acompañamiento académico",
+              "texto_original": "Habilidades y capacidad para empatizar e identificar necesidades de acompañamiento académico en las trayectorias diversas de otros estudiantes de la Sede Bogotá."
+            }
+          ]
+        },
+        {
+          "orden": 4,
+          "texto_original": "Disposición para el aprendizaje, trabajo en equipo, aprender con otros, apertura frente al error y autonomía en la toma de decisiones en contextos colaborativos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "Disposición para el aprendizaje, trabajo en equipo, aprender con otros, apertura frente al error y autonomía en la toma de decisiones en contextos colaborativos",
+              "texto_original": "Disposición para el aprendizaje, trabajo en equipo, aprender con otros, apertura frente al error y autonomía en la toma de decisiones en contextos colaborativos."
+            }
+          ]
+        },
+        {
+          "orden": 5,
+          "texto_original": "Puntualidad y responsabilidad en el cumplimiento de los horarios y compromisos adquiridos con el proyecto y la Universidad.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Puntualidad y responsabilidad en el cumplimiento de los horarios y compromisos adquiridos con el proyecto y la Universidad",
+              "texto_original": "Puntualidad y responsabilidad en el cumplimiento de los horarios y compromisos adquiridos con el proyecto y la Universidad."
+            }
+          ]
+        },
+        {
+          "orden": 6,
+          "texto_original": "Experiencia previa en acompañamiento académico estudiantil o interés en investigación, procesos de inclusión educativa, diversidad académica y aprendizaje colectivo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "Experiencia previa en acompañamiento académico estudiantil o interés en investigación, procesos de inclusión educativa, diversidad académica y aprendizaje colectivo",
+              "texto_original": "Experiencia previa en acompañamiento académico estudiantil o interés en investigación, procesos de inclusión educativa, diversidad académica y aprendizaje colectivo."
+            }
+          ]
+        },
+        {
+          "orden": 7,
+          "texto_original": "Habilidades para la comunicación verbal y no verbal con públicos diversos y manejo de grupos grandes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "Habilidades para la comunicación verbal y no verbal con públicos diversos y manejo de grupos grandes",
+              "texto_original": "Habilidades para la comunicación verbal y no verbal con públicos diversos y manejo de grupos grandes."
+            }
+          ]
+        },
+        {
+          "orden": 8,
+          "texto_original": "Competencias en el manejo de herramientas ofimáticas (procesadores de texto, hojas de cálculo, presentaciones) y capacidad de redacción de contenidos escritos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "Competencias en el manejo de herramientas ofimáticas (procesadores de texto, hojas de cálculo, presentaciones) y capacidad de redacción de contenidos escritos",
+              "texto_original": "Competencias en el manejo de herramientas ofimáticas (procesadores de texto, hojas de cálculo, presentaciones) y capacidad de redacción de contenidos escritos."
+            }
+          ]
+        },
+        {
+          "orden": 9,
+          "texto_original": "Conocimiento de la normativa institucional: Acuerdo 028 de 2010.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Acuerdo 028 de 2010",
+              "texto_original": "Acuerdo 028 de 2010"
+            }
+          ]
+        },
+        {
+          "orden": 10,
+          "texto_original": "Por el cual se reglamenta el Sistema de Acompañamiento Estudiantil en la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Sistema de Acompañamiento Estudiantil",
+              "texto_original": "Sistema de Acompañamiento Estudiantil"
+            }
+          ]
+        },
+        {
+          "orden": 11,
+          "texto_original": "Por el cual se adopta el Estatuto Estudiantil de la Universidad Nacional de Colombia en sus disposiciones de Bienestar y Convivencia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Acuerdo 044 de 2009",
+              "texto_original": "Acuerdo 044 de 2009"
+            }
+          ]
+        },
+        {
+          "orden": 12,
+          "texto_original": "Resolución 11 de 2018 de Rectoría",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Resolución 11 de 2018 de Rectoría",
+              "texto_original": "Resolución 11 de 2018 de Rectoría"
+            }
+          ]
+        },
+        {
+          "orden": 13,
+          "texto_original": "Por la cual se adopta el Compromiso Ético de la Universidad Nacional de Colombia y se establecen directrices para su implementación y seguimiento",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Compromiso Ético de la Universidad Nacional de Colombia",
+              "texto_original": "Por la cual se adopta el Compromiso Ético de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2013",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2012",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Administración de Empresas, Contaduría Pública o Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2011",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ciencias Agrarias",
+              "texto_original": "Maestría en Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2010",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniria Agronomica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniria Agronomica",
+              "texto_original": "Ingeniria Agronomica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2009",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de pregrado de ingeniería química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2008",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier programa de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 50% de su programa",
+          "abierto_a_todos": "Estudiante de pregrado de cualquier programa",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 50%",
+              "texto_original": "con un avance igual o superior al 50% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2007",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2006",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Doctorado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Geografía",
+              "texto_original": "Doctorado en Geografía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2005",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de primer semestre del posgrado de la maestría en Administración de Empresas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "primer semestre",
+              "texto_original": "primer semestre"
+            },
+            {
+              "tipo": "otro",
+              "valor": "maestría en Administración de Empresas",
+              "texto_original": "maestría en Administración de Empresas"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,528 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C2329",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Políticas Públicas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Políticas Públicas",
+              "texto_original": "Maestría en Políticas Públicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2328",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Derecho de la Facultad de Derecho, Ciencias Políticas y Sociales que, o de otras Facultades en la modalidad de doble titulación cuyo primer Programa haya sido de Derecho. Conocimiento de la malla curricular de pregrado en Derecho, así como de la normativa general de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "o de otras Facultades en la modalidad de doble titulación cuyo primer Programa haya sido de Derecho",
+              "texto_original": "o de otras Facultades en la modalidad de doble titulación cuyo primer Programa haya sido de Derecho"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento de la malla curricular de pregrado en Derecho, así como de la normativa general de la Universidad Nacional de Colombia",
+              "texto_original": "Conocimiento de la malla curricular de pregrado en Derecho, así como de la normativa general de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2327",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería en sistemas o afín al desarrollo de software",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ingeniería en sistemas o afín al desarrollo de software",
+              "texto_original": "ingeniería en sistemas o afín al desarrollo de software"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2326",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado la Universidad Nacional de Colombia, de cualquier ingeniería. Con habilidades técnicas y blandas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de cualquier ingeniería",
+              "texto_original": "de cualquier ingeniería"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades técnicas y blandas",
+              "texto_original": "Con habilidades técnicas y blandas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2325",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de ingeniería mecánica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2324",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2323",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2322",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Facultad de Medicina Veterinaria y de Zootecnia que se encuentre matriculado en el periodo 2025-2s",
+          "abierto_a_todos": "Estudiante de Posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina Veterinaria y de Zootecnia"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que se encuentre matriculado en el periodo 2025-2s",
+              "texto_original": "que se encuentre matriculado en el periodo 2025-2s"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2321",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ciencias Agrarias",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en Ciencias Agrarias",
+              "texto_original": "en Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2320",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería electrónica con un porcentaje de avance mayor al 90%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor al 90%",
+              "texto_original": "con un porcentaje de avance mayor al 90%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2319",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría o Doctorado de la Facultad de Derecho, Ciencias Políticas y Sociales.",
+          "abierto_a_todos": "Estudiante de Maestría o Doctorado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2318",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Humanas",
+              "texto_original": "Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2317",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Vincular un (1) estudiante de pregrado en Diseño Industrial de la Universidad Nacional de Colombia, para apoyar las actividades del Comité Editorial de la Revista Acta Odontológica Colombiana.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "un (1) estudiante",
+              "texto_original": "un (1) estudiante"
+            },
+            {
+              "tipo": "otro",
+              "valor": "para apoyar las actividades del Comité Editorial de la Revista Acta Odontológica Colombiana",
+              "texto_original": "para apoyar las actividades del Comité Editorial de la Revista Acta Odontológica Colombiana"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2316",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de facultad de ingeniería o ciencias económicas, con avance de carrera superior al 65%,",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería",
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 65%",
+              "texto_original": "con avance de carrera superior al 65%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2315",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ultimo semestre de la Maestria en Diseño Urbano",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de ultimo semestre",
+              "texto_original": "de ultimo semestre"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestria en Diseño Urbano",
+              "texto_original": "Maestria en Diseño Urbano"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2314",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de doctorado en CIENCIAS FARMACÉUTICAS",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "doctorado en CIENCIAS FARMACÉUTICAS",
+              "texto_original": "doctorado en CIENCIAS FARMACÉUTICAS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2313",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Vincular un (1) estudiante de pregrado de la de la Facultad de Odontología de la Universidad Nacional de Colombia, para apoyar las actividades del Comité Editorial de la Revista Acta Odontológica Colombiana.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Odontología"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "un (1) estudiante",
+              "texto_original": "un (1) estudiante"
+            },
+            {
+              "tipo": "otro",
+              "valor": "para apoyar las actividades del Comité Editorial de la Revista Acta Odontológica Colombiana",
+              "texto_original": "para apoyar las actividades del Comité Editorial de la Revista Acta Odontológica Colombiana"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2312",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría de Economía o Estadística, o Matemáticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría de Economía o Estadística, o Matemáticas",
+              "texto_original": "Maestría de Economía o Estadística, o Matemáticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2311",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2310",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Medio Ambiente y Desarrollo que haya cursado y aprobado la asignatura de gestión ambiental o Estudiante de la Especialización en Turismo, Ambiente y Territorio que haya cursado y aprobado la asignatura de Turismo y Ambiente.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado y aprobado la asignatura de gestión ambiental",
+              "texto_original": "que haya cursado y aprobado la asignatura de gestión ambiental"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Especialización en Turismo, Ambiente y Territorio que haya cursado y aprobado la asignatura de Turismo y Ambiente",
+              "texto_original": "Especialización en Turismo, Ambiente y Territorio que haya cursado y aprobado la asignatura de Turismo y Ambiente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2309",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes activos de programas de Doctorado en Ciencias Humanas y Sociales - 20% Porcentaje de avance en el plan de estudios",
+          "abierto_a_todos": "Estudiantes activos de programas de Doctorado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en Ciencias Humanas y Sociales",
+              "texto_original": "en Ciencias Humanas y Sociales"
+            },
+            {
+              "tipo": "avance",
+              "valor": "20%",
+              "texto_original": "20% Porcentaje de avance en el plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2308",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes activos del programa de Doctorado de la facultad de ciencias humanas - 20% Porcentaje de avance en el plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "20%",
+              "texto_original": "20% Porcentaje de avance en el plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2307",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de carrera de Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2306",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica ó Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2305",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica ó Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

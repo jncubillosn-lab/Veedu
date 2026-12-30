@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0948",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en Derecho de la Facultad de Derecho, Ciencias Políticas y Sociales. Avance mínimo de la carrera del 60%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado en Derecho de la Facultad de Derecho, Ciencias Políticas y Sociales. Avance mínimo de la carrera del 60%.",
+              "texto_original": "Estudiante activo de pregrado en Derecho de la Facultad de Derecho, Ciencias Políticas y Sociales. Avance mínimo de la carrera del 60%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0947",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Posgrado en Estudios Literarios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Posgrado en Estudios Literarios",
+              "texto_original": "Posgrado en Estudios Literarios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0946",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de Administración de Empresas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de Administración de Empresas.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de Administración de Empresas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0945",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de Administración de Empresas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de Administración de Empresas.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de Administración de Empresas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0944",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ingeniería - Geotecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ingeniería - Geotecnia",
+              "texto_original": "Estudiante de Maestría en Ingeniería - Geotecnia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0943",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ciencias Económicas",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0942",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de la Facultad de Artes o Ciencias Humanas, haber cursado el 80% de las materias, con un Promedio Aritmético Ponderado Acumulado –P.A.P.A. igual o superior a 4.5 preferiblemente.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia de la Facultad de Artes o Ciencias Humanas, haber cursado el 80% de las materias, con un Promedio Aritmético Ponderado Acumulado –P.A.P.A. igual o superior a 4.5 preferiblemente.",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de la Facultad de Artes o Ciencias Humanas, haber cursado el 80% de las materias, con un Promedio Aritmético Ponderado Acumulado –P.A.P.A. igual o superior a 4.5 preferiblemente."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0941",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de los programas de Ciencias de la Universidad Nacional de Colombia en la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de los programas de Ciencias de la Universidad Nacional de Colombia en la Sede Bogotá.",
+              "texto_original": "Estudiante de pregrado de los programas de Ciencias de la Universidad Nacional de Colombia en la Sede Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0940",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Agrícola o Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Agrícola o Civil",
+              "texto_original": "Estudiante de pregrado de Ingeniería Agrícola o Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0939",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ciencias Agrarias",
+              "texto_original": "Estudiante de Maestría en Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0938",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "TENER LA CALIDAD DE ESTUDIANTE DE POSGRADO DE LA FACULTAD DE DERECHO DE LA UNIVERSIDAD NACIONAL DE COLOMBIA.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "TENER LA CALIDAD DE ESTUDIANTE DE POSGRADO DE LA FACULTAD DE DERECHO DE LA UNIVERSIDAD NACIONAL DE COLOMBIA.",
+              "texto_original": "TENER LA CALIDAD DE ESTUDIANTE DE POSGRADO DE LA FACULTAD DE DERECHO DE LA UNIVERSIDAD NACIONAL DE COLOMBIA."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0937",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado. Haber cursado y aprobado la asignatura “Programación de Computadores”.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado. Haber cursado y aprobado la asignatura “Programación de Computadores”.",
+              "texto_original": "Estudiante de pregrado. Haber cursado y aprobado la asignatura “Programación de Computadores”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0936",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Maestría en Ingeniería - Transporte de la Universidad Nacional de Colombia – Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de la Maestría en Ingeniería - Transporte de la Universidad Nacional de Colombia – Sede Bogotá.",
+              "texto_original": "Tener la calidad de estudiante de la Maestría en Ingeniería - Transporte de la Universidad Nacional de Colombia – Sede Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0935",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado de la Sede Bogotá, con un avance académico en el programa mayor al 60% y con disponibilidad de tiempo para una misma jornada durante toda la semana incluidos algunos fines de semana según programación (horarios requeridos: de 08:00 a 12:00 o de 13:00 a 17:00 horas).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Pregrado de la Sede Bogotá, con un avance académico en el programa mayor al 60% y con disponibilidad de tiempo para una misma jornada durante toda la semana incluidos algunos fines de semana según programación (horarios requeridos: de 08:00 a 12:00 o de 13:00 a 17:00 horas).",
+              "texto_original": "Estudiantes de Pregrado de la Sede Bogotá, con un avance académico en el programa mayor al 60% y con disponibilidad de tiempo para una misma jornada durante toda la semana incluidos algunos fines de semana según programación (horarios requeridos: de 08:00 a 12:00 o de 13:00 a 17:00 horas)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0934",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería de sistemas, ciencias de la computación, física, matemáticas o estadística.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ingeniería de sistemas, ciencias de la computación, física, matemáticas o estadística.",
+              "texto_original": "Estudiante de pregrado en ingeniería de sistemas, ciencias de la computación, física, matemáticas o estadística."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0933",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos.",
+              "texto_original": "Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0932",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos.",
+              "texto_original": "Estudiantes con experiencia en custodia de exámenes de admisión presenciales realizados por la División de Registro o experiencia en eventos logísticos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0931",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Salud y Producción Animal con formación de pregrado en Zootecnia o Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Salud y Producción Animal con formación de pregrado en Zootecnia o Medicina Veterinaria",
+              "texto_original": "Estudiante de Maestría en Salud y Producción Animal con formación de pregrado en Zootecnia o Medicina Veterinaria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0930",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de maestría en antropología, estudios literarios, filosofía, lingüística, historia, psicología, sociología, estudios culturales (perfil investigación) y con formación académica en pregrado de antropología o ciencias humanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de maestría en antropología, estudios literarios, filosofía, lingüística, historia, psicología, sociología, estudios culturales (perfil investigación) y con formación académica en pregrado de antropología o ciencias humanas.",
+              "texto_original": "Estudiante de posgrado de maestría en antropología, estudios literarios, filosofía, lingüística, historia, psicología, sociología, estudios culturales (perfil investigación) y con formación académica en pregrado de antropología o ciencias humanas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0929",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Economista realizando maestría en ciencias económicas, administración o estudios políticos (perfil investigación)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Economista realizando maestría en ciencias económicas, administración o estudios políticos (perfil investigación)",
+              "texto_original": "Economista realizando maestría en ciencias económicas, administración o estudios políticos (perfil investigación)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0928",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del Departamento de Historia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del Departamento de Historia.",
+              "texto_original": "Estudiante activo del Departamento de Historia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0927",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser profesional de núcleo básico en Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser profesional de núcleo básico en Zootecnia",
+              "texto_original": "Ser profesional de núcleo básico en Zootecnia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0926",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Gobierno Urbano.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Maestría en Gobierno Urbano.",
+              "texto_original": "Estudiante de la Maestría en Gobierno Urbano."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0925",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Especialización en Tránsito, Diseño y Seguridad Vial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Especialización en Tránsito, Diseño y Seguridad Vial.",
+              "texto_original": "Estudiante de la Especialización en Tránsito, Diseño y Seguridad Vial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0924",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Ingeniería - Transporte, con estudios en Diseño Industrial con énfasis en movilidad y transporte.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Maestría en Ingeniería - Transporte, con estudios en Diseño Industrial con énfasis en movilidad y transporte.",
+              "texto_original": "Estudiante de la Maestría en Ingeniería - Transporte, con estudios en Diseño Industrial con énfasis en movilidad y transporte."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

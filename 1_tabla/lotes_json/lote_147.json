@@ -1,0 +1,507 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1303",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la Maestría o el Doctorado en Psicología Plan Investigación con un P.A.P.A. igual o superior a 4.0.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría o el Doctorado en Psicología Plan Investigación",
+              "texto_original": "Estudiantes de la Maestría o el Doctorado en Psicología Plan Investigación"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. igual o superior a 4.0",
+              "texto_original": "con un P.A.P.A. igual o superior a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1302",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Educación Artística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Educación Artística",
+              "texto_original": "Maestría en Educación Artística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1301",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Educación Artística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Educación Artística",
+              "texto_original": "Maestría en Educación Artística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1300",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría o el Doctorado en Psicología Plan Investigación de segundo semestre en adelante.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría o el Doctorado en Psicología Plan Investigación",
+              "texto_original": "Estudiante de la Maestría o el Doctorado en Psicología Plan Investigación"
+            },
+            {
+              "tipo": "avance",
+              "valor": "de segundo semestre en adelante",
+              "texto_original": "de segundo semestre en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1299",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1298",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Estudios Literarios o Maestría en escrituras creativas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Estudios Literarios",
+              "texto_original": "Maestría en Estudios Literarios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en escrituras creativas",
+              "texto_original": "Maestría en escrituras creativas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1297",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1296",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser profesional de salud y estudiante activo de la Maestría en Salud y Seguridad en el Trabajo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "profesional de salud",
+              "texto_original": "Ser profesional de salud"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Salud y Seguridad en el Trabajo",
+              "texto_original": "Maestría en Salud y Seguridad en el Trabajo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1295",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de sexto semestre del pregrado de Odontología Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "sexto semestre",
+              "texto_original": "Estudiante de sexto semestre"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Odontología",
+              "texto_original": "pregrado de Odontología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1294",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con un porcentaje de avance en el SIA igual o mayor al 60% en su plan de estudios, perteneciente a cualquier programa académico de la Universidad Nacional de Colombia – Sede Bogotá.",
+          "abierto_a_todos": "cualquier programa académico de la Universidad Nacional de Colombia – Sede Bogotá",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o mayor al 60% en su plan de estudios",
+              "texto_original": "con un porcentaje de avance en el SIA igual o mayor al 60% en su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1293",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1292",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de un programa de los Posgrados en Psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Posgrados en Psicología",
+              "texto_original": "los Posgrados en Psicología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1291",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1290",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas o de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1289",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1288",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de psicología o sociología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "psicología o sociología",
+              "texto_original": "psicología o sociología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1287",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Farmacia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1286",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Filología e Idiomas con un avance de carrera mínimo de 55 %",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filología e Idiomas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo de 55 %",
+              "texto_original": "un avance de carrera mínimo de 55 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1285",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante ACTIVO de Administración de empresas de la Facultad de Administración de la sede Manizales de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Manizales"
+          ],
+          "facultades": [
+            "Facultad de Administración"
+          ],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1284",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener un Promedio Aritmético Ponderado Acumulado- P.A.P.A Igual o superior a 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A Igual o superior a 4.0",
+              "texto_original": "Promedio Aritmético Ponderado Acumulado- P.A.P.A Igual o superior a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1283",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Ciencias Económicas y/o Ciencias y/o Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias y/o Ingeniería",
+              "texto_original": "Ciencias y/o Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1282",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante activo de pregrado en Derecho de la Universidad Nacional de Colombia, con un porcentaje de avance del plan de estudios igual o superior al 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 80%",
+              "texto_original": "con un porcentaje de avance del plan de estudios igual o superior al 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1281",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1280",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "TERCER SEMESTRE - MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "TERCER SEMESTRE",
+              "texto_original": "TERCER SEMESTRE"
+            },
+            {
+              "tipo": "otro",
+              "valor": "MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA",
+              "texto_original": "MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1279",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Eléctrica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

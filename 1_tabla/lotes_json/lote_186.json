@@ -1,0 +1,464 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0326",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE LA FACULTAD DE ARTES / DISEÑO GRÁFICO O DISEÑO INDUSTRIAL",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE LA FACULTAD DE ARTES",
+              "texto_original": "ESTUDIANTE DE LA FACULTAD DE ARTES"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0325",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la carrera de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0324",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0323",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0322",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Departamento de Salud Animal",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Departamento de Salud Animal",
+              "texto_original": "Departamento de Salud Animal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0321",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia UNAL",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0320",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en economía, con porcentaje de avance del 75% o superior",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con porcentaje de avance del 75% o superior",
+              "texto_original": "con porcentaje de avance del 75% o superior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0319",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en sociología: Cursando Especialización en estudios feministas y de género.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en sociología",
+              "texto_original": "Estudiante de posgrado en sociología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Especialización en estudios feministas y de género",
+              "texto_original": "Cursando Especialización en estudios feministas y de género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0318",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado de Fonoaudiología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Fonoaudiología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0317",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en cine y televisión o diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión",
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0316",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0315",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar matriculado en la maestría en ingeniería - Recursos Hidráulicos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en ingeniería - Recursos Hidráulicos",
+              "texto_original": "maestría en ingeniería - Recursos Hidráulicos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0314",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero/a Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero/a Civil",
+              "texto_original": "Ingeniero/a Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0313",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en áreas de ingeniería civil o ingeniería agrícola (Biosistemas).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en áreas de ingeniería civil o ingeniería agrícola (Biosistemas)",
+              "texto_original": "Estudiante de posgrado en áreas de ingeniería civil o ingeniería agrícola (Biosistemas)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0312",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de sociología o trabajo social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología",
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0311",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería mecánica o civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "civil",
+              "texto_original": "civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0310",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Diseño Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0309",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia en Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0308",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0307",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de artes plásticas que haya cursado materias relacionadas con fotografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado materias relacionadas con fotografía",
+              "texto_original": "que haya cursado materias relacionadas con fotografía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0306",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0305",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de zootecnia que haya cursado sistemas de producción de animales silvestres",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado sistemas de producción de animales silvestres",
+              "texto_original": "que haya cursado sistemas de producción de animales silvestres"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0304",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de uno de los programas de posgrado ofertados por el Departamento de Ingeniería Química y Ambiental.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "uno de los programas de posgrado ofertados por el Departamento de Ingeniería Química y Ambiental",
+              "texto_original": "Estudiante de uno de los programas de posgrado ofertados por el Departamento de Ingeniería Química y Ambiental"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0303",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la carrera de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0302",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

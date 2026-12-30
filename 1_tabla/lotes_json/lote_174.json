@@ -1,0 +1,516 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0626",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado de la Sede Bogotá preferiblemente con experiencia en ferias de divulgación de programas académicos de la Sede Bogotá y/o acompañamiento estudiantil.",
+          "abierto_a_todos": "Estudiantes de Pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente con experiencia en ferias de divulgación de programas académicos de la Sede Bogotá y/o acompañamiento estudiantil",
+              "texto_original": "preferiblemente con experiencia en ferias de divulgación de programas académicos de la Sede Bogotá y/o acompañamiento estudiantil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0625",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa curricular de Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0624",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la sede Bogotá con el 30% de avance en su plan de estudios.",
+          "abierto_a_todos": "Estudiante activo de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con el 30% de avance en su plan de estudios",
+              "texto_original": "con el 30% de avance en su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0623",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Sede Bogotá",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0622",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Sede Bogotá.",
+          "abierto_a_todos": "Estudiante de Posgrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0621",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en el área de salud, con formación profesional en ciencias de la salud o ingenieria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en el área de salud",
+              "texto_original": "Estudiante de posgrado en el área de salud"
+            },
+            {
+              "tipo": "otro",
+              "valor": "formación profesional en ciencias de la salud o ingenieria",
+              "texto_original": "con formación profesional en ciencias de la salud o ingenieria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0620",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en ingeniería civil con tarjeta profesional vigente",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "tarjeta profesional vigente",
+              "texto_original": "con tarjeta profesional vigente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0619",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en Ciencias Agrarias con énfasis en fitopatología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en Ciencias Agrarias",
+              "texto_original": "maestría en Ciencias Agrarias"
+            },
+            {
+              "tipo": "otro",
+              "valor": "énfasis en fitopatología",
+              "texto_original": "con énfasis en fitopatología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0618",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de últimos semestres de ingeniería o carreras afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "últimos semestres de ingeniería o carreras afines",
+              "texto_original": "últimos semestres de ingeniería o carreras afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0617",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ciencias humanas, sociales o ciencias políticas avance de carrera superior al 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ciencias humanas, sociales o ciencias políticas",
+              "texto_original": "ciencias humanas, sociales o ciencias políticas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "avance de carrera superior al 70%",
+              "texto_original": "avance de carrera superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0616",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de medicina veterinaria, zootecnia, Ingeniería Agronómica o ingeniería agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria",
+            "Zootecnia",
+            "Ingeniería Agronómica",
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0615",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Civil, porcentaje de avance de carrera de más del 90% o superior.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance de carrera de más del 90% o superior",
+              "texto_original": "porcentaje de avance de carrera de más del 90% o superior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0614",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de los posgrados en Estudios de Género",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrados en Estudios de Género",
+              "texto_original": "los posgrados en Estudios de Género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0613",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del proyecto curricular de Maestría, Maestría en Ciencias - Química, Ciencias Farmacéuticas, Farmacología o Bioquímica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ciencias - Química",
+              "texto_original": "Maestría en Ciencias - Química"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Farmacéuticas, Farmacología o Bioquímica",
+              "texto_original": "Ciencias Farmacéuticas, Farmacología o Bioquímica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0612",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del proyecto curricular de Química o Farmacia con mínimo el 50% de avance de la carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química",
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 50% de avance de la carrera",
+              "texto_original": "con mínimo el 50% de avance de la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0611",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del proyecto curricular de Ingeniería Agricola o Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agrícola",
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0610",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ADENDA 2025-C0610-1 DEL 07/03/2025 por el cual se modifica este Item quedando asi: Estudiante del proyecto curricular de Medicina o Enfermería o nutricion",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina",
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "nutricion",
+              "texto_original": "nutricion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0609",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del proyecto curricular de Fonoaudiología o Fisioterapia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Fonoaudiología",
+            "Fisioterapia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0608",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del proyecto curricular de Sociología o trabajo social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología",
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0607",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del proyecto curricular de Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0606",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la facultad de Ciencias Agrarias que haya cursado fitopatología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "facultad de Ciencias Agrarias",
+              "texto_original": "la facultad de Ciencias Agrarias"
+            },
+            {
+              "tipo": "otro",
+              "valor": "haya cursado fitopatología",
+              "texto_original": "que haya cursado fitopatología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0605",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0604",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del proyecto curricular de pregrado en los programas de administración de empresas o ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0603",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0602",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de Ingeniería industrial, sistemas, economía, física, estadística o carreras afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial",
+            "Economía",
+            "Física",
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "sistemas",
+              "texto_original": "sistemas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "carreras afines",
+              "texto_original": "carreras afines"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

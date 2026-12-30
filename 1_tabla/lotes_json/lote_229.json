@@ -1,0 +1,663 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1953",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales con un avance de la carrera de al menos 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la",
+              "texto_original": "Estudiante de pregrado de la"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance de la carrera de al menos 60%",
+              "texto_original": "con un avance de la carrera de al menos 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1952",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Historia con un avance de la carrera de al menos 40% Al momento de inscribirse debe estar cursando o haber cursado y aprobado alguna de las asignaturas: Historia Moderna, Historia contemporánea II Conocimiento de Office (especialmente de Excel y de Word) Experiencia o interés en procesos de investigación relacionados con historia del derecho constitucional o administrativo Puntualidad en el cumplimiento de los compromisos adquiridos con el proyecto Desafíos Historiográficos en la Documentación Judicial: El Tribunal Superior de Bogotá en el Siglo XX",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Historia",
+              "texto_original": "Estudiante de pregrado en Historia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance de la carrera de al menos 40%",
+              "texto_original": "con un avance de la carrera de al menos 40%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Al momento de inscribirse debe estar cursando o haber cursado y aprobado alguna de las asignaturas: Historia Moderna, Historia contemporánea II",
+              "texto_original": "Al momento de inscribirse debe estar cursando o haber cursado y aprobado alguna de las asignaturas: Historia Moderna, Historia contemporánea II"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento de Office (especialmente de Excel y de Word)",
+              "texto_original": "Conocimiento de Office (especialmente de Excel y de Word)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Experiencia o interés en procesos de investigación relacionados con historia del derecho constitucional o administrativo",
+              "texto_original": "Experiencia o interés en procesos de investigación relacionados con historia del derecho constitucional o administrativo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Puntualidad en el cumplimiento de los compromisos adquiridos con el proyecto Desafíos Historiográficos en la Documentación Judicial: El Tribunal Superior de Bogotá en el Siglo XX",
+              "texto_original": "Puntualidad en el cumplimiento de los compromisos adquiridos con el proyecto Desafíos Historiográficos en la Documentación Judicial: El Tribunal Superior de Bogotá en el Siglo XX"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1951",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de posgrado con base de pregrado en programas de Administración, Ingeniería Industrial, Economía, Ciencias de la Computación, o áreas afines. Experiencia previa en proyectos de recolección y análisis de datos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de posgrado con base de pregrado en programas de Administración, Ingeniería Industrial, Economía, Ciencias de la Computación, o áreas afines",
+              "texto_original": "Estudiantes de posgrado con base de pregrado en programas de Administración, Ingeniería Industrial, Economía, Ciencias de la Computación, o áreas afines"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Experiencia previa en proyectos de recolección y análisis de datos",
+              "texto_original": "Experiencia previa en proyectos de recolección y análisis de datos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1950",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en ciencias humanas o relacionadas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en ciencias humanas o relacionadas",
+              "texto_original": "Estudiante de posgrado en ciencias humanas o relacionadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1949",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de los programas de: administración de empresas, ingeniería industrial, ciencia política, trabajo social, sociología, antropología, geología, biología; con un porcentaje de avance en el SIA igual o mayor del 75 % en su plan de estudios, o estudiantes de doble titulación que cumplan con el perfil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de los programas de: administración de empresas, ingeniería industrial, ciencia política, trabajo social, sociología, antropología, geología, biología",
+              "texto_original": "Estudiante de Pregrado de los programas de: administración de empresas, ingeniería industrial, ciencia política, trabajo social, sociología, antropología, geología, biología"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un porcentaje de avance en el SIA igual o mayor del 75 % en su plan de estudios",
+              "texto_original": "con un porcentaje de avance en el SIA igual o mayor del 75 % en su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o estudiantes de doble titulación que cumplan con el perfil",
+              "texto_original": "o estudiantes de doble titulación que cumplan con el perfil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1948",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de primer semestre de la Maestría en Gestión y Desarrollo RuralTítulo profesional en Ingeniería Agronómica, Administración y/o afines. Debe contar con conocimiento en temas relacionados con la agroecología, gestión ambiental o gestión de proyectos con comunidades y/o productores.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de primer semestre de la Maestría en Gestión y Desarrollo Rural",
+              "texto_original": "Estudiante de primer semestre de la Maestría en Gestión y Desarrollo Rural"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Título profesional en Ingeniería Agronómica, Administración y/o afines",
+              "texto_original": "Título profesional en Ingeniería Agronómica, Administración y/o afines"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Debe contar con conocimiento en temas relacionados con la agroecología, gestión ambiental o gestión de proyectos con comunidades y/o productores",
+              "texto_original": "Debe contar con conocimiento en temas relacionados con la agroecología, gestión ambiental o gestión de proyectos con comunidades y/o productores"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1947",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de Maestría y/o doctorado del programa de Salud pública de la universidad Nacional Tener experiencia en trabajos respecto a servicios de salud, políticas públicas, experiencia docente, y en especial con temas relacionados al San Juan de Dios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de Maestría y/o doctorado del programa de Salud pública de la universidad Nacional",
+              "texto_original": "Ser estudiante de Maestría y/o doctorado del programa de Salud pública de la universidad Nacional"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener experiencia en trabajos respecto a servicios de salud, políticas públicas, experiencia docente, y en especial con temas relacionados al San Juan de Dios",
+              "texto_original": "Tener experiencia en trabajos respecto a servicios de salud, políticas públicas, experiencia docente, y en especial con temas relacionados al San Juan de Dios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1946",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "*Estudiante activo de pregrado del programa académico de Administración de Empresas de la Universidad Nacional de Colombia - Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado del programa académico de Administración de Empresas de la Universidad Nacional de Colombia - Sede Bogotá",
+              "texto_original": "Estudiante activo de pregrado del programa académico de Administración de Empresas de la Universidad Nacional de Colombia - Sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1945",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Enfermería que hayan aprobado mínimo el 80 % del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Enfermería que hayan aprobado mínimo",
+              "texto_original": "Estudiante de la carrera de Enfermería que hayan aprobado mínimo"
+            },
+            {
+              "tipo": "avance",
+              "valor": "el 80 % del plan de estudios",
+              "texto_original": "el 80 % del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1944",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la Facultad de Medicina Haber participado en actividades relacionadas con el apoyo a la puesta en funcionamiento del Hospital San Juan de Dios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado de la",
+              "texto_original": "Ser estudiante de pregrado de la"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber participado en actividades relacionadas con el apoyo a la puesta en funcionamiento del Hospital San Juan de Dios",
+              "texto_original": "Haber participado en actividades relacionadas con el apoyo a la puesta en funcionamiento del Hospital San Juan de Dios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1943",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería mecatrónica de la sede de la Paz",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de ingeniería mecatrónica de la sede de la Paz",
+              "texto_original": "Estudiante de ingeniería mecatrónica de la sede de la Paz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1942",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Enfermería que hayan aprobado mínimo el 80 % del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Enfermería que hayan aprobado mínimo",
+              "texto_original": "Estudiante de la carrera de Enfermería que hayan aprobado mínimo"
+            },
+            {
+              "tipo": "avance",
+              "valor": "el 80 % del plan de estudios",
+              "texto_original": "el 80 % del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1941",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Terapia Ocupacional Haber cursado y aprobado las asignaturas: Prácticas de psicosocial y práctica sociolaboral. (Al menos una de las dos)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Terapia Ocupacional"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Terapia Ocupacional",
+              "texto_original": "Estudiante de pregrado en Terapia Ocupacional"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado las asignaturas: Prácticas de psicosocial y práctica sociolaboral",
+              "texto_original": "Haber cursado y aprobado las asignaturas: Prácticas de psicosocial y práctica sociolaboral"
+            },
+            {
+              "tipo": "otro",
+              "valor": "(Al menos una de las dos)",
+              "texto_original": "(Al menos una de las dos)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1940",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Fisioterapia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Fisioterapia",
+              "texto_original": "Estudiante de pregrado en Fisioterapia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1939",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Psicología preferiblemente con doble titulación con fonoaudiologia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Psicología",
+              "texto_original": "Estudiante de pregrado en Psicología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente con doble titulación con fonoaudiologia",
+              "texto_original": "preferiblemente con doble titulación con fonoaudiologia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1938",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de estadística",
+              "texto_original": "Estudiante de pregrado de estadística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1937",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la",
+              "texto_original": "Estudiante de posgrado de la"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1936",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de economía o Administración de Empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía",
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de",
+              "texto_original": "Estudiante de pregrado de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1935",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Conocimiento sobre el Sistema Integral de Verdad, Justicia, Reparación y no Repetición Conocimiento sobre falsos positivos en Colombia y DIH Estudiantes de derecho o ciencia polìtica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento sobre el Sistema Integral de Verdad, Justicia, Reparación y no Repetición",
+              "texto_original": "Conocimiento sobre el Sistema Integral de Verdad, Justicia, Reparación y no Repetición"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento sobre falsos positivos en Colombia y DIH",
+              "texto_original": "Conocimiento sobre falsos positivos en Colombia y DIH"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de derecho o ciencia polìtica",
+              "texto_original": "Estudiantes de derecho o ciencia polìtica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1934",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de arquitectura.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de arquitectura.",
+              "texto_original": "Estudiante del programa de arquitectura."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1933",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de Administración de Empresas con avance mayor al 65%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Administración de Empresas",
+              "texto_original": "Estudiante de Administración de Empresas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con avance mayor al 65%",
+              "texto_original": "con avance mayor al 65%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1932",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Economía con avance mayor al 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Economía",
+              "texto_original": "Estudiante de Economía"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con avance mayor al 70%",
+              "texto_original": "con avance mayor al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1931",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en economía, con porcentaje de avance del 75% o superior",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en economía",
+              "texto_original": "Estudiante de pregrado en economía"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con porcentaje de avance del 75% o superior",
+              "texto_original": "con porcentaje de avance del 75% o superior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1930",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Agronómica sede Bogotá Interés en estudios entomológicos desde la taxonomía integrativa",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de",
+              "texto_original": "Estudiante de pregrado de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Interés en estudios entomológicos desde la taxonomía integrativa",
+              "texto_original": "Interés en estudios entomológicos desde la taxonomía integrativa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1929",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante con experiencia como estudiante auxiliar",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante con experiencia como estudiante auxiliar",
+              "texto_original": "Estudiante con experiencia como estudiante auxiliar"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,497 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2635",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingenierìa Agronòmica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2634",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria. Porcentaje de avance en el plan de estudios Conocimientos específicos que se exigen Otros (agregar o eliminar los que considere necesarios dependiendo de la convocatoria) El P.A.P.A., es un criterio habilitante que se puede calificar, por lo que se solicita no indicar como requisito un P.A.P.A. superior al que está en la normatividad.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria.",
+              "texto_original": "Área de formación o programa curricular Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria."
+            },
+            {
+              "tipo": "otro",
+              "valor": "El P.A.P.A., es un criterio habilitante que se puede calificar, por lo que se solicita no indicar como requisito un P.A.P.A. superior al que está en la normatividad.",
+              "texto_original": "El P.A.P.A., es un criterio habilitante que se puede calificar, por lo que se solicita no indicar como requisito un P.A.P.A. superior al que está en la normatividad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2633",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Especialización en Animación con formación en Artes plásticas, Diseño Gráfico, Cine y Televisión o Diseño Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas",
+            "Diseño Gráfico",
+            "Cine y Televisión",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Especialización en Animación",
+              "texto_original": "Estudiante de la Especialización en Animación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2632",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de Pregrado del programa de estadística con avance mayor al 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con avance mayor al 70%",
+              "texto_original": "con avance mayor al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2631",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pertenecer al programa PEAMA– Sede Tumaco, en etapa de movilidad en la sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Tumaco",
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Pertenecer al programa PEAMA– Sede Tumaco, en etapa de movilidad en la sede Bogotá",
+              "texto_original": "Pertenecer al programa PEAMA– Sede Tumaco, en etapa de movilidad en la sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2630",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de los programas de Antropología, sociología, trabajo Social, de la Facultad de Ciencias Humanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Antropología",
+            "Sociología",
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2629",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Geografía con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de tiempo",
+              "texto_original": "con disponibilidad de tiempo"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación",
+              "texto_original": "deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2628",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de pregrado de ingeniería mecánica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2627",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de posgrado de Maestría en ingeniería-Automatización Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular de posgrado de Maestría en ingeniería-Automatización Industrial",
+              "texto_original": "Estudiante del programa curricular de posgrado de Maestría en ingeniería-Automatización Industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2626",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestria en Trabajo Social o Maestría en Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestria en Trabajo Social",
+              "texto_original": "Maestria en Trabajo Social"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Enfermería",
+              "texto_original": "Maestría en Enfermería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2625",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2624",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "NOTA: El número de estudiantes a vincular puede variar teniendo en cuenta que depende directamente del número de estudiantes de pregrado y posgrado que confirmen asistencia al evento. Requerimientos: A. Estudiantes de pregrado de la Sede Bogotá, mínimo con el 40% de avance en su plan de estudios.",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "NOTA del número de estudiantes a vincular",
+              "texto_original": "NOTA: El número de estudiantes a vincular puede variar teniendo en cuenta que depende directamente del número de estudiantes de pregrado y posgrado que confirmen asistencia al evento."
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo con el 40% de avance en su plan de estudios",
+              "texto_original": "mínimo con el 40% de avance en su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2623",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2622",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Agrarias",
+              "texto_original": "Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2621",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Agrarias",
+              "texto_original": "Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2620",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de la Facultad de Ciencias Humanas o la Facultad de Derecho, Ciencias Políticas y Sociales con:",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado",
+              "texto_original": "Estudiantes de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2619",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de ingeniería de sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ingeniería de sistemas",
+              "texto_original": "ingeniería de sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2618",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2617",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2616",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de administración de empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2615",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "PREGRADO DE GEOLOGIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2614",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ciencias Humanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ciencias Humanas",
+              "texto_original": "Estudiante de Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2613",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Debe ser estudiante de pregrado de Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2612",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Debe ser estudiante de pregrado de Ingeniería Mecatrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2611",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Debe ser estudiante de pregrado de Ingeniería Química.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

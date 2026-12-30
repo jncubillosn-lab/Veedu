@@ -1,0 +1,798 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2157",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingenieria Quimica con un avance del 75% de estudio.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingenieria Quimica",
+              "texto_original": "Estudiante de Ingenieria Quimica"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance del 75% de estudio",
+              "texto_original": "con un avance del 75% de estudio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2156",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de",
+              "texto_original": "Estudiante de pregrado de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2155",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de Trabajo Social, Sociologia, Antropologia con un avance igual o superior al 60% de su programa académico En la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de Trabajo Social, Sociologia, Antropologia",
+              "texto_original": "Estudiante de posgrado de Trabajo Social, Sociologia, Antropologia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance igual o superior al 60% de su programa académico",
+              "texto_original": "con un avance igual o superior al 60% de su programa académico"
+            },
+            {
+              "tipo": "otro",
+              "valor": "En la Universidad Nacional de Colombia",
+              "texto_original": "En la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2154",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestria en Ciencias, Geografia, Ingenieria Ambiental, Medio Ambiente y Desarrollo o afines, de acuerdo con las actividades a desarrollar.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestria en Ciencias, Geografia, Ingenieria Ambiental, Medio Ambiente y Desarrollo o afines",
+              "texto_original": "Estudiante de Maestria en Ciencias, Geografia, Ingenieria Ambiental, Medio Ambiente y Desarrollo o afines"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de acuerdo con las actividades a desarrollar",
+              "texto_original": "de acuerdo con las actividades a desarrollar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2153",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia de los programas de administración o afines. Experiencia en el manejo de bases de datos y análisis estadísticos de la información",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la Universidad Nacional de Colombia de los programas de administración o afines",
+              "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia de los programas de administración o afines"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Experiencia en el manejo de bases de datos y análisis estadísticos de la información",
+              "texto_original": "Experiencia en el manejo de bases de datos y análisis estadísticos de la información"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2152",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado - aprobado asignatura de probabilidad y estadística fundamental, O Estadística social fundamental",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado",
+              "texto_original": "Estudiante de pregrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "aprobado asignatura de probabilidad y estadística fundamental",
+              "texto_original": "aprobado asignatura de probabilidad y estadística fundamental"
+            },
+            {
+              "tipo": "otro",
+              "valor": "O Estadística social fundamental",
+              "texto_original": "O Estadística social fundamental"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2151",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Nutrición y Dietética perteneciente al PEAMA que haya cursado y aprobado mínimo el 40% y máximo el 60% de las asignaturas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de",
+              "texto_original": "Estudiante de pregrado de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "perteneciente al PEAMA",
+              "texto_original": "perteneciente al PEAMA"
+            },
+            {
+              "tipo": "avance",
+              "valor": "que haya cursado y aprobado mínimo el 40% y máximo el 60% de las asignaturas",
+              "texto_original": "que haya cursado y aprobado mínimo el 40% y máximo el 60% de las asignaturas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2150",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Doctorado en Derecho",
+              "texto_original": "Estudiante de Doctorado en Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2149",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado o posgrado que domine el idioma portugués en un nivel mínimo de C1 (Certificado o reporte de horas de aprendizaje. La Coordinación Académica verificará y avalará los soportes presentados). Se valorará positivamente a los estudiantes que hayan hecho movilidad académica con países donde se hable la lengua de interés, o con experiencia dentro de la universidad relacionada con las actividades a desarrollar.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado o posgrado que domine el idioma portugués en un nivel mínimo de C1 (Certificado o reporte de horas de aprendizaje. La Coordinación Académica verificará y avalará los soportes presentados)",
+              "texto_original": "Estudiante activo de pregrado o posgrado que domine el idioma portugués en un nivel mínimo de C1 (Certificado o reporte de horas de aprendizaje. La Coordinación Académica verificará y avalará los soportes presentados)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Se valorará positivamente a los estudiantes que hayan hecho movilidad académica con países donde se hable la lengua de interés, o con experiencia dentro de la universidad relacionada con las actividades a desarrollar",
+              "texto_original": "Se valorará positivamente a los estudiantes que hayan hecho movilidad académica con países donde se hable la lengua de interés, o con experiencia dentro de la universidad relacionada con las actividades a desarrollar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2148",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2147",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Administración de empresas de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 70%, que se encuentre en proceso de práctica académica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Administración de empresas de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de Administración de empresas de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance de carrera igual o superior al 70%",
+              "texto_original": "con un avance de carrera igual o superior al 70%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que se encuentre en proceso de práctica académica",
+              "texto_original": "que se encuentre en proceso de práctica académica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2146",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Farmacia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de",
+              "texto_original": "Estudiante de Pregrado de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2145",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduria Pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior del 90%, que se encuentren en proceso de pasantía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Contaduria Pública de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de Contaduria Pública de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance de carrera igual o superior del 90%",
+              "texto_original": "con un avance de carrera igual o superior del 90%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que se encuentren en proceso de pasantía",
+              "texto_original": "que se encuentren en proceso de pasantía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2144",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingenieria Eléctrica o Electrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "o Electrónica",
+              "texto_original": "o Electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2143",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Universidad Nacional de Colombia, matriculado en un programa de posgrado de Maestría en Ingeniería - Ingeniería de Sistemas y Computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Universidad Nacional de Colombia, matriculado en un programa de posgrado de Maestría en Ingeniería - Ingeniería de Sistemas y Computación",
+              "texto_original": "Estudiante de la Universidad Nacional de Colombia, matriculado en un programa de posgrado de Maestría en Ingeniería - Ingeniería de Sistemas y Computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2142",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes Diseño Gráfico y de Diseño Industrial. Haber cursado y aprobado el 60% o más del plan de estudios de la carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la",
+              "texto_original": "Estudiante de la"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado el 60% o más del plan de estudios de la carrera",
+              "texto_original": "Haber cursado y aprobado el 60% o más del plan de estudios de la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2141",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingenieria Agronónomica o Ingenieria Agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingenieria Agronónomica o",
+              "texto_original": "Estudiante de Ingenieria Agronónomica o"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2140",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estduaintes de las carreras de:Diseño Gráfico, Cine y Televisión, Diseño Industrial desde el septimo semestre en adelante, con exeperiencia en edicción de video y audio.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Cine y Televisión",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estduaintes de las carreras de:",
+              "texto_original": "Ser estduaintes de las carreras de:"
+            },
+            {
+              "tipo": "otro",
+              "valor": "desde el septimo semestre en adelante",
+              "texto_original": "desde el septimo semestre en adelante"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con exeperiencia en edicción de video y audio",
+              "texto_original": "con exeperiencia en edicción de video y audio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2139",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 1o: 1 (UNO) estudiantes de los programas curriculares de Derecho, Ciencia Política, Filosofía, Estudios literarios o Lingüística con mínimo el 50% de avance en su plan de estudios, para acompañar el componente de Comunicación Oral del área de Habilidades Comunicativas del programa.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "1",
+              "texto_original": "Perfil 1o: 1 (UNO) estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de los programas curriculares de Derecho, Ciencia Política, Filosofía, Estudios literarios o Lingüística con mínimo el 50% de avance en su plan de estudios, para acompañar el componente de Comunicación Oral del área de Habilidades Comunicativas del programa.",
+              "texto_original": "de los programas curriculares de Derecho, Ciencia Política, Filosofía, Estudios literarios o Lingüística con mínimo el 50% de avance en su plan de estudios, para acompañar el componente de Comunicación Oral del área de Habilidades Comunicativas del programa."
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "texto_original": "Perfil 2o: 2 (DOS) estudiantes de los programas curriculares de Español y Filología Clásica, Estudios literarios o Lingüística con mínimo el 50% de avance en su plan de estudios, para acompañar el componente de Lectura y Escritura del área de Habilidades Comunicativas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "2",
+              "texto_original": "Perfil 2o: 2 (DOS) estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de los programas curriculares de Español y Filología Clásica, Estudios literarios o Lingüística con mínimo el 50% de avance en su plan de estudios, para acompañar el componente de Lectura y Escritura del área de Habilidades Comunicativas.",
+              "texto_original": "de los programas curriculares de Español y Filología Clásica, Estudios literarios o Lingüística con mínimo el 50% de avance en su plan de estudios, para acompañar el componente de Lectura y Escritura del área de Habilidades Comunicativas."
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "texto_original": "Perfil 3o: 2 (DOS) estudiantes de los programas curriculares de Sociología, Psicología, Trabajo Social, Ciencia Política, Estadística, Antropología; con mínimo el 50% de avance en su plan de estudios para acompañar el área de Metodología de la Investigación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "2",
+              "texto_original": "Perfil 3o: 2 (DOS) estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de los programas curriculares de Sociología, Psicología, Trabajo Social, Ciencia Política, Estadística, Antropología; con mínimo el 50% de avance en su plan de estudios para acompañar el área de Metodología de la Investigación.",
+              "texto_original": "de los programas curriculares de Sociología, Psicología, Trabajo Social, Ciencia Política, Estadística, Antropología; con mínimo el 50% de avance en su plan de estudios para acompañar el área de Metodología de la Investigación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2138",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 1o: 2 (DOS) estudiantes de los programas curriculares de Derecho, Ciencia Política, Filosofía, Estudios literarios o Lingüística con mínimo el 50% de avance en su plan de estudios, para acompañar el componente de Comunicación Oral del área de Habilidades Comunicativas del programa.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "2",
+              "texto_original": "Perfil 1o: 2 (DOS) estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de los programas curriculares de Derecho, Ciencia Política, Filosofía, Estudios literarios o Lingüística con mínimo el 50% de avance en su plan de estudios, para acompañar el componente de Comunicación Oral del área de Habilidades Comunicativas del programa.",
+              "texto_original": "de los programas curriculares de Derecho, Ciencia Política, Filosofía, Estudios literarios o Lingüística con mínimo el 50% de avance en su plan de estudios, para acompañar el componente de Comunicación Oral del área de Habilidades Comunicativas del programa."
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "texto_original": "Perfil 2o: 1 (UNO) estudiantes de los programas curriculares de Español y Filología Clásica, Estudios literarios o Lingüística con mínimo el 50% de avance en su plan de estudios, para acompañar el componente de Lectura y Escritura del área de Habilidades Comunicativas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "1",
+              "texto_original": "Perfil 2o: 1 (UNO) estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de los programas curriculares de Español y Filología Clásica, Estudios literarios o Lingüística con mínimo el 50% de avance en su plan de estudios, para acompañar el componente de Lectura y Escritura del área de Habilidades Comunicativas.",
+              "texto_original": "de los programas curriculares de Español y Filología Clásica, Estudios literarios o Lingüística con mínimo el 50% de avance en su plan de estudios, para acompañar el componente de Lectura y Escritura del área de Habilidades Comunicativas."
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "texto_original": "Perfil 3o: 1 (UNO) estudiantes de los programas curriculares de Sociología, Psicología, Trabajo Social, Ciencia Política, Estadística, Antropología; con mínimo el 50% de avance en su plan de estudios para acompañar el área de Metodología de la Investigación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "1",
+              "texto_original": "Perfil 3o: 1 (UNO) estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de los programas curriculares de Sociología, Psicología, Trabajo Social, Ciencia Política, Estadística, Antropología; con mínimo el 50% de avance en su plan de estudios para acompañar el área de Metodología de la Investigación.",
+              "texto_original": "de los programas curriculares de Sociología, Psicología, Trabajo Social, Ciencia Política, Estadística, Antropología; con mínimo el 50% de avance en su plan de estudios para acompañar el área de Metodología de la Investigación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2137",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 1o: 12 (DOCE) estudiantes de los programas curriculares de Matemáticas, Física, Ciencias de la Computación o cualquier programa de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "12",
+              "texto_original": "Perfil 1o: 12 (DOCE) estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de los programas curriculares de Matemáticas, Física, Ciencias de la Computación o cualquier programa de la Facultad de Ingeniería.",
+              "texto_original": "de los programas curriculares de Matemáticas, Física, Ciencias de la Computación o cualquier programa de la Facultad de Ingeniería."
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "texto_original": "Perfil 2o: 4 (CUATRO) estudiantes de los programas curriculares de Química, Farmacia o Ingeniería Química.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "4",
+              "texto_original": "Perfil 2o: 4 (CUATRO) estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de los programas curriculares de Química, Farmacia o Ingeniería Química.",
+              "texto_original": "de los programas curriculares de Química, Farmacia o Ingeniería Química."
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "texto_original": "Perfil 3o: 5 (CINCO) estudiantes de los programas curriculares de Física.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "5",
+              "texto_original": "Perfil 3o: 5 (CINCO) estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de los programas curriculares de Física.",
+              "texto_original": "de los programas curriculares de Física."
+            }
+          ]
+        },
+        {
+          "orden": 4,
+          "texto_original": "Perfil 4o: 3 (TRES) estudiantes del programa curricular de Estadística.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "3",
+              "texto_original": "Perfil 4o: 3 (TRES) estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "del programa curricular de Estadística.",
+              "texto_original": "del programa curricular de Estadística."
+            }
+          ]
+        },
+        {
+          "orden": 5,
+          "texto_original": "Perfil 5o: 4 (CUATRO) estudiantes de los programas curriculares de la Facultad de Ciencias Económicas, que hayan cursado y aprobado satisfactoriamente las asignaturas a apoyar, Modelación Dinámica, Modelación Estática y Microeconomía 1.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "4",
+              "texto_original": "Perfil 5o: 4 (CUATRO) estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de los programas curriculares de la Facultad de Ciencias Económicas, que hayan cursado y aprobado satisfactoriamente las asignaturas a apoyar, Modelación Dinámica, Modelación Estática y Microeconomía 1.",
+              "texto_original": "de los programas curriculares de la Facultad de Ciencias Económicas, que hayan cursado y aprobado satisfactoriamente las asignaturas a apoyar, Modelación Dinámica, Modelación Estática y Microeconomía 1."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2136",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Contar con conocimientos demostrables o experiencia en programación de sitios web, de tal forma que se convierta en una página interactiva, donde se alojará contenido de análisis de mitos, percepciones, rumores, información errónea y noticias falsas sobre vacunación contra COVID-19",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Contar con conocimientos demostrables o experiencia en programación de sitios web, de tal forma que se convierta en una página interactiva, donde se alojará contenido de análisis de mitos, percepciones, rumores, información errónea y noticias falsas sobre vacunación contra COVID-19",
+              "texto_original": "Contar con conocimientos demostrables o experiencia en programación de sitios web, de tal forma que se convierta en una página interactiva, donde se alojará contenido de análisis de mitos, percepciones, rumores, información errónea y noticias falsas sobre vacunación contra COVID-19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2135",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estduiante de Ingenieria de Sistema.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estduiante de Ingenieria de Sistema.",
+              "texto_original": "Estduiante de Ingenieria de Sistema."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2134",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Activo del programa de Ciencias Politicas con un procentaje del avance mínimo del 75%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Activo del programa de Ciencias Politicas",
+              "texto_original": "Estudiante Activo del programa de Ciencias Politicas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un procentaje del avance mínimo del 75%",
+              "texto_original": "con un procentaje del avance mínimo del 75%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2133",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular en Arquitectura.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular en",
+              "texto_original": "Estudiante del programa curricular en"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,623 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1878",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser un estudiante activo del programa de economía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser un estudiante activo del programa de",
+              "texto_original": "Ser un estudiante activo del programa de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1877",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser un estudiante activo del programa de derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser un estudiante activo del programa de derecho",
+              "texto_original": "Ser un estudiante activo del programa de derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1876",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiantes de pregrado de cualquier carrera, con avance superior al 5%, que hayan participado en laboratorios de creación del proyecto Crea-lo 2023.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado de cualquier carrera",
+              "texto_original": "Estudiantes de pregrado de cualquier carrera"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con avance superior al 5%",
+              "texto_original": "con avance superior al 5%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que hayan participado en laboratorios de creación del proyecto Crea-lo 2023",
+              "texto_original": "que hayan participado en laboratorios de creación del proyecto Crea-lo 2023"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1875",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: Estudiantes de doble titulación con Antropología de la Universidad Nacional sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: Estudiantes de doble titulación con Antropología de la Universidad Nacional sede Bogotá",
+              "texto_original": "Área de formación o programa curricular: Estudiantes de doble titulación con Antropología de la Universidad Nacional sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1874",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de pregrado de la Facultad de Artes con avance de carrera superior al 70%. -Haber participado en el proyecto CREA-LO, otros mundos posibles en la UN. -Tener conocimientos en el uso de software y herramientas de diseño y edición de piezas gráficas y contenidos audiovisuales -Mostrar interés y compromiso por trabajar de manera colaborativa en el desarrollo de contenidos visuales desde diversas búsquedas estéticas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la",
+              "texto_original": "Estudiante de pregrado de la"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con avance de carrera superior al 70%",
+              "texto_original": "con avance de carrera superior al 70%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber participado en el proyecto CREA-LO, otros mundos posibles en la UN",
+              "texto_original": "Haber participado en el proyecto CREA-LO, otros mundos posibles en la UN"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener conocimientos en el uso de software y herramientas de diseño y edición de piezas gráficas y contenidos audiovisuales",
+              "texto_original": "Tener conocimientos en el uso de software y herramientas de diseño y edición de piezas gráficas y contenidos audiovisuales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Mostrar interés y compromiso por trabajar de manera colaborativa en el desarrollo de contenidos visuales desde diversas búsquedas estéticas",
+              "texto_original": "Mostrar interés y compromiso por trabajar de manera colaborativa en el desarrollo de contenidos visuales desde diversas búsquedas estéticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1873",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de posgrado de Maestría en ingeniería de sistemas y computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular de posgrado de Maestría en ingeniería de sistemas y computación",
+              "texto_original": "Estudiante del programa curricular de posgrado de Maestría en ingeniería de sistemas y computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1872",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de",
+              "texto_original": "Estudiantes de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1871",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiantes de pregrado de cualquier carrera, con avance superior al 5%, beneficiarios de los Programas Ser Pilo Paga o Generación E. -Solo pueden aplicar estudiantes que hayan participado anteriormente en los laboratorios del proyecto Crea-lo. (Cualquier año)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado de cualquier carrera",
+              "texto_original": "Estudiantes de pregrado de cualquier carrera"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con avance superior al 5%",
+              "texto_original": "con avance superior al 5%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "beneficiarios de los Programas Ser Pilo Paga o Generación E",
+              "texto_original": "beneficiarios de los Programas Ser Pilo Paga o Generación E"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Solo pueden aplicar estudiantes que hayan participado anteriormente en los laboratorios del proyecto Crea-lo. (Cualquier año)",
+              "texto_original": "Solo pueden aplicar estudiantes que hayan participado anteriormente en los laboratorios del proyecto Crea-lo. (Cualquier año)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1870",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de",
+              "texto_original": "Estudiantes de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1869",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de",
+              "texto_original": "Estudiantes de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1868",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la",
+              "texto_original": "Estudiante de pregrado de la"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1867",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser un estudiante activo del programa de derecho o de economía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser un estudiante activo del programa de derecho o de economía",
+              "texto_original": "Ser un estudiante activo del programa de derecho o de economía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1866",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia No ostentar la calidad de monitor o becario de la Universidad Nacional de Colombia Contar con un porcentaje de avance en su plan de estudios igual o superior al 50% Contar con formación académica en Derecho, Ciencias Sociales, Ingeniería, Ciencias Humanas y/o Ciencias Económicas.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "No ostentar la calidad de monitor o becario de la Universidad Nacional de Colombia",
+              "texto_original": "No ostentar la calidad de monitor o becario de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Contar con un porcentaje de avance en su plan de estudios igual o superior al 50%",
+              "texto_original": "Contar con un porcentaje de avance en su plan de estudios igual o superior al 50%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Contar con formación académica en Derecho, Ciencias Sociales, Ingeniería, Ciencias Humanas y/o Ciencias Económicas",
+              "texto_original": "Contar con formación académica en Derecho, Ciencias Sociales, Ingeniería, Ciencias Humanas y/o Ciencias Económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1865",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en",
+              "texto_original": "Estudiante de pregrado en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1864",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Economía de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1863",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del Doctorado en Ingeniería de la Facultad de Ingeniería Sede Bogotá Tener pregrado en ingeniería y conocimiento en el campo de la educación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del Doctorado en Ingeniería de la Facultad de Ingeniería Sede Bogotá",
+              "texto_original": "Estudiante activo del Doctorado en Ingeniería de la Facultad de Ingeniería Sede Bogotá"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener pregrado en ingeniería y conocimiento en el campo de la educación",
+              "texto_original": "Tener pregrado en ingeniería y conocimiento en el campo de la educación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1862",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del programa de",
+              "texto_original": "Estudiante de pregrado del programa de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1861",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de doctorado en Ingeniería - Ingeniería Eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de doctorado en Ingeniería - Ingeniería Eléctrica",
+              "texto_original": "Estudiante de doctorado en Ingeniería - Ingeniería Eléctrica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1860",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante",
+              "texto_original": "Estudiante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1859",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1858",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser arquitecto(a) Ser estudiante de posgrado de la Maestría en Historia y Teoría del Arte, la Arquitectura y la Ciudad Tener conocimientos sobre arquitectura latinoamericana contemporánea",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser arquitecto(a)",
+              "texto_original": "Ser arquitecto(a)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de posgrado de la Maestría en Historia y Teoría del Arte, la Arquitectura y la Ciudad",
+              "texto_original": "Ser estudiante de posgrado de la Maestría en Historia y Teoría del Arte, la Arquitectura y la Ciudad"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener conocimientos sobre arquitectura latinoamericana contemporánea",
+              "texto_original": "Tener conocimientos sobre arquitectura latinoamericana contemporánea"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1857",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de",
+              "texto_original": "Estudiante de pregrado de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1856",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Antropología con experiencia en el manejo de documentación para la autoevaluación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado en",
+              "texto_original": "Estudiante del pregrado en"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con experiencia en el manejo de documentación para la autoevaluación",
+              "texto_original": "con experiencia en el manejo de documentación para la autoevaluación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1855",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de carrera de Filología e idioma-inglés con 70% de avance del plan curricular",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de carrera de Filología e idioma-inglés",
+              "texto_original": "Ser estudiante activo de carrera de Filología e idioma-inglés"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con 70% de avance del plan curricular",
+              "texto_original": "con 70% de avance del plan curricular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1854",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado en Arquitectura de la facultad de Artes .",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del pregrado en",
+              "texto_original": "Estudiante activo del pregrado en"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de la facultad de Artes",
+              "texto_original": "de la facultad de Artes"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

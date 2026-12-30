@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1477",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial, Civil ó Agrícola de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas o Industrial, Civil ó Agrícola de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial, Civil ó Agrícola de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1476",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en los programas de maestría de biología, maestría en medio ambiente y desarrollo, o biociencias y derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en los programas de maestría de biología, maestría en medio ambiente y desarrollo, o biociencias y derecho.",
+              "texto_original": "Estudiante de posgrado en los programas de maestría de biología, maestría en medio ambiente y desarrollo, o biociencias y derecho."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1475",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1474",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Medio Ambiente y Desarrollo o estudiante de la Maestría en Ingeniería Ambiental",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Maestría en Medio Ambiente y Desarrollo o estudiante de la Maestría en Ingeniería Ambiental",
+              "texto_original": "Estudiante de la Maestría en Medio Ambiente y Desarrollo o estudiante de la Maestría en Ingeniería Ambiental"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1473",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Biólogo, Estudiante de Doctorado en Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Biólogo, Estudiante de Doctorado en Biología",
+              "texto_original": "Biólogo, Estudiante de Doctorado en Biología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1472",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Derecho, Ciencias Políticas y Sociales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Facultad de Derecho, Ciencias Políticas y Sociales.",
+              "texto_original": "Estudiante de la Facultad de Derecho, Ciencias Políticas y Sociales."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1471",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero(a) Mecánico(a) Estudiante activo(a) de la Maestría en Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero(a) Mecánico(a) Estudiante activo(a) de la Maestría en Ingeniería Mecánica",
+              "texto_original": "Ingeniero(a) Mecánico(a) Estudiante activo(a) de la Maestría en Ingeniería Mecánica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1470",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional, estudiante de posgrado de la Facultad de Ingeniería de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional, estudiante de posgrado de la Facultad de Ingeniería de la Universidad Nacional de Colombia.",
+              "texto_original": "Profesional, estudiante de posgrado de la Facultad de Ingeniería de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1469",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de Administración de Empresas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de Administración de Empresas.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de Administración de Empresas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1468",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de Administración de Empresas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de Administración de Empresas.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de Administración de Empresas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1467",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Activo del programa curricular de contaduría pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Activo del programa curricular de contaduría pública",
+              "texto_original": "Estudiante Activo del programa curricular de contaduría pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1466",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de Pregrado de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1465",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 1o: 1 (UNO) estudiante de los programas curriculares de Matemáticas, Física, Ciencias de la Computación o cualquier programa de la Facultad de Ingeniería. Perfil 2o: 1 (UNO) estudiante de los programas curriculares de Química, Farmacia o Ingeniería Química. Perfil 3o: 1 (UNO) estudiante del programa curricular de Estadística. Perfil 4o: 2 (DOS) estudiantes de los programas curriculares de Derecho, Ciencia Política o Filosofía. Perfil 5o: 1 (UNO) estudiante de los programas curriculares de Español y Filología Clásica, Estudios literarios o Lingüística.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Perfil 1o: 1 (UNO) estudiante de los programas curriculares de Matemáticas, Física, Ciencias de la Computación o cualquier programa de la Facultad de Ingeniería. Perfil 2o: 1 (UNO) estudiante de los programas curriculares de Química, Farmacia o Ingeniería Química. Perfil 3o: 1 (UNO) estudiante del programa curricular de Estadística. Perfil 4o: 2 (DOS) estudiantes de los programas curriculares de Derecho, Ciencia Política o Filosofía. Perfil 5o: 1 (UNO) estudiante de los programas curriculares de Español y Filología Clásica, Estudios literarios o Lingüística.",
+              "texto_original": "Perfil 1o: 1 (UNO) estudiante de los programas curriculares de Matemáticas, Física, Ciencias de la Computación o cualquier programa de la Facultad de Ingeniería. Perfil 2o: 1 (UNO) estudiante de los programas curriculares de Química, Farmacia o Ingeniería Química. Perfil 3o: 1 (UNO) estudiante del programa curricular de Estadística. Perfil 4o: 2 (DOS) estudiantes de los programas curriculares de Derecho, Ciencia Política o Filosofía. Perfil 5o: 1 (UNO) estudiante de los programas curriculares de Español y Filología Clásica, Estudios literarios o Lingüística."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1464",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado en derecho de la Universidad Nacional de Colombia.Haber cursado o estar actualmente cursando la asignatura de Obligaciones y Responsabilidad con el profesor Guillermo Castro.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado en derecho de la Universidad Nacional de Colombia.Haber cursado o estar actualmente cursando la asignatura de Obligaciones y Responsabilidad con el profesor Guillermo Castro.",
+              "texto_original": "Tener la calidad de estudiante de pregrado en derecho de la Universidad Nacional de Colombia.Haber cursado o estar actualmente cursando la asignatura de Obligaciones y Responsabilidad con el profesor Guillermo Castro."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1463",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar cursando programa Facultad de artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estar cursando programa Facultad de artes",
+              "texto_original": "Estar cursando programa Facultad de artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1462",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar cursando programa Facultad de artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estar cursando programa Facultad de artes",
+              "texto_original": "Estar cursando programa Facultad de artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1461",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar cursando programa Facultad de artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estar cursando programa Facultad de artes",
+              "texto_original": "Estar cursando programa Facultad de artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1460",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar cursando programa Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estar cursando programa Facultad de Artes",
+              "texto_original": "Estar cursando programa Facultad de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1459",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería civil de 8o semestre en adelante.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ingeniería civil de 8o semestre en adelante.",
+              "texto_original": "Estudiante de pregrado en ingeniería civil de 8o semestre en adelante."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1458",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ingeniería civil",
+              "texto_original": "Estudiante de pregrado en ingeniería civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1457",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Doctorado en Ingeniería Civil",
+              "texto_original": "Estudiante de Doctorado en Ingeniería Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1456",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Ingeniería Civil.",
+              "texto_original": "Estudiante de la carrera de Ingeniería Civil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1455",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Medicina Veterinaria o Diseño Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Medicina Veterinaria o Diseño Industrial.",
+              "texto_original": "Estudiante de Pregrado en Medicina Veterinaria o Diseño Industrial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1454",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1453",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes de la Universidad Nacional de Colombia, preferiblemente diseño.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Artes de la Universidad Nacional de Colombia, preferiblemente diseño.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Artes de la Universidad Nacional de Colombia, preferiblemente diseño."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

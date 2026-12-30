@@ -1,0 +1,662 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1928",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Medicina Veterinaria y de Zootecnia, con al menos primer semestre cursado y aprobado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina Veterinaria y de Zootecnia"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la",
+              "texto_original": "Estudiante de pregrado de la"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con al menos primer semestre cursado y aprobado",
+              "texto_original": "con al menos primer semestre cursado y aprobado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1927",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería Agrícola con un avance académico entre el 50% y 90% de su programa",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de",
+              "texto_original": "Estudiante de pregrado de"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance académico entre el 50% y 90% de su programa",
+              "texto_original": "con un avance académico entre el 50% y 90% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1926",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de Trabajo social,Psicología,Sociología, Antropología con un avance igual o superior al 50% de su programa académico en la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de Trabajo social,Psicología,Sociología, Antropología",
+              "texto_original": "Estudiante de posgrado de Trabajo social,Psicología,Sociología, Antropología"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance igual o superior al 50% de su programa académico",
+              "texto_original": "con un avance igual o superior al 50% de su programa académico"
+            },
+            {
+              "tipo": "otro",
+              "valor": "en la Universidad Nacional de Colombia",
+              "texto_original": "en la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1925",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en",
+              "texto_original": "Estudiante de pregrado en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1924",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Mecatrónica de la Facultad de Ingeniería de la Sede Bogotá de la Universidad Nacional de Colombia. Estudiante con conocimiento en el Sistema de Información REDCap, se realizará prueba de conocimientos en el uso de la plataforma",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en",
+              "texto_original": "Estudiante de pregrado en"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante con conocimiento en el Sistema de Información REDCap, se realizará prueba de conocimientos en el uso de la plataforma",
+              "texto_original": "Estudiante con conocimiento en el Sistema de Información REDCap, se realizará prueba de conocimientos en el uso de la plataforma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1923",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado o posgrado en cualquier programa de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Estudiante activo de pregrado o posgrado en cualquier programa de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1922",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Título profesional en Zootecnia Estudiante de primer semestre de la Maestría en Gestión y Desarrollo Rural.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Título profesional en Zootecnia",
+              "texto_original": "Título profesional en Zootecnia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de primer semestre de la Maestría en Gestión y Desarrollo Rural",
+              "texto_original": "Estudiante de primer semestre de la Maestría en Gestión y Desarrollo Rural"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1921",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Universidad Nacional de Colombia, de Diseño Gráfico o Diseño Industrial Habilidades en Diseño UX",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la Universidad Nacional de Colombia, de Diseño Gráfico o Diseño Industrial",
+              "texto_original": "Estudiante activo de la Universidad Nacional de Colombia, de Diseño Gráfico o Diseño Industrial"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Habilidades en Diseño UX",
+              "texto_original": "Habilidades en Diseño UX"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1920",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de diseño industrial",
+              "texto_original": "Estudiante de diseño industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1919",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Conocimiento y experiencia en manejo de producción de insectos para consumo humano y animal",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento y experiencia en manejo de producción de insectos para consumo humano y animal",
+              "texto_original": "Conocimiento y experiencia en manejo de producción de insectos para consumo humano y animal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1918",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Especialización en Instituciones Jurídico - Penales Tener conocimiento en: - Procesos administrativos y académicos de la Universidad - Protocolos de servicio - Diagramas de flujo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Especialización en Instituciones Jurídico - Penales",
+              "texto_original": "Estudiante de Especialización en Instituciones Jurídico - Penales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener conocimiento en:",
+              "texto_original": "Tener conocimiento en:"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Procesos administrativos y académicos de la Universidad",
+              "texto_original": "Procesos administrativos y académicos de la Universidad"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Protocolos de servicio",
+              "texto_original": "Protocolos de servicio"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Diagramas de flujo",
+              "texto_original": "Diagramas de flujo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1917",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Artes Plásticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en",
+              "texto_original": "Estudiante de Pregrado en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1916",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia. No haber tenido sanciones disciplinarias.",
+          "abierto_a_todos": "Tener la calidad de estudiante de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "No haber tenido sanciones disciplinarias",
+              "texto_original": "No haber tenido sanciones disciplinarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1915",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1914",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la",
+              "texto_original": "Estudiante de la"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1913",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes que esté cursando el programa de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que esté cursando el programa de",
+              "texto_original": "que esté cursando el programa de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1912",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ciencias Agrarias con línea de investigación en Entomología Experiencia en cría de insectos, taxonomía integrativa de insectos (morfometría, biología molecular, biología, ecología) Experiencia en trabajo de laboratorio en biología molecular con insectos Vinculación activa a un grupo de investigación de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ciencias Agrarias con línea de investigación en Entomología",
+              "texto_original": "Estudiante de Maestría en Ciencias Agrarias con línea de investigación en Entomología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Experiencia en cría de insectos, taxonomía integrativa de insectos (morfometría, biología molecular, biología, ecología)",
+              "texto_original": "Experiencia en cría de insectos, taxonomía integrativa de insectos (morfometría, biología molecular, biología, ecología)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Experiencia en trabajo de laboratorio en biología molecular con insectos",
+              "texto_original": "Experiencia en trabajo de laboratorio en biología molecular con insectos"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Vinculación activa a un grupo de investigación de la Universidad Nacional de Colombia",
+              "texto_original": "Vinculación activa a un grupo de investigación de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1911",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ciencias de la Computación, Matemáticas o Estadística con avance de carrera superior al 70% Conocimientos en programación en Julia y cuadernos de Pluto Experiencia en elaboración de cuadernos de Álgebra Lineal Completados los cursos de Álgebra Lineal y Cálculos, o Probabilidad y Estadística con calificaciones destacadas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación",
+            "Matemáticas",
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en",
+              "texto_original": "Estudiante de pregrado en"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con avance de carrera superior al 70%",
+              "texto_original": "con avance de carrera superior al 70%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimientos en programación en Julia y cuadernos de Pluto",
+              "texto_original": "Conocimientos en programación en Julia y cuadernos de Pluto"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Experiencia en elaboración de cuadernos de Álgebra Lineal",
+              "texto_original": "Experiencia en elaboración de cuadernos de Álgebra Lineal"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Completados los cursos de Álgebra Lineal y Cálculos, o Probabilidad y Estadística con calificaciones destacadas",
+              "texto_original": "Completados los cursos de Álgebra Lineal y Cálculos, o Probabilidad y Estadística con calificaciones destacadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1910",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas Avance de carrera superior al 60% en el plan de estudios correspondiente Haber realizado actividades de investigación o escritura de textos académicos Preferiblemente que haya tomado cursos en la Facultad relacionados con temas ambientales y de responsabilidad social empresarial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la",
+              "texto_original": "Estudiante de pregrado de la"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Avance de carrera superior al 60% en el plan de estudios correspondiente",
+              "texto_original": "Avance de carrera superior al 60% en el plan de estudios correspondiente"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber realizado actividades de investigación o escritura de textos académicos",
+              "texto_original": "Haber realizado actividades de investigación o escritura de textos académicos"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Preferiblemente que haya tomado cursos en la Facultad relacionados con temas ambientales y de responsabilidad social empresarial",
+              "texto_original": "Preferiblemente que haya tomado cursos en la Facultad relacionados con temas ambientales y de responsabilidad social empresarial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1909",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de últimos semestres en el programa de química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de últimos semestres en el programa de",
+              "texto_original": "Ser estudiante de últimos semestres en el programa de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1908",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia. Haber cursado y aprobado la materia Ingeniería de Software I y Redes de computadores. Tener aprobados a la fecha al menos 80 créditos del plan de estudios. Conocimientos en tecnologías de desarrollo web (HTML, CSS, PHP, JavaScript) Conocimientos en bases de datos relacionales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en",
+              "texto_original": "Estudiante de pregrado en"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la materia Ingeniería de Software I y Redes de computadores",
+              "texto_original": "Haber cursado y aprobado la materia Ingeniería de Software I y Redes de computadores"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Tener aprobados a la fecha al menos 80 créditos del plan de estudios",
+              "texto_original": "Tener aprobados a la fecha al menos 80 créditos del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimientos en tecnologías de desarrollo web (HTML, CSS, PHP, JavaScript)",
+              "texto_original": "Conocimientos en tecnologías de desarrollo web (HTML, CSS, PHP, JavaScript)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimientos en bases de datos relacionales",
+              "texto_original": "Conocimientos en bases de datos relacionales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1907",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado del departamento de ingeniería eléctrica y electrónica Conocimientos avanzados de lenguas electrónicas o tesis de pregrado o maestría desarrollada en el área",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado del departamento de ingeniería eléctrica y electrónica",
+              "texto_original": "Estudiante de posgrado del departamento de ingeniería eléctrica y electrónica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimientos avanzados de lenguas electrónicas o tesis de pregrado o maestría desarrollada en el área",
+              "texto_original": "Conocimientos avanzados de lenguas electrónicas o tesis de pregrado o maestría desarrollada en el área"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1906",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1905",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de pregrado de",
+              "texto_original": "Ser estudiante activo de pregrado de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1904",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Enfermería",
+              "texto_original": "Estudiante de Enfermería"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

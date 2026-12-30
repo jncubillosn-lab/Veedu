@@ -1,0 +1,492 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1128",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Habilidades, gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "Habilidades, gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje",
+              "texto_original": "Habilidades, gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1127",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Gráfico de últimos semestres.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "últimos semestres",
+              "texto_original": "de últimos semestres"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1126",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en cualquier área del conocimiento, preferiblemente relacionado con Artes Visuales, Fotografía o afines",
+          "abierto_a_todos": "Profesional en cualquier área del conocimiento",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente relacionado con Artes Visuales, Fotografía o afines",
+              "texto_original": "preferiblemente relacionado con Artes Visuales, Fotografía o afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1125",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1124",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura “Partidos Políticos y Sistemas electorales” perteneciente al plan de estudios del programa de pregrado de Ciencia Política.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Partidos Políticos y Sistemas electorales",
+              "texto_original": "“Partidos Políticos y Sistemas electorales”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1123",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Física",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1122",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1121",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1120",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1119",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1118",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ADENDA 2025-C1118-2 DEL 07/05/2025 Por la cual se modifica este ítem del perfil: Estudiante de Pregrado de Diseño Gráfico, Diseño Industrial o Cine y Televisión de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 60% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial",
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 60% de su programa académico",
+              "texto_original": "con un avance igual o superior al 60% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1117",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Experiencia en grupos de investigación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "Experiencia en grupos de investigación",
+              "texto_original": "Experiencia en grupos de investigación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1116",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de Ingeniería Agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1115",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas o Ingeniería Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1114",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Especialización en Estructuras",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Especialización en Estructuras",
+              "texto_original": "la Especialización en Estructuras"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1113",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Destreza y fluidez verbal que garantice una comunicación eficiente de la información vía correo electrónico y redes sociales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "Destreza y fluidez verbal que garantice una comunicación eficiente de la información vía correo electrónico y redes sociales",
+              "texto_original": "Destreza y fluidez verbal que garantice una comunicación eficiente de la información vía correo electrónico y redes sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1112",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Psicología o Trabajo social de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Psicología",
+              "texto_original": "Estudiante de Psicología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1111",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa curricular de Administración de Empresas de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1110",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1109",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Museología y Gestión del Patrimonio, de la Maestría en Historia y Teoría del arte, la Arquitectura y la ciudad o del Doctorado en Arte y Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Museología y Gestión del Patrimonio",
+              "texto_original": "Maestría en Museología y Gestión del Patrimonio"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Historia y Teoría del arte, la Arquitectura y la ciudad",
+              "texto_original": "Maestría en Historia y Teoría del arte, la Arquitectura y la ciudad"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Arte y Arquitectura",
+              "texto_original": "Doctorado en Arte y Arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1108",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería eléctrica con menos del 40% de avance.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "menos del 40% de avance",
+              "texto_original": "con menos del 40% de avance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1107",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1106",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "psicología",
+              "texto_original": "Estudiante de pregrado en psicología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1105",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría o Doctorado en enfermería o en áreas de psicología, antropología, trabajo social, sociología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría o Doctorado en enfermería o en áreas de psicología, antropología, trabajo social, sociología",
+              "texto_original": "Estudiante de Maestría o Doctorado en enfermería o en áreas de psicología, antropología, trabajo social, sociología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1104",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas de Admisión PAES o PEAMA.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Admisión PAES o PEAMA",
+              "texto_original": "Admisión PAES o PEAMA"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0276",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0275",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0274",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) del pregrado en Farmacia de Ciencias de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0273",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Sr estudiante de Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0272",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Medicina veterinaria, zootecnia o biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria",
+            "Zootecnia",
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0271",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de: Biología, Ingeniería Química, Química y/o Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología",
+            "Ingeniería Química",
+            "Química",
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0270",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante ACTIVO del posgrado en Maestría en Epidemiología Clínica de la Facultad de Medicina de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Medicina"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante ACTIVO del posgrado en Maestría en Epidemiología Clínica",
+              "texto_original": "Estudiante ACTIVO del posgrado en Maestría en Epidemiología Clínica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0269",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado habiendo cursado por lo menos el 80% del programa curricular de Derecho o Ciencias Políticas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "cursado por lo menos el 80% del programa curricular",
+              "texto_original": "habiendo cursado por lo menos el 80% del programa curricular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0268",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) del pregrado en Farmacia de Ciencias de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0267",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes activos de pregrado del programa de Ingeniería Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0266",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Tener un Promedio Aritmético Ponderado Acumulado- P.A.P.A Igual o superior a 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Promedio Aritmético Ponderado Acumulado- P.A.P.A Igual o superior a 4.0",
+              "texto_original": "Promedio Aritmético Ponderado Acumulado- P.A.P.A Igual o superior a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0265",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante ACTIVO(A) del posgrado en Maestría en Ingeniería - Ingeniería de Sistemas y Computación o Ingeniería Industrial o Maestría en ciencias económicas de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante ACTIVO(A) del posgrado en Maestría en Ingeniería - Ingeniería de Sistemas y Computación o Ingeniería Industrial o Maestría en ciencias económicas",
+              "texto_original": "Estudiante ACTIVO(A) del posgrado en Maestría en Ingeniería - Ingeniería de Sistemas y Computación o Ingeniería Industrial o Maestría en ciencias económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0264",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "• Estudiantes con conocimientos o experiencia comprobable en estadística y análisis de datos cuantitativos, así como también habilidades de organización, con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior al 80%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos o experiencia comprobable en estadística y análisis de datos cuantitativos, así como también habilidades de organización",
+              "texto_original": "Estudiantes con conocimientos o experiencia comprobable en estadística y análisis de datos cuantitativos, así como también habilidades de organización"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior al 80%",
+              "texto_original": "con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior al 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0263",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "• Estudiantes de Maestría o Doctorado de los programas curriculares de Ciencias Humanas, Artes, Derecho, Ciencia Política, Ciencias Sociales y Economía de la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Maestría o Doctorado de los programas curriculares de Ciencias Humanas, Artes, Derecho, Ciencia Política, Ciencias Sociales y Economía",
+              "texto_original": "Estudiantes de Maestría o Doctorado de los programas curriculares de Ciencias Humanas, Artes, Derecho, Ciencia Política, Ciencias Sociales y Economía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0262",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ciencias Agrarias",
+              "texto_original": "Estudiante de Maestría en Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0261",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0260",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Agronómica de últimos semestres",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de últimos semestres",
+              "texto_original": "de últimos semestres"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0259",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Agronómica de últimos semestres",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de últimos semestres",
+              "texto_original": "de últimos semestres"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0258",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria. Porcentaje de avance en el plan de estudios Conocimientos específicos que se exigen Otros (agregar o eliminar los que considere necesarios dependiendo de la convocatoria) El P.A.P.A., es un criterio habilitante que se puede calificar, por lo que se solicita no indicar como requisito un P.A.P.A. superior al que está en la normatividad.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular",
+              "texto_original": "Área de formación o programa curricular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "El P.A.P.A., es un criterio habilitante que se puede calificar, por lo que se solicita no indicar como requisito un P.A.P.A. superior al que está en la normatividad.",
+              "texto_original": "El P.A.P.A., es un criterio habilitante que se puede calificar, por lo que se solicita no indicar como requisito un P.A.P.A. superior al que está en la normatividad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0257",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria. Porcentaje de avance en el plan de estudios Conocimientos específicos que se exigen Otros (agregar o eliminar los que considere necesarios dependiendo de la convocatoria) El P.A.P.A., es un criterio habilitante que se puede calificar, por lo que se solicita no indicar como requisito un P.A.P.A. superior al que está en la normatividad.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular",
+              "texto_original": "Área de formación o programa curricular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "El P.A.P.A., es un criterio habilitante que se puede calificar, por lo que se solicita no indicar como requisito un P.A.P.A. superior al que está en la normatividad.",
+              "texto_original": "El P.A.P.A., es un criterio habilitante que se puede calificar, por lo que se solicita no indicar como requisito un P.A.P.A. superior al que está en la normatividad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0256",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria. Porcentaje de avance en el plan de estudios Conocimientos específicos que se exigen Otros (agregar o eliminar los que considere necesarios dependiendo de la convocatoria) El P.A.P.A., es un criterio habilitante que se puede calificar, por lo que se solicita no indicar como requisito un P.A.P.A. superior al que está en la normatividad.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular",
+              "texto_original": "Área de formación o programa curricular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "El P.A.P.A., es un criterio habilitante que se puede calificar, por lo que se solicita no indicar como requisito un P.A.P.A. superior al que está en la normatividad.",
+              "texto_original": "El P.A.P.A., es un criterio habilitante que se puede calificar, por lo que se solicita no indicar como requisito un P.A.P.A. superior al que está en la normatividad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0255",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de Administración de Empresas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0254",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en fisioterapia, terapia ocupacional o nutrición y dietética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Fisioterapia",
+            "Terapia Ocupacional",
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0253",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Especialización en Derechos Humanos y Derecho Internacional Humanitario.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Especialización en Derechos Humanos y Derecho Internacional Humanitario",
+              "texto_original": "Estudiante de Especialización en Derechos Humanos y Derecho Internacional Humanitario"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0252",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Doctorado en Derecho",
+              "texto_original": "Estudiante de Doctorado en Derecho"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

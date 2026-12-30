@@ -1,0 +1,520 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C1700",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1699",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia y/o de doble titulación con Historia - Facultad de Ciencias Humanas de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Ciencias Humanas"
+          ],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular",
+              "texto_original": "Ser estudiante regular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "y/o de doble titulación",
+              "texto_original": "y/o de doble titulación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1698",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Admitido/a a la Especialización en Animación 2025-2S (Admisión Regular o Admisión Anticipada)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Especialización en Animación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Admitido/a",
+              "texto_original": "Admitido/a"
+            },
+            {
+              "tipo": "otro",
+              "valor": "2025-2S",
+              "texto_original": "2025-2S"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Admisión Regular o Admisión Anticipada",
+              "texto_original": "Admisión Regular o Admisión Anticipada"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1697",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN INGENIERÍA DE SISTEMAS DE 7° SEMESTRE EN ADELANTE.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "DE 7° SEMESTRE EN ADELANTE",
+              "texto_original": "DE 7° SEMESTRE EN ADELANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1696",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN DISEÑO GRÁFICO DE 6° SEMESTRE EN ADELANTE.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "DE 6° SEMESTRE EN ADELANTE",
+              "texto_original": "DE 6° SEMESTRE EN ADELANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1695",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRAEDO EN DISEÑO GRÁFICO DE 5° SEMESTRE EN ADELANTE.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "DE 5° SEMESTRE EN ADELANTE",
+              "texto_original": "DE 5° SEMESTRE EN ADELANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1694",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de cualquier programa de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales.",
+          "abierto_a_todos": "cualquier programa de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1693",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Cine y Televisión de 7º semestre en adelante.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de 7º semestre en adelante",
+              "texto_original": "de 7º semestre en adelante."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1692",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de Trabajo Social o Artes, con avance superior al 50%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Artes"
+          ],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "avance superior al 50%",
+              "texto_original": "con avance superior al 50%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1691",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Derecho de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Derecho"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1690",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa de Antropología con 60% de avance en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "60% de avance en el plan de estudios",
+              "texto_original": "con 60% de avance en el plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1689",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en Ingeniería Ambiental de la Sede Amazonia que haya cursado y aprobado al menos el 25% de los créditos de su plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Amazonia"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Ambiental"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "que haya cursado y aprobado al menos el 25% de los créditos de su plan de estudios",
+              "texto_original": "que haya cursado y aprobado al menos el 25% de los créditos de su plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1688",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en Antropologìa de la Sede Amazonia que haya cursado y aprobado al menos el 25% de los créditos de su plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Amazonia"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "que haya cursado y aprobado al menos el 25% de los créditos de su plan de estudios",
+              "texto_original": "que haya cursado y aprobado al menos el 25% de los créditos de su plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1687",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Diseño Gráfico de la Facultad de Artes de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Artes"
+          ],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1686",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa curricular de Psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1685",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1684",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera Historia, Ciencias políticas, Antropología o Sociología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Historia",
+            "Ciencias políticas",
+            "Antropología",
+            "Sociología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1683",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de mínimo 75 % de avance en la carrera de pregrado en Filología e Idiomas Alemán de la Facultad de Ciencias Humanas que no estén haciendo doble titulación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Ciencias Humanas"
+          ],
+          "carreras": [
+            "Filología e Idiomas Alemán"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo 75 % de avance en la carrera de pregrado",
+              "texto_original": "mínimo 75 % de avance en la carrera de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1682",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ciencias Económicas, Derecho, Ciencias Políticas, Sociología o Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencias Económicas",
+            "Derecho",
+            "Ciencias Políticas",
+            "Sociología",
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1681",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante vinculado a la carrera de Ingeniería Agronómica, con un avance mínimo del 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "avance mínimo del 80%",
+              "texto_original": "con un avance mínimo del 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1680",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Cualquier programa curricular",
+          "abierto_a_todos": "Cualquier programa curricular",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1679",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Cualquier programa curricular",
+          "abierto_a_todos": "Cualquier programa curricular",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1678",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la disponibilidad el día 20 de septiembre de 2026.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la disponibilidad el día 20 de septiembre de 2026",
+              "texto_original": "Tener la disponibilidad el día 20 de septiembre de 2026."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1677",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Sede Bogotá del programa académico Doctorado en Ciencias Humanas y Sociales del Centro de Estudios Sociales.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Ciencias Humanas y Sociales"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "del Centro de Estudios Sociales",
+              "texto_original": "del Centro de Estudios Sociales."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1676",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de áreas de la salud con experiencia en atención de urgencias o primeros auxilios en eventos.",
+          "abierto_a_todos": "Estudiantes de áreas de la salud",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en atención de urgencias o primeros auxilios en eventos",
+              "texto_original": "con experiencia en atención de urgencias o primeros auxilios en eventos."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

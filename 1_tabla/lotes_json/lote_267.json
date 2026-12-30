@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0998",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría o doctorado de la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría o doctorado de la Facultad de Ingeniería",
+              "texto_original": "Estudiante de maestría o doctorado de la Facultad de Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0997",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Ingeniería Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Ingeniería Industrial",
+              "texto_original": "Estudiante Ingeniería Industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0996",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Ingeniería de Sistemas y Computación",
+              "texto_original": "Estudiante Ingeniería de Sistemas y Computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0995",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de biología matriculado en el semestre I de 2024, mínimo con el 80% de avance en el programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de biología matriculado en el semestre I de 2024, mínimo con el 80% de avance en el programa académico.",
+              "texto_original": "Estudiante de pregrado de biología matriculado en el semestre I de 2024, mínimo con el 80% de avance en el programa académico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0994",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en biología matriculado en el semestre I de 2024, mínimo con el 80% de avance en el programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en biología matriculado en el semestre I de 2024, mínimo con el 80% de avance en el programa académico.",
+              "texto_original": "Estudiante de pregrado en biología matriculado en el semestre I de 2024, mínimo con el 80% de avance en el programa académico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0993",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería agronómica matriculado en el semestre I de 2024, mínimo con el 80% de avance en el programa académico y que haya cursado la asignatura de Entomología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ingeniería agronómica matriculado en el semestre I de 2024, mínimo con el 80% de avance en el programa académico y que haya cursado la asignatura de Entomología.",
+              "texto_original": "Estudiante de pregrado en ingeniería agronómica matriculado en el semestre I de 2024, mínimo con el 80% de avance en el programa académico y que haya cursado la asignatura de Entomología."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0992",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Maestría en Ingeniería - Transporte",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Maestría en Ingeniería - Transporte",
+              "texto_original": "Estudiante Maestría en Ingeniería - Transporte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0991",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Administración de Empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado en Administración de Empresas",
+              "texto_original": "Estudiante del pregrado en Administración de Empresas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0990",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería de Sistemas y Computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería de Sistemas y Computación.",
+              "texto_original": "Estudiante de Pregrado en Ingeniería de Sistemas y Computación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0989",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Diseño Gráfico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Diseño Gráfico.",
+              "texto_original": "Estudiante de pregrado de Diseño Gráfico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0988",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Mecánica o Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Mecánica o Ingeniería Mecatrónica",
+              "texto_original": "Estudiante de Ingeniería Mecánica o Ingeniería Mecatrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0987",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "TENER CALIDAD DE ESTUDIANTE DE LA ESPECIALIZACIÓN DE DISEÑO Y DESARROLLO DE PRODUCTO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "TENER CALIDAD DE ESTUDIANTE DE LA ESPECIALIZACIÓN DE DISEÑO Y DESARROLLO DE PRODUCTO",
+              "texto_original": "TENER CALIDAD DE ESTUDIANTE DE LA ESPECIALIZACIÓN DE DISEÑO Y DESARROLLO DE PRODUCTO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0986",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en economía, con avance en la carrera mínimo del 80%, con experiencia en proyectos del sector textil y economía popular",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en economía, con avance en la carrera mínimo del 80%, con experiencia en proyectos del sector textil y economía popular",
+              "texto_original": "Estudiante de pregrado en economía, con avance en la carrera mínimo del 80%, con experiencia en proyectos del sector textil y economía popular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0985",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de Diseño Gráfico",
+              "texto_original": "Estudiante del programa de Diseño Gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0984",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la facultad de ciencias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de la facultad de ciencias",
+              "texto_original": "Estudiantes de la facultad de ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0983",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la facultad de ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de la facultad de ingeniería",
+              "texto_original": "Estudiantes de la facultad de ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0982",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Economía, Ingeniería Industrial o Administración de Empresas que se encuentre cursando entre el 30 al 70% de la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Economía, Ingeniería Industrial o Administración de Empresas que se encuentre cursando entre el 30 al 70% de la carrera.",
+              "texto_original": "Estudiante de pregrado de Economía, Ingeniería Industrial o Administración de Empresas que se encuentre cursando entre el 30 al 70% de la carrera."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0981",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, sede Bogotá, con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, sede Bogotá, con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 70%.",
+              "texto_original": "Estudiante del pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, sede Bogotá, con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 70%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0980",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Ser estudiante regular del programa Curricular de diseño gráfico o de psicología, de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "-Ser estudiante regular del programa Curricular de diseño gráfico o de psicología, de la Universidad Nacional de Colombia.",
+              "texto_original": "-Ser estudiante regular del programa Curricular de diseño gráfico o de psicología, de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0979",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Ser estudiante regular del programa Curricular de psicología de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "-Ser estudiante regular del programa Curricular de psicología de la Universidad Nacional de Colombia.",
+              "texto_original": "-Ser estudiante regular del programa Curricular de psicología de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0978",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Mecánica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Mecánica.",
+              "texto_original": "Estudiante de pregrado de Ingeniería Mecánica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0977",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Mecatrónica/Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Mecatrónica/Electrónica",
+              "texto_original": "Estudiante de pregrado de Ingeniería Mecatrónica/Electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0976",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0975",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado de la Sede Bogotá, con avance igual o superior al 60% en su formación académica. Se vinculará un o una estudiante por cada Facultad",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo/a de pregrado de la Sede Bogotá, con avance igual o superior al 60% en su formación académica. Se vinculará un o una estudiante por cada Facultad",
+              "texto_original": "Estudiante activo/a de pregrado de la Sede Bogotá, con avance igual o superior al 60% en su formación académica. Se vinculará un o una estudiante por cada Facultad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0974",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Civil.",
+              "texto_original": "Estudiante de pregrado de Ingeniería Civil."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

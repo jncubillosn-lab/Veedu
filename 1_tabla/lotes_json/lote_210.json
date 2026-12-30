@@ -1,0 +1,570 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2435",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería de sistemas, estadística, matemáticas o ciencias de la computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística",
+            "Matemáticas",
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ingeniería de sistemas",
+              "texto_original": "ingeniería de sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2434",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en estadística, matemáticas o ciencias de la computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística",
+            "Matemáticas",
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2433",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2432",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2431",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2430",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante de pregrado de los programas de Artes Plásticas, Diseño Gráfico y/o Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas",
+            "Diseño Gráfico",
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2429",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de Maestría de la Facultad de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de Maestría de la Facultad de Derecho",
+              "texto_original": "Ser estudiante de Maestría de la Facultad de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2428",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "DOCTORADO EN ESTUDIOS AMBIENTALES O PROGRAMA DE MAESTRÍA EN MEDIO AMBIENTE Y DESARROLLO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "DOCTORADO EN ESTUDIOS AMBIENTALES O PROGRAMA DE MAESTRÍA EN MEDIO AMBIENTE Y DESARROLLO",
+              "texto_original": "DOCTORADO EN ESTUDIOS AMBIENTALES O PROGRAMA DE MAESTRÍA EN MEDIO AMBIENTE Y DESARROLLO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2427",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "A. Estudiantes de cualquier programa de pregrado de la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "A. Estudiantes de cualquier programa de pregrado",
+              "texto_original": "A. Estudiantes de cualquier programa de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2426",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante activo del programa de Geología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2425",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia, que haya cursado por lo menos dos materias de las ofertadas por el Observatorio Astronómico Nacional. El o la estudiante debe tener interés en actividades de divulgación de la ciencia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado por lo menos dos materias de las ofertadas por el Observatorio Astronómico Nacional",
+              "texto_original": "que haya cursado por lo menos dos materias de las ofertadas por el Observatorio Astronómico Nacional"
+            },
+            {
+              "tipo": "otro",
+              "valor": "El o la estudiante debe tener interés en actividades de divulgación de la ciencia",
+              "texto_original": "El o la estudiante debe tener interés en actividades de divulgación de la ciencia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2424",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Sede Bogotá.",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2423",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante activo del programa de Geología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2422",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la sede Bogotá de las facultades del área de la salud (Medicina, Enfermería u Odontología).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado de la sede Bogotá",
+              "texto_original": "Estudiante activo de pregrado de la sede Bogotá"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de las facultades del área de la salud (Medicina, Enfermería u Odontología)",
+              "texto_original": "de las facultades del área de la salud (Medicina, Enfermería u Odontología)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2421",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría que haya cursado pregrado en física",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría que haya cursado pregrado en física",
+              "texto_original": "Estudiante de maestría que haya cursado pregrado en física"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2420",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en física, preferible de últimos semestres",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferible de últimos semestres",
+              "texto_original": "preferible de últimos semestres"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2419",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia, que haya cursado el curso Astronomía para Todos ofertado por el Observatorio Astronómico Nacional. El o la estudiante debe además tener idoneidad en el manejo de instrumentación astronómica y experiencia en actividades de divulgación de la ciencia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado el curso Astronomía para Todos ofertado por el Observatorio Astronómico Nacional",
+              "texto_original": "que haya cursado el curso Astronomía para Todos ofertado por el Observatorio Astronómico Nacional"
+            },
+            {
+              "tipo": "otro",
+              "valor": "El o la estudiante debe además tener idoneidad en el manejo de instrumentación astronómica y experiencia en actividades de divulgación de la ciencia",
+              "texto_original": "El o la estudiante debe además tener idoneidad en el manejo de instrumentación astronómica y experiencia en actividades de divulgación de la ciencia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2418",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia, que haya cursado por lo menos dos materias de las ofertadas por el Observatorio Astronómico Nacional. El o la estudiante debe además tener idoneidad en el manejo de instrumentación astronómica y experiencia en actividades de divulgación de la ciencia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado por lo menos dos materias de las ofertadas por el Observatorio Astronómico Nacional",
+              "texto_original": "que haya cursado por lo menos dos materias de las ofertadas por el Observatorio Astronómico Nacional"
+            },
+            {
+              "tipo": "otro",
+              "valor": "El o la estudiante debe además tener idoneidad en el manejo de instrumentación astronómica y experiencia en actividades de divulgación de la ciencia",
+              "texto_original": "El o la estudiante debe además tener idoneidad en el manejo de instrumentación astronómica y experiencia en actividades de divulgación de la ciencia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2417",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia, que haya cursado por lo menos dos materias de las ofertadas por el Observatorio Astronómico Nacional. El o la estudiante debe además tener idoneidad en el manejo de instrumentación astronómica y experiencia en actividades de divulgación de la ciencia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado por lo menos dos materias de las ofertadas por el Observatorio Astronómico Nacional",
+              "texto_original": "que haya cursado por lo menos dos materias de las ofertadas por el Observatorio Astronómico Nacional"
+            },
+            {
+              "tipo": "otro",
+              "valor": "El o la estudiante debe además tener idoneidad en el manejo de instrumentación astronómica y experiencia en actividades de divulgación de la ciencia",
+              "texto_original": "El o la estudiante debe además tener idoneidad en el manejo de instrumentación astronómica y experiencia en actividades de divulgación de la ciencia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2416",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia, que haya cursado por lo menos dos materias de las ofertadas por el Observatorio Astronómico Nacional. El o la estudiante debe además tener idoneidad en el manejo de instrumentación astronómica y experiencia en actividades de divulgación de la ciencia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado por lo menos dos materias de las ofertadas por el Observatorio Astronómico Nacional",
+              "texto_original": "que haya cursado por lo menos dos materias de las ofertadas por el Observatorio Astronómico Nacional"
+            },
+            {
+              "tipo": "otro",
+              "valor": "El o la estudiante debe además tener idoneidad en el manejo de instrumentación astronómica y experiencia en actividades de divulgación de la ciencia",
+              "texto_original": "El o la estudiante debe además tener idoneidad en el manejo de instrumentación astronómica y experiencia en actividades de divulgación de la ciencia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2415",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2414",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado el contexto Museos, obtenido una nota mínimo de cuatro punto cero (4.0). Manejar con propiedad el modelo de Sheldon Annis, los esquemas museológicos y la yuxtaposición de objetos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado el contexto Museos, obtenido una nota mínimo de cuatro punto cero (4.0)",
+              "texto_original": "Haber cursado el contexto Museos, obtenido una nota mínimo de cuatro punto cero (4.0)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Manejar con propiedad el modelo de Sheldon Annis, los esquemas museológicos y la yuxtaposición de objetos",
+              "texto_original": "Manejar con propiedad el modelo de Sheldon Annis, los esquemas museológicos y la yuxtaposición de objetos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2413",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de física. 70% cursado de la carrera. Cumplir con la reglamentación de la UNAL para los estudiantes auxiliares https://legal.unal.edu.co/rlunal/home/doc.jsp?d_i=103156 P.A.P.A. superior a 3.5. Escribir una carta que manifieste por qué es de interés del estudiante apoyar el desarrollo del curso. Una carta de referencia de un profesor@. Tiempo disponible de 3 horas presenciales y tres horas de trabajo autónomo a la semana, dos de esas horas deberán ser los lunes de 7:00 ma a 9:00 am. Deberá tener acceso a computador e internet con el uso de la plataforma de googlemeet.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "70% cursado de la carrera",
+              "texto_original": "70% cursado de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Cumplir con la reglamentación de la UNAL para los estudiantes auxiliares https://legal.unal.edu.co/rlunal/home/doc.jsp?d_i=103156",
+              "texto_original": "Cumplir con la reglamentación de la UNAL para los estudiantes auxiliares https://legal.unal.edu.co/rlunal/home/doc.jsp?d_i=103156"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. superior a 3.5",
+              "texto_original": "P.A.P.A. superior a 3.5"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Escribir una carta que manifieste por qué es de interés del estudiante apoyar el desarrollo del curso",
+              "texto_original": "Escribir una carta que manifieste por qué es de interés del estudiante apoyar el desarrollo del curso"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Una carta de referencia de un profesor@",
+              "texto_original": "Una carta de referencia de un profesor@"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tiempo disponible de 3 horas presenciales y tres horas de trabajo autónomo a la semana, dos de esas horas deberán ser los lunes de 7:00 ma a 9:00 am",
+              "texto_original": "Tiempo disponible de 3 horas presenciales y tres horas de trabajo autónomo a la semana, dos de esas horas deberán ser los lunes de 7:00 ma a 9:00 am"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Deberá tener acceso a computador e internet con el uso de la plataforma de googlemeet",
+              "texto_original": "Deberá tener acceso a computador e internet con el uso de la plataforma de googlemeet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2412",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Carrera de Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2411",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Estadística últimos semestres",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "últimos semestres",
+              "texto_original": "últimos semestres"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

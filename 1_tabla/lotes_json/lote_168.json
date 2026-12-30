@@ -1,0 +1,608 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0776",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Diseño de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Diseño",
+              "texto_original": "Maestría en Diseño"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0775",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de pregrado de Psicología. Haber cursado y aprobado como mínimo el 70% del plan de estudios del Programa Curricular de Psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como mínimo el 70% del plan de estudios",
+              "texto_original": "Haber cursado y aprobado como mínimo el 70% del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0774",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de últimos semestres con P.A.P.A mayor o igual a 3.0, tener al menos el 70% de avance en su programa de formación.",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "últimos semestres con P.A.P.A mayor o igual a 3.0",
+              "texto_original": "de últimos semestres con P.A.P.A mayor o igual a 3.0"
+            },
+            {
+              "tipo": "avance",
+              "valor": "al menos el 70% de avance en su programa de formación",
+              "texto_original": "tener al menos el 70% de avance en su programa de formación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0773",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de últimos semestres con P.A.P.A mayor o igual a 3.0, tener al menos el 70% de avance en su programa de formación; Capacidad de trabajo en equipo. - Buen manejo de Office, diferentes herramientas virtuales (sobre todo plataformas para desarrollo de cursos virtuales), drive y redes sociales.",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "últimos semestres con P.A.P.A mayor o igual a 3.0",
+              "texto_original": "de últimos semestres con P.A.P.A mayor o igual a 3.0"
+            },
+            {
+              "tipo": "avance",
+              "valor": "al menos el 70% de avance en su programa de formación",
+              "texto_original": "tener al menos el 70% de avance en su programa de formación"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Capacidad de trabajo en equipo",
+              "texto_original": "Capacidad de trabajo en equipo"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Buen manejo de Office, diferentes herramientas virtuales (sobre todo plataformas para desarrollo de cursos virtuales), drive y redes sociales",
+              "texto_original": "Buen manejo de Office, diferentes herramientas virtuales (sobre todo plataformas para desarrollo de cursos virtuales), drive y redes sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0772",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería Química con un avance del 75% de estudio.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un avance del 75% de estudio",
+              "texto_original": "con un avance del 75% de estudio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0771",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Derecho de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Derecho",
+              "texto_original": "la Facultad de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0770",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Practicante de ingeniería agronómica de la Universidad Nacional de Colombia - sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Practicante",
+              "texto_original": "Practicante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0769",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ciencia Política que tenga un avance mayor al 60% en su programa curricular y un Promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 3,0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un avance mayor al 60% en su programa curricular",
+              "texto_original": "tenga un avance mayor al 60% en su programa curricular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 3,0",
+              "texto_original": "un Promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 3,0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0768",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de pregrado de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Ingeniería",
+              "texto_original": "la Facultad de Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0767",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas de la sede Bogotá, con un porcentaje de avance del plan de estudios (cursado y aprobado) entre 60 y 80%",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un porcentaje de avance del plan de estudios (cursado y aprobado) entre 60 y 80%",
+              "texto_original": "con un porcentaje de avance del plan de estudios (cursado y aprobado) entre 60 y 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0766",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la facultad de Ingeniería Química o Agrícola de la sede de Bogotá de la Universidad Nacional de Colombia, con un avance de carrera mayor al 70% de su programa",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química",
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un avance de carrera mayor al 70% de su programa",
+              "texto_original": "con un avance de carrera mayor al 70% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0765",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ciencias Agrarias (Maestría) que se encuentre mínimo en segunda matrícula",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrado en Ciencias Agrarias (Maestría)",
+              "texto_original": "Estudiante de posgrado en Ciencias Agrarias (Maestría)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "mínimo en segunda matrícula",
+              "texto_original": "que se encuentre mínimo en segunda matrícula"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0764",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría o Doctorado en Ciencias Agrarias – preferiblemente de la línea de investigación en Fitopatología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría o Doctorado en Ciencias Agrarias",
+              "texto_original": "Maestría o Doctorado en Ciencias Agrarias"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente de la línea de investigación en Fitopatología",
+              "texto_original": "preferiblemente de la línea de investigación en Fitopatología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0763",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Agronómica. Estudiante de posgrado Maestría en Ciencias Agrarias- Línea Entomología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ciencias Agrarias",
+              "texto_original": "Maestría en Ciencias Agrarias"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Línea Entomología",
+              "texto_original": "Línea Entomología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0762",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del pregrado en Diseño Gráfico de la Universidad Nacional de Colombia, sede Bogotá que tenga un avance de carrera mayor al 70% en su programa curricular y un promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 3.0.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un avance de carrera mayor al 70% en su programa curricular",
+              "texto_original": "tenga un avance de carrera mayor al 70% en su programa curricular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 3.0",
+              "texto_original": "promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 3.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0761",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del pregrado en Historia de la Universidad Nacional de Colombia, sede Bogotá que tenga un avance de carrera mayor al 70% en su programa curricular y un promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 3.0.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un avance de carrera mayor al 70% en su programa curricular",
+              "texto_original": "tenga un avance de carrera mayor al 70% en su programa curricular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 3.0",
+              "texto_original": "promedio Aritmético Ponderado Acumulado (P.A.P.A.) igual o superior a 3.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0760",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes ACTIVOS (AS) del posgrado en Maestría en Ingeniería - Ingeniería de sistemas y computación y Maestría en Estudios Sociales de la Ciencia de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería - Ingeniería de sistemas y computación",
+              "texto_original": "Maestría en Ingeniería - Ingeniería de sistemas y computación"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Estudios Sociales de la Ciencia",
+              "texto_original": "Maestría en Estudios Sociales de la Ciencia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0759",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado en Psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0758",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1 Especialización en Analítica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Especialización en Analítica",
+              "texto_original": "Especialización en Analítica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0757",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Maestría en Geografía o Maestría en Medio Ambiente y Desarrollo. 2. Estar matriculado en el periodo 2025-I en la Especialización en Análisis Espacial, Maestría en Geografía o Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Geografía",
+              "texto_original": "Maestría en Geografía"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Medio Ambiente y Desarrollo",
+              "texto_original": "Maestría en Medio Ambiente y Desarrollo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Especialización en Análisis Espacial",
+              "texto_original": "Especialización en Análisis Espacial"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estar matriculado en el periodo 2025-I",
+              "texto_original": "Estar matriculado en el periodo 2025-I"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0756",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante ó admitidos a los posgrados en Psicología (Maestría y Doctorado).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrados en Psicología (Maestría y Doctorado)",
+              "texto_original": "los posgrados en Psicología (Maestría y Doctorado)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0755",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Maestría en Medio Ambiente y Desarrollo o Maestría en Ingeniería Ambiental. 2. Tener matrícula vigente en el 2025-I",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Medio Ambiente y Desarrollo",
+              "texto_original": "Maestría en Medio Ambiente y Desarrollo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería Ambiental",
+              "texto_original": "Maestría en Ingeniería Ambiental"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener matrícula vigente en el 2025-I",
+              "texto_original": "Tener matrícula vigente en el 2025-I"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0754",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales o de otras Facultades de la Universidad Nacional de Colombia que haya cursado y aprobado el Programa Curricular de CIENCIAS POLÍTICAS Y SOCIALES. Conocimiento de la malla curricular de pregrado en Ciencia Política, así como de la normativa general de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa Curricular de CIENCIAS POLÍTICAS Y SOCIALES",
+              "texto_original": "el Programa Curricular de CIENCIAS POLÍTICAS Y SOCIALES"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento de la malla curricular de pregrado en Ciencia Política",
+              "texto_original": "Conocimiento de la malla curricular de pregrado en Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0753",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ZOOTECNIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0752",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

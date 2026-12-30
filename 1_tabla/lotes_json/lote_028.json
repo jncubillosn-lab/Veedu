@@ -1,0 +1,528 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C1775",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ciencias Agrarias (Maestría) Geomática (Maestría) Desarrollo Rural (Maestría) que se encuentre mínimo en segunda matrícula (anexar reporte de SIA).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias Agrarias",
+            "Maestría en Geomática",
+            "Maestría en Desarrollo Rural"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que se encuentre mínimo en segunda matrícula (anexar reporte de SIA)",
+              "texto_original": "que se encuentre mínimo en segunda matrícula (anexar reporte de SIA)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1774",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la maestría de Ingeniería química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo",
+              "texto_original": "Estudiante activo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1773",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de la Facultad de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1772",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de cualquier programa curricular, con avance superior al 45% de créditos.",
+          "abierto_a_todos": "Estudiantes de pregrado de cualquier programa curricular",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "avance superior al 45% de créditos",
+              "texto_original": "con avance superior al 45% de créditos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1771",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Si las actividades a desarrollar están relacionadas con docencia, el estudiante deberá tener un Promedio Aritmético Ponderado Acumulado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "si las actividades a desarrollar están relacionadas con docencia",
+              "texto_original": "Si las actividades a desarrollar están relacionadas con docencia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1770",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Maestria Ingeniería electrica o electrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestria Ingeniería eléctrica",
+            "Maestria Ingeniería electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1769",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1768",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en economía, con porcentaje de avance del 50% o superior",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance del 50% o superior",
+              "texto_original": "con porcentaje de avance del 50% o superior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1767",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá con cupos a vincular de la siguiente manera:",
+          "abierto_a_todos": "cualquier programa curricular de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "7 estudiantes de generación E",
+              "texto_original": "7 estudiantes de generación E"
+            },
+            {
+              "tipo": "otro",
+              "valor": "7 estudiantes de admisión especial PAES",
+              "texto_original": "7 estudiantes de admisión especial PAES"
+            },
+            {
+              "tipo": "otro",
+              "valor": "7 estudiantes de admisión especial PEAMA",
+              "texto_original": "7 estudiantes de admisión especial PEAMA"
+            },
+            {
+              "tipo": "otro",
+              "valor": "16 estudiantes de admisión regular",
+              "texto_original": "16 estudiantes de admisión regular"
+            },
+            {
+              "tipo": "avance",
+              "valor": "avance mayor o igual al 30% al momento de su postulación",
+              "texto_original": "Con un avance mayor o igual al 30% al momento de su postulación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1766",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en economía, con porcentaje de avance del 50% o superior",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance del 50% o superior",
+              "texto_original": "con porcentaje de avance del 50% o superior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1765",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de la Facultad de Ciencias Agrarias, sede Bogotá, con excelencia académica",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Ciencias Agrarias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con excelencia académica",
+              "texto_original": "con excelencia académica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1764",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado en Ingeniería Química de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante",
+              "texto_original": "Tener la calidad de estudiante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1763",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1762",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa de pregrado de la Sede Bogotá.",
+          "abierto_a_todos": "cualquier programa de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1761",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de antropología o trabajo social de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología",
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1760",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado en Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1759",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Un Estudiante de Quimica y un estudiante de Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Quimica",
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Un Estudiante",
+              "texto_original": "Un Estudiante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1758",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Derecho – perfil investigativo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "perfil investigativo",
+              "texto_original": "perfil investigativo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1757",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1756",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia sede Manizales que haya cursado como mínimo un semestre de: Especialización en Gerencia Estratégica de Proyectos.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Manizales"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Especialización en Gerencia Estratégica de Proyectos"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado como mínimo un semestre de",
+              "texto_original": "que haya cursado como mínimo un semestre de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1755",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Diseño Gráfico o de la Facultad de Artes, con mínimo 80 % de avance en su carrera y promedio superior a 4.0.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Artes"
+          ],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo 80 % de avance en su carrera",
+              "texto_original": "con mínimo 80 % de avance en su carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "promedio superior a 4.0",
+              "texto_original": "promedio superior a 4.0."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1754",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Doctorado en Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1753",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Demostrar formación académica en áreas relacionadas con el curso.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Demostrar formación académica en áreas relacionadas con el curso",
+              "texto_original": "Demostrar formación académica en áreas relacionadas con el curso."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1752",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Demostrar formación académica en áreas relacionadas con el curso.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Demostrar formación académica en áreas relacionadas con el curso",
+              "texto_original": "Demostrar formación académica en áreas relacionadas con el curso."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1751",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de maestría de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante",
+              "texto_original": "Tener la calidad de estudiante"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

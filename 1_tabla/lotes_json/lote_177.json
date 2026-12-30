@@ -1,0 +1,532 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0551",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la carrera de Diseño Gráfico de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0550",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Ingeniería de Sistemas y Computación que este cursando la asignatura Ingeniería de Software 2",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "asignatura Ingeniería de Software 2",
+              "texto_original": "asignatura Ingeniería de Software 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0549",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Especialización del Departamento de Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Especialización del Departamento de Derecho",
+              "texto_original": "Especialización del Departamento de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0548",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de DIseño Gráfico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0547",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0546",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0545",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado Ingeniería electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0544",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0543",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "A. Estudiante de pregrado de la Facultad de Ciencias Humanas, con mínimo 80% de avance en el plan de estudios al cual pertenece",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con mínimo 80% de avance en el plan de estudios al cual pertenece",
+              "texto_original": "con mínimo 80% de avance en el plan de estudios al cual pertenece"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0542",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la sede Bogotá con cupos a vincular de la siguiente manera: 9 estudiantes beneficiarios del programa Generación E 9 estudiantes de admisión especial PAES 9 estudiantes de admisión especial PEAMA 16 estudiantes de admisión regular Con un avance mayor o igual al 30% al momento de su postulación. Si es estudiante de doble titulación, debe tener un avance mayor o igual al 30% en alguno de los 2 programas académicos. (Se puede redistribuir los cupos en caso que no haya suficientes postulantes por categoría y/o por falta de cumplimiento requisitos según convocatoria y normativa)",
+          "abierto_a_todos": "Estudiantes de cualquier programa curricular de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "9 estudiantes beneficiarios del programa Generación E",
+              "texto_original": "9 estudiantes beneficiarios del programa Generación E"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "9 estudiantes de admisión especial PAES",
+              "texto_original": "9 estudiantes de admisión especial PAES"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "9 estudiantes de admisión especial PEAMA",
+              "texto_original": "9 estudiantes de admisión especial PEAMA"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "16 estudiantes de admisión regular",
+              "texto_original": "16 estudiantes de admisión regular"
+            },
+            {
+              "tipo": "avance",
+              "valor": "un avance mayor o igual al 30% al momento de su postulación",
+              "texto_original": "Con un avance mayor o igual al 30% al momento de su postulación"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Si es estudiante de doble titulación, debe tener un avance mayor o igual al 30% en alguno de los 2 programas académicos",
+              "texto_original": "Si es estudiante de doble titulación, debe tener un avance mayor o igual al 30% en alguno de los 2 programas académicos"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Se puede redistribuir los cupos en caso que no haya suficientes postulantes",
+              "texto_original": "Se puede redistribuir los cupos en caso que no haya suficientes postulantes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0541",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la sede Bogotá con 45% de avance del plan de estudios.",
+          "abierto_a_todos": "Estudiantes de cualquier programa curricular de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con 45% de avance del plan de estudios",
+              "texto_original": "con 45% de avance del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0540",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de últimos semestres del programa de Ingeniería de Sistemas y Computación de la Sede Bogotá de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "últimos semestres",
+              "texto_original": "de últimos semestres"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0539",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular en Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0538",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "A. Estudiantes de pregrado, con un avance en su plan de estudios mínimo del 70% o de doble titulación que ya hayan completado el 100% de avance en uno de sus planes de estudio.",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con un avance en su plan de estudios mínimo del 70%",
+              "texto_original": "con un avance en su plan de estudios mínimo del 70%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "doble titulación que ya hayan completado el 100% de avance en uno de sus planes de estudio",
+              "texto_original": "doble titulación que ya hayan completado el 100% de avance en uno de sus planes de estudio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0537",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "A. Estudiantes de pregrado, con un avance en su plan de estudios mínimo del 90% o de doble titulación que ya hayan completado el 100% de avance en uno de sus planes de estudio.",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con un avance en su plan de estudios mínimo del 90%",
+              "texto_original": "con un avance en su plan de estudios mínimo del 90%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "doble titulación que ya hayan completado el 100% de avance en uno de sus planes de estudio",
+              "texto_original": "doble titulación que ya hayan completado el 100% de avance en uno de sus planes de estudio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0536",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Especialización en Justicia, Víctimas y Construcción de Paz",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Especialización en Justicia, Víctimas y Construcción de Paz",
+              "texto_original": "Estudiante de Especialización en Justicia, Víctimas y Construcción de Paz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0535",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, sede Bogotá, con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 70%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 70%",
+              "texto_original": "con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0534",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado con P.A.P.A mayor o igual a 4.0, tener Haber cursado clases de género Tener la calidad de estudiante de posgrado de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A mayor o igual a 4.0",
+              "texto_original": "P.A.P.A mayor o igual a 4.0"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado clases de género",
+              "texto_original": "Haber cursado clases de género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0533",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado con P.A.P.A mayor o igual a 4.0, tener Haber cursado clases de género Tener la calidad de estudiante de posgrado de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A mayor o igual a 4.0",
+              "texto_original": "P.A.P.A mayor o igual a 4.0"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado clases de género",
+              "texto_original": "Haber cursado clases de género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0532",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0531",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ADENDA 2025-C0531-1 del 24/02/2025 Por la cual se informa el programa requerido para la convocatoria: Estudiante activo del programa matemáticas o ciencias de la computación. Promedio Aritmético Ponderado Acumulado ­ P.A.P.A. igual o superior a 3.0.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas",
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "igual o superior a 3.0",
+              "texto_original": "igual o superior a 3.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0530",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de diseño industrial o diseño gráfico de la facultad de artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial",
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0529",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular Diseño grafico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0528",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Diseño Gráfico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0527",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

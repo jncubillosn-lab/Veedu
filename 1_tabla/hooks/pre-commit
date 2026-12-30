@@ -1,0 +1,24 @@
+#!/bin/sh
+# Bloquea el commit si lo que se va a guardar está dañado o cambia algo ya aprobado.
+# Revisa el contenido exacto del commit (base, lotes_json y programas), no el de la carpeta.
+# Activar en cada copia del repositorio:  git config core.hooksPath 1_tabla/hooks
+# Cambiar algo ya cargado o el punto de control (solo con autorización de Javier):  PERMITIR_CAMBIOS=1 git commit ...
+git diff --cached --quiet -- 1_tabla && exit 0
+
+if ! git diff --cached --quiet --diff-filter=a -- 1_tabla/db/punto_de_control.txt && [ "$PERMITIR_CAMBIOS" != "1" ]; then
+    echo "Commit bloqueado: el punto de control solo cambia con autorización de Javier."
+    exit 1
+fi
+
+tmp=$(mktemp -d) || exit 1
+trap 'rm -rf "$tmp"' EXIT
+GIT_DIR=$(git rev-parse --absolute-git-dir) || exit 1
+export GIT_DIR
+git checkout-index --all --prefix="$tmp/" || exit 1
+
+python3 -B "$tmp/1_tabla/db/integridad.py" &&
+python3 -B "$tmp/1_tabla/db/validar.py" &&
+python3 -B "$tmp/1_tabla/db/comparar.py" || {
+    echo "Commit bloqueado."
+    exit 1
+}

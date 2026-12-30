@@ -1,0 +1,503 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1603",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado preferiblemente de los programas de Ingeniería de Sistemas y Computación, Ingeniería Industrial, Diseño Gráfico, o de Cine y Televisión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación",
+            "Ingeniería Industrial",
+            "Diseño Gráfico",
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1602",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la sede Bogotá con el 30% de avance en su plan de estudios.",
+          "abierto_a_todos": "Estudiante activo de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "el 30% de avance en su plan de estudios",
+              "texto_original": "con el 30% de avance en su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1601",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Sede Bogotá. Con más del 30% de avance en su plan de estudios",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 30% de avance en su plan de estudios",
+              "texto_original": "Con más del 30% de avance en su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1600",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Sede Bogotá.",
+          "abierto_a_todos": "Estudiante de Posgrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1599",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en Ingeniería",
+              "texto_original": "Estudiante de Pregrado en Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1598",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1597",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de la carrera de Medicina que esté cursando o haya cursado Filología e idiomas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina",
+            "Filología e Idiomas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que esté cursando o haya cursado",
+              "texto_original": "que esté cursando o haya cursado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1596",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante maestría en Ingeniería Eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en Ingeniería Eléctrica",
+              "texto_original": "Estudiante maestría en Ingeniería Eléctrica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1595",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1594",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Enfermería con un porcentaje de avance de carrera entre el 60% y el 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "entre el 60% y el 80%",
+              "texto_original": "un porcentaje de avance de carrera entre el 60% y el 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1593",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Enfermería con un porcentaje de avance de carrera entre el 60% y el 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "entre el 60% y el 80%",
+              "texto_original": "un porcentaje de avance de carrera entre el 60% y el 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1592",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1591",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "facultades de Ciencias Económicas o Ciencias",
+              "texto_original": "las facultades de Ciencias Económicas o Ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1590",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes de la Universidad Nacional de Colombia, preferiblemente diseño.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente diseño",
+              "texto_original": "preferiblemente diseño"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1589",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1588",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1587",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "facultades de Ciencias Económicas o Ciencias",
+              "texto_original": "las facultades de Ciencias Económicas o Ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1586",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1585",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en la facultad de ciencias humanas y artes",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "y artes",
+              "texto_original": "y artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1584",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en diseño gráfico con un 80% de avance en su carrera y un promedio superior a 4.0. El estudiante debe contar con experiencia en el manejo específico de los programas Illustrator y Photoshop. Se requiere que sea un ilustrador versátil y creativo para adaptarse a los requerimientos del área, además debe tener conocimientos en ilustración digital vectorial para apoyo en página web y redes sociales. Es necesario para la convocatoria adjuntar portafolio del estudiante.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "80% de avance en su carrera",
+              "texto_original": "un 80% de avance en su carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "promedio superior a 4.0",
+              "texto_original": "un promedio superior a 4.0"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en el manejo específico de los programas Illustrator y Photoshop",
+              "texto_original": "experiencia en el manejo específico de los programas Illustrator y Photoshop"
+            },
+            {
+              "tipo": "otro",
+              "valor": "portafolio del estudiante",
+              "texto_original": "adjuntar portafolio del estudiante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1583",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con un 80% de avance en su carrera y un promedio superior a 4.0. El estudiante debe contar con experiencia en temas de divulgación de la facultad de Ciencias y edición de contenido audiovisual.",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un 80% de avance en su carrera",
+              "texto_original": "un 80% de avance en su carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "un promedio superior a 4.0",
+              "texto_original": "un promedio superior a 4.0"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en temas de divulgación de la facultad de Ciencias y edición de contenido audiovisual",
+              "texto_original": "experiencia en temas de divulgación de la facultad de Ciencias y edición de contenido audiovisual"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1582",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1581",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1580",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1579",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

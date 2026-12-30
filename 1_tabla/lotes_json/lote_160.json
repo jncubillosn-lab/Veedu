@@ -1,0 +1,555 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0978",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Maestría en Historia y Teoría del Arte, la Arquitectura y la Ciudad.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Historia y Teoría del Arte, la Arquitectura y la Ciudad",
+              "texto_original": "Maestría en Historia y Teoría del Arte, la Arquitectura y la Ciudad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0977",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Pregrado en Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Psicología",
+              "texto_original": "Estudiante del Pregrado en Psicología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0976",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes del programa de pregrado Ingeniería Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0975",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Se requiere un estudiante de pregrado en economía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0974",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante en Trabajo Social con avance de más del 70% en el programa y con experiencia como estudiante auxiliar de la revista Trabajo Social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de más del 70% en el programa",
+              "texto_original": "con avance de más del 70% en el programa"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia como estudiante auxiliar de la revista Trabajo Social",
+              "texto_original": "con experiencia como estudiante auxiliar de la revista Trabajo Social"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0973",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Pregrado, Facultad de Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Derecho",
+              "texto_original": "Facultad de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0972",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ciencias de la computación, con porcentaje de avance del 40% o superior",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "del 40% o superior",
+              "texto_original": "con porcentaje de avance del 40% o superior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0971",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Especialización en animación que haya cursado asignaturas de Cine y Televisión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Especialización en animación",
+              "texto_original": "Especialización en animación"
+            },
+            {
+              "tipo": "otro",
+              "valor": "asignaturas de Cine y Televisión",
+              "texto_original": "que haya cursado asignaturas de Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0970",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquiera de las carreras ofertadas en la Facultad de Medicina",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0969",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0968",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de cualquier programa de la UNAL Sede Bogotá, que sea egresado de un pregrado en Ciencias Humanas de la UNAL sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Humanas",
+              "texto_original": "egresado de un pregrado en Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0967",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de ingeniería eléctrica, Ing. Electrónica, o Física.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Física"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ing. Electrónica",
+              "texto_original": "Ing. Electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0966",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "● Estudiantes de pregrado de cualquier programa de la facultad de Ciencias Humanas de la UNAL Sede Bogotá, con un avance de carrera mayor al 40% de su programa",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor al 40% de su programa",
+              "texto_original": "con un avance de carrera mayor al 40% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0965",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Arquitectura",
+              "texto_original": "Ser estudiante activo del programa de Arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0964",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Doctorado en Ciencias Agrarias.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Ciencias Agrarias",
+              "texto_original": "Estudiante del Doctorado en Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0963",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculado en la Especialización de Derecho Constitucional.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Especialización de Derecho Constitucional",
+              "texto_original": "Estudiante matriculado en la Especialización de Derecho Constitucional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0962",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0961",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la sede Bogotá, perteneciente al Programa Jóvenes a la U, línea de permanencia: ● JU3 (2022-2): 20 estudiantes ● JU4 (2023-1): 7 estudiantes ● JU5 (2023-2): 5 estudiante ● JE1 (2024-1): 3 estudiantes (Se puede redistribuir los cupos en caso que no hayan suficientes postulantes por categoría, no haber alcanzado un puntaje global superior a 60 puntos en el proceso de selección y/o por falta de cumplimiento requisitos según convocatoria y normativa)",
+          "abierto_a_todos": "Estudiantes de cualquier programa curricular de pregrado de la sede Bogotá",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa Jóvenes a la U",
+              "texto_original": "perteneciente al Programa Jóvenes a la U"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "20 estudiantes (JU3, 2022-2)",
+              "texto_original": "JU3 (2022-2): 20 estudiantes"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "7 estudiantes (JU4, 2023-1)",
+              "texto_original": "JU4 (2023-1): 7 estudiantes"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "5 estudiante (JU5, 2023-2)",
+              "texto_original": "JU5 (2023-2): 5 estudiante"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "3 estudiantes (JE1, 2024-1)",
+              "texto_original": "JE1 (2024-1): 3 estudiantes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0960",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ciencias Humanas en la carrera de sociología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Humanas",
+              "texto_original": "Estudiante de pregrado de Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0959",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la sede Bogotá, perteneciente al Programa Jóvenes a la U, línea de permanencia JU3 (2022-2)",
+          "abierto_a_todos": "Estudiantes de cualquier programa curricular de pregrado de la sede Bogotá",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa Jóvenes a la U",
+              "texto_original": "perteneciente al Programa Jóvenes a la U"
+            },
+            {
+              "tipo": "otro",
+              "valor": "línea de permanencia JU3 (2022-2)",
+              "texto_original": "línea de permanencia JU3 (2022-2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0958",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN FARMACIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0957",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en administración o áreas afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en administración o áreas afines",
+              "texto_original": "Maestría en administración o áreas afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0956",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ciencias Agrarias, énfasis en fitopatología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Agrarias, énfasis en fitopatología",
+              "texto_original": "en Ciencias Agrarias, énfasis en fitopatología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0955",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de la Sede Bogotá de la Universidad Nacional de Colombia de la Facultad de Ciencias. Nivel de avance en sus estudios entre el 60% y el 90%. Disponibilidad de tiempo de 16 horas, verificables en horario generado por SIA. Indispensable tener disponibilidad de horario lunes de 9:00 a.m. a 11:00 a.m. y de 2:00. p.m. a 6:00 p.m. y miércoles de 2:00 p.m. a 6:00 p.m.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Ciencias",
+              "texto_original": "de la Facultad de Ciencias"
+            },
+            {
+              "tipo": "avance",
+              "valor": "entre el 60% y el 90%",
+              "texto_original": "Nivel de avance en sus estudios entre el 60% y el 90%"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "16 horas",
+              "texto_original": "Disponibilidad de tiempo de 16 horas, verificables en horario generado por SIA"
+            },
+            {
+              "tipo": "otro",
+              "valor": "horario lunes de 9:00 a.m. a 11:00 a.m. y de 2:00. p.m. a 6:00 p.m. y miércoles de 2:00 p.m. a 6:00 p.m.",
+              "texto_original": "Indispensable tener disponibilidad de horario lunes de 9:00 a.m. a 11:00 a.m. y de 2:00. p.m. a 6:00 p.m. y miércoles de 2:00 p.m. a 6:00 p.m."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0954",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) del pregrado de Farmacia de la Facultad de Ciencias de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Ciencias",
+              "texto_original": "de la Facultad de Ciencias"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

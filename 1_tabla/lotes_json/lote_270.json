@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0923",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Civil, porcentaje de avance de carrera de más del 90% o superior.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Civil, porcentaje de avance de carrera de más del 90% o superior.",
+              "texto_original": "Estudiante de Ingeniería Civil, porcentaje de avance de carrera de más del 90% o superior."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0922",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado del programa Enfermería de la Universidad Nacional de Colombia con un avance igual o superior al 60% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado del programa Enfermería de la Universidad Nacional de Colombia con un avance igual o superior al 60% de su programa académico.",
+              "texto_original": "Estudiante de Pregrado del programa Enfermería de la Universidad Nacional de Colombia con un avance igual o superior al 60% de su programa académico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0921",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Psicología",
+              "texto_original": "Estudiante de Psicología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0920",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de las áreas de salud y producción animal de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de las áreas de salud y producción animal de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de pregrado de las áreas de salud y producción animal de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0919",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Especialización en Tránsito, Diseño y Seguridad Vial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Especialización en Tránsito, Diseño y Seguridad Vial",
+              "texto_original": "Estudiante de la Especialización en Tránsito, Diseño y Seguridad Vial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0918",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas, Mecatrónica o industrial con mínimo 50% de avance.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas, Mecatrónica o industrial con mínimo 50% de avance.",
+              "texto_original": "Estudiante de Ingeniería de Sistemas, Mecatrónica o industrial con mínimo 50% de avance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0917",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingenieria De Sistemas, Electronica ó Mecatronica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingenieria De Sistemas, Electronica ó Mecatronica",
+              "texto_original": "Ingenieria De Sistemas, Electronica ó Mecatronica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0916",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de física con mínimo 50% de avance",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de física con mínimo 50% de avance",
+              "texto_original": "Estudiante de física con mínimo 50% de avance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0915",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Sociología con un avance mínimo de 40%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Sociología con un avance mínimo de 40%",
+              "texto_original": "Estudiante de Sociología con un avance mínimo de 40%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0914",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de farmacia",
+              "texto_original": "Estudiante de farmacia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0913",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Economía con mínimo 30% de avance",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Economía con mínimo 30% de avance",
+              "texto_original": "Estudiante de Economía con mínimo 30% de avance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0912",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas con más del 90% de avance de carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas con más del 90% de avance de carrera",
+              "texto_original": "Estudiante de Ingeniería de Sistemas con más del 90% de avance de carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0911",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en estadística",
+              "texto_original": "Estudiante de pregrado en estadística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0910",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en filosofía con avance superior al 60 % de la carrera, o estudiante de posgrado en filosofía con avance superior a un 10% en el programa.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en filosofía con avance superior al 60 % de la carrera, o estudiante de posgrado en filosofía con avance superior a un 10% en el programa.",
+              "texto_original": "Estudiante de pregrado en filosofía con avance superior al 60 % de la carrera, o estudiante de posgrado en filosofía con avance superior a un 10% en el programa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0909",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN FARMACIA.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE PREGRADO EN FARMACIA.",
+              "texto_original": "ESTUDIANTE DE PREGRADO EN FARMACIA."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0908",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Industrial de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Diseño Industrial de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de Diseño Industrial de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0907",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de los programas de Ingeniería o Ciencias de la Universidad Nacional de Colombia en la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de los programas de Ingeniería o Ciencias de la Universidad Nacional de Colombia en la Sede Bogotá",
+              "texto_original": "Estudiante de pregrado de los programas de Ingeniería o Ciencias de la Universidad Nacional de Colombia en la Sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0906",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de cualquier área del conocimiento con un avance en el programa académico de 80%; con dominio en el lenguaje de programación R, manipulación de datos en R Markdown y en la automatización de informes. Habilidades en paquetes como dplyr y tidyr. Conocimiento en ggplot2 para crear visualizaciones personalizadas y en paquetes estadísticos como stats.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de cualquier área del conocimiento con un avance en el programa académico de 80%; con dominio en el lenguaje de programación R, manipulación de datos en R Markdown y en la automatización de informes. Habilidades en paquetes como dplyr y tidyr. Conocimiento en ggplot2 para crear visualizaciones personalizadas y en paquetes estadísticos como stats.",
+              "texto_original": "Estudiante de cualquier área del conocimiento con un avance en el programa académico de 80%; con dominio en el lenguaje de programación R, manipulación de datos en R Markdown y en la automatización de informes. Habilidades en paquetes como dplyr y tidyr. Conocimiento en ggplot2 para crear visualizaciones personalizadas y en paquetes estadísticos como stats."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0905",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales (Especialización o Maestría)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales (Especialización o Maestría)",
+              "texto_original": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales (Especialización o Maestría)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0904",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería agrícola con interés en continuar con el posgrado en el programa de maestría en Biosistemas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ingeniería agrícola con interés en continuar con el posgrado en el programa de maestría en Biosistemas.",
+              "texto_original": "Estudiante de pregrado en ingeniería agrícola con interés en continuar con el posgrado en el programa de maestría en Biosistemas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0903",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Derecho Y/o economía, Y/o estadística, Y/o sociología, Y/o ingeniera industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en Derecho Y/o economía, Y/o estadística, Y/o sociología, Y/o ingeniera industrial",
+              "texto_original": "Estudiante de posgrado en Derecho Y/o economía, Y/o estadística, Y/o sociología, Y/o ingeniera industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0902",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia, Sede Bogotá, mínimo 15% de avance en su programa curricular.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia, Sede Bogotá, mínimo 15% de avance en su programa curricular.",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia, Sede Bogotá, mínimo 15% de avance en su programa curricular."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0901",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la facultad de Ingeniería que haya hecho movilidad académica internacional.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la facultad de Ingeniería que haya hecho movilidad académica internacional.",
+              "texto_original": "Estudiante de pregrado de la facultad de Ingeniería que haya hecho movilidad académica internacional."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0900",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la Maestría en Ciencias- Física",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de la Maestría en Ciencias- Física",
+              "texto_original": "Estudiantes de la Maestría en Ciencias- Física"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0899",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier programa curricular con experiencia en actividades de internacionalización.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de cualquier programa curricular con experiencia en actividades de internacionalización.",
+              "texto_original": "Estudiante de pregrado de cualquier programa curricular con experiencia en actividades de internacionalización."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

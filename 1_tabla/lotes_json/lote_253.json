@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1350",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil requerido Área de formación o programa curricular: Maestría o Doctorado en Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Perfil requerido Área de formación o programa curricular: Maestría o Doctorado en Psicología",
+              "texto_original": "Perfil requerido Área de formación o programa curricular: Maestría o Doctorado en Psicología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1349",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la facultad de Ingeniería de sistemas y computación sede Bogotá de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de la facultad de Ingeniería de sistemas y computación sede Bogotá de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de Pregrado de la facultad de Ingeniería de sistemas y computación sede Bogotá de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1348",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado en Geografía que haya cursado al menos al 50% de las asignaturas del plan de estudios de la carrera o demostrar matrícula en el programa de postgrado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del pregrado en Geografía que haya cursado al menos al 50% de las asignaturas del plan de estudios de la carrera o demostrar matrícula en el programa de postgrado.",
+              "texto_original": "Estudiante activo del pregrado en Geografía que haya cursado al menos al 50% de las asignaturas del plan de estudios de la carrera o demostrar matrícula en el programa de postgrado."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1347",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Pregrado en Geografía de la Sede de La Paz Porcentaje de avance en el plan de estudios superior al 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de Pregrado en Geografía de la Sede de La Paz Porcentaje de avance en el plan de estudios superior al 70%",
+              "texto_original": "Estudiante del programa de Pregrado en Geografía de la Sede de La Paz Porcentaje de avance en el plan de estudios superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1346",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado del programa de maestría en Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado del programa de maestría en Ingeniería de Sistemas y Computación",
+              "texto_original": "Estudiante de posgrado del programa de maestría en Ingeniería de Sistemas y Computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1345",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del programa de ingeniería industrial",
+              "texto_original": "Estudiante de pregrado del programa de ingeniería industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1344",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de Matemáticas de la sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado de Matemáticas de la sede Bogotá",
+              "texto_original": "Estudiante del pregrado de Matemáticas de la sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1343",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en física",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en física",
+              "texto_original": "Estudiante de pregrado en física"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1342",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber realizado sus estudios de pregrado en Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber realizado sus estudios de pregrado en Psicología",
+              "texto_original": "Haber realizado sus estudios de pregrado en Psicología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1341",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de arquitectura",
+              "texto_original": "Estudiante de arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1340",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería Sede Bogotá de la Universidad Nacional de Colombia con un avance entre el 60 y 90%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería Sede Bogotá de la Universidad Nacional de Colombia con un avance entre el 60 y 90%.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería Sede Bogotá de la Universidad Nacional de Colombia con un avance entre el 60 y 90%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1339",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería eléctrica ó electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería eléctrica ó electrónica",
+              "texto_original": "Estudiante de pregrado de Ingeniería eléctrica ó electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1338",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado: Maestría en Ingeniería Eléctrica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado: Maestría en Ingeniería Eléctrica.",
+              "texto_original": "Estudiante de posgrado: Maestría en Ingeniería Eléctrica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1337",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado: Maestría en Ingeniería Eléctrica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado: Maestría en Ingeniería Eléctrica.",
+              "texto_original": "Estudiante de posgrado: Maestría en Ingeniería Eléctrica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1336",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la facultad de Artes de Diseño gráfico o Diseño industrial o Artes Plastias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la facultad de Artes de Diseño gráfico o Diseño industrial o Artes Plastias",
+              "texto_original": "Estudiante de la facultad de Artes de Diseño gráfico o Diseño industrial o Artes Plastias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1335",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Química Farmacéutica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Química Farmacéutica.",
+              "texto_original": "Estudiante de Química Farmacéutica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1334",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante ACTIVO (A) del posgrado en Maestría en Comunicación y Medios, Maestría en Estudios sociales de la ciencia o Maestría en Diseño de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante ACTIVO (A) del posgrado en Maestría en Comunicación y Medios, Maestría en Estudios sociales de la ciencia o Maestría en Diseño de la Universidad Nacional de Colombia, sede Bogotá.",
+              "texto_original": "Estudiante ACTIVO (A) del posgrado en Maestría en Comunicación y Medios, Maestría en Estudios sociales de la ciencia o Maestría en Diseño de la Universidad Nacional de Colombia, sede Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1333",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Mecatrónica de la sede De La Paz",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Mecatrónica de la sede De La Paz",
+              "texto_original": "Estudiante de Ingeniería Mecatrónica de la sede De La Paz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1332",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de ingeniería civil.",
+              "texto_original": "Estudiante de pregrado de ingeniería civil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1331",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa académico: Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa académico: Economía",
+              "texto_original": "Programa académico: Economía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1330",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Medicina, Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Medicina, Sede Bogotá.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Medicina, Sede Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1329",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes, programa Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Artes, programa Diseño Industrial",
+              "texto_original": "Estudiante de pregrado de la Facultad de Artes, programa Diseño Industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1328",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de la Universidad Nacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de la Universidad Nacional",
+              "texto_original": "Ser estudiante de la Universidad Nacional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1327",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Universidad Nacional con experiencia en manejo y cuidado de insectos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Universidad Nacional con experiencia en manejo y cuidado de insectos",
+              "texto_original": "Estudiante de la Universidad Nacional con experiencia en manejo y cuidado de insectos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1326",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería Industrial.",
+              "texto_original": "Estudiante de pregrado en Ingeniería Industrial."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

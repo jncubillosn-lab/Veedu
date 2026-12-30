@@ -1,0 +1,522 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0175",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Afines a las artes, arquitectura u otro programa académico de pregrado de cualquiera de las sedes del país",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Afines a las artes",
+              "texto_original": "Afines a las artes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "u otro programa académico de pregrado de cualquiera de las sedes del país",
+              "texto_original": "u otro programa académico de pregrado de cualquiera de las sedes del país"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0174",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la carrera de Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0173",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0172",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia - Facultad de Ciencias Humanas de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0171",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pertenecer al programa de pogrado Maestria en Física Medica o Maestría en Ciencias - Física (Investigación o Profundización), e ingeniería Biomédica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Biomédica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "programa de pogrado Maestria en Física Medica",
+              "texto_original": "programa de pogrado Maestria en Física Medica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ciencias - Física (Investigación o Profundización)",
+              "texto_original": "Maestría en Ciencias - Física (Investigación o Profundización)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0170",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante el programa de Enfermería del Programa de Admisión Especial con Enfoque Territorial Sede Orinoquía que resida en la ciudad de Arauca",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Orinoquía"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa de Admisión Especial con Enfoque Territorial",
+              "texto_original": "Programa de Admisión Especial con Enfoque Territorial"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que resida en la ciudad de Arauca",
+              "texto_original": "que resida en la ciudad de Arauca"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0169",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Administración de Empresas, Contaduría Pública o Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0168",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "PREGRADO FÍSICA O PREGRADO DE INGENIERÍA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "PREGRADO DE INGENIERÍA",
+              "texto_original": "PREGRADO DE INGENIERÍA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0167",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0166",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Administración de Empresas, Contaduría Pública o Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0165",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular de la Carrera de Filología e idiomas, de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Filología e idiomas",
+              "texto_original": "Filología e idiomas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0164",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular de la Carrera de Filología e idiomas, de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Filología e idiomas",
+              "texto_original": "Filología e idiomas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0163",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Sociología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0162",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener conocimiento en diseño de material pedagógico con comunidades",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "conocimiento en diseño de material pedagógico con comunidades",
+              "texto_original": "conocimiento en diseño de material pedagógico con comunidades"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0161",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0160",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Facultad de Medicina Veterinaria y de Zootecnia que se encuentre matriculado en el periodo 2026-1",
+          "abierto_a_todos": "Estudiante de Posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina Veterinaria y de Zootecnia"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que se encuentre matriculado en el periodo 2026-1",
+              "texto_original": "que se encuentre matriculado en el periodo 2026-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0159",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las carreras de trabajo social, historia, sociología, derecho, Ciencia política, filosofía, economía o administración con el 60% de avance de su plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social",
+            "Historia",
+            "Sociología",
+            "Derecho",
+            "Ciencia Política",
+            "Filosofía",
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "administración",
+              "texto_original": "o administración"
+            },
+            {
+              "tipo": "avance",
+              "valor": "el 60% de avance de su plan de estudios",
+              "texto_original": "con el 60% de avance de su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0158",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado el 70% del programa académico de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "el 70% del programa académico",
+              "texto_original": "Haber cursado el 70% del programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0157",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado el 60% de los créditos del plan de estudios de cine y televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "el 60% de los créditos del plan de estudios",
+              "texto_original": "Haber cursado y aprobado el 60% de los créditos del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0156",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0155",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de pregrado en Geografía con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación",
+              "texto_original": "con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0154",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Geografía con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación",
+              "texto_original": "con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0153",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa curricular de geología, de mínimo octavo semestre.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de mínimo octavo semestre",
+              "texto_original": "de mínimo octavo semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0152",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa curricular de geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0151",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa curricular de geología, de mínimo octavo semestre en adelante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de mínimo octavo semestre en adelante",
+              "texto_original": "de mínimo octavo semestre en adelante"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

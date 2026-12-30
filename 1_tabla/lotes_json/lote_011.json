@@ -1,0 +1,66 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C2200", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de ingeniería agronómica de la sede Bogotá", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2199", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Cine y Televisión con un avance del 92,4% del plan de estudio", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Cine y Televisión"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance del 92,4% del plan de estudio", "texto_original": "con un avance del 92,4% del plan de estudio"}]}]},
+    {"numero": "2026-C2198", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Ingeniería Agronómica de la sede Bogotá", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2197", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Facultad de Artes", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2196", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la carrera de Administración de empresas, Contaduría Pública, Economía o Diseño Industrial", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Administración de Empresas", "Contaduría Pública", "Economía", "Diseño Industrial"], "datos_adicionales": []}]},
+    {"numero": "2026-C2195", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de pregrado en ingeniería agronómica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2194", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Administración de Empresas, Contaduría Pública, Economía o Ingeniería de Sistemas", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Administración de Empresas", "Contaduría Pública", "Economía", "Ingeniería de Sistemas"], "datos_adicionales": []}]},
+    {"numero": "2026-C2193", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la carrera de Biología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Biología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2192", "perfiles": [
+      {"orden": 1, "texto_original": "Programa curricular: Trabajo Social, Sociología, Ciencia Politica o Antropología, o programas afines a estudios de juventud y participación ciudadana. Porcentaje de avance: Igual o superior al 50% de la carrera.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Trabajo Social", "Sociología", "Ciencia Política", "Antropología"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "programas afines a estudios de juventud y participación ciudadana", "texto_original": "o programas afines a estudios de juventud y participación ciudadana."},
+        {"tipo": "avance", "valor": "Igual o superior al 50% de la carrera", "texto_original": "Porcentaje de avance: Igual o superior al 50% de la carrera."}]}]},
+    {"numero": "2026-C2191", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa de Ingeniería Civil", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Civil"], "datos_adicionales": []}]},
+    {"numero": "2026-C2190", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante que haya cursado la asignatura electiva Movimientos Juveniles y Estudiantiles actuales ofrecida por el Departamento de Ciencia Política y Objun observatorio de juventud.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "haya cursado la asignatura electiva Movimientos Juveniles y Estudiantiles actuales", "texto_original": "haya cursado la asignatura electiva Movimientos Juveniles y Estudiantiles actuales"},
+        {"tipo": "otro", "valor": "ofrecida por el Departamento de Ciencia Política", "texto_original": "ofrecida por el Departamento de Ciencia Política"},
+        {"tipo": "otro", "valor": "Objun observatorio de juventud", "texto_original": "Objun observatorio de juventud."}]}]},
+    {"numero": "2026-C2189", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de cualquier carrera de la Facultad de Artes. Porcentaje de avance: 70%", "abierto_a_todos": "cualquier carrera de la Facultad de Artes", "sedes": [], "facultades": ["Artes"], "carreras": [], "datos_adicionales": [
+        {"tipo": "avance", "valor": "Porcentaje de avance: 70%", "texto_original": "Porcentaje de avance: 70%"}]}]},
+    {"numero": "2026-C2188", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la facultad de Ciencias Humanas, Filología clásica, porcentaje de avance mínimo 40 %,", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humanas"], "carreras": ["Filología Clásica"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "porcentaje de avance mínimo 40 %", "texto_original": "porcentaje de avance mínimo 40 %"}]}]},
+    {"numero": "2026-C2187", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de ingeniería electrónica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Electrónica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2186", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de ingeniería electrónica", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Electrónica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2185", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Pregrado de Ingeniería de Sistemas y Computación con avance del 65%", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería de Sistemas y Computación"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance del 65%", "texto_original": "con avance del 65%"}]}]},
+    {"numero": "2026-C2184", "perfiles": [
+      {"orden": 1, "texto_original": "Diseñador Gráfico", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Diseñador Gráfico"], "datos_adicionales": []}]},
+    {"numero": "2026-C2183", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de Ingeniería Industrial", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Industrial"], "datos_adicionales": []}]},
+    {"numero": "2026-C2182", "perfiles": [
+      {"orden": 1, "texto_original": "Tener la calidad de estudiante de la Maestría en Actuaría y Finanzas", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Actuaría y Finanzas"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Tener la calidad de estudiante", "texto_original": "Tener la calidad de estudiante"}]}]},
+    {"numero": "2026-C2181", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de posgrado del programa de Maestría en Ingeniería Química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ingeniería Química"], "datos_adicionales": []}]},
+    {"numero": "2026-C2180", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo del pregrado de Odontología de la Universidad Nacional de Colombia.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Odontología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2179", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del Programa Académico de Fonoaudiología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Fonoaudiología"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Programa Académico", "texto_original": "Programa Académico"}]}]},
+    {"numero": "2026-C2178", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante del programa del Cine y televisión", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Cine y Televisión"], "datos_adicionales": []}]},
+    {"numero": "2026-C2177", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de los programas de Cine y televisión o Diseño Gráfico", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Cine y Televisión", "Diseño Gráfico"], "datos_adicionales": []}]},
+    {"numero": "2026-C2176", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de primer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Medio Ambiente y Desarrollo"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "primer semestre en adelante", "texto_original": "de primer semestre en adelante"}]}]}
+  ]
+}

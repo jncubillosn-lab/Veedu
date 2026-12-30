@@ -1,0 +1,487 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C1075",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1074",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1073",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1072",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Diseño Urbano",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en Diseño Urbano",
+              "texto_original": "Estudiante de posgrado en Diseño Urbano"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1071",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "CARRERA DERECHO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1070",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "QUIMICO, ESTUDIANTE DE MAESTRIA EN CIENCIAS QUIMICA CON AVANCE SUPERIOR AL 50%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "QUIMICO",
+              "texto_original": "QUIMICO"
+            },
+            {
+              "tipo": "avance",
+              "valor": "SUPERIOR AL 50%",
+              "texto_original": "CON AVANCE SUPERIOR AL 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1069",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de Ciencias Económicas o Ingeniería Industrial, con conocimientos demostrables en administración, bases de datos y en la gestión, sistematización y estructuración de informes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Económicas",
+              "texto_original": "Ciencias Económicas"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos demostrables en administración, bases de datos y en la gestión, sistematización y estructuración de informes",
+              "texto_original": "con conocimientos demostrables en administración, bases de datos y en la gestión, sistematización y estructuración de informes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1068",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con competencias en el diseño, desarrollo y mantenimiento de páginas web",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "competencias en el diseño, desarrollo y mantenimiento de páginas web",
+              "texto_original": "con competencias en el diseño, desarrollo y mantenimiento de páginas web"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1067",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado de sociología con avance de >65%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de >65%",
+              "texto_original": "con avance de >65%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1066",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1065",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1064",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": "Estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1063",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia - Facultad de Ciencias Humanas de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1062",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de Posgrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1061",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Odontología de sexto semestre como mínimo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Odontología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de sexto semestre como mínimo",
+              "texto_original": "de sexto semestre como mínimo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1060",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1059",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado Ingeniería electrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1058",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Farmacia, avance de carrera de mínimo 75%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de carrera de mínimo 75%",
+              "texto_original": "avance de carrera de mínimo 75%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1057",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiantes de pregrado de cualquier carrera, con avance superior al 45% de su proceso académico.",
+          "abierto_a_todos": "Estudiantes de pregrado de cualquier carrera",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 45% de su proceso académico",
+              "texto_original": "con avance superior al 45% de su proceso académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1056",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Doctorado en Salud Pública.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Salud Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1055",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa Curricular de Biología, Sede Bogotá, Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1054",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Doble programa en el área de Ciencias Sociales (Derecho y Ciencia Política)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doble programa en el área de Ciencias Sociales",
+              "texto_original": "Doble programa en el área de Ciencias Sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1053",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa curricular de Geografía, porcentaje de avance en la carrera minimo 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance en la carrera minimo 80%",
+              "texto_original": "porcentaje de avance en la carrera minimo 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1052",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en estadística, administración o contaduría. Avance en créditos del plan de estudios: Mayor al 60%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística",
+            "Contaduría"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "administración",
+              "texto_original": "administración"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Mayor al 60%",
+              "texto_original": "Avance en créditos del plan de estudios: Mayor al 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1051",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado, profesional en Administración de Empresas, Ingeniería Industrial y/o áreas afines.",
+          "abierto_a_todos": "Estudiante de Posgrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "profesional en Administración de Empresas, Ingeniería Industrial y/o áreas afines",
+              "texto_original": "profesional en Administración de Empresas, Ingeniería Industrial y/o áreas afines"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

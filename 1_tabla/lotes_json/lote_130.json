@@ -1,0 +1,473 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1729",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de Posgrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1728",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de los programas de Ingeniería Civil o Ingeniería Agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil",
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1727",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Agrícola, Ingeniería Agronómica, Biología, Geología ó Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agrícola",
+            "Ingeniería Agronómica",
+            "Biología",
+            "Geología",
+            "Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1726",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería de sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de sistemas",
+              "texto_original": "Ingeniería de sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1725",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "INGENIERO QUÍMICO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "INGENIERO QUÍMICO",
+              "texto_original": "INGENIERO QUÍMICO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1724",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes del Programa en Maestría en Medio Ambiente y Desarrollo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Medio Ambiente y Desarrollo",
+              "texto_original": "Maestría en Medio Ambiente y Desarrollo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1723",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1722",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en trabajo social, psicología, sociología, o antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social",
+            "Psicología",
+            "Sociología",
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1721",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del Pregrado en Trabajo Social y haber cursado el 60% de la carrera de Trabajo Social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "el 60% de la carrera",
+              "texto_original": "haber cursado el 60% de la carrera de Trabajo Social"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1720",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "MEDICINA VETERINARIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1719",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado de la Universidad Nacional de Colombia Sede Bogotá",
+          "abierto_a_todos": "Ser estudiante activo de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1718",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de posgrado de la Universidad Nacional de Colombia Sede Bogotá",
+          "abierto_a_todos": "Ser estudiante activo de posgrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1717",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Departamento de Física",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Departamento de Física",
+              "texto_original": "Departamento de Física"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1716",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Departamento de Física",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Departamento de Física",
+              "texto_original": "Departamento de Física"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1715",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la Facultad de Artes",
+          "abierto_a_todos": "Ser estudiante de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1714",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Departamento de Física - Facultad de Ciencias - Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias",
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Departamento de Física",
+              "texto_original": "Departamento de Física"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1713",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Departamento de Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Departamento de Biología",
+              "texto_original": "Departamento de Biología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1712",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Observatorio Astronómico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Observatorio Astronómico",
+              "texto_original": "Observatorio Astronómico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1711",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Observatorio Astronomico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Observatorio Astronomico",
+              "texto_original": "Observatorio Astronomico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1710",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "OBSERVATORIO ASTRONIMICO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "OBSERVATORIO ASTRONIMICO",
+              "texto_original": "OBSERVATORIO ASTRONIMICO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1709",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del posgrado de la Especialización en Estudios Feministas y de Género de la Escuela de Estudios de Género de la Facultad de Ciencias Humanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Especialización en Estudios Feministas y de Género",
+              "texto_original": "Especialización en Estudios Feministas y de Género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1708",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1707",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTAR CURSANDO MAESTRIA EN CIENCIAS AGRARIAS DE LA FACULTAD DE CIENCIAS AGRARIAS DE LA SEDE BOGOTA",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias Agrarias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "MAESTRIA EN CIENCIAS AGRARIAS",
+              "texto_original": "CURSANDO MAESTRIA EN CIENCIAS AGRARIAS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1706",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1705",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

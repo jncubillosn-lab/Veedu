@@ -1,0 +1,70 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C2075", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de alguno de los programas curriculares definidos como pertinentes para la convocatoria de la Sede Palmira: Administración de Empresas, Diseño Industrial e Ingeniería Ambiental", "abierto_a_todos": null, "sedes": ["Palmira"], "facultades": [], "carreras": ["Administración de Empresas", "Diseño Industrial", "Ingeniería Ambiental"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "programas curriculares definidos como pertinentes para la convocatoria", "texto_original": "programas curriculares definidos como pertinentes para la convocatoria"}]}]},
+    {"numero": "2026-C2074", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de alguno de los programas curriculares definidos como pertinentes para la convocatoria de la Sede de La Paz: Estadística, Geografía, y Gestión Cultural y Comunicativa.", "abierto_a_todos": null, "sedes": ["La Paz"], "facultades": [], "carreras": ["Estadística", "Geografía", "Gestión Cultural y Comunicativa"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "programas curriculares definidos como pertinentes para la convocatoria", "texto_original": "programas curriculares definidos como pertinentes para la convocatoria"}]}]},
+    {"numero": "2026-C2073", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de alguno de los programas curriculares definidos como pertinentes para la convocatoria de la Sede Amazonía: Administración de Empresas, Administración de Sistemas Informáticos, Antropología, Arquitectura, Ciencias de la computación, Construcción, Derecho, Diseño Industrial, Estadística, Gestión Cultural y Comunicativa, Ingeniería Ambiental, Ingeniería Civil, Ingeniería de Sistemas e Informática, Ingeniería Eléctrica, Ingeniería Industrial, Geografía y Sociología", "abierto_a_todos": null, "sedes": ["Amazonía"], "facultades": [], "carreras": ["Administración de Empresas", "Administración de Sistemas Informáticos", "Antropología", "Arquitectura", "Ciencias de la Computación", "Construcción", "Derecho", "Diseño Industrial", "Estadística", "Gestión Cultural y Comunicativa", "Ingeniería Ambiental", "Ingeniería Civil", "Ingeniería de Sistemas e Informática", "Ingeniería Eléctrica", "Ingeniería Industrial", "Geografía", "Sociología"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "programas curriculares definidos como pertinentes para la convocatoria", "texto_original": "programas curriculares definidos como pertinentes para la convocatoria"}]}]},
+    {"numero": "2026-C2072", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de alguno de los programas curriculares definidos como pertinentes para la convocatoria de la Sede Medellín: Arquitectura, Ciencia Política, Ciencias de la Computación, Construcción, Estadística, Ingeniería Administrativa, Ingeniería Ambiental, Ingeniería Civil, Ingeniería de Sistemas e Informática, Ingeniería Eléctrica, Ingeniería Física e Ingeniería Industrial", "abierto_a_todos": null, "sedes": ["Medellín"], "facultades": [], "carreras": ["Arquitectura", "Ciencia Política", "Ciencias de la Computación", "Construcción", "Estadística", "Ingeniería Administrativa", "Ingeniería Ambiental", "Ingeniería Civil", "Ingeniería de Sistemas e Informática", "Ingeniería Eléctrica", "Ingeniería Física", "Ingeniería Industrial"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "programas curriculares definidos como pertinentes para la convocatoria", "texto_original": "programas curriculares definidos como pertinentes para la convocatoria"}]}]},
+    {"numero": "2026-C2071", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de alguno de los programas curriculares definidos como pertinentes para la convocatoria de la Sede Bogotá: Administración de Empresas, Antropología, Arquitectura, Ciencia Política, Ciencias de la Computación, Derecho, Diseño Industrial, Estadística, Geografía, Ingeniería Civil, Ingeniería de Sistemas y Computación, Ingeniería Eléctrica, Ingeniería Electrónica, Ingeniería Industrial, Sociología y Trabajo Social", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Administración de Empresas", "Antropología", "Arquitectura", "Ciencia Política", "Ciencias de la Computación", "Derecho", "Diseño Industrial", "Estadística", "Geografía", "Ingeniería Civil", "Ingeniería de Sistemas y Computación", "Ingeniería Eléctrica", "Ingeniería Electrónica", "Ingeniería Industrial", "Sociología", "Trabajo Social"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "programas curriculares definidos como pertinentes para la convocatoria", "texto_original": "programas curriculares definidos como pertinentes para la convocatoria"}]}]},
+    {"numero": "2026-C2070", "perfiles": [
+      {"orden": 1, "texto_original": "Tener la calidad de Estudiante de Medicina Veterinaria de la Universidad Nacional de Colombia- Sede Bogotá", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Medicina Veterinaria"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Tener la calidad de Estudiante", "texto_original": "Tener la calidad de Estudiante"}]}]},
+    {"numero": "2026-C2069", "perfiles": [
+      {"orden": 1, "texto_original": "Dirigida únicamente a estudiantes de los programas de Lingüística y Español y Filología Clásica.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Lingüística y Español", "Filología Clásica"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Dirigida únicamente a estudiantes de los programas de", "texto_original": "Dirigida únicamente a estudiantes de los programas de"}]}]},
+    {"numero": "2026-C2068", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Doctorado de Ingeniería Química", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Doctorado en Ingeniería Química"], "datos_adicionales": []}]},
+    {"numero": "2026-C2067", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa de pregrado en Estadística de la Facultad de Ciencias", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias"], "carreras": ["Estadística"], "datos_adicionales": []}]},
+    {"numero": "2026-C2066", "perfiles": [
+      {"orden": 1, "texto_original": "Cualquier programa", "abierto_a_todos": "Cualquier programa", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2065", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de pregrado de la Facultad de Artes.", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2064", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Maestria en Ciencias Agrarias area Fitosanidad", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Ciencias Agrarias"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "area Fitosanidad", "texto_original": "area Fitosanidad"}]}]},
+    {"numero": "2026-C2063", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Ingenieria Agronomica de semestres avanzados", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agronómica"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "de semestres avanzados", "texto_original": "de semestres avanzados"}]}]},
+    {"numero": "2026-C2062", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Pregrado de Lingüística o Español y Filología Clásica.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Lingüística", "Español", "Filología Clásica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2061", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Maestría en Educación de la Sede Bogotá.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Maestría en Educación"], "datos_adicionales": []}]},
+    {"numero": "2026-C2060", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de ingeniería química y haya cursado y aprobado la asignatura de control de procesos", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Química"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "haya cursado y aprobado la asignatura de control de procesos", "texto_original": "haya cursado y aprobado la asignatura de control de procesos"}]}]},
+    {"numero": "2026-C2059", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en ingeniería eléctrica de la facultad de ingeniería", "abierto_a_todos": null, "sedes": [], "facultades": ["Ingeniería"], "carreras": ["Ingeniería Eléctrica"], "datos_adicionales": []}]},
+    {"numero": "2026-C2058", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Diseño Gráfico", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Diseño Gráfico"], "datos_adicionales": []}]},
+    {"numero": "2026-C2057", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Pregrado en Ingeniería de Sistemas.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería de Sistemas"], "datos_adicionales": []}]},
+    {"numero": "2026-C2056", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes posgrado de la Universidad Nacional", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C2055", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Facultad de Artes y/o Facultad de Ciencias Humanas de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes", "Ciencias Humanas"], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "y/o", "texto_original": "y/o"}]}]},
+    {"numero": "2026-C2054", "perfiles": [
+      {"orden": 1, "texto_original": "Profesional en Antropología. Estudiante de la Maestría en Medio Ambiente y Desarrollo, de segundo semestre en adelante.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Medio Ambiente y Desarrollo"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Profesional en Antropología", "texto_original": "Profesional en Antropología"},
+        {"tipo": "otro", "valor": "de segundo semestre en adelante", "texto_original": "de segundo semestre en adelante"}]}]},
+    {"numero": "2026-C2053", "perfiles": [
+      {"orden": 1, "texto_original": "Profesional en Geografía. Estudiante de la Maestría en Medio Ambiente y Desarrollo, de segundo semestre en adelante", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Medio Ambiente y Desarrollo"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Profesional en Geografía", "texto_original": "Profesional en Geografía"},
+        {"tipo": "otro", "valor": "de segundo semestre en adelante", "texto_original": "de segundo semestre en adelante"}]}]},
+    {"numero": "2026-C2052", "perfiles": [
+      {"orden": 1, "texto_original": "Maestría en Sociología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Sociología"], "datos_adicionales": []}]},
+    {"numero": "2026-C2051", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante últimos semestres en antropología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Antropología"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "últimos semestres", "texto_original": "últimos semestres"}]}]}
+  ]
+}

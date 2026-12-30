@@ -1,0 +1,475 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0300",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa curricular de Ingeniería Agronómica de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0299",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado activo en Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0298",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Ciencias de la Salud",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Pregrado en Ciencias de la Salud",
+              "texto_original": "Pregrado en Ciencias de la Salud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0297",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de ingeniería agronómica o biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica",
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0296",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en ingeniería agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0295",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero Agrónomo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero Agrónomo",
+              "texto_original": "Ingeniero Agrónomo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0294",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Posgrado de Odontología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Posgrado de Odontología",
+              "texto_original": "Posgrado de Odontología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0293",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ciencias Agrarias que se encuentre mínimo en segunda matrícula.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Agrarias",
+              "texto_original": "en Ciencias Agrarias"
+            },
+            {
+              "tipo": "otro",
+              "valor": "mínimo en segunda matrícula",
+              "texto_original": "que se encuentre mínimo en segunda matrícula"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0292",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Activo del Departamento de Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0291",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0290",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría Ingeniería en recursos hidráulicos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría Ingeniería en recursos hidráulicos",
+              "texto_original": "Maestría Ingeniería en recursos hidráulicos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0289",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier carrera de la Facultad de Ciencias",
+          "abierto_a_todos": "Estudiante de pregrado de cualquier carrera de la Facultad de Ciencias",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0288",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Pregrado de Psicología con un avance superior o igual al 90% y P.A.P.A superior o igual a 4.0.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior o igual al 90%",
+              "texto_original": "con un avance superior o igual al 90%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A superior o igual a 4.0",
+              "texto_original": "P.A.P.A superior o igual a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0287",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería electrónica, ingeniería industrial o administración de empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica",
+            "Ingeniería Industrial",
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0286",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de los posgrados en estudios de género",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrados en estudios de género",
+              "texto_original": "posgrados en estudios de género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0285",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Enfermería con avance de desarrollo de la carrera mayor a 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor a 80%",
+              "texto_original": "con avance de desarrollo de la carrera mayor a 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0284",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Artes.",
+          "abierto_a_todos": "Estudiante de posgrado de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0283",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Avance de carrera igual o mayor a 50%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o mayor a 50%",
+              "texto_original": "Avance de carrera igual o mayor a 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0282",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Contaduría",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0281",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de maestría en Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0280",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de diseño gráfico de la UNAL, haber cursado y aprobado el 70% del plan de estudios correspondiente.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "el 70% del plan de estudios correspondiente",
+              "texto_original": "haber cursado y aprobado el 70% del plan de estudios correspondiente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0279",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Ciencias Económicas con al menos dos semestres cursados",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias Económicas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con al menos dos semestres cursados",
+              "texto_original": "con al menos dos semestres cursados"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0278",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería mecatronica de la sede de Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 90% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 90%",
+              "texto_original": "con un avance igual o superior al 90% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0277",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de pregrado de cualquier programa curricular",
+          "abierto_a_todos": "Estudiante de pregrado de cualquier programa curricular",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0276",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de medicina veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,584 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0376",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de las Facultades de Medicina, Enfermería, o Ciencias Humanas que haya cursado y aprobado mínimo el 40% de las asignaturas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultades de Medicina, Enfermería, o Ciencias Humanas",
+              "texto_original": "Facultades de Medicina, Enfermería, o Ciencias Humanas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 40% de las asignaturas",
+              "texto_original": "que haya cursado y aprobado mínimo el 40% de las asignaturas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0375",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "*Estudiantes de pre-grado de la Universidad Nacional de Colombia de la Facultad de Artes, que como mínimo haya cursado 80% de la carrera de Artes Plásticas. * Con un Promedio Aritmético Ponderado Acumulado – P.A.P.A. mínimo de 4.5",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como mínimo haya cursado 80% de la carrera",
+              "texto_original": "que como mínimo haya cursado 80% de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Promedio Aritmético Ponderado Acumulado – P.A.P.A. mínimo de 4.5",
+              "texto_original": "Promedio Aritmético Ponderado Acumulado – P.A.P.A. mínimo de 4.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0374",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de las Facultades de Medicina, Enfermería o Ciencias Humanas que haya cursado y aprobado mínimo el 70% de las asignaturas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultades de Medicina, Enfermería o Ciencias Humanas",
+              "texto_original": "Facultades de Medicina, Enfermería o Ciencias Humanas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 70% de las asignaturas",
+              "texto_original": "que haya cursado y aprobado mínimo el 70% de las asignaturas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0373",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las Facultades de Medicina, Enfermería o Ciencias Humanas que haya cursado y aprobado mínimo el 70% de las asignaturas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultades de Medicina, Enfermería o Ciencias Humanas",
+              "texto_original": "Facultades de Medicina, Enfermería o Ciencias Humanas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 70% de las asignaturas",
+              "texto_original": "que haya cursado y aprobado mínimo el 70% de las asignaturas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0372",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiantes de pre-grado de la Universidad Nacional de Colombia de la Facultad de Artes, que como mínimo haya cursado 60% de la carrera de Artes Plásticas. 2. Con un Promedio Aritmético Ponderado Acumulado – P.A.P.A. mínimo de 4.5",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como mínimo haya cursado 60% de la carrera",
+              "texto_original": "que como mínimo haya cursado 60% de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Promedio Aritmético Ponderado Acumulado – P.A.P.A. mínimo de 4.5",
+              "texto_original": "Promedio Aritmético Ponderado Acumulado – P.A.P.A. mínimo de 4.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0371",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0370",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado o postgrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado o postgrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0369",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Biosistemas. Maestría en ingeniería Agrícola.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Biosistemas",
+              "texto_original": "Estudiante de Maestría en Biosistemas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en ingeniería Agrícola",
+              "texto_original": "Maestría en ingeniería Agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0368",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Física o Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física",
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0367",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en Ingeniería Industrial graduado que esté cursando un posgrado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en Ingeniería Industrial graduado que esté cursando un posgrado",
+              "texto_original": "Profesional en Ingeniería Industrial graduado que esté cursando un posgrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0366",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de ingeniería civil o agrícola de la facultad de ingeniería Universidad Nacional sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "agrícola",
+              "texto_original": "civil o agrícola"
+            },
+            {
+              "tipo": "otro",
+              "valor": "facultad de ingeniería",
+              "texto_original": "la facultad de ingeniería Universidad Nacional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0365",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Maestría en Hábitat con porcentaje de avance igual o superior al 50%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Hábitat",
+              "texto_original": "Estudiante de posgrado de la Maestría en Hábitat"
+            },
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance igual o superior al 50%",
+              "texto_original": "con porcentaje de avance igual o superior al 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0364",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de Diseño Gráfico de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0363",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero Civil",
+              "texto_original": "Ingeniero Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0362",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional, estudiante de posgrado de la Universidad Nacional de Colombia, preferible en el plan de estudios de MAESTRÍA EN ESTUDIOS SOCIALES DE LA CIENCIA.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional, estudiante de posgrado",
+              "texto_original": "Profesional, estudiante de posgrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferible en el plan de estudios de MAESTRÍA EN ESTUDIOS SOCIALES DE LA CIENCIA",
+              "texto_original": "preferible en el plan de estudios de MAESTRÍA EN ESTUDIOS SOCIALES DE LA CIENCIA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0361",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública y/o de Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública",
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0360",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 75% del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "que haya cursado y aprobado como mínimo el 75% del plan de estudios",
+              "texto_original": "que haya cursado y aprobado como mínimo el 75% del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0359",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de los programas de la Facultad de Ingeniería, o de los programas curriculares de Diseño Gráfico o Industrial, con: - Experiencia en Desarrollado de Videojuegos en Unity - Programación en C# y programación por nodos - Diseño de juego (Game Design) con énfasis en la experiencia de usuario - Interfaces de usuario (UI/UX) - Gameplay, flujos de juego - Animaciones procedurales - Sistemas de apoyo al diseñador (No-Code) desde el editor - Experiencia en VFX en Unity - Manejo de Particle System - Experiencia en Shader Graph y VFX Graph - Experiencia Programación en Realidades Extendidas XR (Android, IOS) - Implementación de tecnologías XR para experiencias inmersivas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Industrial",
+              "texto_original": "Industrial"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "lista de competencias de la convocatoria",
+              "texto_original": "con: - Experiencia en Desarrollado de Videojuegos en Unity - Programación en C# y programación por nodos - Diseño de juego (Game Design) con énfasis en la experiencia de usuario - Interfaces de usuario (UI/UX) - Gameplay, flujos de juego - Animaciones procedurales - Sistemas de apoyo al diseñador (No-Code) desde el editor - Experiencia en VFX en Unity - Manejo de Particle System - Experiencia en Shader Graph y VFX Graph - Experiencia Programación en Realidades Extendidas XR (Android, IOS) - Implementación de tecnologías XR para experiencias inmersivas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0358",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado con formación en arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado con formación en arquitectura",
+              "texto_original": "Estudiante de posgrado con formación en arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0357",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Medio Ambiente y Desarrollo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Medio Ambiente y Desarrollo",
+              "texto_original": "Maestría en Medio Ambiente y Desarrollo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0356",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de los programas de Ingenieria Eléctrica o Electrónica de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 60% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Electrónica",
+              "texto_original": "Electrónica"
+            },
+            {
+              "tipo": "avance",
+              "valor": "un avance igual o superior al 60% de su programa académico",
+              "texto_original": "con un avance igual o superior al 60% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0355",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "PREGRADO EN INGENIERÍA AGRONÓMICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0354",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ciencia Política que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Ciencia Política. Para los estudiantes de doble titulación, ser egresado(a) del programa de pregrado en Ciencias Políticas de la Facultad a partir del primer período de 2019. Haber cursado y aprobado las asignaturas: Métodos Cuantitativos, Cualitativos, Diseño de Investigación y teorías del poder del plan de estudios del Programa Curricular de Ciencia Política, con una nota mínima de 3.8 en cada una. Manejo de herramientas informáticas. Competencias en la elaboración y comprensión de textos académicos. Interés en apoyar el proceso de mejoramiento de otros(as) estudiantes en el campo académico. Puntualidad en el cumplimiento de los compromisos adquiridos con el Programa. Disposición para trabajar en equipo. Contar con disponibilidad de tiempo todos los viernes de 2 a 4 pm (este requisito es indispensable y se verificará de acuerdo con el horario de clases. No se aceptarán solapes entre esta franja de tiempo y otras actividades).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "que haya cursado y aprobado como mínimo el 70% del plan de estudios",
+              "texto_original": "que haya cursado y aprobado como mínimo el 70% del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "doble titulación cuyo primer programa curricular haya sido Ciencia Política",
+              "texto_original": "doble titulación cuyo primer programa curricular haya sido Ciencia Política"
+            },
+            {
+              "tipo": "otro",
+              "valor": "requisitos de doble titulación",
+              "texto_original": "Para los estudiantes de doble titulación, ser egresado(a) del programa de pregrado en Ciencias Políticas de la Facultad a partir del primer período de 2019."
+            },
+            {
+              "tipo": "otro",
+              "valor": "asignaturas y nota mínima",
+              "texto_original": "Haber cursado y aprobado las asignaturas: Métodos Cuantitativos, Cualitativos, Diseño de Investigación y teorías del poder del plan de estudios del Programa Curricular de Ciencia Política, con una nota mínima de 3.8 en cada una."
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "competencias",
+              "texto_original": "Manejo de herramientas informáticas. Competencias en la elaboración y comprensión de textos académicos. Interés en apoyar el proceso de mejoramiento de otros(as) estudiantes en el campo académico. Puntualidad en el cumplimiento de los compromisos adquiridos con el Programa. Disposición para trabajar en equipo."
+            },
+            {
+              "tipo": "cupos",
+              "valor": "disponibilidad de tiempo los viernes",
+              "texto_original": "Contar con disponibilidad de tiempo todos los viernes de 2 a 4 pm (este requisito es indispensable y se verificará de acuerdo con el horario de clases. No se aceptarán solapes entre esta franja de tiempo y otras actividades)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0353",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ciencias, Geografía, Ingeniería Ambiental, Medio Ambiente y Desarrollo, o afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ciencias, Geografía, Ingeniería Ambiental, Medio Ambiente y Desarrollo, o afines",
+              "texto_original": "Estudiante de Maestría en Ciencias, Geografía, Ingeniería Ambiental, Medio Ambiente y Desarrollo, o afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0352",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "pregrado en Ingeniería Agrícola, Ingeniería Agronómica, Biología, Geología, Geografía o afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agrícola",
+            "Ingeniería Agronómica",
+            "Biología",
+            "Geología",
+            "Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

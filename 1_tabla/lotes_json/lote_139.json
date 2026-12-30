@@ -1,0 +1,576 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1503",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante del programa de Maestría en Psicología con un P.A.P.A. igual o superior a 4.0.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Psicología",
+              "texto_original": "Estudiante del programa de Maestría en Psicología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. igual o superior a 4.0",
+              "texto_original": "P.A.P.A. igual o superior a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1502",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Arquitectura, que haya aprobado el énfasis de proyecto arquitectónico I.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "el énfasis de proyecto arquitectónico I",
+              "texto_original": "que haya aprobado el énfasis de proyecto arquitectónico I"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1501",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de Contaduría Pública o Administración de Empresas de la Facultad de Ciencias Económicas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [
+            "Contaduría Pública",
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1500",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la facultad de ciencias económicas: MAESTRÍA EN CONTABILIDAD Y FINANZAS, MAESTRÍA O DOCTORADO EN ADMINISTRACIÓN",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "facultad de ciencias económicas",
+              "texto_original": "la facultad de ciencias económicas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "MAESTRÍA EN CONTABILIDAD Y FINANZAS",
+              "texto_original": "MAESTRÍA EN CONTABILIDAD Y FINANZAS"
+            },
+            {
+              "tipo": "otro",
+              "valor": "MAESTRÍA O DOCTORADO EN ADMINISTRACIÓN",
+              "texto_original": "MAESTRÍA O DOCTORADO EN ADMINISTRACIÓN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1499",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado mínimo el 50% de avance de un pregrado en la Facultad de ciencias Humanas de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 50% de avance",
+              "texto_original": "Haber cursado mínimo el 50% de avance de un pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1498",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa académico de Ingeniería Civil con avance mínimo del 85%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 85%",
+              "texto_original": "con avance mínimo del 85%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1497",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de pregrado de Psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1496",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho. Para los estudiantes de doble titulación, ser egresado(a) del programa de pregrado en Derecho de la Facultad a partir del primer período de 2019. Haber cursado y aprobado mínimo 5 asignaturas del agrupamiento de privado: Derecho Civil General y Personas, Derecho Económico, Derechos Reales, Derecho Comercial General y Sociedades, Obligaciones y Responsabilidad, Contratos Civiles y Mercantiles, Políticas Públicas de Familia. Con una nota mínima de 3.8 cada una.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como mínimo el 70% del plan de estudios",
+              "texto_original": "que haya cursado y aprobado como mínimo el 70% del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "doble titulación cuyo primer programa curricular haya sido Derecho",
+              "texto_original": "en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho"
+            },
+            {
+              "tipo": "otro",
+              "valor": "mínimo 5 asignaturas del agrupamiento de privado",
+              "texto_original": "Haber cursado y aprobado mínimo 5 asignaturas del agrupamiento de privado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "nota mínima de 3.8 cada una",
+              "texto_original": "Con una nota mínima de 3.8 cada una"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1495",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales o de otras Facultades de la Universidad Nacional de Colombia que haya cursado y aprobado el Programa Curricular de Ciencias políticas de la Facultad de Derecho, Ciencias Políticas y Sociales. Ser egresado(a) del programa de pregrado en Ciencia Política de la Facultad, a partir del primer periodo de 2019. Conocimiento de la malla curricular de pregrado en Ciencias políticas, así como de la normativa general de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa Curricular de Ciencias políticas",
+              "texto_original": "el Programa Curricular de Ciencias políticas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ser egresado(a) del programa de pregrado en Ciencia Política de la Facultad, a partir del primer periodo de 2019",
+              "texto_original": "Ser egresado(a) del programa de pregrado en Ciencia Política de la Facultad, a partir del primer periodo de 2019"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1494",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado el 50% del plan de estudios correspondiente",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "el 50% del plan de estudios correspondiente",
+              "texto_original": "Haber cursado y aprobado el 50% del plan de estudios correspondiente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1493",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ADENDA 2025-C1493-1 DEL 17/07/2025 Por la cual se modifica este ìtem quedando asi: Estudiante de pregrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1492",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado, preferiblemente de maestría, de la Universidad Nacional de Colombia, Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente de maestría",
+              "texto_original": "preferiblemente de maestría"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1491",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes",
+          "abierto_a_todos": "Estudiante",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1490",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Preferentemente ser estudiante de Posgrado en Estudios Literarios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Posgrado en Estudios Literarios",
+              "texto_original": "estudiante de Posgrado en Estudios Literarios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1489",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Civil o Agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil",
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1488",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Civil o Agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil",
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1487",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Promedio superior a 4,0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Promedio superior a 4,0",
+              "texto_original": "Promedio superior a 4,0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1486",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Gráfico de la Sede Bogotá con más del 50% de avance del plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 50% de avance del plan de estudios",
+              "texto_original": "con más del 50% de avance del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1485",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, sede Bogotá, con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 65%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior del 65%",
+              "texto_original": "con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 65%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1484",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Doctorado en Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Ciencias Agrarias",
+              "texto_original": "Doctorado en Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1483",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas, Industrial o química de la sede de Bogotá de la Universidad Nacional de Colombia, con un avance superior al 70% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Industrial",
+              "texto_original": "Industrial"
+            },
+            {
+              "tipo": "avance",
+              "valor": "superior al 70% de su programa académico",
+              "texto_original": "con un avance superior al 70% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1482",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa Ingeniería de Sistemas o Industrial, eléctrica o electrónica de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 50% de su programa",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Industrial",
+              "texto_original": "Industrial"
+            },
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 50% de su programa",
+              "texto_original": "con un avance igual o superior al 50% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1481",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado en Ingeniería Agronómica de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1480",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Diseño Gráfico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1479",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial, civil o agrícola de la sede de Bogotá de la Universidad Nacional de Colombia, con un avance superior al 75% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil",
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Industrial",
+              "texto_original": "Industrial"
+            },
+            {
+              "tipo": "avance",
+              "valor": "superior al 75% de su programa académico",
+              "texto_original": "con un avance superior al 75% de su programa académico"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

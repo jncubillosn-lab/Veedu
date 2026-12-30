@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0348",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de la Universidad Nacional de Colombia de Facultad de Artes y/o Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado de la Universidad Nacional de Colombia de Facultad de Artes y/o Ingeniería.",
+              "texto_original": "Estudiantes de pregrado de la Universidad Nacional de Colombia de Facultad de Artes y/o Ingeniería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0347",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de los programas de Artes Plásticas y/o Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado de los programas de Artes Plásticas y/o Diseño Gráfico",
+              "texto_original": "Estudiantes de pregrado de los programas de Artes Plásticas y/o Diseño Gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0346",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de los programas de Artes Plásticas, Diseño Gráfico y/o Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de los programas de Artes Plásticas, Diseño Gráfico y/o Cine y Televisión",
+              "texto_original": "Estudiante de pregrado de los programas de Artes Plásticas, Diseño Gráfico y/o Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0345",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas y de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ciencias Humanas y de Artes",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas y de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0344",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: psicología",
+              "texto_original": "Área de formación o programa curricular: psicología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0343",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ZOOTECNIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ZOOTECNIA",
+              "texto_original": "ZOOTECNIA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0342",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Antropología",
+              "texto_original": "Estudiante de Antropología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0341",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de diseño gráfico o cine y televisión o programas afines, con experiencia mínima de seis (6) meses en elaboración de animaciones, videos. (Enviar portafolio)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del programa de diseño gráfico o cine y televisión o programas afines, con experiencia mínima de seis (6) meses en elaboración de animaciones, videos. (Enviar portafolio)",
+              "texto_original": "Estudiante de pregrado del programa de diseño gráfico o cine y televisión o programas afines, con experiencia mínima de seis (6) meses en elaboración de animaciones, videos. (Enviar portafolio)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0340",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Cine y televisión o afines que apoye las actividades de toma de fotografía, videos y edición de las mismas de la Facultad de Ciencias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Cine y televisión o afines que apoye las actividades de toma de fotografía, videos y edición de las mismas de la Facultad de Ciencias",
+              "texto_original": "Estudiante de Cine y televisión o afines que apoye las actividades de toma de fotografía, videos y edición de las mismas de la Facultad de Ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0339",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Gráfico o afines que apoye la creación de piezas gráficas para redes sociales y animación en videos del área de Divulgación y Medios de la Facultad de Ciencias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Diseño Gráfico o afines que apoye la creación de piezas gráficas para redes sociales y animación en videos del área de Divulgación y Medios de la Facultad de Ciencias",
+              "texto_original": "Estudiante de Diseño Gráfico o afines que apoye la creación de piezas gráficas para redes sociales y animación en videos del área de Divulgación y Medios de la Facultad de Ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0338",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con conocimientos en teorías de la democracias.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado con conocimientos en teorías de la democracias.",
+              "texto_original": "Estudiante de pregrado con conocimientos en teorías de la democracias."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0337",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con activismo en el movimiento estudiantil y conocimientos en enfoque de derechos, garantía de derechos políticos, económicos, sociales y culturales, y educación superior.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado con activismo en el movimiento estudiantil y conocimientos en enfoque de derechos, garantía de derechos políticos, económicos, sociales y culturales, y educación superior.",
+              "texto_original": "Estudiante de pregrado con activismo en el movimiento estudiantil y conocimientos en enfoque de derechos, garantía de derechos políticos, económicos, sociales y culturales, y educación superior."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0336",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con conocimientos en Estudios de Género y/o activismo feminista.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado con conocimientos en Estudios de Género y/o activismo feminista.",
+              "texto_original": "Estudiante de pregrado con conocimientos en Estudios de Género y/o activismo feminista."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0335",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con conocimientos sobre bienestar, desde un aspecto teórico hasta el funcionamiento operativo en instancias como la universidad.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado con conocimientos sobre bienestar, desde un aspecto teórico hasta el funcionamiento operativo en instancias como la universidad.",
+              "texto_original": "Estudiante de pregrado con conocimientos sobre bienestar, desde un aspecto teórico hasta el funcionamiento operativo en instancias como la universidad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0334",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia. Haber sido parte activa de la Mesa de Seguridad y DDHH.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia. Haber sido parte activa de la Mesa de Seguridad y DDHH.",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia. Haber sido parte activa de la Mesa de Seguridad y DDHH."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0333",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con capacidad de análisis de coyuntura.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado con capacidad de análisis de coyuntura.",
+              "texto_original": "Estudiante de pregrado con capacidad de análisis de coyuntura."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0332",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica, electrónica o mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de ingeniería eléctrica, electrónica o mecatrónica",
+              "texto_original": "Estudiante de pregrado de ingeniería eléctrica, electrónica o mecatrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0331",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de administración de empresas o contaduría pública.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de administración de empresas o contaduría pública.",
+              "texto_original": "Estudiante de pregrado de administración de empresas o contaduría pública."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0330",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica, electrónica o mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de ingeniería eléctrica, electrónica o mecatrónica",
+              "texto_original": "Estudiante de pregrado de ingeniería eléctrica, electrónica o mecatrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0329",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica, electrónica o mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de ingeniería eléctrica, electrónica o mecatrónica",
+              "texto_original": "Estudiante de pregrado de ingeniería eléctrica, electrónica o mecatrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0328",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de doctorado en geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de doctorado en geografía",
+              "texto_original": "Estudiante de doctorado en geografía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0327",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de Postgrado de la carrera ingeniería civil de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de Postgrado de la carrera ingeniería civil de la Universidad Nacional de Colombia",
+              "texto_original": "Tener la calidad de estudiante de Postgrado de la carrera ingeniería civil de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0326",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en psicología de últimos semestres, que tenga experiencia en práctica psicológica profesional hospitalaria.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en psicología de últimos semestres, que tenga experiencia en práctica psicológica profesional hospitalaria.",
+              "texto_original": "Estudiante de pregrado en psicología de últimos semestres, que tenga experiencia en práctica psicológica profesional hospitalaria."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0325",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del Programa de Psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del Programa de Psicología.",
+              "texto_original": "Estudiante de pregrado del Programa de Psicología."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0324",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Facultad de Artes.",
+              "texto_original": "Estudiante de la Facultad de Artes."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

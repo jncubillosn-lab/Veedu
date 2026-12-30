@@ -1,0 +1,623 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2028",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Administración de empresas, contaduría pública o economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de",
+              "texto_original": "Estudiante de Pregrado de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2027",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa de Facultad de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa de",
+              "texto_original": "Programa de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2026",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa de Facultad de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa de",
+              "texto_original": "Programa de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2025",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa de Facultad de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa de",
+              "texto_original": "Programa de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2024",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Requerimiento No. 1 Estudiantes de pregrado de la Sede Bogotá, mínimo con el 40% de avance en su plan de estudios. Tener excelente manejo de grupo, fluidez verbal y conocimiento alto en los siguientes temas: Oferta de programas curriculares, proceso de admisión pregrado, historia, generalidades, posicionamiento y ventajas de estudiar de la Universidad Nacional de Colombia - Sede Bogotá. Preferiblemente con experiencia como Estudiante Auxiliar en: ferias de servicios o de divulgación de programas curriculares de la Sede Bogotá, Campus abierto, Feria del Libro y/o Agroexpo, Cátedra de inducción, Cátedras de sede o semana de inducción.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Requerimiento No. 1 Estudiantes de pregrado de la Sede Bogotá",
+              "texto_original": "Requerimiento No. 1 Estudiantes de pregrado de la Sede Bogotá"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo con el 40% de avance en su plan de estudios",
+              "texto_original": "mínimo con el 40% de avance en su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener excelente manejo de grupo, fluidez verbal y conocimiento alto en los siguientes temas: Oferta de programas curriculares, proceso de admisión pregrado, historia, generalidades, posicionamiento y ventajas de estudiar de la Universidad Nacional de Colombia - Sede Bogotá",
+              "texto_original": "Tener excelente manejo de grupo, fluidez verbal y conocimiento alto en los siguientes temas: Oferta de programas curriculares, proceso de admisión pregrado, historia, generalidades, posicionamiento y ventajas de estudiar de la Universidad Nacional de Colombia - Sede Bogotá"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Preferiblemente con experiencia como Estudiante Auxiliar en: ferias de servicios o de divulgación de programas curriculares de la Sede Bogotá, Campus abierto, Feria del Libro y/o Agroexpo, Cátedra de inducción, Cátedras de sede o semana de inducción",
+              "texto_original": "Preferiblemente con experiencia como Estudiante Auxiliar en: ferias de servicios o de divulgación de programas curriculares de la Sede Bogotá, Campus abierto, Feria del Libro y/o Agroexpo, Cátedra de inducción, Cátedras de sede o semana de inducción"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2023",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingenieria Elctrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingenieria Elctrónica",
+              "texto_original": "Estudiante de Ingenieria Elctrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2022",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado del programa académico de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado del programa académico de",
+              "texto_original": "Estudiante activo de pregrado del programa académico de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2021",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de ingenieria mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de",
+              "texto_original": "Estudiante del programa de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2020",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la facultad de ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de la facultad de ingeniería",
+              "texto_original": "Estudiantes de la facultad de ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2019",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la carrera de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado de la carrera de",
+              "texto_original": "Ser estudiante de pregrado de la carrera de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2018",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Universidad Nacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Universidad Nacional",
+              "texto_original": "Estudiante de la Universidad Nacional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2017",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ciencias, Geografía, Ingeniería Ambiental, Medio Ambiente y Desarrollo, o afines, de acuerdo con las actividades a desarrollar",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ciencias, Geografía, Ingeniería Ambiental, Medio Ambiente y Desarrollo, o afines",
+              "texto_original": "Estudiante de Maestría en Ciencias, Geografía, Ingeniería Ambiental, Medio Ambiente y Desarrollo, o afines"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de acuerdo con las actividades a desarrollar",
+              "texto_original": "de acuerdo con las actividades a desarrollar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2016",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en el programa de Ingeniería de Sistemas con conocimientos y experiencia en el desarrollo, programación y diseño de páginas web en Wordpress, Typo3, entre otros.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en el programa de Ingeniería de Sistemas con conocimientos y experiencia en el desarrollo, programación y diseño de páginas web en Wordpress, Typo3, entre otros",
+              "texto_original": "Estudiante de pregrado en el programa de Ingeniería de Sistemas con conocimientos y experiencia en el desarrollo, programación y diseño de páginas web en Wordpress, Typo3, entre otros"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2015",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la especialización en Gestión Cultural con énfasis en Políticas Culturales o de la maestría en Gestión Cultural.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la especialización en Gestión Cultural con énfasis en Políticas Culturales",
+              "texto_original": "Estudiante de la especialización en Gestión Cultural con énfasis en Políticas Culturales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o de la maestría en Gestión Cultural",
+              "texto_original": "o de la maestría en Gestión Cultural"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2014",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Tener la calidad de estudiante de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2013",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Pregrado en",
+              "texto_original": "Pregrado en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2012",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perteneciente al pregrado en Diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Perteneciente al pregrado en",
+              "texto_original": "Perteneciente al pregrado en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2011",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Pregrado en",
+              "texto_original": "Pregrado en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2010",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Título profesional en Administración ambiental. Estudiante de primer semestre de la Maestría en Medio Ambiente y Desarrollo Debe contar con conocimiento en temas relacionados con la ecología, el medio ambiente y/o el enfoque territorial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Título profesional en Administración ambiental",
+              "texto_original": "Título profesional en Administración ambiental"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de primer semestre de la Maestría en Medio Ambiente y Desarrollo",
+              "texto_original": "Estudiante de primer semestre de la Maestría en Medio Ambiente y Desarrollo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Debe contar con conocimiento en temas relacionados con la ecología, el medio ambiente y/o el enfoque territorial",
+              "texto_original": "Debe contar con conocimiento en temas relacionados con la ecología, el medio ambiente y/o el enfoque territorial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2009",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Agronomía o en Biología Haber cursado una asignatura de Biología Molecular Haber cursado una asignatura de Genética Experiencia en técnicas básicas de biología molecular (al menos amplificación por PCR) y bioinformática (análisis de secuencias de ADN)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Agronomía o en Biología",
+              "texto_original": "Estudiante de pregrado en Agronomía o en Biología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado una asignatura de Biología Molecular",
+              "texto_original": "Haber cursado una asignatura de Biología Molecular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado una asignatura de Genética",
+              "texto_original": "Haber cursado una asignatura de Genética"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Experiencia en técnicas básicas de biología molecular (al menos amplificación por PCR) y bioinformática (análisis de secuencias de ADN)",
+              "texto_original": "Experiencia en técnicas básicas de biología molecular (al menos amplificación por PCR) y bioinformática (análisis de secuencias de ADN)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2008",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia. Haber cursado y aprobado la materia Ingeniería de Software I y Redes de computadores. Tener aprobados a la fecha al menos 80 créditos del plan de estudios. Conocimientos en tecnologías de desarrollo web (HTML, CSS, PHP, JavaScript) Conocimientos en bases de datos relacionales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en",
+              "texto_original": "Estudiante de pregrado en"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la materia Ingeniería de Software I y Redes de computadores",
+              "texto_original": "Haber cursado y aprobado la materia Ingeniería de Software I y Redes de computadores"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Tener aprobados a la fecha al menos 80 créditos del plan de estudios",
+              "texto_original": "Tener aprobados a la fecha al menos 80 créditos del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimientos en tecnologías de desarrollo web (HTML, CSS, PHP, JavaScript)",
+              "texto_original": "Conocimientos en tecnologías de desarrollo web (HTML, CSS, PHP, JavaScript)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimientos en bases de datos relacionales",
+              "texto_original": "Conocimientos en bases de datos relacionales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2007",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2006",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes activos de pregrado de la Universidad Nacional, adscritos a las carreras de Ciencia Política, Sociología, Historia o a fines, que hayan cursado más del 50% del plan de estudios disciplinar.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes activos de pregrado de la Universidad Nacional, adscritos a las carreras de Ciencia Política, Sociología, Historia o a fines",
+              "texto_original": "Estudiantes activos de pregrado de la Universidad Nacional, adscritos a las carreras de Ciencia Política, Sociología, Historia o a fines"
+            },
+            {
+              "tipo": "avance",
+              "valor": "que hayan cursado más del 50% del plan de estudios disciplinar",
+              "texto_original": "que hayan cursado más del 50% del plan de estudios disciplinar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2005",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Museología y gestión del patrimonio, con pregrado en Sociología o Historia de la Universidad Nacional de Colombia. Conocimiento demostrable alrededor de la memoria histórica de la Universidad. Experiencia demostrable en documentación de la memoria histórica de la Universidad.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Maestría en Museología y gestión del patrimonio, con pregrado en Sociología o Historia de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de la Maestría en Museología y gestión del patrimonio, con pregrado en Sociología o Historia de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento demostrable alrededor de la memoria histórica de la Universidad",
+              "texto_original": "Conocimiento demostrable alrededor de la memoria histórica de la Universidad"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Experiencia demostrable en documentación de la memoria histórica de la Universidad",
+              "texto_original": "Experiencia demostrable en documentación de la memoria histórica de la Universidad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2004",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Biología, Ingeniería Agronómica o Ingeniería Agrícola, con conocimientos en botánica y/o dendrología. 2. Se requiere buena comunicación interpersonal, uso de herramientas ofimáticas y capacidad de resolución de problemas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología",
+            "Ingeniería Agronómica",
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de",
+              "texto_original": "Estudiante de Pregrado de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con conocimientos en botánica y/o dendrología",
+              "texto_original": "con conocimientos en botánica y/o dendrología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Se requiere buena comunicación interpersonal, uso de herramientas ofimáticas y capacidad de resolución de problemas",
+              "texto_original": "Se requiere buena comunicación interpersonal, uso de herramientas ofimáticas y capacidad de resolución de problemas"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

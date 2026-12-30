@@ -1,0 +1,631 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C2504",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Sede Bogotá de algún programan académico del Conservatorio de Música",
+          "abierto_a_todos": "Estudiante de Posgrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "algún programan académico del Conservatorio de Música",
+              "texto_original": "algún programan académico del Conservatorio de Música"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2503",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de algún programa académico del Conservatorio de Música de la sede Bogotá con el 35% de avance en su plan de estudios o tener doble titulación en el que haya cursado o esté cursando un programa del Conservatorio de Música",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "algún programa académico del Conservatorio de Música",
+              "texto_original": "algún programa académico del Conservatorio de Música"
+            },
+            {
+              "tipo": "avance",
+              "valor": "el 35%",
+              "texto_original": "con el 35% de avance en su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o tener doble titulación en el que haya cursado o esté cursando un programa del Conservatorio de Música",
+              "texto_original": "o tener doble titulación en el que haya cursado o esté cursando un programa del Conservatorio de Música"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2502",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de Ingeniería de Sistemas y Computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2501",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2500",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería",
+              "texto_original": "Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2499",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pueden postularse estudiantes de los programas curriculares de: Matemáticas, Ciencias de la Computación, cualquier programa curricular de la Facultad de Ingeniería, Enfermería, Química, Farmacia, Biología, Estadística, Psicología, Filología e Idiomas: Inglés, Francés o Alemán, Español y Filología Clásica. Serán escogidos según el requerimiento de cada uno de los cuatro perfiles.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas",
+            "Ciencias de la Computación",
+            "Enfermería",
+            "Química",
+            "Farmacia",
+            "Biología",
+            "Estadística",
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "cualquier programa curricular de la Facultad de Ingeniería",
+              "texto_original": "cualquier programa curricular de la Facultad de Ingeniería"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Filología e Idiomas: Inglés, Francés o Alemán, Español y Filología Clásica",
+              "texto_original": "Filología e Idiomas: Inglés, Francés o Alemán, Español y Filología Clásica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Serán escogidos según el requerimiento de cada uno de los cuatro perfiles",
+              "texto_original": "Serán escogidos según el requerimiento de cada uno de los cuatro perfiles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2498",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "● Ser estudiante de pregrado de la Facultad de Artes.",
+          "abierto_a_todos": "Ser estudiante de pregrado de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2497",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado del Departamento de Trabajo Social o Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social",
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2496",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "● Ser estudiante de pregrado de las Facultades de: Ciencias Humanas; Derecho, Ciencias Políticas y Sociales, Ingeniería o Artes.",
+          "abierto_a_todos": "Ser estudiante de pregrado de las Facultades de",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Derecho, Ciencias Políticas y Sociales",
+            "Facultad de Ingeniería",
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2495",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de PREGRADO de la Universidad Nacional de Colombia. Sede Bogotá.",
+          "abierto_a_todos": "Tener la calidad de estudiante de PREGRADO",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2494",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como mínimo el 70% del plan de estudios",
+              "texto_original": "que haya cursado y aprobado como mínimo el 70% del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho",
+              "texto_original": "o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2493",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales o de otras Facultades de la Universidad Nacional de Colombia que haya cursado y aprobado el Programa Curricular Ciencia Política en la Universidad Nacional.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "o de otras Facultades de la Universidad Nacional de Colombia",
+              "texto_original": "o de otras Facultades de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado y aprobado el Programa Curricular Ciencia Política",
+              "texto_original": "que haya cursado y aprobado el Programa Curricular Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2492",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Civil o Agrícola, con avance mínimo del 71% de la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Agrícola",
+              "texto_original": "Agrícola"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 71%",
+              "texto_original": "con avance mínimo del 71% de la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2491",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Civil o Agrícola Avance de la carrera mínimo 78%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Agrícola",
+              "texto_original": "Agrícola"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo 78%",
+              "texto_original": "Avance de la carrera mínimo 78%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2490",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Dirigida únicamente a estudiantes de los programas de Lingüística y Español y Filología Clásica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Español y Filología Clásica",
+              "texto_original": "Español y Filología Clásica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2489",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado Ingeniería de Sistemas con 50% de avance en plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "50%",
+              "texto_original": "con 50% de avance en plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2488",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Química de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2487",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "27 estudiantes de los pregrados en: Matemáticas, Física, Ciencias de la Computación o cualquier programa de la Facultad de Ingeniería, Física, Química, Farmacia, Ingeniería Química, Estadística, Economía, Administración, Contaduría Pública. Sujeto a las necesidades de cada perfil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas",
+            "Física",
+            "Ciencias de la Computación",
+            "Química",
+            "Farmacia",
+            "Ingeniería Química",
+            "Estadística",
+            "Economía",
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "27 estudiantes",
+              "texto_original": "27 estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "cualquier programa de la Facultad de Ingeniería",
+              "texto_original": "cualquier programa de la Facultad de Ingeniería"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Administración",
+              "texto_original": "Administración"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Sujeto a las necesidades de cada perfil",
+              "texto_original": "Sujeto a las necesidades de cada perfil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2486",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "16 estudiantes de entre las siguientes carreras: Derecho, Ciencia Política, Filosofía, Español y Filología Clásica, Estudios Literarios, Lingüística, Sociología, Psicología, Trabajo Social, Ciencia Política, Estadística, Antropología, Diseño Gráfico, Diseño Industrial. Sujeto a la necesidad de cada uno de los 4 perfiles.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Ciencia Política",
+            "Filosofía",
+            "Estudios Literarios",
+            "Lingüística",
+            "Sociología",
+            "Psicología",
+            "Trabajo Social",
+            "Estadística",
+            "Antropología",
+            "Diseño Gráfico",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "16 estudiantes",
+              "texto_original": "16 estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Español y Filología Clásica",
+              "texto_original": "Español y Filología Clásica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Sujeto a la necesidad de cada uno de los 4 perfiles",
+              "texto_original": "Sujeto a la necesidad de cada uno de los 4 perfiles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2485",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de la Facultad de Artes, Facultad de Ciencia, Facultad de Ciencias Agrarias, Facultad de Ciencias Humanas, Facultad de Ciencias Económicas, Facultad de Ingeniería, Facultad de Medicina, Facultad de Odontología, Facultad de Enfermería, Facultad de Medicina Veterinaria y de Zootecnia, Facultad de Derecho, Ciencias Políticas y Sociales, con mínimo el 40% de avance en su plan de estudios para apoyar las actividades de comunicación y difusión de los programas de Acompañamiento Académico de la Sede Bogotá que ofrecen sus servicios en la Sala Central de Informática.",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes",
+            "Facultad de Ciencias",
+            "Facultad de Ciencias Agrarias",
+            "Facultad de Ciencias Humanas",
+            "Facultad de Ciencias Económicas",
+            "Facultad de Ingeniería",
+            "Facultad de Medicina",
+            "Facultad de Odontología",
+            "Facultad de Enfermería",
+            "Facultad de Medicina Veterinaria y de Zootecnia",
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 40%",
+              "texto_original": "con mínimo el 40% de avance en su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "para apoyar las actividades de comunicación y difusión de los programas de Acompañamiento Académico de la Sede Bogotá que ofrecen sus servicios en la Sala Central de Informática",
+              "texto_original": "para apoyar las actividades de comunicación y difusión de los programas de Acompañamiento Académico de la Sede Bogotá que ofrecen sus servicios en la Sala Central de Informática"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2484",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales o de otras Facultades de la Universidad Nacional de Colombia que haya cursado y aprobado el Programa Curricular Ciencia Política en la Universidad Nacional.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "o de otras Facultades de la Universidad Nacional de Colombia",
+              "texto_original": "o de otras Facultades de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado y aprobado el Programa Curricular Ciencia Política",
+              "texto_original": "que haya cursado y aprobado el Programa Curricular Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2483",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Maestría en Estudios de Género",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Estudios de Género",
+              "texto_original": "Maestría en Estudios de Género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2482",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Filosofía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filosofía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2481",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría o doctorado en filosofía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría o doctorado en filosofía",
+              "texto_original": "Maestría o doctorado en filosofía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2480",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Eléctrica, Electrónica, Mecatrónica o Sistemas. Porcentaje de avance en el plan de estudios igual o superior al 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Sistemas",
+              "texto_original": "Sistemas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 60%",
+              "texto_original": "Porcentaje de avance en el plan de estudios igual o superior al 60%"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

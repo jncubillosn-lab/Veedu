@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0973",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes del pregrado en Sociología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes del pregrado en Sociología",
+              "texto_original": "Estudiantes del pregrado en Sociología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0972",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ciencias de la Computación Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ciencias de la Computación Sede Bogotá",
+              "texto_original": "Estudiante de pregrado de Ciencias de la Computación Sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0971",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ingeniería - Geotecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ingeniería - Geotecnia",
+              "texto_original": "Estudiante de Maestría en Ingeniería - Geotecnia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0970",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado de la Sede Bogotá preferiblemente con experiencia en ferias de divulgación de programas académicos de la Sede Bogotá y/o acompañamiento estudiantil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Pregrado de la Sede Bogotá preferiblemente con experiencia en ferias de divulgación de programas académicos de la Sede Bogotá y/o acompañamiento estudiantil.",
+              "texto_original": "Estudiantes de Pregrado de la Sede Bogotá preferiblemente con experiencia en ferias de divulgación de programas académicos de la Sede Bogotá y/o acompañamiento estudiantil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0969",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Geotecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Geotecnia",
+              "texto_original": "Estudiante de Maestría en Geotecnia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0968",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Farmacia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Farmacia.",
+              "texto_original": "Estudiante de la carrera de Farmacia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0967",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ciencias-Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ciencias-Química",
+              "texto_original": "Estudiante de Maestría en Ciencias-Química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0966",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Medicina Veterinaria",
+              "texto_original": "Estudiante de Medicina Veterinaria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0965",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en enseñanza de las ciencias exactas y naturales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Maestría en enseñanza de las ciencias exactas y naturales",
+              "texto_original": "Estudiante de la Maestría en enseñanza de las ciencias exactas y naturales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0964",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa PEAMA Sede Orinoquia Estudiante del programa de FARMACIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa PEAMA Sede Orinoquia Estudiante del programa de FARMACIA",
+              "texto_original": "Estudiante del programa PEAMA Sede Orinoquia Estudiante del programa de FARMACIA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0963",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa PEAMA Sede Orinoquia Estudiante del programa de INGENIERÍA AMBIENTAL",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa PEAMA Sede Orinoquia Estudiante del programa de INGENIERÍA AMBIENTAL",
+              "texto_original": "Estudiante del programa PEAMA Sede Orinoquia Estudiante del programa de INGENIERÍA AMBIENTAL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0962",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Biología, con conocimientos en botánica y/o dendrología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de Biología, con conocimientos en botánica y/o dendrología.",
+              "texto_original": "Estudiante de Pregrado de Biología, con conocimientos en botánica y/o dendrología."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0961",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en los programas de la Facultad de Ciencias Agrarias o la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado en los programas de la Facultad de Ciencias Agrarias o la Facultad de Artes",
+              "texto_original": "Estudiante activo de pregrado en los programas de la Facultad de Ciencias Agrarias o la Facultad de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0960",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Posgrado – Maestría de los Programas Curriculares de las Facultades de Ciencias Humanas, Ciencias Económicas, o Derecho, Ciencias Políticas y Sociales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Posgrado – Maestría de los Programas Curriculares de las Facultades de Ciencias Humanas, Ciencias Económicas, o Derecho, Ciencias Políticas y Sociales.",
+              "texto_original": "Estudiantes de Posgrado – Maestría de los Programas Curriculares de las Facultades de Ciencias Humanas, Ciencias Económicas, o Derecho, Ciencias Políticas y Sociales."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0959",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Farmacia",
+              "texto_original": "Estudiante de pregrado en Farmacia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0958",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Pregrado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Pregrado",
+              "texto_original": "Estudiante Pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0957",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de primer semestre de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de primer semestre de la Maestría en Medio Ambiente y Desarrollo.",
+              "texto_original": "Estudiante de primer semestre de la Maestría en Medio Ambiente y Desarrollo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0956",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Química, Física o Biología, con un avance superior al 60% de su plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Química, Física o Biología, con un avance superior al 60% de su plan de estudios.",
+              "texto_original": "Estudiante de pregrado en Química, Física o Biología, con un avance superior al 60% de su plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0955",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería eléctrica o Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería eléctrica o Electrónica",
+              "texto_original": "Estudiante de pregrado en Ingeniería eléctrica o Electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0954",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en estadística",
+              "texto_original": "Estudiante de pregrado en estadística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0953",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en estadística",
+              "texto_original": "Estudiante de pregrado en estadística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0952",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en estadística",
+              "texto_original": "Estudiante de pregrado en estadística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0951",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de la Facultad de Ciencias Humanas o la Facultad de Derecho, Ciencias Políticas y Sociales con:",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado de la Facultad de Ciencias Humanas o la Facultad de Derecho, Ciencias Políticas y Sociales con:",
+              "texto_original": "Estudiantes de pregrado de la Facultad de Ciencias Humanas o la Facultad de Derecho, Ciencias Políticas y Sociales con:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0950",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del programa Curricular de Psicología, de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular del programa Curricular de Psicología, de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante regular del programa Curricular de Psicología, de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0949",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del pregrado de historia o economía de la Universidad Nacional Haber cursado por lo menos el 50% del programa Haber cursado y aprobado las asignaturas historia agraria de Colombia (Seminario teórico 3) o Historia económica de los siglos XIX y XX",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular del pregrado de historia o economía de la Universidad Nacional Haber cursado por lo menos el 50% del programa Haber cursado y aprobado las asignaturas historia agraria de Colombia (Seminario teórico 3) o Historia económica de los siglos XIX y XX",
+              "texto_original": "Ser estudiante regular del pregrado de historia o economía de la Universidad Nacional Haber cursado por lo menos el 50% del programa Haber cursado y aprobado las asignaturas historia agraria de Colombia (Seminario teórico 3) o Historia económica de los siglos XIX y XX"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

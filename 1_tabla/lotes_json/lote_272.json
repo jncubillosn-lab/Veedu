@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0873",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN FARMACIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE PREGRADO EN FARMACIA",
+              "texto_original": "ESTUDIANTE DE PREGRADO EN FARMACIA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0872",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes con experiencia en custodia de exámenes de inglés presenciales o virtuales realizados por la División de Registro.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes con experiencia en custodia de exámenes de inglés presenciales o virtuales realizados por la División de Registro.",
+              "texto_original": "Estudiantes con experiencia en custodia de exámenes de inglés presenciales o virtuales realizados por la División de Registro."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0871",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia Tener un Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 4.0. Ser estudiante regular del programa de Maestría en Psicología de la línea de profundización en psicología clínica de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la Universidad Nacional de Colombia Tener un Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 4.0. Ser estudiante regular del programa de Maestría en Psicología de la línea de profundización en psicología clínica de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia Tener un Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 4.0. Ser estudiante regular del programa de Maestría en Psicología de la línea de profundización en psicología clínica de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0870",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de cualquier área del conocimiento. Con experiencia en la formulación de proyectos de investigación o extensión, así como en semilleros o grupos de investigación o extensión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de cualquier área del conocimiento. Con experiencia en la formulación de proyectos de investigación o extensión, así como en semilleros o grupos de investigación o extensión",
+              "texto_original": "Estudiante de posgrado de cualquier área del conocimiento. Con experiencia en la formulación de proyectos de investigación o extensión, así como en semilleros o grupos de investigación o extensión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0869",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0868",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia Tener un Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la Universidad Nacional de Colombia Tener un Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 4.0",
+              "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia Tener un Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0867",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de lingüística o español y filología clásica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de lingüística o español y filología clásica",
+              "texto_original": "Estudiante de pregrado de lingüística o español y filología clásica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0866",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Eléctrica",
+              "texto_original": "Estudiante de pregrado de Ingeniería Eléctrica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0865",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante vigente de las carreras de Ingeniería química o Ingeniería agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante vigente de las carreras de Ingeniería química o Ingeniería agrícola",
+              "texto_original": "Estudiante vigente de las carreras de Ingeniería química o Ingeniería agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0864",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0863",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Cine y Televisión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Cine y Televisión.",
+              "texto_original": "Estudiante de Cine y Televisión."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0862",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de los programas de posgrado del Área Curricular de Farmacia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de los programas de posgrado del Área Curricular de Farmacia.",
+              "texto_original": "Estudiante de los programas de posgrado del Área Curricular de Farmacia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0861",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular del Programa Curricular Pregrado en Historia de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0860",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería o Ciencias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería o Ciencias",
+              "texto_original": "Estudiante de Ingeniería o Ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0859",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser una persona activa y con iniciativa",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser una persona activa y con iniciativa",
+              "texto_original": "Ser una persona activa y con iniciativa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0858",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser una persona activa y con iniciativa",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser una persona activa y con iniciativa",
+              "texto_original": "Ser una persona activa y con iniciativa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0857",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser una persona activa y con iniciativa",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser una persona activa y con iniciativa",
+              "texto_original": "Ser una persona activa y con iniciativa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0856",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser una persona activa y con iniciativa",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser una persona activa y con iniciativa",
+              "texto_original": "Ser una persona activa y con iniciativa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0855",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la carrera de Diseño Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado de la carrera de Diseño Industrial.",
+              "texto_original": "Ser estudiante de pregrado de la carrera de Diseño Industrial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0854",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de enfermería",
+              "texto_original": "Estudiante de enfermería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0853",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de tercer semestre en adelante del programa de pregrado filología - inglés de la Facultad de Ciencias Humanas. Mínimo 42% de avance en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de tercer semestre en adelante del programa de pregrado filología - inglés de la Facultad de Ciencias Humanas. Mínimo 42% de avance en el plan de estudios.",
+              "texto_original": "Estudiante de tercer semestre en adelante del programa de pregrado filología - inglés de la Facultad de Ciencias Humanas. Mínimo 42% de avance en el plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0852",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en lenguas extranjeras que haya cursado al menos el 70% de los créditos del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en lenguas extranjeras que haya cursado al menos el 70% de los créditos del plan de estudios",
+              "texto_original": "Estudiante de pregrado en lenguas extranjeras que haya cursado al menos el 70% de los créditos del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0851",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes activos de posgrado de los programas de Estudios políticos, Estudios políticos latinoamericanos, Políticas públicas o afines.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes activos de posgrado de los programas de Estudios políticos, Estudios políticos latinoamericanos, Políticas públicas o afines.",
+              "texto_original": "Estudiantes activos de posgrado de los programas de Estudios políticos, Estudios políticos latinoamericanos, Políticas públicas o afines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0850",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) de posgrado de los programas de Estudios políticos, Estudios políticos latinoamericanos, Políticas públicas o afines.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo(a) de posgrado de los programas de Estudios políticos, Estudios políticos latinoamericanos, Políticas públicas o afines.",
+              "texto_original": "Estudiante activo(a) de posgrado de los programas de Estudios políticos, Estudios políticos latinoamericanos, Políticas públicas o afines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0849",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública con más de 60% de avance del programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Contaduría Pública con más de 60% de avance del programa académico.",
+              "texto_original": "Estudiante de Contaduría Pública con más de 60% de avance del programa académico."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

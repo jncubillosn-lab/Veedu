@@ -1,0 +1,64 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C1925", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa de Geología.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1924", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa de Geología.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1923", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa de Geología.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1922", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa de Geología.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1921", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa de Geología.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1920", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa de Geología.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1919", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa de Geología.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1918", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa de Geología.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1917", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Maestria en Salud y Poducción Animal", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Salud y Poducción Animal"], "datos_adicionales": []}]},
+    {"numero": "2026-C1916", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo del programa de Geología.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1915", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de Pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales", "abierto_a_todos": null, "sedes": [], "facultades": ["Derecho, Ciencias Políticas y Sociales"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1914", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado de la Facultad de Artes y/o Facultad de Ciencias Humanas de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes", "Ciencias Humanas"], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "y/o", "texto_original": "y/o"}]}]},
+    {"numero": "2026-C1913", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante activo de la carrera de Diseño Gráfico", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Diseño Gráfico"], "datos_adicionales": []}]},
+    {"numero": "2026-C1912", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante regular del Programa Curricular de Filología e idiomas, de la Universidad Nacional de Colombia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Filología e idiomas"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ser estudiante regular", "texto_original": "Ser estudiante regular"}]}]},
+    {"numero": "2026-C1911", "perfiles": [
+      {"orden": 1, "texto_original": "DOCTORADO EN INGENIERÍA - INGENIERÍA ELÉCTRICA", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Doctorado en Ingeniería - Ingeniería Eléctrica"], "datos_adicionales": []}]},
+    {"numero": "2026-C1910", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado matriculado en el programa curricular de INGENIERÍA AGRÍCOLA", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Agrícola"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "matriculado en el programa curricular", "texto_original": "matriculado en el programa curricular"}]}]},
+    {"numero": "2026-C1909", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de posgrado preferiblemente con énfasis en Teoría Política o en Teoría del Derecho", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "preferiblemente con énfasis en Teoría Política o en Teoría del Derecho", "texto_original": "preferiblemente con énfasis en Teoría Política o en Teoría del Derecho"}]}]},
+    {"numero": "2026-C1908", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de derecho o ciencia política preferiblemente con conocimientos en Teoría Política o en Teoría del Derecho", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Derecho", "Ciencia Política"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "preferiblemente con conocimientos en Teoría Política o en Teoría del Derecho", "texto_original": "preferiblemente con conocimientos en Teoría Política o en Teoría del Derecho"}]}]},
+    {"numero": "2026-C1907", "perfiles": [
+      {"orden": 1, "texto_original": "Programa curricular odontología", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Odontología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1906", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Facultad de Artes", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes"], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1905", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en ciencia política preferiblemente con conocimientos en Teoría Política", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencia Política"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "preferiblemente con conocimientos en Teoría Política", "texto_original": "preferiblemente con conocimientos en Teoría Política"}]}]},
+    {"numero": "2026-C1904", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado matriculado en el programa curricular de INGENIERÍA ELECTRICA", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Electrica"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "matriculado en el programa curricular", "texto_original": "matriculado en el programa curricular"}]}]},
+    {"numero": "2026-C1903", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de pregrado de la Universidad Nacional de Colombia. Se admiten estudiantes de diversas carreras.", "abierto_a_todos": "Ser estudiante activo de pregrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Se admiten estudiantes de diversas carreras", "texto_original": "Se admiten estudiantes de diversas carreras."}]}]},
+    {"numero": "2026-C1902", "perfiles": [
+      {"orden": 1, "texto_original": "ESTUDIANTE PREGRADO 50 % AVANCE DE LA FACULTAD DE CIENCIAS HUMANAS", "abierto_a_todos": null, "sedes": [], "facultades": ["Ciencias Humanas"], "carreras": [], "datos_adicionales": [
+        {"tipo": "avance", "valor": "50 % AVANCE", "texto_original": "50 % AVANCE"}]}]},
+    {"numero": "2026-C1901", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de pregrado de cualquier carrera, con avance superior al 45% de su proceso académico.", "abierto_a_todos": "Estudiantes de pregrado de cualquier carrera", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance superior al 45% de su proceso académico", "texto_original": "con avance superior al 45% de su proceso académico."}]}]}
+  ]
+}

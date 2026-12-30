@@ -5,7 +5,7 @@ Base de datos de las convocatorias de estudiantes auxiliares (Sede Bogotá), con
 ## 1. Fuentes
 
 - Hoja "Convocatorias Abiertas" y hoja "Convocatorias Cerradas" de la tabla general.
-- Los PDF enlazados no se abren. Solo se registra su nombre y su enlace, cuando existan.
+- De la tabla se registran el nombre y el enlace de cada PDF, cuando existan. El contenido de los PDF se extrae en `2_pdf_convocatoria/` y `3_pdf_resultados/`.
 
 ## 2. Dos capas
 

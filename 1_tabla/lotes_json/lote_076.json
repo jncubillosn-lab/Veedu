@@ -1,0 +1,538 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0575",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado, preferiblemente del departamento de Historia de la Facultad de Ciencias Humanas con avance de carrera superior al 80%.",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente del departamento de Historia",
+              "texto_original": "preferiblemente del departamento de Historia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "superior al 80%",
+              "texto_original": "con avance de carrera superior al 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0574",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0573",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de posgrado de la Maestría en la Enseñanza de las Ciencias Exactas y Naturales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en la Enseñanza de las Ciencias Exactas y Naturales"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0572",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Facultad de Artes",
+          "abierto_a_todos": "Estudiante activo de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0571",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "FÍSICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0570",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Derecho/ Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0569",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado en Administración de empresas, economía o contaduría pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Economía",
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0568",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante matriculado en la Maestrías en Ordenamiento Urbano Regional.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestrías en Ordenamiento Urbano Regional",
+              "texto_original": "Maestrías en Ordenamiento Urbano Regional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0567",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Ciencias Humanas o de la Facultad de Derecho, Ciencias Políticas y Sociales.",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0566",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de geografía con un porcentaje de avance superior al 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 70%",
+              "texto_original": "con un porcentaje de avance superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0565",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de historia con un porcentaje de avance superior al 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 70%",
+              "texto_original": "con un porcentaje de avance superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0564",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de antropología con un porcentaje de avance superior al 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 70%",
+              "texto_original": "con un porcentaje de avance superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0563",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Lingüística.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0562",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0561",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0560",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Area de Conocimiento: ARTES - CIENCIAS HUMANAS - CIENCIAS BASICAS",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ARTES - CIENCIAS HUMANAS - CIENCIAS BASICAS",
+              "texto_original": "ARTES - CIENCIAS HUMANAS - CIENCIAS BASICAS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0559",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes del programa de pregrado de Ciencias Políticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Políticas",
+              "texto_original": "Ciencias Políticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0558",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0557",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0556",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá, perteneciente al Programa Jóvenes a la U/E, Línea de Permanencia con cupos a vincular de la siguiente manera: 4 estudiantes JU3 (2022-2) 1 estudiantes JU4 (2023-1) (Se puede redistribuir los cupos en caso que no hayan suficientes postulantes por categoría y/o por falta de cumplimiento requisitos según convocatoria y normativa).",
+          "abierto_a_todos": "cualquier programa curricular de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "perteneciente al Programa Jóvenes a la U/E, Línea de Permanencia",
+              "texto_original": "perteneciente al Programa Jóvenes a la U/E, Línea de Permanencia"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "4",
+              "texto_original": "4 estudiantes JU3 (2022-2)"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "1",
+              "texto_original": "1 estudiantes JU4 (2023-1)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Se puede redistribuir los cupos en caso que no hayan suficientes postulantes por categoría y/o por falta de cumplimiento requisitos según convocatoria y normativa",
+              "texto_original": "Se puede redistribuir los cupos en caso que no hayan suficientes postulantes por categoría y/o por falta de cumplimiento requisitos según convocatoria y normativa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0555",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá, pertenecientes a la Línea de PEAMA Sumapaz del Programa de Jóvenes a la U y Secretaría de Educación con cupos a vincular de la siguiente manera: 2 estudiantes JU1 (2022-1) 2 estudiantes JU3 (2023-1) 2 estudiantes JU5 (2024-1) 3 estudiantes SED (2016-2021) (Se puede redistribuir los cupos en caso que no hayan suficientes postulantes por categoría y/o por falta de cumplimiento requisitos según convocatoria y normativa).",
+          "abierto_a_todos": "cualquier programa curricular de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "pertenecientes a la Línea de PEAMA Sumapaz del Programa de Jóvenes a la U y Secretaría de Educación",
+              "texto_original": "pertenecientes a la Línea de PEAMA Sumapaz del Programa de Jóvenes a la U y Secretaría de Educación"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "2",
+              "texto_original": "2 estudiantes JU1 (2022-1)"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "2",
+              "texto_original": "2 estudiantes JU3 (2023-1)"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "2",
+              "texto_original": "2 estudiantes JU5 (2024-1)"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "3",
+              "texto_original": "3 estudiantes SED (2016-2021)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Se puede redistribuir los cupos en caso que no hayan suficientes postulantes por categoría y/o por falta de cumplimiento requisitos según convocatoria y normativa",
+              "texto_original": "Se puede redistribuir los cupos en caso que no hayan suficientes postulantes por categoría y/o por falta de cumplimiento requisitos según convocatoria y normativa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0554",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá, perteneciente al Programa Jóvenes a la U/E, Línea de Permanencia con cupos a vincular de la siguiente manera: 3 estudiantes JU3 (2022-2) 3 estudiantes JU4 (2023-1) 3 estudiantes JU5 (2023-2) 2 estudiantes JE1 (2024-1) (Se puede redistribuir los cupos en caso que no hayan suficientes postulantes por categoría y/o por falta de cumplimiento requisitos según convocatoria y normativa)",
+          "abierto_a_todos": "cualquier programa curricular de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "perteneciente al Programa Jóvenes a la U/E, Línea de Permanencia",
+              "texto_original": "perteneciente al Programa Jóvenes a la U/E, Línea de Permanencia"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "3",
+              "texto_original": "3 estudiantes JU3 (2022-2)"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "3",
+              "texto_original": "3 estudiantes JU4 (2023-1)"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "3",
+              "texto_original": "3 estudiantes JU5 (2023-2)"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "2",
+              "texto_original": "2 estudiantes JE1 (2024-1)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Se puede redistribuir los cupos en caso que no hayan suficientes postulantes por categoría y/o por falta de cumplimiento requisitos según convocatoria y normativa",
+              "texto_original": "Se puede redistribuir los cupos en caso que no hayan suficientes postulantes por categoría y/o por falta de cumplimiento requisitos según convocatoria y normativa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0553",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0552",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Medicina y cirugía de Grandes Animales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Medicina y cirugía de Grandes Animales",
+              "texto_original": "Medicina y cirugía de Grandes Animales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0551",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiantes de cualquier programa curricular de pregrado de la UNAL sede Bogotá",
+          "abierto_a_todos": "cualquier programa curricular de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

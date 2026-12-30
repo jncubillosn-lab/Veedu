@@ -1,0 +1,505 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0301",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Ingeniería de Sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0300",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "QUIMICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0299",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Administración de Empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0298",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Diseño Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0297",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Diseño Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0296",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la especialización en justicia, victimas y construcción de paz de la Facultad de Derecho y Ciencias Políticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "especialización en justicia, victimas y construcción de paz",
+              "texto_original": "especialización en justicia, victimas y construcción de paz"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Derecho y Ciencias Políticas",
+              "texto_original": "la Facultad de Derecho y Ciencias Políticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0295",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante activo de Ciencia Política.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0294",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ciencias de la Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0293",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes del programa de biología como avance mínimo del 40%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como avance mínimo del 40%",
+              "texto_original": "como avance mínimo del 40%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0292",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería eléctrica sede Bogotá de la Universidad Nacional de Colombia con un avance igual o superior al 75%",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con un avance igual o superior al 75%",
+              "texto_original": "con un avance igual o superior al 75%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0291",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Doctorado en Derecho, Maestria en Derecho Perfil Investigativo, Derecho Constitucional o Derecho Administrativo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Derecho",
+              "texto_original": "Doctorado en Derecho"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestria en Derecho Perfil Investigativo",
+              "texto_original": "Maestria en Derecho Perfil Investigativo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Derecho Constitucional",
+              "texto_original": "Derecho Constitucional"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Derecho Administrativo",
+              "texto_original": "Derecho Administrativo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0290",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0289",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de últimos semestres en el programa de química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de últimos semestres",
+              "texto_original": "Ser estudiante de últimos semestres"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0288",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Diseño Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0287",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ingeniería Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ingeniería Industrial",
+              "texto_original": "Estudiante de Maestría en Ingeniería Industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0286",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Civil o Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil",
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0285",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Pregrado, Facultad de Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Derecho",
+              "texto_original": "Facultad de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0284",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de Psicología o Trabajo Social de la Facultad de Ciencias Humanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de Psicología o Trabajo Social",
+              "texto_original": "Estudiante de posgrado de Psicología o Trabajo Social"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0283",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del departamento de Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0282",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa curricular: Estudiante activo adscrito a los programas curricular de derecho o ciencias políticas de la facultad de derecho, ciencias políticas y sociales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ciencias políticas",
+              "texto_original": "ciencias políticas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "facultad de derecho, ciencias políticas y sociales",
+              "texto_original": "facultad de derecho, ciencias políticas y sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0281",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo adscrito a los programas curricular de derecho o ciencias políticas de la facultad de derecho, ciencias políticas y sociales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ciencias políticas",
+              "texto_original": "ciencias políticas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "facultad de derecho, ciencias políticas y sociales",
+              "texto_original": "facultad de derecho, ciencias políticas y sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0280",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de noveno semestre o más de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "noveno semestre o más",
+              "texto_original": "noveno semestre o más"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0279",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales Con experiencia en planeación y desarrollo de entrenamientos de Voleibol.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "Con experiencia en planeación y desarrollo de entrenamientos de Voleibol",
+              "texto_original": "Con experiencia en planeación y desarrollo de entrenamientos de Voleibol"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0278",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de fisioterapia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Fisioterapia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0277",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

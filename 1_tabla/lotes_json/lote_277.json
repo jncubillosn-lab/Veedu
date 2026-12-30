@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0748",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de geografía de la sede BOGOTÁ.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de geografía de la sede BOGOTÁ.",
+              "texto_original": "Estudiante de geografía de la sede BOGOTÁ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0747",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de economía de la sede BOGOTÁ.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de economía de la sede BOGOTÁ.",
+              "texto_original": "Estudiante del programa de economía de la sede BOGOTÁ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0746",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de derecho de la sede BOGOTÁ",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de derecho de la sede BOGOTÁ",
+              "texto_original": "Estudiante de derecho de la sede BOGOTÁ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0745",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la Facultad de Artes",
+              "texto_original": "Estudiante de posgrado de la Facultad de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0744",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Ciencias con avance de carrera de al menos 50%. (Adjuntar pantallazo o documento que permita verificar el porcentaje de avance)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Facultad de Ciencias con avance de carrera de al menos 50%. (Adjuntar pantallazo o documento que permita verificar el porcentaje de avance)",
+              "texto_original": "Estudiante de la Facultad de Ciencias con avance de carrera de al menos 50%. (Adjuntar pantallazo o documento que permita verificar el porcentaje de avance)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0743",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de la Maestría en Salud Pública activo de la Facultad de Medicina de últimos semestres.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de la Maestría en Salud Pública activo de la Facultad de Medicina de últimos semestres.",
+              "texto_original": "Ser estudiante de la Maestría en Salud Pública activo de la Facultad de Medicina de últimos semestres."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0742",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de posgrado de Derecho activo de la Facultad de Derecho de últimos semestres.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de posgrado de Derecho activo de la Facultad de Derecho de últimos semestres.",
+              "texto_original": "Ser estudiante de posgrado de Derecho activo de la Facultad de Derecho de últimos semestres."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0741",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de posgrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de posgrado de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de posgrado de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0740",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Cualquier carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Cualquier carrera",
+              "texto_original": "Cualquier carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0739",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0738",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Contaduría Pública con un avance inferior al 50%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de Contaduría Pública con un avance inferior al 50%",
+              "texto_original": "Estudiante del programa de Contaduría Pública con un avance inferior al 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0737",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Física Médica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Física Médica",
+              "texto_original": "Maestría en Física Médica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0736",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de posgrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de posgrado de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de posgrado de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0735",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Agronómica",
+              "texto_original": "Estudiante de Ingeniería Agronómica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0734",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ciencias Agrarias",
+              "texto_original": "Estudiante de Maestría en Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0733",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en economía con mínimo del 80% del avance de su programa",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en economía con mínimo del 80% del avance de su programa",
+              "texto_original": "Estudiante de pregrado en economía con mínimo del 80% del avance de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0732",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Derecho",
+              "texto_original": "Estudiante de la carrera de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0731",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ingeniería Geotecnia de la Facultad de Ingeniería - Área Curricular de Ingeniería Civil y Agrícola de la Universidad Nacional de Colombia Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ingeniería Geotecnia de la Facultad de Ingeniería - Área Curricular de Ingeniería Civil y Agrícola de la Universidad Nacional de Colombia Sede Bogotá",
+              "texto_original": "Estudiante de Maestría en Ingeniería Geotecnia de la Facultad de Ingeniería - Área Curricular de Ingeniería Civil y Agrícola de la Universidad Nacional de Colombia Sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0730",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Se requieren 2 estudiantes de pregrado, uno de la Facultad de Ciencias Humanas y uno de la Facultad de Ciencias Agrarias de la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Se requieren 2 estudiantes de pregrado, uno de la Facultad de Ciencias Humanas y uno de la Facultad de Ciencias Agrarias de la Sede Bogotá.",
+              "texto_original": "Se requieren 2 estudiantes de pregrado, uno de la Facultad de Ciencias Humanas y uno de la Facultad de Ciencias Agrarias de la Sede Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0729",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en filosofía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en filosofía",
+              "texto_original": "Estudiante de pregrado en filosofía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0728",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en filosofía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado en filosofía",
+              "texto_original": "Estudiante activo de pregrado en filosofía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0727",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en filosofía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado en filosofía",
+              "texto_original": "Estudiante activo de pregrado en filosofía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0726",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la carrera de Geología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la carrera de Geología.",
+              "texto_original": "Estudiante activo de la carrera de Geología."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0725",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Pregrado en Diseño gráfico",
+              "texto_original": "Pregrado en Diseño gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0724",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Facutad de artes o afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facutad de artes o afines",
+              "texto_original": "Facutad de artes o afines"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

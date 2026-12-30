@@ -1,0 +1,530 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0226",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener calidad de estudiante de maestría de la Escuela de Estudios de Género de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener calidad de estudiante de maestría de la Escuela de Estudios de Género de la Universidad Nacional de Colombia",
+              "texto_original": "Tener calidad de estudiante de maestría de la Escuela de Estudios de Género de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0225",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa curricular de Ingeniería Agronómica de la Facultad de Ciencias Agrarias que tenga inscrita o haya aprobado el curso de Café y su contexto productivo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Ciencias Agrarias",
+              "texto_original": "Facultad de Ciencias Agrarias"
+            },
+            {
+              "tipo": "otro",
+              "valor": "curso de Café y su contexto productivo",
+              "texto_original": "curso de Café y su contexto productivo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0224",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado que haya cursado y aprobado el 50% del avance de carrera en los programas académicos de la Facultad de Ciencias Agrarias.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "que haya cursado y aprobado el 50% del avance de carrera",
+              "texto_original": "que haya cursado y aprobado el 50% del avance de carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Ciencias Agrarias",
+              "texto_original": "la Facultad de Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0223",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría o Administración de empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Contaduría",
+              "texto_original": "Contaduría"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0222",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante posgrado del Doctorado en Ingeniería de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante posgrado del Doctorado en Ingeniería",
+              "texto_original": "Estudiante posgrado del Doctorado en Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0221",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Psicología de la sede Bogotá con porcentaje de avance del plan de estudios (cursado y aprobado) entre 25 y 40%",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con porcentaje de avance del plan de estudios (cursado y aprobado) entre 25 y 40%",
+              "texto_original": "con porcentaje de avance del plan de estudios (cursado y aprobado) entre 25 y 40%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0220",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE POSGRADO DE MAESTRIA EN MEDIO AMBIENTE Y DESARROLLO O DOCTORADO EN ESTUDIOS AMBIENTALES",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE POSGRADO DE MAESTRIA EN MEDIO AMBIENTE Y DESARROLLO O DOCTORADO EN ESTUDIOS AMBIENTALES",
+              "texto_original": "ESTUDIANTE DE POSGRADO DE MAESTRIA EN MEDIO AMBIENTE Y DESARROLLO O DOCTORADO EN ESTUDIOS AMBIENTALES"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0219",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la carrera de Diseño Gráfico de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0218",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de ingeniería",
+              "texto_original": "Estudiante de ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0217",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a del programa de Diseño Gráfico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0216",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE ACTIVO DE LA MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE ACTIVO DE LA MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA",
+              "texto_original": "ESTUDIANTE ACTIVO DE LA MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0215",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante del pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, sede Bogotá, con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 80%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 80%",
+              "texto_original": "con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0214",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la Facultad de Ingeniería del programa de Sistemas y Computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "programa de Sistemas y Computación",
+              "texto_original": "del programa de Sistemas y Computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0213",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Arquitectura y Urbanismo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Urbanismo",
+              "texto_original": "Urbanismo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0212",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de: Biología, Farmacia, Medicina, Veterinaria o Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología",
+            "Farmacia",
+            "Medicina",
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Veterinaria",
+              "texto_original": "Veterinaria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0211",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas o Ingeniería Industrial, que haya cursado mínimo el 80% o más de los créditos del plan de estudio.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "que haya cursado mínimo el 80% o más de los créditos del plan de estudio",
+              "texto_original": "que haya cursado mínimo el 80% o más de los créditos del plan de estudio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0210",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado el 70% del programa académico de diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "Haber cursado el 70% del programa académico",
+              "texto_original": "Haber cursado el 70% del programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0209",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la carrera de diseño industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0208",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado el 60% de las asignaturas de su plan de estudio. P.A.P.A. superior o igual a 3,5",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "Haber cursado y aprobado el 60% de las asignaturas de su plan de estudio",
+              "texto_original": "Haber cursado y aprobado el 60% de las asignaturas de su plan de estudio"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. superior o igual a 3,5",
+              "texto_original": "P.A.P.A. superior o igual a 3,5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0207",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ARQUITECTURA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0206",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Electrónica con porcentaje de avance superior al 65%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con porcentaje de avance superior al 65%",
+              "texto_original": "con porcentaje de avance superior al 65%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0205",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "electrónica",
+              "texto_original": "electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0204",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Eléctrica o Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Electrónica",
+              "texto_original": "Electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0203",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas y Computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0202",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Matemáticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

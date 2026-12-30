@@ -1,0 +1,540 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0176",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0175",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en Ingeniería de la sede Bogotá de la Universidad Nacional de Colombia con conocimientos en actividades de prototipado.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría en Ingeniería",
+              "texto_original": "Estudiante de maestría en Ingeniería"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos en actividades de prototipado",
+              "texto_original": "con conocimientos en actividades de prototipado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0174",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ciencias Agrarias con línea de investigación en Entomología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ciencias Agrarias",
+              "texto_original": "Estudiante de Maestría en Ciencias Agrarias"
+            },
+            {
+              "tipo": "otro",
+              "valor": "línea de investigación en Entomología",
+              "texto_original": "con línea de investigación en Entomología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0173",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de Diseño Gráfico, Diseño Industrial, Artes Plásticas o Cine y Televisión de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial",
+            "Artes Plásticas",
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0172",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0171",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería Eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0170",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Maestría en Diseño Urbano ó haber cursado asignaturas como trabajo de grado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la Maestría en Diseño Urbano",
+              "texto_original": "Estudiante activo de la Maestría en Diseño Urbano"
+            },
+            {
+              "tipo": "otro",
+              "valor": "haber cursado asignaturas como trabajo de grado",
+              "texto_original": "haber cursado asignaturas como trabajo de grado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0169",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Medicina",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0168",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en Ingeniería de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría en Ingeniería",
+              "texto_original": "Estudiante de maestría en Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0167",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Abogado, estudiante de Posgrado de la Facultad de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Abogado",
+              "texto_original": "Abogado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "estudiante de Posgrado",
+              "texto_original": "estudiante de Posgrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Derecho",
+              "texto_original": "la Facultad de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0166",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Música Instrumental de la Universidad Nacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Música Instrumental"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0165",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado del programa de Diseño Gráfico con avance mayor al 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con avance mayor al 70%",
+              "texto_original": "con avance mayor al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0164",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Cine y Televisión con avance superior al 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con avance superior al 70%",
+              "texto_original": "con avance superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0163",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ciencias humanas con avance mayor al 65%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ciencias humanas",
+              "texto_original": "ciencias humanas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con avance mayor al 65%",
+              "texto_original": "con avance mayor al 65%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0162",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la facultad de Artes de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "facultad de Artes",
+              "texto_original": "facultad de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0161",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser profesional de núcleo básico en Medicina Veterinaria o Medicina Veterinaria y Zootecnia o afines.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Medicina Veterinaria y Zootecnia",
+              "texto_original": "Medicina Veterinaria y Zootecnia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "profesional de núcleo básico en Medicina Veterinaria o Medicina Veterinaria y Zootecnia o afines",
+              "texto_original": "Ser profesional de núcleo básico en Medicina Veterinaria o Medicina Veterinaria y Zootecnia o afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0160",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ciencias Agrarias (Maestría)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en Ciencias Agrarias (Maestría)",
+              "texto_original": "Estudiante de posgrado en Ciencias Agrarias (Maestría)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0159",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiantes de pregrado de los programas de Antropología y Farmacia de la Universidad Nacional de Colombia Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Antropología",
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0158",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiantes de pregrado de la Universidad Nacional de Colombia de Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0157",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: estudiantes de Antropología, Ciencias Políticas y afines de la Universidad Nacional sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Políticas y afines",
+              "texto_original": "Ciencias Políticas y afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0156",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: Estudiantes de doble titulación con Antropología de la Universidad Nacional sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "doble titulación con Antropología",
+              "texto_original": "doble titulación con Antropología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0155",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Gráfico de 8vo semestre que haya cursado y aprobado el 83% de avance de la carrera y aprobado las asignaturas Foto 3, Imagen Dinámica, Énfasis en Animación 1 y toda la línea de ilustración y talleres.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "que haya cursado y aprobado el 83% de avance de la carrera",
+              "texto_original": "que haya cursado y aprobado el 83% de avance de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Foto 3, Imagen Dinámica, Énfasis en Animación 1 y toda la línea de ilustración y talleres",
+              "texto_original": "Foto 3, Imagen Dinámica, Énfasis en Animación 1 y toda la línea de ilustración y talleres"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0154",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del Doctorado Estudios Ambientales de la Facultad de Ingeniería - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado Estudios Ambientales",
+              "texto_original": "Doctorado Estudios Ambientales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0153",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Gráfico o afines que apoye la creación de piezas gráficas y redes sociales de la Dirección de Bienestar de la Facultad de Ciencias Económicas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "apoye la creación de piezas gráficas y redes sociales de la Dirección de Bienestar",
+              "texto_original": "que apoye la creación de piezas gráficas y redes sociales de la Dirección de Bienestar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0152",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas UNAL",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

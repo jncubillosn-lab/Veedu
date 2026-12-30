@@ -1,0 +1,541 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1378",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de Ciencias Humanas o Ciencias de la Salud",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Humanas o Ciencias de la Salud",
+              "texto_original": "Ciencias Humanas o Ciencias de la Salud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1377",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ciencias Humanas o Ciencias de la Salud",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Humanas o Ciencias de la Salud",
+              "texto_original": "Ciencias Humanas o Ciencias de la Salud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1376",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Debe ser estudiante de pregrado de Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1375",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la Facultad de Enfermería sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Enfermería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1374",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la facultad de Artes de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Diseño Industrial",
+              "texto_original": "Diseño Industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1373",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ÚLTIMO SEMESTRE - MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "ÚLTIMO SEMESTRE",
+              "texto_original": "ÚLTIMO SEMESTRE"
+            },
+            {
+              "tipo": "otro",
+              "valor": "MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA",
+              "texto_original": "MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1372",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ADENDA 2025-C1372-1 DEL 27/06/2025 Por la cual se modifica el avance de la carrera así: Estudiante de Pregrado de Ingeniería Química o Agrícola o Biología de la sede Bogotá de la Universidad Nacional de Colombia. Con un avance igual o superior al 30% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Agrícola o Biología",
+              "texto_original": "Ingeniería Química o Agrícola o Biología"
+            },
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 30% de su programa académico",
+              "texto_original": "Con un avance igual o superior al 30% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1371",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en profundización e investigación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en profundización e investigación",
+              "texto_original": "Estudiante de maestría en profundización e investigación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1370",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular Formación en Ciencias Sociales o Humanidades.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Formación en Ciencias Sociales o Humanidades",
+              "texto_original": "Formación en Ciencias Sociales o Humanidades"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1369",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1368",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Derecho con doble titulación en Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "doble titulación",
+              "texto_original": "doble titulación en Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1367",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1366",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1365",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de los programas de Ingeniería de Química, Agrícola y Biología de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 50% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Química, Agrícola y Biología",
+              "texto_original": "Ingeniería de Química, Agrícola y Biología"
+            },
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 50% de su programa académico",
+              "texto_original": "con un avance igual o superior al 50% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1364",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa Ingeniería de Sistemas o Industrial, eléctrica o electrónica de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 60% de su programa",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas o Industrial, eléctrica o electrónica",
+              "texto_original": "Ingeniería de Sistemas o Industrial, eléctrica o electrónica"
+            },
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 60% de su programa",
+              "texto_original": "con un avance igual o superior al 60% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1363",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo programa de Filosofía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filosofía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1362",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Economía, Administración o Contabilidad",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Administración o Contabilidad",
+              "texto_original": "Economía, Administración o Contabilidad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1361",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de administración de empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "administración de empresas",
+              "texto_original": "administración de empresas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1360",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de posgrado activo en la maestría en ingeniería química 2. Un porcentaje de estudios mayor al 50%. 3. Estudiante vinculado al semillero de UNAL Engineering Sustainable Processes (UNAL-ESP). 4. Conocimiento en analítica de datos industriales 5. Conocimiento en aplicación de modelos de machine learning para sistemas termodinámicos. 6. Conocimiento en modelado termodinámico de procesos relacionados con la producción de biodiésel.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en ingeniería química",
+              "texto_original": "la maestría en ingeniería química"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Un porcentaje de estudios mayor al 50%",
+              "texto_original": "Un porcentaje de estudios mayor al 50%."
+            },
+            {
+              "tipo": "otro",
+              "valor": "semillero de UNAL Engineering Sustainable Processes (UNAL-ESP)",
+              "texto_original": "semillero de UNAL Engineering Sustainable Processes (UNAL-ESP)"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "analítica de datos industriales",
+              "texto_original": "Conocimiento en analítica de datos industriales"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "aplicación de modelos de machine learning para sistemas termodinámicos",
+              "texto_original": "Conocimiento en aplicación de modelos de machine learning para sistemas termodinámicos"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "modelado termodinámico de procesos relacionados con la producción de biodiésel",
+              "texto_original": "Conocimiento en modelado termodinámico de procesos relacionados con la producción de biodiésel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1359",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado activo del departamento de ingeniería química y ambiental.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "departamento de ingeniería química y ambiental",
+              "texto_original": "departamento de ingeniería química y ambiental"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1358",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de cualquier programa de la UNAL Sede Bogotá",
+          "abierto_a_todos": "Estudiantes de pregrado de cualquier programa de la UNAL Sede Bogotá",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1357",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa Ingeniería Mecatrónica de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 80% de su programa",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 80% de su programa",
+              "texto_original": "con un avance igual o superior al 80% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1356",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1355",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de ingeniería Civil o Agrícola o Sistemas con un avance igual o superior al 70% de su programa",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Agrícola o Sistemas",
+              "texto_original": "Civil o Agrícola o Sistemas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 70% de su programa",
+              "texto_original": "con un avance igual o superior al 70% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1354",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante programa curricular de estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

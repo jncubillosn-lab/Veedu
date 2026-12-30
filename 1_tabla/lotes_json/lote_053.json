@@ -1,0 +1,533 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C1150",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1149",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante facultades de Derecho, Ciencias Políticas y Sociales, Enfermería, Medicina, Odontología y Ciencias Humanas, y/o programa de Farmacia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales",
+            "Facultad de Enfermería",
+            "Facultad de Medicina",
+            "Facultad de Odontología",
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1148",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "plan de estudios de MAESTRÍA EN INGENIERÍA - INGENIERÍA ELÉCTRICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1147",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de Biología Peama Sede Orinoquía .",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Orinoquía"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Peama",
+              "texto_original": "Peama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1146",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante en el programa de Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante",
+              "texto_original": "Tener la calidad de estudiante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1145",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Ingeniería Agronómica, Zootecnia y Medicina Veterinaria.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica",
+            "Zootecnia",
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1144",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Medicina.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1143",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Enfermería, Ingeniería Civil, Ingeniería Mecánica, o de algún otro programa de la Facultad de Ingeniería, según los requerimientos de cada uno de los perfiles especificados en esta convocatoria.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Enfermería",
+            "Ingeniería Civil",
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "o de algún otro programa de la Facultad de Ingeniería",
+              "texto_original": "o de algún otro programa de la Facultad de Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1142",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de los programas curriculares Filología e Idiomas: Inglés, Francés o Alemán, Lingüística, Español y Filología Clásica o Psicología, o de Diseño Gráfico, Diseño Industrial o Cine y Televisión, según los requerimientos de cada uno de los perfiles especificados en esta convocatoria.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filología e Idiomas",
+            "Lingüística",
+            "Español y Filología Clásica",
+            "Psicología",
+            "Diseño Gráfico",
+            "Diseño Industrial",
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Inglés, Francés o Alemán",
+              "texto_original": "Inglés, Francés o Alemán"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1141",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar Apoyo logístico y apoyo gráfico y comunicaciones para el Convenio Interadministrativo FDLF-CI-488-2025",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Apoyo logístico y apoyo gráfico y comunicaciones",
+              "texto_original": "Apoyo logístico y apoyo gráfico y comunicaciones"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Convenio Interadministrativo FDLF-CI-488-2025",
+              "texto_original": "Convenio Interadministrativo FDLF-CI-488-2025"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1140",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes del los programas curriculares de Ciencias de la Computación, Ingeniería de Sistemas y Computación o Matemáticas, Estadística, Ingeniería Agronímica, según las necesidades de los perfiles especificados en esta convocatoria.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación",
+            "Ingeniería de Sistemas y Computación",
+            "Matemáticas",
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería Agronímica",
+              "texto_original": "Ingeniería Agronímica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1139",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa curricular de geología, estar como mínimo en octavo semestre y máximo en noveno semestre",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "estar como mínimo en octavo semestre y máximo en noveno semestre",
+              "texto_original": "estar como mínimo en octavo semestre y máximo en noveno semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1138",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante en el programa de Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante",
+              "texto_original": "Tener la calidad de estudiante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1137",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante en el programa de Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante",
+              "texto_original": "Tener la calidad de estudiante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1136",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de los programas de pregrado de Biología, Farmacia, Geología, Química, Física y Matemáticas o Ciencias de la Computación, según los requerimientos de cada perfil descrito.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología",
+            "Farmacia",
+            "Geología",
+            "Química",
+            "Física",
+            "Matemáticas",
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1135",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfiles Facultad de Artes: Los programas curriculares de la Facultad poseen pocas asignaturas que comparten en su formación fundamental. Sin embargo poseen énfasis pedagógicos y técnicos que se guían bajo una estructura didáctica que funciona a través de los procesos creativos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Perfiles Facultad de Artes",
+              "texto_original": "Perfiles Facultad de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1134",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1133",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "a. Estudiante de MAESTRIA EN INGENIERIA AUTOMATIZACION INDUSTRIAL",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería Automatización Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1132",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes que pertenezcan al semillero de producción",
+          "abierto_a_todos": "Estudiante de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que pertenezcan al semillero de producción",
+              "texto_original": "que pertenezcan al semillero de producción"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1131",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de alguno de los programas curriculares de la Facultad de Ciencias Económicas con un P.A.P.A. igual o superior a 3.5 y que tenga un avance mínimo del 50% en el plan de estudios.",
+          "abierto_a_todos": "Estudiante de alguno de los programas curriculares de la Facultad de Ciencias Económicas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. igual o superior a 3.5",
+              "texto_original": "con un P.A.P.A. igual o superior a 3.5"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 50% en el plan de estudios",
+              "texto_original": "que tenga un avance mínimo del 50% en el plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1130",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de pregrado de ingeniería mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1129",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Ciencias de la Computación, Matemáticas, Física o Biología de la Sede Bogotá, con porcentaje de avance superior al 60% de la carrera con habilidades participativas y propositivas para el acompañamiento y desarrollo de cursos de capacitación",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación",
+            "Matemáticas",
+            "Física",
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 60% de la carrera",
+              "texto_original": "con porcentaje de avance superior al 60% de la carrera"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "participativas y propositivas para el acompañamiento y desarrollo de cursos de capacitación",
+              "texto_original": "con habilidades participativas y propositivas para el acompañamiento y desarrollo de cursos de capacitación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1128",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de Sociología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1127",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de posgrado, en áreas relacionadas con literatura, historia, diseño industrial o diseño gráfico.",
+          "abierto_a_todos": "Estudiante activo de posgrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en áreas relacionadas con literatura, historia, diseño industrial o diseño gráfico",
+              "texto_original": "en áreas relacionadas con literatura, historia, diseño industrial o diseño gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1126",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

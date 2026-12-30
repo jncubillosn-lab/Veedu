@@ -1,0 +1,517 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1804",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Maestría en Diseño Urbano",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Diseño Urbano",
+              "texto_original": "Maestría en Diseño Urbano"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1803",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de derecho o ciencias políticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ciencias políticas",
+              "texto_original": "ciencias políticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1802",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "MEDICINA VETERINARIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1801",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "MEDICINA VETERINARIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1800",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "MEDICINA VETERINARIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1799",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de ingeniería electrónica o física",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica",
+            "Física"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1798",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en automatización industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en automatización industrial",
+              "texto_original": "maestría en automatización industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1797",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": "Ser estudiante",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1796",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría de la sede Bogotá de las Facultades de Ciencias Humanas, Ciencias Económicas, Derecho, Ciencias políticas y sociales, Enfermería, o estudiante de Maestría en Salud Pública.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Ciencias Económicas",
+            "Facultad de Derecho, Ciencias Políticas y Sociales",
+            "Facultad de Enfermería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Salud Pública",
+              "texto_original": "estudiante de Maestría en Salud Pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1795",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1794",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Dirigida únicamente a estudiantes de los programas de Lingüística y Español y Filología Clásica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística",
+            "Español y Filología Clásica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1793",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1792",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante en estado activo de la Maestría en Discapacidad e Inclusión Social.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Discapacidad e Inclusión Social",
+              "texto_original": "Maestría en Discapacidad e Inclusión Social"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1791",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1790",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1789",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa curricular: Ingeniería civil y agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil",
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1788",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Admitido/a a la Especialización en Fotografía 2025-2S",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Admitido/a a la Especialización en Fotografía 2025-2S",
+              "texto_original": "Admitido/a a la Especialización en Fotografía 2025-2S"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1787",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo 2025-2 de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo 2025-2",
+              "texto_original": "Estudiante activo 2025-2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1786",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de los programas de Ingeniería Eléctrica de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 60% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 60%",
+              "texto_original": "con un avance igual o superior al 60% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1785",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa de Maestría en Historia. Departamento de Historia - Facultad de Ciencias Humanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa de Maestría en Historia",
+              "texto_original": "Programa de Maestría en Historia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1784",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Nutrición y Dietética perteneciente al PEAMA que haya cursado y aprobado mínimo el 60% y máximo el 70% de las asignaturas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "perteneciente al PEAMA",
+              "texto_original": "perteneciente al PEAMA"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 60% y máximo el 70% de las asignaturas",
+              "texto_original": "que haya cursado y aprobado mínimo el 60% y máximo el 70% de las asignaturas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1783",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ciencias biológicas de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrado en Ciencias biológicas",
+              "texto_original": "posgrado en Ciencias biológicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1782",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa de Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1781",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante activo/a de pregrado de sociología de la Facultad de Ciencias Humanas. - Promedio académico igual o superior a 4.0. - Haber cursado al menos una cátedra relacionada con el tema de género. - Estudiante con por lomenos 9 semestres aprobados - Contar con disponibilidad para apoyar eventos académicos realizados por la Escuela de Estudios de Género. - Contar con disponibilidad de tiempo para instalar y desinstalar equipos para las clases de la Escuela de Estudios de Género de acuerdo a la siguiente programación:",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Promedio académico igual o superior a 4.0",
+              "texto_original": "Promedio académico igual o superior a 4.0"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado al menos una cátedra relacionada con el tema de género",
+              "texto_original": "Haber cursado al menos una cátedra relacionada con el tema de género"
+            },
+            {
+              "tipo": "avance",
+              "valor": "9 semestres aprobados",
+              "texto_original": "Estudiante con por lomenos 9 semestres aprobados"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "disponibilidad para apoyar eventos académicos",
+              "texto_original": "Contar con disponibilidad para apoyar eventos académicos realizados por la Escuela de Estudios de Género"
+            },
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de tiempo para instalar y desinstalar equipos",
+              "texto_original": "Contar con disponibilidad de tiempo para instalar y desinstalar equipos para las clases de la Escuela de Estudios de Género de acuerdo a la siguiente programación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1780",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Comunicación y Medios o Maestría en Estudios Sociales de la Ciencia u otro programa posgradual afín con perfil investigativo y proyecto de tesis relacionado con las actividades de esta convocatoria.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Comunicación y Medios",
+              "texto_original": "Maestría en Comunicación y Medios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Estudios Sociales de la Ciencia",
+              "texto_original": "Maestría en Estudios Sociales de la Ciencia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "otro programa posgradual afín con perfil investigativo",
+              "texto_original": "otro programa posgradual afín con perfil investigativo"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

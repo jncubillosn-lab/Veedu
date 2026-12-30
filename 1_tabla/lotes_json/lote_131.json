@@ -1,0 +1,537 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1704",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante Activo de pregrado de la Universidad Nacional de Colombia del programa de Lingüística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1703",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante Activo de pregrado de la Universidad Nacional de Colombia de los programas de la Facultad de Ingeniería o del programa de matemáticas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Matemáticas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1702",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1701",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Enfermería que hayan aprobado mínimo el 80 % del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 80 % del plan de estudios",
+              "texto_original": "que hayan aprobado mínimo el 80 % del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1700",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1699",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1698",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado los cuatro niveles de inglés en la Universidad. En caso de ser estudiante de la Carrera de Filología e Idiomas haber cursado y aprobado las asignaturas Inglés III Comunicación Escrita e Inglés III Comunicación Oral.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filología e Idiomas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "cuatro niveles de inglés",
+              "texto_original": "Haber cursado y aprobado los cuatro niveles de inglés en la Universidad"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Inglés III Comunicación Escrita e Inglés III Comunicación Oral",
+              "texto_original": "haber cursado y aprobado las asignaturas Inglés III Comunicación Escrita e Inglés III Comunicación Oral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1697",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular de la Carrera de Filología e idiomas, de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filología e Idiomas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1696",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1695",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura Farsi I con una calificación de 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "asignatura Farsi I con una calificación de 4.0",
+              "texto_original": "Haber cursado y aprobado la asignatura Farsi I con una calificación de 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1694",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura lengua Coreana I e Introducción a la cultura coreana con una calificación de 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "lengua Coreana I e Introducción a la cultura coreana con una calificación de 4.0",
+              "texto_original": "Haber cursado y aprobado la asignatura lengua Coreana I e Introducción a la cultura coreana con una calificación de 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1693",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1692",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Licenciatura en Filología e Idiomas – inglés o de un posgrado afín que cuente con un nivel de suficiencia mínimo de C1, acreditado mediante certificado o reporte de horas de aprendizaje. La coordinación verificará y evaluará los soportes presentados. Se valorará positivamente a los estudiantes con experiencia relacionada (con soportes) con las actividades a desarrollar.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Licenciatura en Filología e Idiomas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "nivel de suficiencia mínimo de C1, acreditado mediante certificado o reporte de horas de aprendizaje",
+              "texto_original": "que cuente con un nivel de suficiencia mínimo de C1, acreditado mediante certificado o reporte de horas de aprendizaje"
+            },
+            {
+              "tipo": "otro",
+              "valor": "posgrado afín",
+              "texto_original": "o de un posgrado afín"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia relacionada (con soportes) con las actividades a desarrollar",
+              "texto_original": "Se valorará positivamente a los estudiantes con experiencia relacionada (con soportes) con las actividades a desarrollar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1691",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de los pregrados de la facultad de medicina, de la facultad de ciencias humanas que estudien los programas de antropología, sociología o historia en la sede de Bogotá. Avance en su plan de estudios mínimo de 30%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Medicina",
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Antropología",
+            "Sociología",
+            "Historia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo de 30%",
+              "texto_original": "Avance en su plan de estudios mínimo de 30%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1690",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Sede Bogotá, con un porcentaje de avance mínimo del 40%",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 40%",
+              "texto_original": "con un porcentaje de avance mínimo del 40%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1689",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Sede Bogotá, de la maestría de salud pública, neurociencias, historia",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría de salud pública, neurociencias, historia",
+              "texto_original": "de la maestría de salud pública, neurociencias, historia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1688",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1687",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa Ingeniería de Sistemas o Ingeniería Agrícola, de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 75% de su programa",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 75%",
+              "texto_original": "con un avance igual o superior al 75% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1686",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en contaduría pública.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1685",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTAR CURSANDO PROGRAMA DE LA FACULTAD DE ARTES",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTAR CURSANDO PROGRAMA",
+              "texto_original": "ESTAR CURSANDO PROGRAMA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1684",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de últimos semestres en el programa de química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "últimos semestres",
+              "texto_original": "de últimos semestres"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1683",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Licenciatura en Filología e Idiomas – inglés o de un posgrado afín que cuente con un nivel de suficiencia mínimo de C1, acreditado mediante certificado o reporte de horas de aprendizaje. La coordinación verificará y evaluará los soportes presentados. Se valorará positivamente a los estudiantes con experiencia relacionada (con soportes) con las actividades a desarrollar.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Licenciatura en Filología e Idiomas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "nivel de suficiencia mínimo de C1, acreditado mediante certificado o reporte de horas de aprendizaje",
+              "texto_original": "que cuente con un nivel de suficiencia mínimo de C1, acreditado mediante certificado o reporte de horas de aprendizaje"
+            },
+            {
+              "tipo": "otro",
+              "valor": "posgrado afín",
+              "texto_original": "o de un posgrado afín"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia relacionada (con soportes) con las actividades a desarrollar",
+              "texto_original": "Se valorará positivamente a los estudiantes con experiencia relacionada (con soportes) con las actividades a desarrollar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1682",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Diseño Gráfico, Diseño Industrial o Cine y Televisión de la sede Bogotá Con un avance igual o superior al 80% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial",
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 80%",
+              "texto_original": "Con un avance igual o superior al 80% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1681",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería eléctrica, electrónica o mecatrónica de la sede de Bogotá Con un avance igual al 60% de los créditos de la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual al 60% de los créditos de la carrera",
+              "texto_original": "Con un avance igual al 60% de los créditos de la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1680",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de los programas de Ingeniería Eléctrica de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 60% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 60%",
+              "texto_original": "con un avance igual o superior al 60% de su programa académico"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

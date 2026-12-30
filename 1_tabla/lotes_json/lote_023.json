@@ -1,0 +1,67 @@
+{
+  "convocatorias": [
+    {"numero": "2026-C1900", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante en estado activo de la Maestría en Discapacidad e Inclusión Social de la sede Bogotá.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Maestría en Discapacidad e Inclusión Social"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ser estudiante en estado activo", "texto_original": "Ser estudiante en estado activo"}]}]},
+    {"numero": "2026-C1899", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante en estado activo de la Maestría en Discapacidad e Inclusión Social de la sede Bogotá.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Maestría en Discapacidad e Inclusión Social"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Ser estudiante en estado activo", "texto_original": "Ser estudiante en estado activo"}]}]},
+    {"numero": "2026-C1898", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de posgrado de la Facultad de Artes, preferiblemente con conocimientos en historia y teoría del arte, la arquitectura y/o la ciudad.", "abierto_a_todos": null, "sedes": [], "facultades": ["Artes"], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "preferiblemente con conocimientos en historia y teoría del arte, la arquitectura y/o la ciudad", "texto_original": "preferiblemente con conocimientos en historia y teoría del arte, la arquitectura y/o la ciudad."}]}]},
+    {"numero": "2026-C1897", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en psicología con avance igual o superior al 60% y un P.A.P.A. igual o superior a 3.5.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Psicología"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance igual o superior al 60%", "texto_original": "con avance igual o superior al 60%"},
+        {"tipo": "otro", "valor": "P.A.P.A. igual o superior a 3.5", "texto_original": "un P.A.P.A. igual o superior a 3.5."}]}]},
+    {"numero": "2026-C1896", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de pregrado de la Universidad Nacional de Colombia", "abierto_a_todos": "Ser estudiante activo de pregrado", "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1895", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante activo de pregrado de la Universidad Nacional de Colombia sede Bogotá", "abierto_a_todos": "Ser estudiante activo de pregrado", "sedes": ["Bogotá"], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1894", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante con un avance mínimo del 50% en el plan de estudios y con un máximo de 17 créditos académicos inscritos para el periodo 2026-2S.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "avance", "valor": "avance mínimo del 50% en el plan de estudios", "texto_original": "con un avance mínimo del 50% en el plan de estudios"},
+        {"tipo": "otro", "valor": "máximo de 17 créditos académicos inscritos para el periodo 2026-2S", "texto_original": "un máximo de 17 créditos académicos inscritos para el periodo 2026-2S."}]}]},
+    {"numero": "2026-C1893", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado del programa curricular de Psicología.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Psicología"], "datos_adicionales": []}]},
+    {"numero": "2026-C1892", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante del programa de pregrado de Ciencia Política", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ciencia Política"], "datos_adicionales": []}]},
+    {"numero": "2026-C1891", "perfiles": [
+      {"orden": 1, "texto_original": "Egresado del programa de Economía, que actualmente este cursando la Maestría en Medio Ambiente y Desarrollo en el IDEA sede Bogotá.", "abierto_a_todos": null, "sedes": ["Bogotá"], "facultades": [], "carreras": ["Maestría en Medio Ambiente y Desarrollo"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Egresado del programa de Economía", "texto_original": "Egresado del programa de Economía"},
+        {"tipo": "otro", "valor": "en el IDEA", "texto_original": "en el IDEA"}]}]},
+    {"numero": "2026-C1890", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en administración de empresas", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Administración de Empresas"], "datos_adicionales": []}]},
+    {"numero": "2026-C1889", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Ingeniería Civil", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Civil"], "datos_adicionales": []}]},
+    {"numero": "2026-C1888", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Ingeniería Civil", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Civil"], "datos_adicionales": []}]},
+    {"numero": "2026-C1887", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Ingeniería Civil", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Civil"], "datos_adicionales": []}]},
+    {"numero": "2026-C1886", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de ingeniería civil", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Civil"], "datos_adicionales": []}]},
+    {"numero": "2026-C1885", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de pregrado en Ingeniería Civil", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Ingeniería Civil"], "datos_adicionales": []}]},
+    {"numero": "2026-C1884", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de posgrado en Geotecnia", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Geotecnia"], "datos_adicionales": []}]},
+    {"numero": "2026-C1883", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de diseño industrial con al menor 8 semestres cursados", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Diseño Industrial"], "datos_adicionales": [
+        {"tipo": "avance", "valor": "con al menor 8 semestres cursados", "texto_original": "con al menor 8 semestres cursados"}]}]},
+    {"numero": "2026-C1882", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Escuela de Cine y TV", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": [], "datos_adicionales": [
+        {"tipo": "otro", "valor": "Escuela de Cine y TV", "texto_original": "Escuela de Cine y TV"}]}]},
+    {"numero": "2026-C1881", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la UNAL sede Bogotá", "abierto_a_todos": "cualquier programa curricular de pregrado", "sedes": ["Bogotá"], "facultades": [], "carreras": [], "datos_adicionales": []}]},
+    {"numero": "2026-C1880", "perfiles": [
+      {"orden": 1, "texto_original": "Ser estudiante del Pregrado de: Cine y Televisión, Arquitectura, o Estudios Literarios o Filosofía", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Cine y Televisión", "Arquitectura", "Estudios Literarios", "Filosofía"], "datos_adicionales": []}]},
+    {"numero": "2026-C1879", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Maestría en Museología y Gestión del Patrimonio", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Museología y Gestión del Patrimonio"], "datos_adicionales": []}]},
+    {"numero": "2026-C1878", "perfiles": [
+      {"orden": 1, "texto_original": "Cine y Televisión", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Cine y Televisión"], "datos_adicionales": []}]},
+    {"numero": "2026-C1877", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Maestría en Museología y Gestión del Patrimonio (MMGP) con conocimientos en diseño.", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Museología y Gestión del Patrimonio"], "datos_adicionales": [
+        {"tipo": "otro", "valor": "(MMGP)", "texto_original": "(MMGP)"},
+        {"tipo": "habilidad", "valor": "conocimientos en diseño", "texto_original": "con conocimientos en diseño"}]}]},
+    {"numero": "2026-C1876", "perfiles": [
+      {"orden": 1, "texto_original": "Estudiante de la Maestría en Museología y Gestión del Patrimonio", "abierto_a_todos": null, "sedes": [], "facultades": [], "carreras": ["Maestría en Museología y Gestión del Patrimonio"], "datos_adicionales": []}]}
+  ]
+}

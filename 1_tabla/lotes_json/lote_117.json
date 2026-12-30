@@ -1,0 +1,531 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C2054",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Cine y Televisión",
+              "texto_original": "Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2053",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas y/o de la facultad de Derecho y/o de la facultad de Ingeniería",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas",
+            "Facultad de Derecho",
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2052",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Diseño Gráfico o Cine y TV de la Sede Bogotá, con más del 50% de avance del plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Cine y TV",
+              "texto_original": "Cine y TV"
+            },
+            {
+              "tipo": "avance",
+              "valor": "más del 50%",
+              "texto_original": "con más del 50% de avance del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2051",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Doctorado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Derecho",
+              "texto_original": "Doctorado en Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2050",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado en Derecho de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2049",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculado en Pregrado en Derecho 2025-2S",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "2025-2S",
+              "texto_original": "2025-2S"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2048",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo 2025-2 para la materia de derecho administrativo 2",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "2025-2",
+              "texto_original": "2025-2"
+            },
+            {
+              "tipo": "otro",
+              "valor": "para la materia de derecho administrativo 2",
+              "texto_original": "para la materia de derecho administrativo 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2047",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2046",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Psicología de la sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2045",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ADENDA 2025-C2045-1 del 22/09/2025 Por la cual se modifica el primer ítem del perfil quedando asi: Ser estudiante activo de un programa curricular de Especialización de la Facultad de Derecho, Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Derecho"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de un programa curricular de Especialización",
+              "texto_original": "Ser estudiante activo de un programa curricular de Especialización"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2044",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de maestría en el área de ciencias económicas (Maestría en Administración, Maestría en Ciencias Económicas, Maestría en Contabilidad y Finanzas)",
+          "abierto_a_todos": "Estudiantes de maestría",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en el área de ciencias económicas",
+              "texto_original": "en el área de ciencias económicas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Administración",
+              "texto_original": "Maestría en Administración"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ciencias Económicas",
+              "texto_original": "Maestría en Ciencias Económicas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Contabilidad y Finanzas",
+              "texto_original": "Maestría en Contabilidad y Finanzas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2043",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes activos de pregrado del programa de Ingeniería Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2042",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Geografía con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo",
+              "texto_original": "con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidad para la innovación",
+              "texto_original": "y habilidad para la innovación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2041",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de Trabajo Social, Derecho, Antropología, Sociología y Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social",
+            "Derecho",
+            "Antropología",
+            "Sociología",
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2040",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Geografía con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo",
+              "texto_original": "con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidad para la innovación",
+              "texto_original": "y habilidad para la innovación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2039",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes, con avance superior al 40%",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 40%",
+              "texto_original": "con avance superior al 40%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2038",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Agronómica con avance entre el 40 y el 50% del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "entre el 40 y el 50%",
+              "texto_original": "con avance entre el 40 y el 50% del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2037",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular actual de formación en Ciencias Sociales y/o Humanidades.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular actual de formación en Ciencias Sociales y/o Humanidades",
+              "texto_original": "Área de formación o programa curricular actual de formación en Ciencias Sociales y/o Humanidades"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2036",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con P.A.P.A mayor o igual a 4.0",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con P.A.P.A mayor o igual a 4.0",
+              "texto_original": "con P.A.P.A mayor o igual a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2035",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2034",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "farmacia",
+              "texto_original": "farmacia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2033",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante matriculado en la Maestría en Ordenamiento Urbano Regional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ordenamiento Urbano Regional",
+              "texto_original": "Maestría en Ordenamiento Urbano Regional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2032",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2031",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Medicina Veterinaria y de Zootecnia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina Veterinaria y de Zootecnia"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2030",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Música Instrumental de la Universidad Nacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Música Instrumental",
+              "texto_original": "Música Instrumental"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

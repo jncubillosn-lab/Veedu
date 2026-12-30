@@ -1,0 +1,664 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1978",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho. - Para los estudiantes de doble titulación, ser egresado(a) del programa de pregrado en Derecho de la Facultad a partir del primer período de 2019. - Haber cursado y aprobado mínimo 5 asignaturas del agrupamiento de privado: Derecho Civil General y Personas, Derecho Económico, Derechos Reales, Derecho Comercial General y Sociedades, Obligaciones y Responsabilidad, Contratos Civiles y Mercantiles, Políticas Públicas de Familia. Con una nota mínima de 3.8 cada una.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios",
+              "texto_original": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho",
+              "texto_original": "o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Para los estudiantes de doble titulación, ser egresado(a) del programa de pregrado en Derecho de la Facultad a partir del primer período de 2019",
+              "texto_original": "Para los estudiantes de doble titulación, ser egresado(a) del programa de pregrado en Derecho de la Facultad a partir del primer período de 2019"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado mínimo 5 asignaturas del agrupamiento de privado: Derecho Civil General y Personas, Derecho Económico, Derechos Reales, Derecho Comercial General y Sociedades, Obligaciones y Responsabilidad, Contratos Civiles y Mercantiles, Políticas Públicas de Familia",
+              "texto_original": "Haber cursado y aprobado mínimo 5 asignaturas del agrupamiento de privado: Derecho Civil General y Personas, Derecho Económico, Derechos Reales, Derecho Comercial General y Sociedades, Obligaciones y Responsabilidad, Contratos Civiles y Mercantiles, Políticas Públicas de Familia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Con una nota mínima de 3.8 cada una",
+              "texto_original": "Con una nota mínima de 3.8 cada una"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1977",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de Ciencia Política",
+              "texto_original": "Estudiante del programa de Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1976",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia UNAL",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia UNAL",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia UNAL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1975",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Se requiere 1 estudiante de pregrado del programa de Diseño gráfico de la Facultad de Artes de la Sede Bogotá́",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Se requiere 1 estudiante de pregrado del programa de",
+              "texto_original": "Se requiere 1 estudiante de pregrado del programa de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1974",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser Estudiante de Antropologìa Ser Afrodescendiente o Indìgena",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser Estudiante de Antropologìa",
+              "texto_original": "Ser Estudiante de Antropologìa"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ser Afrodescendiente o Indìgena",
+              "texto_original": "Ser Afrodescendiente o Indìgena"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1973",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "estudiante de pregrado en Derecho Conocimiento, experiencia e interés en temas de derecho penal y teoría del delito",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "estudiante de pregrado en Derecho",
+              "texto_original": "estudiante de pregrado en Derecho"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento, experiencia e interés en temas de derecho penal y teoría del delito",
+              "texto_original": "Conocimiento, experiencia e interés en temas de derecho penal y teoría del delito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1972",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "(i) estudiante de pregrado en Derecho; (ii) conocimiento, experiencia e interés en temas de derecho penal y teoría del delito; (iii) porcentaje de avance mínimo del 50%; y (iv) haber cursado y aprobado las asignaturas de Derecho Penal General y Teoría del Delito",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "(i) estudiante de pregrado en Derecho",
+              "texto_original": "(i) estudiante de pregrado en Derecho"
+            },
+            {
+              "tipo": "otro",
+              "valor": "(ii) conocimiento, experiencia e interés en temas de derecho penal y teoría del delito",
+              "texto_original": "(ii) conocimiento, experiencia e interés en temas de derecho penal y teoría del delito"
+            },
+            {
+              "tipo": "avance",
+              "valor": "(iii) porcentaje de avance mínimo del 50%",
+              "texto_original": "(iii) porcentaje de avance mínimo del 50%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "(iv) haber cursado y aprobado las asignaturas de Derecho Penal General y Teoría del Delito",
+              "texto_original": "(iv) haber cursado y aprobado las asignaturas de Derecho Penal General y Teoría del Delito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1971",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de carrera de Filología e idiomas que esté finalizando su carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia de carrera de Filología e idiomas que esté finalizando su carrera",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de carrera de Filología e idiomas que esté finalizando su carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1970",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de carrera de Medicina Veterinaria con avance del 90%. Que haya cursado y aprobado las siguientes asignaturas: Línea de Profundización I y II en Reproducción Animal, Clínica de grandes animales y Rotación por Laboratorios. Haber sido monitor en alguna de las Clínicas asociadas con la Facultad de Medicina Veterinaria y de Zootecnia. Con conocimientos en epidemiología y salud del Hato con énfasis en Bovinos y/o porcinos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia de carrera de Medicina Veterinaria",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de carrera de Medicina Veterinaria"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con avance del 90%",
+              "texto_original": "con avance del 90%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Que haya cursado y aprobado las siguientes asignaturas: Línea de Profundización I y II en Reproducción Animal, Clínica de grandes animales y Rotación por Laboratorios",
+              "texto_original": "Que haya cursado y aprobado las siguientes asignaturas: Línea de Profundización I y II en Reproducción Animal, Clínica de grandes animales y Rotación por Laboratorios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber sido monitor en alguna de las Clínicas asociadas con la Facultad de Medicina Veterinaria y de Zootecnia",
+              "texto_original": "Haber sido monitor en alguna de las Clínicas asociadas con la Facultad de Medicina Veterinaria y de Zootecnia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Con conocimientos en epidemiología y salud del Hato con énfasis en Bovinos y/o porcinos",
+              "texto_original": "Con conocimientos en epidemiología y salud del Hato con énfasis en Bovinos y/o porcinos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1969",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios",
+              "texto_original": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1968",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ciencias económicas, Ciencias Políticas, Derecho o Ciencias Humanas. Conocimiento en Lectoescritura Braille, experiencia o participación previa en las actividades tipo taller de enseñanza de Lectoescritura Braille. Conocimientos específicos en creación de talleres de Lectoescritura Braille.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ciencias económicas, Ciencias Políticas, Derecho o Ciencias Humanas",
+              "texto_original": "Estudiante de Ciencias económicas, Ciencias Políticas, Derecho o Ciencias Humanas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento en Lectoescritura Braille, experiencia o participación previa en las actividades tipo taller de enseñanza de Lectoescritura Braille",
+              "texto_original": "Conocimiento en Lectoescritura Braille, experiencia o participación previa en las actividades tipo taller de enseñanza de Lectoescritura Braille"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimientos específicos en creación de talleres de Lectoescritura Braille",
+              "texto_original": "Conocimientos específicos en creación de talleres de Lectoescritura Braille"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1967",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de contaduría pública de la Universidad Nacional de Colombia con un avance de carrera igual o superior al 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de contaduría pública de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de contaduría pública de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance de carrera igual o superior al 80%",
+              "texto_original": "con un avance de carrera igual o superior al 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1966",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de ingeniería electrónica, eléctrica o mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado de",
+              "texto_original": "Estudiantes de pregrado de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "eléctrica o mecatrónica",
+              "texto_original": "eléctrica o mecatrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1965",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica, electrónica o mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de",
+              "texto_original": "Estudiante de pregrado de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "electrónica o mecatrónica",
+              "texto_original": "electrónica o mecatrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1964",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener un avance de carrera del 10% en el programa de Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener un avance de carrera del 10% en el programa de Derecho",
+              "texto_original": "Tener un avance de carrera del 10% en el programa de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1963",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener un avance de carrera del 10% en el programa de Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener un avance de carrera del 10% en el programa de Derecho",
+              "texto_original": "Tener un avance de carrera del 10% en el programa de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1962",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería electrónica Avance en créditos del plan de estudios: entre 60% y",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería electrónica",
+              "texto_original": "Estudiante de pregrado de Ingeniería electrónica"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Avance en créditos del plan de estudios: entre 60% y",
+              "texto_original": "Avance en créditos del plan de estudios: entre 60% y"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1961",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería eléctrica, electrónica o mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de",
+              "texto_original": "Estudiante de pregrado de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "eléctrica, electrónica o mecatrónica",
+              "texto_original": "eléctrica, electrónica o mecatrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1960",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Economía o Administración de Empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía",
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de",
+              "texto_original": "Estudiante de Pregrado de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1959",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de últimos semestres de Ingeniería civil que haya completado el 80% de los créditos del plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de últimos semestres de",
+              "texto_original": "Estudiante de últimos semestres de"
+            },
+            {
+              "tipo": "avance",
+              "valor": "que haya completado el 80% de los créditos del plan de estudios",
+              "texto_original": "que haya completado el 80% de los créditos del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1958",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Diseño Gráfico con experiencia en actividades de internacionalización. Manejo de segundo idioma, preferiblemente inglés, francés o alemán.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de",
+              "texto_original": "Estudiante de pregrado de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con experiencia en actividades de internacionalización",
+              "texto_original": "con experiencia en actividades de internacionalización"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Manejo de segundo idioma, preferiblemente inglés, francés o alemán",
+              "texto_original": "Manejo de segundo idioma, preferiblemente inglés, francés o alemán"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1957",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier programa curricular con experiencia en actividades de internacionalización. Manejo certificado de segundo idioma, preferiblemente inglés, francés o alemán.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de cualquier programa curricular",
+              "texto_original": "Estudiante de pregrado de cualquier programa curricular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con experiencia en actividades de internacionalización",
+              "texto_original": "con experiencia en actividades de internacionalización"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Manejo certificado de segundo idioma, preferiblemente inglés, francés o alemán",
+              "texto_original": "Manejo certificado de segundo idioma, preferiblemente inglés, francés o alemán"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1956",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier programa curricular con experiencia en actividades de archivo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de cualquier programa curricular",
+              "texto_original": "Estudiante de pregrado de cualquier programa curricular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con experiencia en actividades de archivo",
+              "texto_original": "con experiencia en actividades de archivo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1955",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado de Nutrición Humana Estudiante de la Maestría en Soberanía y Seguridad Alimentaria y Nutricional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Pregrado de Nutrición Humana",
+              "texto_original": "Pregrado de Nutrición Humana"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Maestría en Soberanía y Seguridad Alimentaria y Nutricional",
+              "texto_original": "Estudiante de la Maestría en Soberanía y Seguridad Alimentaria y Nutricional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1954",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener calidad de estudiante de pregrado de la Universidad Nacional de Colombia Estudiante de Farmacia",
+          "abierto_a_todos": "Tener calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Farmacia",
+              "texto_original": "Estudiante de Farmacia"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

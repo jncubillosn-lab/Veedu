@@ -1,0 +1,480 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0675",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante de posgrado de la Universidad Nacional de Colombia, matriculado en el semestre 2026-1S",
+          "abierto_a_todos": "Estudiante de posgrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "matriculado en el semestre 2026-1S",
+              "texto_original": "matriculado en el semestre 2026-1S"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0674",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0673",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de pregrado de ingeniería mecatronica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0672",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Ser estudiante de pregrado del Departamento de Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "pregrado del Departamento de Psicología",
+              "texto_original": "de pregrado del Departamento de Psicología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0671",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante ACTIVO del posgrado en Maestría en Ciencias - Farmacología de la Facultad de Ciencias de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [
+            "Maestría en Ciencias - Farmacología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0670",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) del posgrado en MAESTRÍA EN CIENCIAS - FARMACOLOGÍA de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias - Farmacología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0669",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) del pregrado de Farmacia de la Facultad de Ciencias de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0668",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) del posgrado en Maestría en estudios sociales de la ciencia de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en estudios sociales de la ciencia",
+              "texto_original": "Maestría en estudios sociales de la ciencia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0667",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Maestria en Estudios Literario, Filosofia o Linguística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestria en Estudios Literario, Filosofia o Linguística",
+              "texto_original": "Maestria en Estudios Literario, Filosofia o Linguística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0666",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes / Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes",
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0665",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Filología e idiomas / Lingüística.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Filología e idiomas",
+              "texto_original": "Filología e idiomas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0664",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera Cine y Televisión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0663",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de la Facultad de Artes",
+          "abierto_a_todos": "Ser estudiante activo de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0662",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de la Facultad de Artes",
+          "abierto_a_todos": "Ser estudiante activo de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0661",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de posgrado activo de la Facultad de Artes",
+          "abierto_a_todos": "Ser estudiante de posgrado activo",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de posgrado",
+              "texto_original": "de posgrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0660",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de la Facultad de Artes",
+          "abierto_a_todos": "Ser estudiante activo de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0659",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de la Facultad de Artes",
+          "abierto_a_todos": "Ser estudiante activo de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0658",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ciencias-Geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ciencias-Geología",
+              "texto_original": "Maestría en Ciencias-Geología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0657",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0656",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de la Facultad de Artes",
+          "abierto_a_todos": "Ser estudiante activo de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0655",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de la Facultad de Artes",
+          "abierto_a_todos": "Ser estudiante activo de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0654",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Conocimiento, experiencia y participación previa en las actividades relacionadas con la operación y mantenimiento de equipos del Laboratorio de Plantas Térmicas y Energías Renovables.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia y participación previa en las actividades relacionadas con la operación y mantenimiento de equipos del Laboratorio de Plantas Térmicas y Energías Renovables",
+              "texto_original": "experiencia y participación previa en las actividades relacionadas con la operación y mantenimiento de equipos del Laboratorio de Plantas Térmicas y Energías Renovables"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0653",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Geología con avance de más del 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 80%",
+              "texto_original": "con avance de más del 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0652",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "(i) estudiante de pregrado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0651",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "PERFIL: Estudiante de la especialización en derecho del trabajo, maestría en derecho trabajo y seguridad social, maestría en seguridad y salud en el trabajo o especialización en seguridad social.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la especialización en derecho del trabajo",
+              "texto_original": "Estudiante de la especialización en derecho del trabajo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "maestría en derecho trabajo y seguridad social",
+              "texto_original": "maestría en derecho trabajo y seguridad social"
+            },
+            {
+              "tipo": "otro",
+              "valor": "maestría en seguridad y salud en el trabajo",
+              "texto_original": "maestría en seguridad y salud en el trabajo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "especialización en seguridad social",
+              "texto_original": "especialización en seguridad social"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

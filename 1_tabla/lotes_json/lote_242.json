@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1628",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar cursando programa Facultad de artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estar cursando programa Facultad de artes",
+              "texto_original": "Estar cursando programa Facultad de artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1627",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar cursando programa Facultad de artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estar cursando programa Facultad de artes",
+              "texto_original": "Estar cursando programa Facultad de artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1626",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Nutrición y Dietética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado en Nutrición y Dietética",
+              "texto_original": "Estudiante del pregrado en Nutrición y Dietética"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1625",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ingeniería",
+              "texto_original": "Estudiante de pregrado en ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1624",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar cursando programa Facultad de artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estar cursando programa Facultad de artes",
+              "texto_original": "Estar cursando programa Facultad de artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1623",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar cursando programa Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estar cursando programa Facultad de Artes",
+              "texto_original": "Estar cursando programa Facultad de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1622",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: FACULTAD DE ARTES",
+              "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1621",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES / DISEÑO GRÁFICO O DISEÑO INDUSTRIAL",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: FACULTAD DE ARTES / DISEÑO GRÁFICO O DISEÑO INDUSTRIAL",
+              "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES / DISEÑO GRÁFICO O DISEÑO INDUSTRIAL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1620",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES / DISEÑO GRÁFICO O DISEÑO INDUSTRIAL",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: FACULTAD DE ARTES / DISEÑO GRÁFICO O DISEÑO INDUSTRIAL",
+              "texto_original": "Área de formación o programa curricular: FACULTAD DE ARTES / DISEÑO GRÁFICO O DISEÑO INDUSTRIAL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1619",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Ingeniería Eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Ingeniería Eléctrica",
+              "texto_original": "Estudiante Ingeniería Eléctrica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1618",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Mecánica",
+              "texto_original": "Estudiante de pregrado de Ingeniería Mecánica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1617",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del pregrado de la facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo del pregrado de la facultad de Artes",
+              "texto_original": "Ser estudiante activo del pregrado de la facultad de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1616",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de farmacia Porcentaje de avance de mínimo el 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de farmacia Porcentaje de avance de mínimo el 60%",
+              "texto_original": "Estudiante de pregrado de farmacia Porcentaje de avance de mínimo el 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1615",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo, matriculado en la Maestría en Ordenamiento Urbano Regional.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo, matriculado en la Maestría en Ordenamiento Urbano Regional.",
+              "texto_original": "Ser estudiante activo, matriculado en la Maestría en Ordenamiento Urbano Regional."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1614",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ciencias Humanas o Ciencias de la Salud, con avance de carrera mínimo del 75% que hayan cursado materias y/o hayan tenido alguna experiencia en actividades relacionadas con inclusión y equidad en la educación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ciencias Humanas o Ciencias de la Salud, con avance de carrera mínimo del 75% que hayan cursado materias y/o hayan tenido alguna experiencia en actividades relacionadas con inclusión y equidad en la educación.",
+              "texto_original": "Estudiante de pregrado de Ciencias Humanas o Ciencias de la Salud, con avance de carrera mínimo del 75% que hayan cursado materias y/o hayan tenido alguna experiencia en actividades relacionadas con inclusión y equidad en la educación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1613",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ciencias Humanas o Ciencias de la Salud, con avance de carrera mínimo del 75% que hayan cursado materias y/o hayan tenido alguna experiencia en actividades relacionadas con inclusión y equidad en la educación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ciencias Humanas o Ciencias de la Salud, con avance de carrera mínimo del 75% que hayan cursado materias y/o hayan tenido alguna experiencia en actividades relacionadas con inclusión y equidad en la educación.",
+              "texto_original": "Estudiante de pregrado de Ciencias Humanas o Ciencias de la Salud, con avance de carrera mínimo del 75% que hayan cursado materias y/o hayan tenido alguna experiencia en actividades relacionadas con inclusión y equidad en la educación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1612",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber completado más del 50 % del programa de Filología e Idiomas Excelente redacción de textos y ortografía en español Nivel B2 en un idioma extranjero Manejo de sistemas (Office, Adobe Acrobat, bases de datos) Manejo programas multimedia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber completado más del 50 % del programa de Filología e Idiomas Excelente redacción de textos y ortografía en español Nivel B2 en un idioma extranjero Manejo de sistemas (Office, Adobe Acrobat, bases de datos) Manejo programas multimedia",
+              "texto_original": "Haber completado más del 50 % del programa de Filología e Idiomas Excelente redacción de textos y ortografía en español Nivel B2 en un idioma extranjero Manejo de sistemas (Office, Adobe Acrobat, bases de datos) Manejo programas multimedia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1611",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "\"Zootecnista o Médico Veterinario Zootecnista. Estudiante de posgrado del programa de Maestría en Producción y Salud Animal de la Universidad Nacional de Colombia. Con un avance de carrera igual o superior al 40%.\"",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "\"Zootecnista o Médico Veterinario Zootecnista. Estudiante de posgrado del programa de Maestría en Producción y Salud Animal de la Universidad Nacional de Colombia. Con un avance de carrera igual o superior al 40%.\"",
+              "texto_original": "\"Zootecnista o Médico Veterinario Zootecnista. Estudiante de posgrado del programa de Maestría en Producción y Salud Animal de la Universidad Nacional de Colombia. Con un avance de carrera igual o superior al 40%.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1610",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Sociología con mínimo 80% de avance en la carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Sociología con mínimo 80% de avance en la carrera",
+              "texto_original": "Estudiante de Sociología con mínimo 80% de avance en la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1609",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Medicina Veterinaria o Diseño Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Medicina Veterinaria o Diseño Industrial.",
+              "texto_original": "Estudiante de Pregrado en Medicina Veterinaria o Diseño Industrial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1608",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de pregrado de la Facultad de Artes",
+              "texto_original": "Ser estudiante activo de pregrado de la Facultad de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1607",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública, administración de empresas y/o economía de la Universidad Nacional de Colombia con un avance de carrera igual o inferior al 40%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Contaduría Pública, administración de empresas y/o economía de la Universidad Nacional de Colombia con un avance de carrera igual o inferior al 40%",
+              "texto_original": "Estudiante de Contaduría Pública, administración de empresas y/o economía de la Universidad Nacional de Colombia con un avance de carrera igual o inferior al 40%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1606",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia del programa de ingeniería sistemas y computación sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia del programa de ingeniería sistemas y computación sede Bogotá",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia del programa de ingeniería sistemas y computación sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1605",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia del programa de ingeniería sistemas y computación sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia del programa de ingeniería sistemas y computación sede Bogotá",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia del programa de ingeniería sistemas y computación sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1604",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Pregrado en Ingeniería Química",
+              "texto_original": "Pregrado en Ingeniería Química"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

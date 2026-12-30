@@ -1,0 +1,514 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C2279",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado de Derecho de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2278",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber completado más del 50 % del programa de Filología e Idiomas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 50 %",
+              "texto_original": "Haber completado más del 50 % del programa"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Filología e Idiomas",
+              "texto_original": "Filología e Idiomas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2277",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa curricular Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2276",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de los programas de Ingeniería Agronómica, Geografía, Ingeniería de Sistemas, Agrícola, Ingeniería Civil, Ingeniería Mecatrónica, Ingeniería Electrónica, Geología o Ingeniería Química.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica",
+            "Geografía",
+            "Ingeniería Civil",
+            "Ingeniería Mecatrónica",
+            "Ingeniería Electrónica",
+            "Geología",
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Agrícola",
+              "texto_original": "Agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2275",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Cine y Televisión",
+              "texto_original": "Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2274",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la facultad de Artes de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2273",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2272",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería eléctrica, electrónica, mecánica, mecatrónica, odontología o medicina de la sede de Bogotá de la Universidad Nacional de Colombia, con un avance mínimo al 60% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica",
+            "Odontología",
+            "Medicina"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "electrónica",
+              "texto_original": "electrónica"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo al 60%",
+              "texto_original": "con un avance mínimo al 60% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2271",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Psicología de preferencia con un avance igual o superior al 40% y un P.A.P.A. igual o superior a 3.5.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de preferencia",
+              "texto_original": "de preferencia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 40%",
+              "texto_original": "con un avance igual o superior al 40%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "un P.A.P.A. igual o superior a 3.5",
+              "texto_original": "un P.A.P.A. igual o superior a 3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2270",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de artes plásticas o diseño gráfico de la sede de Bogotá de la Universidad Nacional de Colombia, con un avance minimo al 50% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "artes plásticas",
+              "texto_original": "artes plásticas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "minimo al 50%",
+              "texto_original": "con un avance minimo al 50% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2269",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Biologia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2268",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Cualquiera",
+          "abierto_a_todos": "Cualquiera",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2267",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Terapia Ocupacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Terapia Ocupacional"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2266",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Museología y Gestión del Patrimonio",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Museología y Gestión del Patrimonio",
+              "texto_original": "Maestría en Museología y Gestión del Patrimonio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2265",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier programa de la Facultad de Ciencias Humanas de la UNAL Sede Bogotá",
+          "abierto_a_todos": "Estudiante de pregrado de cualquier programa",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2264",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier programa de la Facultad de Ciencias Humanas de la UNAL Sede Bogotá.",
+          "abierto_a_todos": "Estudiante de pregrado de cualquier programa",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2263",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de cualquier programa de la UNAL Sede Bogotá, que sea egresadx de un pregrado en Ciencias Humanas de la UNAL sede Bogotá.",
+          "abierto_a_todos": "Estudiante de posgrado de cualquier programa",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que sea egresadx de un pregrado en Ciencias Humanas de la UNAL sede Bogotá",
+              "texto_original": "que sea egresadx de un pregrado en Ciencias Humanas de la UNAL sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2262",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier programa de la Facultad de Ciencias Humanas de la UNAL Sede Bogotá,",
+          "abierto_a_todos": "Estudiante de pregrado de cualquier programa",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2261",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Estructuras",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Estructuras",
+              "texto_original": "Maestría en Estructuras"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2260",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Maestría en Estudios de Género",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Estudios de Género",
+              "texto_original": "Maestría en Estudios de Género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2259",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2258",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en la Facultad de Ciencias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría",
+              "texto_original": "Maestría"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2257",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Administración de empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2256",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2255",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

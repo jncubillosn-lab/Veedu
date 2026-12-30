@@ -1,0 +1,566 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2711",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Papa superior a 4,0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Papa superior a 4,0",
+              "texto_original": "Papa superior a 4,0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2710",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de pregrado en Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2709",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESCUELA DE ARTES/ DISEÑO GRAFICO/ DISEÑO INDUSTRIAL",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESCUELA DE ARTES",
+              "texto_original": "ESCUELA DE ARTES"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2708",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Especialización en Animación con formación en Artes plásticas, Diseño Gráfico, Cine y Televisión o Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas",
+            "Diseño Gráfico",
+            "Cine y Televisión",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Especialización en Animación",
+              "texto_original": "Estudiante de la Especialización en Animación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2707",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2706",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería",
+              "texto_original": "Estudiante de Pregrado en Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2705",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería",
+              "texto_original": "Estudiante de Pregrado en Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2704",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del progama Maestría en Historia y Teoría del Arte, la Arquitectura y la Ciudad",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del progama Maestría en Historia y Teoría del Arte, la Arquitectura y la Ciudad",
+              "texto_original": "Estudiante activo del progama Maestría en Historia y Teoría del Arte, la Arquitectura y la Ciudad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2703",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2702",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión que haya cursado las siguientes asignaturas: Sonido I, II y Tecnología del Audiovisual.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Sonido I, II y Tecnología del Audiovisual",
+              "texto_original": "Sonido I, II y Tecnología del Audiovisual"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2701",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Cine y Televisión que haya cursado los Talleres de Producción y Realización I, II y III",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Talleres de Producción y Realización I, II y III",
+              "texto_original": "Talleres de Producción y Realización I, II y III"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2700",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión, que haya cursado las siguientes asignaturas: Tecnología del Audiovisual, Cinefotografía I y II, Taller de Producción y Realización V",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tecnología del Audiovisual, Cinefotografía I y II, Taller de Producción y Realización V",
+              "texto_original": "Tecnología del Audiovisual, Cinefotografía I y II, Taller de Producción y Realización V"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2699",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Educación Artística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Educación Artística",
+              "texto_original": "Maestría en Educación Artística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2698",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado habiendo cursado por lo menos el 40% del programa curricular de Derecho o Ciencias Políticas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "habiendo cursado por lo menos el 40% del programa curricular",
+              "texto_original": "habiendo cursado por lo menos el 40% del programa curricular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2697",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión, que haya cursado las siguientes asignaturas: Tecnología del Audiovisual, Cinefotografía I y II, Taller de Producción y Realización II.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tecnología del Audiovisual, Cinefotografía I y II, Taller de Producción y Realización II",
+              "texto_original": "Tecnología del Audiovisual, Cinefotografía I y II, Taller de Producción y Realización II"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2696",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado habiendo cursado por lo menos el 80% del programa curricular de Derecho o Ciencias Políticas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "habiendo cursado por lo menos el 80% del programa curricular",
+              "texto_original": "habiendo cursado por lo menos el 80% del programa curricular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2695",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 1: 2 estudiantes de Pregrado en Lingüística, Español y Filología Clásica o Derecho y Ciencia Política de la Sede Bogotá, con habilidades para la comprensión y análisis textual, excelente ortografía y redacción de textos y conocimientos en gestión de comunicaciones por correo electrónico. -",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Pregrado de la Sede Bogotá, de cuarto (4) semestre en adelante y con disponibilidad de tiempo para una misma jornada durante toda la semana, incluidos algunos fines de semana según programación. Horarios requeridos: 08:00 a 12:00 o 13:00 a 17:00 horas Estudiantes con los siguientes perfiles:",
+              "texto_original": "Estudiantes de Pregrado de la Sede Bogotá, de cuarto (4) semestre en adelante y con disponibilidad de tiempo para una misma jornada durante toda la semana, incluidos algunos fines de semana según programación. Horarios requeridos: 08:00 a 12:00 o 13:00 a 17:00 horas Estudiantes con los siguientes perfiles:"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "2",
+              "texto_original": "Perfil 1: 2 estudiantes"
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "texto_original": "Perfil 2: 2 estudiantes de Pregrado en Diseño Gráfico, Diseño Industrial, Cine y Televisión o Artes Plásticas de la Sede Bogotá, con habilidades en creación de contenidos digitales y manejo de redes sociales, excelente ortografía y redacción, creatividad y proactividad. -",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Pregrado de la Sede Bogotá, de cuarto (4) semestre en adelante y con disponibilidad de tiempo para una misma jornada durante toda la semana, incluidos algunos fines de semana según programación. Horarios requeridos: 08:00 a 12:00 o 13:00 a 17:00 horas Estudiantes con los siguientes perfiles:",
+              "texto_original": "Estudiantes de Pregrado de la Sede Bogotá, de cuarto (4) semestre en adelante y con disponibilidad de tiempo para una misma jornada durante toda la semana, incluidos algunos fines de semana según programación. Horarios requeridos: 08:00 a 12:00 o 13:00 a 17:00 horas Estudiantes con los siguientes perfiles:"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "2",
+              "texto_original": "Perfil 2: 2 estudiantes"
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "texto_original": "Perfil 3: 18 estudiantes de Pregrado con habilidades en comunicación verbal y escrita y atención al usuario de manera presencial, telefónica y virtual.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Pregrado de la Sede Bogotá, de cuarto (4) semestre en adelante y con disponibilidad de tiempo para una misma jornada durante toda la semana, incluidos algunos fines de semana según programación. Horarios requeridos: 08:00 a 12:00 o 13:00 a 17:00 horas Estudiantes con los siguientes perfiles:",
+              "texto_original": "Estudiantes de Pregrado de la Sede Bogotá, de cuarto (4) semestre en adelante y con disponibilidad de tiempo para una misma jornada durante toda la semana, incluidos algunos fines de semana según programación. Horarios requeridos: 08:00 a 12:00 o 13:00 a 17:00 horas Estudiantes con los siguientes perfiles:"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "18",
+              "texto_original": "Perfil 3: 18 estudiantes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2694",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Tener un Promedio Aritmético Ponderado Acumulado- P.A.P.A Igual o superior a 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener un Promedio Aritmético Ponderado Acumulado- P.A.P.A Igual o superior a 4.0",
+              "texto_original": "Tener un Promedio Aritmético Ponderado Acumulado- P.A.P.A Igual o superior a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2693",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo",
+              "texto_original": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2692",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo",
+              "texto_original": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2691",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de segundo semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de segundo semestre en adelante de la Maestría en Medio Ambiente y Desarrollo",
+              "texto_original": "Estudiante de segundo semestre en adelante de la Maestría en Medio Ambiente y Desarrollo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2690",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo",
+              "texto_original": "Estudiante de tercer semestre en adelante de la Maestría en Medio Ambiente y Desarrollo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2689",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa curricular economìa, avance superior al 40%. Tener aprobado todos los niveles de inglés de la universidad, el examen de suficiencia u homologación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "avance superior al 40%",
+              "texto_original": "avance superior al 40%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener aprobado todos los niveles de inglés de la universidad, el examen de suficiencia u homologación",
+              "texto_original": "Tener aprobado todos los niveles de inglés de la universidad, el examen de suficiencia u homologación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2688",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa curricular estadística, avance superior al 50%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "avance superior al 50%",
+              "texto_original": "avance superior al 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2687",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado o postgrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado o postgrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}

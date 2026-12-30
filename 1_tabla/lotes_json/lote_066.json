@@ -1,0 +1,524 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0825",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier programa académico.",
+          "abierto_a_todos": "cualquier programa académico",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0824",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de Estudios Literarios, Lingüística y español y Filología Clásica de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Estudios Literarios",
+            "Lingüística y español",
+            "Filología Clásica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0823",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0822",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Haber cursado mínimo 6 semestre académicos de pregrado en Zootecnia - Ser estudiante PEAMA de la sede Amazonia, con movilidad realizada a la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo 6 semestre académicos",
+              "texto_original": "Haber cursado mínimo 6 semestre académicos de pregrado en Zootecnia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante PEAMA de la sede Amazonia",
+              "texto_original": "Ser estudiante PEAMA de la sede Amazonia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "movilidad realizada a la Sede Bogotá",
+              "texto_original": "con movilidad realizada a la Sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0821",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la carrera de Derecho con avance de carrera igual o superior a 50%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior a 50%",
+              "texto_original": "con avance de carrera igual o superior a 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0820",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en el programa de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0819",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0818",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de Química, Ingeniería Química o Química Farmacéutica en la sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Química",
+            "Ingeniería Química",
+            "Química Farmacéutica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0817",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de los programas de Ingeniería o Ciencias Básicas de la Universidad Nacional de Colombia en la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de los programas de Ingeniería o Ciencias Básicas",
+              "texto_original": "de los programas de Ingeniería o Ciencias Básicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0816",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de sistemas y computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0815",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiantes de Pregrado de la Sede Bogotá preferiblemente con experiencia en ferias de divulgación de programas académicos de la Sede Bogotá y/o acompañamiento estudiantil.",
+          "abierto_a_todos": "Estudiantes de Pregrado de la Sede Bogotá",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en ferias de divulgación de programas académicos",
+              "texto_original": "preferiblemente con experiencia en ferias de divulgación de programas académicos"
+            },
+            {
+              "tipo": "otro",
+              "valor": "acompañamiento estudiantil",
+              "texto_original": "acompañamiento estudiantil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0814",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "* Posgrado en Maestría en Medio Ambiente y Desarrollo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0813",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Farmacia, con avance de carrera de mínimo el 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 70%",
+              "texto_original": "con avance de carrera de mínimo el 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0812",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Ingeniería eléctrica, electrónica o mecatrónica de la sede Bogotá de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0811",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional de las ciencias sociales, psicología, trabajo social, licenciaturas, artes o comunicación social, estudiante ACTIVA/O DE POSGRADO DE LA ESCUELA DE ESTUDIOS DE GENERO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología",
+            "Trabajo Social",
+            "Comunicación Social"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional de las ciencias sociales",
+              "texto_original": "Profesional de las ciencias sociales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "licenciaturas, artes",
+              "texto_original": "licenciaturas, artes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE ACTIVA/O DE POSGRADO DE LA ESCUELA DE ESTUDIOS DE GENERO",
+              "texto_original": "estudiante ACTIVA/O DE POSGRADO DE LA ESCUELA DE ESTUDIOS DE GENERO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0810",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de posgrado en Derecho de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrado en Derecho",
+              "texto_original": "posgrado en Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0809",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante del pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, sede Bogotá, con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 65%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior del 65%",
+              "texto_original": "con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 65%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0808",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en Derecho de la Universidad Nacional de Colombia PERFIL: - Estudiante de pregrado en Derecho activo en el semestre 2026-1S - Haber cursado y aprobado la asignatura POLITICAS PUBLICAS DE FAMILIA con el docente titular y haber obtenido una calificacion igual o superior a 4.5",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "activo en el semestre 2026-1S",
+              "texto_original": "activo en el semestre 2026-1S"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura POLITICAS PUBLICAS DE FAMILIA con el docente titular",
+              "texto_original": "Haber cursado y aprobado la asignatura POLITICAS PUBLICAS DE FAMILIA con el docente titular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "haber obtenido una calificacion igual o superior a 4.5",
+              "texto_original": "haber obtenido una calificacion igual o superior a 4.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0807",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Arquitectura.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0806",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular actual de formación en Ciencias Sociales y/o Humanidades.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular actual de formación en Ciencias Sociales y/o Humanidades",
+              "texto_original": "Área de formación o programa curricular actual de formación en Ciencias Sociales y/o Humanidades"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0805",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa curricular de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0804",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0803",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia – Sede Bogotá",
+          "abierto_a_todos": "Estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0802",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil sede de Bogotá de la Universidad Nacional de Colombia, con un avance superior al 80% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 80% de su programa académico",
+              "texto_original": "con un avance superior al 80% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0801",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas o Ciencias de la Computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

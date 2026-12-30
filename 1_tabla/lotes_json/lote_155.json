@@ -1,0 +1,483 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1103",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa Curricular de Contaduría Pública.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Contaduría Pública",
+              "texto_original": "Programa Curricular de Contaduría Pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1102",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado de la Sede Bogotá de quinto (5) semestre en adelante. Preferiblemente de las siguientes carreras: Diseño Gráfico, Diseño Industrial, Cine y Televisión o Artes Plásticas de la Sede Bogotá, con habilidades en creación de contenidos digitales y manejo de redes sociales, excelente ortografía y redacción, creatividad y proactividad.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial",
+            "Cine y Televisión",
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de quinto (5) semestre en adelante",
+              "texto_original": "de quinto (5) semestre en adelante"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "creación de contenidos digitales y manejo de redes sociales, excelente ortografía y redacción, creatividad y proactividad",
+              "texto_original": "con habilidades en creación de contenidos digitales y manejo de redes sociales, excelente ortografía y redacción, creatividad y proactividad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1101",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Geografía con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Geografía",
+              "texto_original": "Estudiante de pregrado en Geografía"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación",
+              "texto_original": "con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1100",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Geografía con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Geografía",
+              "texto_original": "Estudiante de pregrado en Geografía"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación",
+              "texto_original": "con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1099",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de Diseño Grafico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1098",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1097",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional, estudiante de posgrado de la Universidad Nacional de Colombia, plan de estudios de MAESTRÍA EN INGENIERÍA - INGENIERÍA ELÉCTRICA.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "MAESTRÍA EN INGENIERÍA - INGENIERÍA ELÉCTRICA",
+              "texto_original": "MAESTRÍA EN INGENIERÍA - INGENIERÍA ELÉCTRICA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1096",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Pregrado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Geografía",
+              "texto_original": "Estudiante del Pregrado en Geografía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1095",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con más del 45% de avance del plan de estudios, con conocimiento de una lengua extranjera certificado en nivel avanzado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 45% de avance del plan de estudios",
+              "texto_original": "con más del 45% de avance del plan de estudios"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimiento de una lengua extranjera certificado en nivel avanzado",
+              "texto_original": "con conocimiento de una lengua extranjera certificado en nivel avanzado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1094",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculado en el pregrado en Derecho en 2025-1",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "matriculado en el pregrado en Derecho en 2025-1",
+              "texto_original": "Estudiante matriculado en el pregrado en Derecho en 2025-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1093",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa de Fisioterapia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Fisioterapia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1092",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "DERECHO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1091",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1090",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado en ingeniería química de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1089",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1088",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado el 70% del programa académico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "70% del programa académico",
+              "texto_original": "Haber cursado el 70% del programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1087",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa Maestría en Historia y Teoría del Arte, la Arquitectura y la Ciudad",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Historia y Teoría del Arte, la Arquitectura y la Ciudad",
+              "texto_original": "Maestría en Historia y Teoría del Arte, la Arquitectura y la Ciudad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1086",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de Geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Geología",
+              "texto_original": "Estudiante activo de pregrado de Geología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1085",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1084",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1083",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1082",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo/a de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1081",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1080",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1079",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculado en el pregrado de ingeniería civil, con avance de carrera del 78% o mayor.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "avance de carrera del 78% o mayor",
+              "texto_original": "con avance de carrera del 78% o mayor"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

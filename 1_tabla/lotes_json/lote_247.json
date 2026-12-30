@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1503",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Música Instrumental de la Universidad Nacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Música Instrumental de la Universidad Nacional",
+              "texto_original": "Estudiante de Música Instrumental de la Universidad Nacional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1502",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia del programa de ingeniería química sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia del programa de ingeniería química sede Bogotá",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia del programa de ingeniería química sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1501",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Farmacia",
+              "texto_original": "Estudiante de pregrado en Farmacia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1500",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Cine y Televisión",
+              "texto_original": "Estudiante de Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1499",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Diseño Gráfico",
+              "texto_original": "Estudiante de Diseño Gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1498",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Medicina Veterinaria",
+              "texto_original": "Estudiante de la carrera de Medicina Veterinaria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1496",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Administración de empresas, con avance en la carrera mínimo del 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Administración de empresas, con avance en la carrera mínimo del 60%",
+              "texto_original": "Estudiante de pregrado en Administración de empresas, con avance en la carrera mínimo del 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1495",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Administración de empresas, con avance en la carrera mínimo del 40%, que haya cursado la materia Teoría organizacional l, con una nota igual o superior a 4,5",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Administración de empresas, con avance en la carrera mínimo del 40%, que haya cursado la materia Teoría organizacional l, con una nota igual o superior a 4,5",
+              "texto_original": "Estudiante de pregrado en Administración de empresas, con avance en la carrera mínimo del 40%, que haya cursado la materia Teoría organizacional l, con una nota igual o superior a 4,5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1494",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica ó electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de ingeniería eléctrica ó electrónica",
+              "texto_original": "Estudiante de pregrado de ingeniería eléctrica ó electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1493",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Artes de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de pregrado de la Facultad de Artes de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1492",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación: Estudiante de pregrado en Ingeniería industrial, mecatrónica, mecánica, administración o economía avance del 30% de su carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación: Estudiante de pregrado en Ingeniería industrial, mecatrónica, mecánica, administración o economía avance del 30% de su carrera.",
+              "texto_original": "Área de formación: Estudiante de pregrado en Ingeniería industrial, mecatrónica, mecánica, administración o economía avance del 30% de su carrera."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1491",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la facultad de Artes",
+              "texto_original": "Estudiante de pregrado de la facultad de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1490",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Facultad de Medicina/medicina/terapia Ocupacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Medicina/medicina/terapia Ocupacional",
+              "texto_original": "Facultad de Medicina/medicina/terapia Ocupacional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1489",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingenierías o ciencias (preferiblemente estadística) con buen manejo de herramientas tecnológicas e interés por el análisis de datos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de ingenierías o ciencias (preferiblemente estadística) con buen manejo de herramientas tecnológicas e interés por el análisis de datos",
+              "texto_original": "Estudiante de ingenierías o ciencias (preferiblemente estadística) con buen manejo de herramientas tecnológicas e interés por el análisis de datos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1488",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) de pregrado del programa de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo(a) de pregrado del programa de Ingeniería Civil.",
+              "texto_original": "Estudiante activo(a) de pregrado del programa de Ingeniería Civil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1487",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) de pregrado del programa de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo(a) de pregrado del programa de Ingeniería Civil.",
+              "texto_original": "Estudiante activo(a) de pregrado del programa de Ingeniería Civil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1486",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Doctorado en Derecho",
+              "texto_original": "Estudiante de Doctorado en Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1485",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Especialización en Justicia, Víctimas y Construcción de Paz",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Especialización en Justicia, Víctimas y Construcción de Paz",
+              "texto_original": "Estudiante de Especialización en Justicia, Víctimas y Construcción de Paz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1484",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Ciencia Política",
+              "texto_original": "Estudiante Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1483",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Derecho o Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Derecho o Ingeniería.",
+              "texto_original": "Estudiante de pregrado en Derecho o Ingeniería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1482",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería mecánica",
+              "texto_original": "Estudiante de Pregrado en Ingeniería mecánica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1481",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado en construcción con título profesional de Ingeniería civil y/o arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrado en construcción con título profesional de Ingeniería civil y/o arquitectura",
+              "texto_original": "Estudiante de Posgrado en construcción con título profesional de Ingeniería civil y/o arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1480",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de los programas de ingeniería de Sistemas o Ingeniería mecánica de la sede Bogotá de la Universidad Nacional de Colombia, con un avance entre el 50% y el 90% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de los programas de ingeniería de Sistemas o Ingeniería mecánica de la sede Bogotá de la Universidad Nacional de Colombia, con un avance entre el 50% y el 90% de su programa académico.",
+              "texto_original": "Estudiante de Pregrado de los programas de ingeniería de Sistemas o Ingeniería mecánica de la sede Bogotá de la Universidad Nacional de Colombia, con un avance entre el 50% y el 90% de su programa académico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1479",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial, o química con un avance de carrera igual o mayor al 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas o Industrial, o química con un avance de carrera igual o mayor al 70%",
+              "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial, o química con un avance de carrera igual o mayor al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1478",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial, o química con un avance de carrera igual o mayor al 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas o Industrial, o química con un avance de carrera igual o mayor al 70%",
+              "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial, o química con un avance de carrera igual o mayor al 70%"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

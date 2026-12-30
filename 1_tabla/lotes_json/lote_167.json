@@ -1,0 +1,584 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0801",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura Farsi I con una calificación de 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "asignatura Farsi I",
+              "texto_original": "la asignatura Farsi I"
+            },
+            {
+              "tipo": "otro",
+              "valor": "calificación de 4.0",
+              "texto_original": "calificación de 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0800",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa Curricular de Cine y Televisión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0799",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0798",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de la Maestría en Políticas Públicas de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Políticas Públicas",
+              "texto_original": "la Maestría en Políticas Públicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0797",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ciencias Agrarias",
+              "texto_original": "la Maestría en Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0796",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado de la Sede Bogotá, de tercer (3) semestre en adelante y con disponibilidad de tiempo para una misma jornada durante toda la semana, incluidos algunos fines de semana según programación. Horarios requeridos: 08:00 a 12:00 horas (4 estudiantes) o 13:00 a 17:00 horas (4 estudiantes). Preferiblemente estudiantes de la Facultad de Ciencias Humanas o Facultad de Derecho de la Sede Bogotá, con habilidades para la comprensión y análisis textual, excelente ortografía y redacción de textos y conocimientos en gestión de comunicaciones por correo electrónico, con habilidades en comunicación verbal y escrita y atención al usuario de manera presencial, telefónica y virtual.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de tercer (3) semestre en adelante",
+              "texto_original": "de tercer (3) semestre en adelante"
+            },
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de tiempo para una misma jornada durante toda la semana",
+              "texto_original": "disponibilidad de tiempo para una misma jornada durante toda la semana"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Horarios requeridos: 08:00 a 12:00 horas (4 estudiantes) o 13:00 a 17:00 horas (4 estudiantes)",
+              "texto_original": "Horarios requeridos: 08:00 a 12:00 horas (4 estudiantes) o 13:00 a 17:00 horas (4 estudiantes)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Preferiblemente estudiantes de la Facultad de Ciencias Humanas o Facultad de Derecho",
+              "texto_original": "Preferiblemente estudiantes de la Facultad de Ciencias Humanas o Facultad de Derecho"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades para la comprensión y análisis textual",
+              "texto_original": "con habilidades para la comprensión y análisis textual"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "excelente ortografía y redacción de textos",
+              "texto_original": "excelente ortografía y redacción de textos"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos en gestión de comunicaciones por correo electrónico",
+              "texto_original": "conocimientos en gestión de comunicaciones por correo electrónico"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades en comunicación verbal y escrita y atención al usuario de manera presencial, telefónica y virtual",
+              "texto_original": "con habilidades en comunicación verbal y escrita y atención al usuario de manera presencial, telefónica y virtual"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0795",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en Ciencia Política con un mínimo del 77% de avance.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un mínimo del 77% de avance",
+              "texto_original": "con un mínimo del 77% de avance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0794",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de pregrado en Derecho, con segundo plan de estudios aprobado en Economía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "segundo plan de estudios aprobado en Economía",
+              "texto_original": "con segundo plan de estudios aprobado en Economía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0793",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Doctorado en Salud Pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Salud Pública",
+              "texto_original": "Doctorado en Salud Pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0792",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Maestría en Hábitat con porcentaje de avance igual o superior al 50% (HABILITANTE)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Hábitat",
+              "texto_original": "la Maestría en Hábitat"
+            },
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance igual o superior al 50%",
+              "texto_original": "con porcentaje de avance igual o superior al 50%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "HABILITANTE",
+              "texto_original": "(HABILITANTE)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0791",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la Carrera Nutrición y Dietética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0790",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Derecho con avance mínimo del 88%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "avance mínimo del 88%",
+              "texto_original": "con avance mínimo del 88%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0789",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de las carreras de Geografía (Facultad de Ciencias Humanas) y/o de Geología (Facultad de Ciencias) con más del 75% de avance en el Plan de Estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Ciencias"
+          ],
+          "carreras": [
+            "Geografía",
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 75% de avance en el Plan de Estudios",
+              "texto_original": "con más del 75% de avance en el Plan de Estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0788",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de \"Ingeniería mecatrónica” o “Ingeniería electrónica”.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0787",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0786",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0785",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0784",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante ACTIVO del posgrado en Maestría en Epidemiología Clínica de la Facultad de Medicina de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Medicina"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Epidemiología Clínica",
+              "texto_original": "Maestría en Epidemiología Clínica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0783",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0782",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser un estudiante activo del programa de economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0781",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) del pregrado en Farmacia de Ciencias de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0780",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "*Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas. *Promedio académico igual o superior a 3.0. *Haber cursado al menos una cátedra relacionada con el tema de género. *Estudiantes con por lo menos 8 semestres aprobados. *Con conocimiento de plataformas de actualización de información de la Universidad Nacional de Colombia *Capacidad de trabajo autónomo, organizada y cumplida con buena redacción.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Promedio académico igual o superior a 3.0",
+              "texto_original": "Promedio académico igual o superior a 3.0"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado al menos una cátedra relacionada con el tema de género",
+              "texto_original": "Haber cursado al menos una cátedra relacionada con el tema de género"
+            },
+            {
+              "tipo": "avance",
+              "valor": "por lo menos 8 semestres aprobados",
+              "texto_original": "Estudiantes con por lo menos 8 semestres aprobados"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimiento de plataformas de actualización de información de la Universidad Nacional de Colombia",
+              "texto_original": "Con conocimiento de plataformas de actualización de información de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Capacidad de trabajo autónomo, organizada y cumplida con buena redacción",
+              "texto_original": "Capacidad de trabajo autónomo, organizada y cumplida con buena redacción"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0779",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ciencias humanas o ciencias de la salud (lingüística, psicología, fonoaudiología)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística",
+            "Psicología",
+            "Fonoaudiología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ciencias humanas o ciencias de la salud",
+              "texto_original": "ciencias humanas o ciencias de la salud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0778",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas. - Promedio académico igual o superior a 3.0. - Haber cursado al menos una cátedra relacionada con el tema de género. - Estudiante con por lo menos 4 semestres aprobado - Contar con disponibilidad para apoyar eventos académicos realizados por la Escuela de Estudios de Género. - Contar con disponibilidad de tiempo para instalar y desinstalar equipos para las clases de la Escuela de Estudios de Género de acuerdo a la siguiente programación: L: 2a5PM y 5a8PM, M: 9a12m, 2a5PM y 5a8PM W: 9a12m, 2a5PM y 5a8PM J: 2a5PM y 5a8PM V: 9a12m",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Promedio académico igual o superior a 3.0",
+              "texto_original": "Promedio académico igual o superior a 3.0"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado al menos una cátedra relacionada con el tema de género",
+              "texto_original": "Haber cursado al menos una cátedra relacionada con el tema de género"
+            },
+            {
+              "tipo": "avance",
+              "valor": "por lo menos 4 semestres aprobado",
+              "texto_original": "Estudiante con por lo menos 4 semestres aprobado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad para apoyar eventos académicos realizados por la Escuela de Estudios de Género",
+              "texto_original": "Contar con disponibilidad para apoyar eventos académicos realizados por la Escuela de Estudios de Género"
+            },
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de tiempo para instalar y desinstalar equipos para las clases de la Escuela de Estudios de Género",
+              "texto_original": "Contar con disponibilidad de tiempo para instalar y desinstalar equipos para las clases de la Escuela de Estudios de Género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0777",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de los posgrados en estudios de género",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrados en estudios de género",
+              "texto_original": "los posgrados en estudios de género"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
