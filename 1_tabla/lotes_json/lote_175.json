@@ -1,0 +1,520 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0601",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0600",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0599",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Escuela de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Escuela de Cine y Televisión",
+              "texto_original": "Escuela de Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0598",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Escuela de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Escuela de Cine y Televisión",
+              "texto_original": "Escuela de Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0597",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Avance de carrera igual o superior al 25%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "Avance de carrera igual o superior al 25%",
+              "texto_original": "Avance de carrera igual o superior al 25%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0596",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la maestría de ingeniería eléctrica de la sede Bogotá de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría de ingeniería eléctrica",
+              "texto_original": "la maestría de ingeniería eléctrica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0595",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Estudios del Caribe en la sede Caribe.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Caribe"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Estudios del Caribe",
+              "texto_original": "Estudiante de Maestría en Estudios del Caribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0594",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0593",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0592",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0591",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado en ingeniería agronomíca o carreras afines con un avance del 80% del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ingeniería agronomíca",
+              "texto_original": "ingeniería agronomíca"
+            },
+            {
+              "tipo": "otro",
+              "valor": "carreras afines",
+              "texto_original": "carreras afines"
+            },
+            {
+              "tipo": "avance",
+              "valor": "un avance del 80% del plan de estudios",
+              "texto_original": "con un avance del 80% del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0590",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0589",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de la Facultad de Ciencias Humanas del programa de Trabajo Social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0588",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado de la Universidad Nacional de Colombia, en áreas de la salud con un porcentaje de avance del 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "áreas de la salud",
+              "texto_original": "en áreas de la salud"
+            },
+            {
+              "tipo": "avance",
+              "valor": "un porcentaje de avance del 70%",
+              "texto_original": "con un porcentaje de avance del 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0587",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Ingeniería",
+              "texto_original": "la Facultad de Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0586",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de Contaduría Pública de la Facultad de Ciencias Económicas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0585",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en ingeniería–Geotecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en ingeniería–Geotecnia",
+              "texto_original": "Maestría en ingeniería–Geotecnia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0584",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Derecho de la Universidad Nacional de Colombia. Contar con excelente redacción para el desempeño de las actividades. Ser un estudiante analítico, crítico, propositivo, puntual y comprometido, con habilidades para comprender nuevos aprendizajes. Tener la calidad de estudiante de la Universidad Nacional de Colombia. Contar con disponibilidad de tiempo para el desarrollo de las actividades.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Derecho",
+              "texto_original": "la Facultad de Derecho"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "excelente redacción para el desempeño de las actividades",
+              "texto_original": "Contar con excelente redacción para el desempeño de las actividades"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "estudiante analítico, crítico, propositivo, puntual y comprometido, con habilidades para comprender nuevos aprendizajes",
+              "texto_original": "Ser un estudiante analítico, crítico, propositivo, puntual y comprometido, con habilidades para comprender nuevos aprendizajes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de la Universidad Nacional de Colombia",
+              "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de tiempo para el desarrollo de las actividades",
+              "texto_original": "disponibilidad de tiempo para el desarrollo de las actividades"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0583",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de pregrado en Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0582",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Doctorado en Ingeniería Eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Ingeniería Eléctrica",
+              "texto_original": "Doctorado en Ingeniería Eléctrica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0581",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN INGENIERÍA QUÍMICA DE 8º SEMESTRE EN ADELANTE.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "DE 8º SEMESTRE EN ADELANTE",
+              "texto_original": "DE 8º SEMESTRE EN ADELANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0580",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN INGENIERÍA DE SISTEMAS DE 8º SEMESTRE EN ADELANTE.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "DE 8º SEMESTRE EN ADELANTE",
+              "texto_original": "DE 8º SEMESTRE EN ADELANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0579",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de alguno de los programas de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "alguno de los programas de posgrado",
+              "texto_original": "alguno de los programas de posgrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0578",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener conocimientos sobre política, especialmente sobre democracia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos sobre política, especialmente sobre democracia",
+              "texto_original": "Tener conocimientos sobre política, especialmente sobre democracia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0577",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "iEstudiante de pregrado del programa de Ingeniería industrial, contaduría o administración de empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial",
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "contaduría",
+              "texto_original": "contaduría"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
