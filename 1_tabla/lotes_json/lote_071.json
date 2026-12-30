@@ -1,0 +1,508 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0700",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería en sistemas o afín al desarrollo de software",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ingeniería en sistemas o afín al desarrollo de software",
+              "texto_original": "ingeniería en sistemas o afín al desarrollo de software"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0699",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado con matrícula activa para el período 2026-1S. En áreas de Administración, Economía, Contaduría, Ingeniería o afines.",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con matrícula activa para el período 2026-1S",
+              "texto_original": "con matrícula activa para el período 2026-1S"
+            },
+            {
+              "tipo": "otro",
+              "valor": "En áreas de Administración, Economía, Contaduría, Ingeniería o afines",
+              "texto_original": "En áreas de Administración, Economía, Contaduría, Ingeniería o afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0698",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Biólogo, estudiante de maestría en ciencias, biología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Biólogo",
+              "texto_original": "Biólogo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "maestría en ciencias, biología",
+              "texto_original": "estudiante de maestría en ciencias, biología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0697",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0696",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Doctorado en Arte y Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Arte y Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0695",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0694",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0693",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas y computación de la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0692",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de Ingeniería agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agrícola"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0691",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Filosofía de la Universidad Nacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filosofía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0690",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante que esté cursando Arquitectura, que haya aprobado el énfasis de proyecto arquitectónico II.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya aprobado el énfasis de proyecto arquitectónico II",
+              "texto_original": "que haya aprobado el énfasis de proyecto arquitectónico II"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0689",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado Ingeniería Agronómica o Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica",
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0688",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado en historia de la Universidad Nacional de Colombia, Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0687",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Administración.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Administración"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0686",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Administración de Empresas que hayan aprobado las asignaturas Gestión de Operaciones I o Logística y Cadena de Abastecimiento o estudiante de Economía que haya cursado la materia de Econometría II, o estudiante de Ingeniería Industrial que haya cursado y aprobado el Taller de Innovación y Creatividad",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Economía",
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que hayan aprobado las asignaturas Gestión de Operaciones I o Logística y Cadena de Abastecimiento",
+              "texto_original": "que hayan aprobado las asignaturas Gestión de Operaciones I o Logística y Cadena de Abastecimiento"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado la materia de Econometría II",
+              "texto_original": "que haya cursado la materia de Econometría II"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado y aprobado el Taller de Innovación y Creatividad",
+              "texto_original": "que haya cursado y aprobado el Taller de Innovación y Creatividad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0685",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0684",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0683",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Egresado del programa de Economía, que actualmente esté cursando la Maestría en Medio Ambiente y Desarrollo en el IDEA sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Egresado",
+              "texto_original": "Egresado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que actualmente esté cursando la Maestría en Medio Ambiente y Desarrollo en el IDEA sede Bogotá",
+              "texto_original": "que actualmente esté cursando la Maestría en Medio Ambiente y Desarrollo en el IDEA sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0682",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Economía de la sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0681",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser un estudiante activo del programa de Contaduría Pública.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0680",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Ser estudiante de pregrado de Administración de Empresas de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0679",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiantes de pregrado de cualquier carrera, con avance superior al 50%, beneficiarios de los Programas Ser Pilo Paga o Generación E.",
+          "abierto_a_todos": "cualquier carrera",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 50%",
+              "texto_original": "con avance superior al 50%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "beneficiarios de los Programas Ser Pilo Paga o Generación E",
+              "texto_original": "beneficiarios de los Programas Ser Pilo Paga o Generación E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0678",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Administración de Empresas de la sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0677",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de último semestre de Ingeniería Agronómica, con un avance mínimo del 93% y totalidad de materias cursadas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "último semestre",
+              "texto_original": "de último semestre"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 93%",
+              "texto_original": "con un avance mínimo del 93%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "totalidad de materias cursadas",
+              "texto_original": "totalidad de materias cursadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0676",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de mínimo 62% de avance en un pregrado de la Facultad de Ciencias Humanas que no estén haciendo doble titulación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo 62%",
+              "texto_original": "de mínimo 62% de avance"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que no estén haciendo doble titulación",
+              "texto_original": "que no estén haciendo doble titulación"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
