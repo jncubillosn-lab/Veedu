@@ -1,0 +1,479 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2686",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de Ciencias de la Computación de la sede Bogotá. Tener aprobado mínimo el 50% del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "Tener aprobado mínimo el 50% del plan de estudios",
+              "texto_original": "Tener aprobado mínimo el 50% del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2685",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de Matemáticas o de Ciencias de la Computación de la sede Bogotá. Tener mínimo el 50% de avance en plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas",
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "Tener mínimo el 50% de avance en plan de estudios",
+              "texto_original": "Tener mínimo el 50% de avance en plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2684",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante activo de pregrado en Derecho de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2683",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Especialización en Fotografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Especialización en Fotografía",
+              "texto_original": "Especialización en Fotografía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2682",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Diseño Gráfico o Artes Plásticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2681",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante de Lingüística.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Lingüística",
+              "texto_original": "Lingüística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2680",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en Ingeniería Sanitaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en Ingeniería Sanitaria",
+              "texto_original": "Profesional en Ingeniería Sanitaria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2679",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de Administración de Empresas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2678",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Nutrición y Dietética perteneciente al PEAMA que haya cursado y aprobado mínimo el 40% y máximo el 50% de las asignaturas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "PEAMA",
+              "texto_original": "PEAMA"
+            },
+            {
+              "tipo": "avance",
+              "valor": "que haya cursado y aprobado mínimo el 40% y máximo el 50% de las asignaturas",
+              "texto_original": "que haya cursado y aprobado mínimo el 40% y máximo el 50% de las asignaturas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2677",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado 6ta matrícula con máximo 15 créditos inscritos de pregrado de un pregrado en la Facultad de Ciencias Humanas o Facultad de Artes de la Universidad Nacional de Colombia Conocimientos básicos en programas de edición y diseño: Capcut y Canva PRO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "Haber cursado 6ta matrícula con máximo 15 créditos inscritos de pregrado",
+              "texto_original": "Haber cursado 6ta matrícula con máximo 15 créditos inscritos de pregrado"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Conocimientos básicos en programas de edición y diseño: Capcut y Canva PRO",
+              "texto_original": "Conocimientos básicos en programas de edición y diseño: Capcut y Canva PRO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2676",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Trabajo Social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2675",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Trabajo Social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2674",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2673",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2672",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2671",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2670",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2669",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2668",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2667",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia, P.A.P.A superior a 3.5",
+          "abierto_a_todos": "Tener la calidad de estudiante de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A superior a 3.5",
+              "texto_original": "P.A.P.A superior a 3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2666",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Arquitectura, estar cursando o haber cursado el Énfasis en Investigación y Proyecto Patrimonial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Énfasis en Investigación y Proyecto Patrimonial",
+              "texto_original": "Énfasis en Investigación y Proyecto Patrimonial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2665",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo/a de pregrado",
+              "texto_original": "Estudiante activo/a de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2664",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2663",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Tener calidad de estudiante de pregrado de la Facultad de Ciencias Humanas de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener calidad de estudiante de pregrado",
+              "texto_original": "Tener calidad de estudiante de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2662",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa de pregrado de la Sede Bogotá.",
+          "abierto_a_todos": "Estudiantes de cualquier programa de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
