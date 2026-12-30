@@ -1,0 +1,502 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0125",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Ingeniería Química de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0124",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Lingüística o un área relacionada con el lenguaje",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "o un área relacionada con el lenguaje",
+              "texto_original": "o un área relacionada con el lenguaje"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0123",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería de Sistemas y Computación de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0122",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Posgrados de Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Posgrados de Psicología",
+              "texto_original": "Posgrados de Psicología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0121",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Lingüística o un área relacionada con el lenguaje",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "o un área relacionada con el lenguaje",
+              "texto_original": "o un área relacionada con el lenguaje"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0120",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura Introducción a la cultura coreana con una calificación de 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura Introducción a la cultura coreana",
+              "texto_original": "Haber cursado y aprobado la asignatura Introducción a la cultura coreana"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con una calificación de 4.0",
+              "texto_original": "con una calificación de 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0119",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Medicina Veterinaria o Diseño Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0118",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura Turco I y II con una calificación de 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura Turco I y II",
+              "texto_original": "Haber cursado y aprobado la asignatura Turco I y II"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con una calificación de 4.0",
+              "texto_original": "con una calificación de 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0117",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura Turco I y II con una calificación de 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura Turco I y II",
+              "texto_original": "Haber cursado y aprobado la asignatura Turco I y II"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con una calificación de 4.0",
+              "texto_original": "con una calificación de 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0116",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0115",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0114",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura Lengua húngara I con una calificación de 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura Lengua húngara I",
+              "texto_original": "Haber cursado y aprobado la asignatura Lengua húngara I"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con una calificación de 4.0",
+              "texto_original": "con una calificación de 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0113",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de alguno de los programas curriculares de la Facultad de Ciencias Económicas con un P.A.P.A. igual o superior a 4.0 y que tenga un avance mínimo del 40% en el plan de estudios.",
+          "abierto_a_todos": "Estudiante de alguno de los programas curriculares de la Facultad de Ciencias Económicas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. igual o superior a 4.0",
+              "texto_original": "con un P.A.P.A. igual o superior a 4.0"
+            },
+            {
+              "tipo": "avance",
+              "valor": "avance mínimo del 40%",
+              "texto_original": "que tenga un avance mínimo del 40% en el plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0112",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura Lengua húngara con una calificación de 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura Lengua húngara",
+              "texto_original": "Haber cursado y aprobado la asignatura Lengua húngara"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con una calificación de 4.0",
+              "texto_original": "con una calificación de 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0111",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura Lengua coreana I y II con una calificación de 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura Lengua coreana I y II",
+              "texto_original": "Haber cursado y aprobado la asignatura Lengua coreana I y II"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con una calificación de 4.0",
+              "texto_original": "con una calificación de 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0110",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0109",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0108",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la maestría en ciencias farmacología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en ciencias farmacología",
+              "texto_original": "maestría en ciencias farmacología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0107",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Farmacia, con avance de carrera de mínimo 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de mínimo 70%",
+              "texto_original": "con avance de carrera de mínimo 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0106",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la facultad de Artes de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0105",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante activo de los posgrados en estudios de género",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrados en estudios de género",
+              "texto_original": "posgrados en estudios de género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0104",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Diseño de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Diseño"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0103",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de ingeniería mecánica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0102",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes",
+          "abierto_a_todos": "Estudiante de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0101",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Música Instrumental",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Música Instrumental"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
