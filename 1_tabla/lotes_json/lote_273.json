@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0848",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de sistemas e informática y afines, que haya cursado mínimo 8 matrículas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de sistemas e informática y afines, que haya cursado mínimo 8 matrículas.",
+              "texto_original": "Estudiante de Ingeniería de sistemas e informática y afines, que haya cursado mínimo 8 matrículas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0847",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Civil.",
+              "texto_original": "Estudiante de pregrado de Ingeniería Civil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0846",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la maestría en ingeniería - Geotecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la maestría en ingeniería - Geotecnia",
+              "texto_original": "Estudiante de posgrado de la maestría en ingeniería - Geotecnia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0845",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Español y Filología Clásica con mínimo el 90% de avance en su plan de estudios, o que esté cursando doble titulación con algún programa curricular de la Facultad de Ciencias Humanas, que tenga experiencia en acompañamiento académico y/o programas de formación pedagógico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular de Español y Filología Clásica con mínimo el 90% de avance en su plan de estudios, o que esté cursando doble titulación con algún programa curricular de la Facultad de Ciencias Humanas, que tenga experiencia en acompañamiento académico y/o programas de formación pedagógico",
+              "texto_original": "Estudiante del programa curricular de Español y Filología Clásica con mínimo el 90% de avance en su plan de estudios, o que esté cursando doble titulación con algún programa curricular de la Facultad de Ciencias Humanas, que tenga experiencia en acompañamiento académico y/o programas de formación pedagógico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0844",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener conocimientos en la asignatura Auditoría Financiera I",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener conocimientos en la asignatura Auditoría Financiera I",
+              "texto_original": "Tener conocimientos en la asignatura Auditoría Financiera I"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0843",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener conocimientos en la asignatura Auditoría Financiera I",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener conocimientos en la asignatura Auditoría Financiera I",
+              "texto_original": "Tener conocimientos en la asignatura Auditoría Financiera I"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0842",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener conocimientos en la asignatura Finanzas Avanzadas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener conocimientos en la asignatura Finanzas Avanzadas",
+              "texto_original": "Tener conocimientos en la asignatura Finanzas Avanzadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0841",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Antropología",
+              "texto_original": "Estudiante de Antropología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0840",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la carrera de Diseño Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado de la carrera de Diseño Industrial.",
+              "texto_original": "Ser estudiante de pregrado de la carrera de Diseño Industrial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0839",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la carrera de Diseño Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado de la carrera de Diseño Industrial.",
+              "texto_original": "Ser estudiante de pregrado de la carrera de Diseño Industrial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0838",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Trabajo Social o Antropología o Sociología o Historia o Psicología o Derecho o Ciencia Política. Estudiante de cualquier posgrado de la Facultad de Ciencias Humanas o de la Facultad de Derecho, Ciencias Sociales y Políticas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Pregrado en Trabajo Social o Antropología o Sociología o Historia o Psicología o Derecho o Ciencia Política. Estudiante de cualquier posgrado de la Facultad de Ciencias Humanas o de la Facultad de Derecho, Ciencias Sociales y Políticas.",
+              "texto_original": "Pregrado en Trabajo Social o Antropología o Sociología o Historia o Psicología o Derecho o Ciencia Política. Estudiante de cualquier posgrado de la Facultad de Ciencias Humanas o de la Facultad de Derecho, Ciencias Sociales y Políticas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0837",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Diseño Gráfico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Diseño Gráfico.",
+              "texto_original": "Estudiante de pregrado de Diseño Gráfico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0836",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Mecánica o Ingeniería Mecatrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Mecánica o Ingeniería Mecatrónica.",
+              "texto_original": "Estudiante de Ingeniería Mecánica o Ingeniería Mecatrónica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0835",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de áreas de la salud con experiencia en atención de urgencias o primeros auxilios en eventos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de áreas de la salud con experiencia en atención de urgencias o primeros auxilios en eventos.",
+              "texto_original": "Estudiantes de áreas de la salud con experiencia en atención de urgencias o primeros auxilios en eventos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0834",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Civil.",
+              "texto_original": "Estudiante de Ingeniería Civil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0833",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Mecatrónica",
+              "texto_original": "Estudiante de Ingeniería Mecatrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0832",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería química o ingeniería electrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de ingeniería química o ingeniería electrónica.",
+              "texto_original": "Estudiante de pregrado de ingeniería química o ingeniería electrónica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0831",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Automatización Industrial con formación en Ingeniería Mecatrónica o Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Maestría en Automatización Industrial con formación en Ingeniería Mecatrónica o Ingeniería Mecánica",
+              "texto_original": "Estudiante de la Maestría en Automatización Industrial con formación en Ingeniería Mecatrónica o Ingeniería Mecánica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0830",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería eléctrica o electrónica",
+              "texto_original": "Ingeniería eléctrica o electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0829",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Matemáticas, Estadística, Física, Ciencias de la Computación, Farmacia, Química o Biología; partir de sexto (6) semestre en adelante, con experiencia general como estudiante auxiliar mayor a tres (3) meses y experiencia específica como estudiante auxiliar en las áreas de Educación Continua y Permanente de mínimo dos (2) meses. con P.A.P.A. 3.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Matemáticas, Estadística, Física, Ciencias de la Computación, Farmacia, Química o Biología; partir de sexto (6) semestre en adelante, con experiencia general como estudiante auxiliar mayor a tres (3) meses y experiencia específica como estudiante auxiliar en las áreas de Educación Continua y Permanente de mínimo dos (2) meses. con P.A.P.A. 3.0",
+              "texto_original": "Estudiante de pregrado en Matemáticas, Estadística, Física, Ciencias de la Computación, Farmacia, Química o Biología; partir de sexto (6) semestre en adelante, con experiencia general como estudiante auxiliar mayor a tres (3) meses y experiencia específica como estudiante auxiliar en las áreas de Educación Continua y Permanente de mínimo dos (2) meses. con P.A.P.A. 3.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0828",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la facultad de Artes, que haya avanzando con más del 55% de su plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la facultad de Artes, que haya avanzando con más del 55% de su plan de estudios",
+              "texto_original": "Estudiante de pregrado de la facultad de Artes, que haya avanzando con más del 55% de su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0827",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 1o: 1 (UNO) estudiante del programa curricular de Matemáticas, Física, Ciencias de la Computación o cualquier programa de la Facultad de Ingeniería; con mínimo el 50% de avance en su plan de estudios, que hayan cursado y aprobado satisfactoriamente las asignaturas a apoyar, Cálculo Diferencial, Cálculo Integral y Álgebra Lineal. Perfil 2o: 2 (DOS) estudiantes de los programas curriculares de Química, Farmacia o Ingeniería Química; con mínimo el 50% de avance en su plan de estudios, que hayan cursado y aprobado satisfactoriamente las asignaturas a apoyar, Fundamentos de Química, Química Básica, Principios de Química, Principios de análisis químico, Química Orgánica y sus respectivos laboratorios. Perfil 3o: 1 (UNO) estudiante del programa curricular de Física; con mínimo el 50% de avance en su plan de estudios, que hayan cursado y aprobado satisfactoriamente las asignaturas a apoyar Mecánica Newtoniana, Electricidad y Magnetismo, y Oscilaciones y Ondas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Perfil 1o: 1 (UNO) estudiante del programa curricular de Matemáticas, Física, Ciencias de la Computación o cualquier programa de la Facultad de Ingeniería; con mínimo el 50% de avance en su plan de estudios, que hayan cursado y aprobado satisfactoriamente las asignaturas a apoyar, Cálculo Diferencial, Cálculo Integral y Álgebra Lineal. Perfil 2o: 2 (DOS) estudiantes de los programas curriculares de Química, Farmacia o Ingeniería Química; con mínimo el 50% de avance en su plan de estudios, que hayan cursado y aprobado satisfactoriamente las asignaturas a apoyar, Fundamentos de Química, Química Básica, Principios de Química, Principios de análisis químico, Química Orgánica y sus respectivos laboratorios. Perfil 3o: 1 (UNO) estudiante del programa curricular de Física; con mínimo el 50% de avance en su plan de estudios, que hayan cursado y aprobado satisfactoriamente las asignaturas a apoyar Mecánica Newtoniana, Electricidad y Magnetismo, y Oscilaciones y Ondas.",
+              "texto_original": "Perfil 1o: 1 (UNO) estudiante del programa curricular de Matemáticas, Física, Ciencias de la Computación o cualquier programa de la Facultad de Ingeniería; con mínimo el 50% de avance en su plan de estudios, que hayan cursado y aprobado satisfactoriamente las asignaturas a apoyar, Cálculo Diferencial, Cálculo Integral y Álgebra Lineal. Perfil 2o: 2 (DOS) estudiantes de los programas curriculares de Química, Farmacia o Ingeniería Química; con mínimo el 50% de avance en su plan de estudios, que hayan cursado y aprobado satisfactoriamente las asignaturas a apoyar, Fundamentos de Química, Química Básica, Principios de Química, Principios de análisis químico, Química Orgánica y sus respectivos laboratorios. Perfil 3o: 1 (UNO) estudiante del programa curricular de Física; con mínimo el 50% de avance en su plan de estudios, que hayan cursado y aprobado satisfactoriamente las asignaturas a apoyar Mecánica Newtoniana, Electricidad y Magnetismo, y Oscilaciones y Ondas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0826",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado con mínimo el 50% de avance en el programa de Ingeniería de Sistemas y Computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado con mínimo el 50% de avance en el programa de Ingeniería de Sistemas y Computación.",
+              "texto_original": "Estudiantes de pregrado con mínimo el 50% de avance en el programa de Ingeniería de Sistemas y Computación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0825",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Ingeniería Civil o Ingeniería Agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de Ingeniería Civil o Ingeniería Agrícola",
+              "texto_original": "Estudiante del programa de Ingeniería Civil o Ingeniería Agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0824",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrado de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de Posgrado de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
