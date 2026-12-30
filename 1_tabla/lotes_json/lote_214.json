@@ -1,0 +1,531 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2335",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "● Estudiantes con conocimientos o experiencia comprobable en estadística y análisis de datos cuantitativos, así como también habilidades de organización.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes con conocimientos o experiencia comprobable en estadística y análisis de datos cuantitativos",
+              "texto_original": "Estudiantes con conocimientos o experiencia comprobable en estadística y análisis de datos cuantitativos"
+            },
+            {
+              "tipo": "otro",
+              "valor": "así como también habilidades de organización",
+              "texto_original": "así como también habilidades de organización"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2334",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Derecho y Ciencias políticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la Facultad de Derecho y Ciencias políticas",
+              "texto_original": "Estudiante de posgrado de la Facultad de Derecho y Ciencias políticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2333",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas de Admisión PAES o PEAMA.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo/a de pregrado",
+              "texto_original": "Estudiante activo/a de pregrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de Admisión PAES o PEAMA",
+              "texto_original": "de Admisión PAES o PEAMA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2332",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas (1 de Estudios Literarios, 1 de Filología e Idiomas: Alemán, 1 de Filología e Idiomas: Francés, 1 de Filología e Idiomas: Inglés, 1 de Español y Filología Clásica, 1 de Psicología, 1 de Geografía, 1 de Filosofía, 1 de Historia, 1 de Lingüística, 1 de Sociología, 1 de Antropología, 1 de Trabajo Social).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la",
+              "texto_original": "Estudiante de pregrado de la"
+            },
+            {
+              "tipo": "otro",
+              "valor": "(1 de Estudios Literarios, 1 de Filología e Idiomas: Alemán, 1 de Filología e Idiomas: Francés, 1 de Filología e Idiomas: Inglés, 1 de Español y Filología Clásica, 1 de Psicología, 1 de Geografía, 1 de Filosofía, 1 de Historia, 1 de Lingüística, 1 de Sociología, 1 de Antropología, 1 de Trabajo Social)",
+              "texto_original": "(1 de Estudios Literarios, 1 de Filología e Idiomas: Alemán, 1 de Filología e Idiomas: Francés, 1 de Filología e Idiomas: Inglés, 1 de Español y Filología Clásica, 1 de Psicología, 1 de Geografía, 1 de Filosofía, 1 de Historia, 1 de Lingüística, 1 de Sociología, 1 de Antropología, 1 de Trabajo Social)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2331",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2330",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería electrónica con porcentaje de avance mínimo de 70%,",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con porcentaje de avance mínimo de 70%",
+              "texto_original": "con porcentaje de avance mínimo de 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2329",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Medicina Veterinaria o de Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria",
+            "Zootecnia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o de",
+              "texto_original": "o de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2328",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado o posgrado de cualquier Facultad de la Sede.",
+          "abierto_a_todos": "Estudiante de pregrado o posgrado de cualquier Facultad de la Sede",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2327",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier Facultad de la Sede.",
+          "abierto_a_todos": "Estudiante de pregrado de cualquier Facultad de la Sede",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2326",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Carta de motivación para vincularse al Semillero de Investigación en Entomología FCAB en el marco de insectos asociados a chontaduro en Lloró, Chocó",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Carta de motivación para vincularse al Semillero de Investigación en Entomología FCAB en el marco de insectos asociados a chontaduro en Lloró, Chocó",
+              "texto_original": "Carta de motivación para vincularse al Semillero de Investigación en Entomología FCAB en el marco de insectos asociados a chontaduro en Lloró, Chocó"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2325",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado o posgrado de cualquier Facultad de la Sede.",
+          "abierto_a_todos": "Estudiante de pregrado o posgrado de cualquier Facultad de la Sede",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2324",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ÁREA DE FORMACIÓN: DOCTORADO EN ESTUDIOS AMBIENTALES O PROGRAMA DE MAESTRIA EN MEDIO AMBIENTE Y DESARROLLO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ÁREA DE FORMACIÓN: DOCTORADO EN ESTUDIOS AMBIENTALES O PROGRAMA DE MAESTRIA EN MEDIO AMBIENTE Y DESARROLLO",
+              "texto_original": "ÁREA DE FORMACIÓN: DOCTORADO EN ESTUDIOS AMBIENTALES O PROGRAMA DE MAESTRIA EN MEDIO AMBIENTE Y DESARROLLO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2323",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de ciencia política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado de ciencia política",
+              "texto_original": "Estudiantes de pregrado de ciencia política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2322",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ciencia política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de ciencia política",
+              "texto_original": "Estudiante de pregrado de ciencia política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2321",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de ciencias políticas o filosofía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado de ciencias políticas o filosofía",
+              "texto_original": "Estudiantes de pregrado de ciencias políticas o filosofía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2320",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de ciencias políticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado de ciencias políticas",
+              "texto_original": "Estudiantes de pregrado de ciencias políticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2319",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Comunicación y Medios o Maestría en Estudios Sociales de la Ciencia o Maestría en Estudios Culturales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Comunicación y Medios o Maestría en Estudios Sociales de la Ciencia o Maestría en Estudios Culturales",
+              "texto_original": "Estudiante de Maestría en Comunicación y Medios o Maestría en Estudios Sociales de la Ciencia o Maestría en Estudios Culturales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2318",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Doctorado en Ingeniería Civil",
+              "texto_original": "Estudiante de Doctorado en Ingeniería Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2317",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de",
+              "texto_original": "Estudiante de la carrera de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2316",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Diseño gráfico, Cine y Televisión, Artes Plásticas o a fines.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Cine y Televisión",
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "o a fines",
+              "texto_original": "o a fines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2315",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la",
+              "texto_original": "Estudiante de la"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2314",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la",
+              "texto_original": "Estudiante de la"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2313",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Diseño gráfico, Diseño Industrial, Artes plásticas, Arquitectura o Cine y Televisión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial",
+            "Artes Plásticas",
+            "Arquitectura",
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2312",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado en Filología, Lingüística y/o Estudios Literarios de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante pregrado en Filología, Lingüística y/o Estudios Literarios",
+              "texto_original": "Estudiante pregrado en Filología, Lingüística y/o Estudios Literarios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2311",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "2 Estudiantes del Programa de Medicina Veterinaria, con 65% de avance 2 Estudiantes del Programa de Zootecnia, con 65% de avance",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria",
+            "Zootecnia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "2 Estudiantes del Programa de",
+              "texto_original": "2 Estudiantes del Programa de"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con 65% de avance",
+              "texto_original": "con 65% de avance"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
