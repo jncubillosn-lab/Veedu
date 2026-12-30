@@ -1,0 +1,545 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0451",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado en geografía de la Sede Bogotá o la Sede de la Paz",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Sede de la Paz",
+              "texto_original": "la Sede de la Paz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0450",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Educación Artística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Educación Artística",
+              "texto_original": "Maestría en Educación Artística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0449",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado el equivalente a 50 créditos del programa académico de Estudios Literarios para estudiantes de pregrado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "equivalente a 50 créditos del programa académico de Estudios Literarios",
+              "texto_original": "el equivalente a 50 créditos del programa académico de Estudios Literarios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0448",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Geografía con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de tiempo",
+              "texto_original": "con disponibilidad de tiempo"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación",
+              "texto_original": "deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0447",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0446",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería electrónica o industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica",
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0445",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0444",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de administración de empresas o contaduría pública.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0443",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en administración con pregrado en diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrado en administración",
+              "texto_original": "Estudiante de posgrado en administración"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0442",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0441",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0440",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en cine y televisión o diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión",
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0439",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante de pregrado de cualquier facultad.",
+          "abierto_a_todos": "Estudiante de pregrado de cualquier facultad",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0438",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de últimos semestres de ingeniería de sistemas con conocimientos en: • Bases de Datos: SQL • Infraestructura Básica: Manejo de entornos Linux, Docker y Git • Desarrollo Web: JavaScript (React o Vue), Bootstrap, integración de APIs REST • Servidor Web: Nginx, CloudFront • Principios de DevOps: Despliegue básico en AWS o servidores locales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de sistemas",
+              "texto_original": "Estudiante de últimos semestres de ingeniería de sistemas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "últimos semestres",
+              "texto_original": "de últimos semestres"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Bases de Datos: SQL",
+              "texto_original": "Bases de Datos: SQL"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Infraestructura Básica: Manejo de entornos Linux, Docker y Git",
+              "texto_original": "Infraestructura Básica: Manejo de entornos Linux, Docker y Git"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Desarrollo Web: JavaScript (React o Vue), Bootstrap, integración de APIs REST",
+              "texto_original": "Desarrollo Web: JavaScript (React o Vue), Bootstrap, integración de APIs REST"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Servidor Web: Nginx, CloudFront",
+              "texto_original": "Servidor Web: Nginx, CloudFront"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Principios de DevOps: Despliegue básico en AWS o servidores locales",
+              "texto_original": "Principios de DevOps: Despliegue básico en AWS o servidores locales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0437",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de últimos semestres de Ingeniería de sistemas con conocimientos en Joomla y/o Wordpress, JavaScript, Jquery, Docker, Linux, nociones en AWS, vue, Bootstrap (HTML - CSS).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de sistemas",
+              "texto_original": "Estudiante de últimos semestres de Ingeniería de sistemas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "últimos semestres",
+              "texto_original": "de últimos semestres"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos en Joomla y/o Wordpress, JavaScript, Jquery, Docker, Linux, nociones en AWS, vue, Bootstrap (HTML - CSS)",
+              "texto_original": "con conocimientos en Joomla y/o Wordpress, JavaScript, Jquery, Docker, Linux, nociones en AWS, vue, Bootstrap (HTML - CSS)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0436",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante de pregrado de psicología con un avance igual o mayor al 75% del total de la carrera - Tener un Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un avance igual o mayor al 75% del total de la carrera",
+              "texto_original": "con un avance igual o mayor al 75% del total de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 4.0",
+              "texto_original": "Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0435",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Doctorado en Oncología con conocimientos en química; teniendo en cuenta que se requiere habilidades avanzadas en técnicas de cultivo celular, pruebas de viabilidad celular, y caracterización bioquímica de compuestos, así como una capacidad analítica para interpretar resultados experimentales en el contexto de terapias oncológicas innovadoras. Se valorará altamente la experiencia en el manejo de modelos de glioblastoma o cáncer cerebral y el conocimiento sobre formulaciones de cannabinoides aplicadas a la oncología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Oncología",
+              "texto_original": "Doctorado en Oncología"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos en química",
+              "texto_original": "conocimientos en química"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades avanzadas en técnicas de cultivo celular, pruebas de viabilidad celular, y caracterización bioquímica de compuestos",
+              "texto_original": "habilidades avanzadas en técnicas de cultivo celular, pruebas de viabilidad celular, y caracterización bioquímica de compuestos"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en el manejo de modelos de glioblastoma o cáncer cerebral",
+              "texto_original": "experiencia en el manejo de modelos de glioblastoma o cáncer cerebral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0434",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "a. Ser estudiante activo de pregrado en el programa curricular de Artes Plásticas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0433",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular en Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0432",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Maestría en Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Arquitectura",
+              "texto_original": "Maestría en Arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0431",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0430",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "estudiante de pregado de ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0429",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de primera matrícula de la Maestría en Urbanismo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "primera matrícula de la Maestría en Urbanismo",
+              "texto_original": "Estudiante de primera matrícula de la Maestría en Urbanismo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0428",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de Pregrado de la Facultad de Ingeniería del programa de Sistemas y Computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Ingeniería",
+              "texto_original": "de la Facultad de Ingeniería"
+            },
+            {
+              "tipo": "otro",
+              "valor": "programa de Sistemas y Computación",
+              "texto_original": "del programa de Sistemas y Computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0427",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Químico, estudiante del programa de Maestría en ciencias -Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Químico",
+              "texto_original": "Químico"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en ciencias -Química",
+              "texto_original": "Maestría en ciencias -Química"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
