@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1452",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1451",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Administración de empresas o Psicología de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Administración de empresas o Psicología de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de Administración de empresas o Psicología de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1450",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ingeniería eléctrica",
+              "texto_original": "Estudiante de pregrado en ingeniería eléctrica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1449",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1448",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en ingeniería y que adelante estudios de maestría en ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en ingeniería y que adelante estudios de maestría en ingeniería",
+              "texto_original": "Profesional en ingeniería y que adelante estudios de maestría en ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1447",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Ciencias Económicas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Facultad de Ciencias Económicas.",
+              "texto_original": "Estudiante de la Facultad de Ciencias Económicas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1446",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de Diseño industrial de la Sede Palmira Estar cursando la séptima matrícula o superior Conocimientos en programas de dibujo digital Conocimientos en línea gráfica orientada a la ilustración de objetos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de Diseño industrial de la Sede Palmira Estar cursando la séptima matrícula o superior Conocimientos en programas de dibujo digital Conocimientos en línea gráfica orientada a la ilustración de objetos",
+              "texto_original": "Tener la calidad de estudiante de pregrado de Diseño industrial de la Sede Palmira Estar cursando la séptima matrícula o superior Conocimientos en programas de dibujo digital Conocimientos en línea gráfica orientada a la ilustración de objetos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1445",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de Ingeniería Mecatrónica o Ingeniería Química de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante pregrado de Ingeniería Mecatrónica o Ingeniería Química de la Facultad de Ingeniería.",
+              "texto_original": "Estudiante pregrado de Ingeniería Mecatrónica o Ingeniería Química de la Facultad de Ingeniería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1444",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Sede Bogotá en alguno de los siguientes programas curriculares: Diseño industrial, Diseño Gráfico, Ingeniería de sistemas y computación, Ciencias de la computación o Ingeniería Mecatrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Sede Bogotá en alguno de los siguientes programas curriculares: Diseño industrial, Diseño Gráfico, Ingeniería de sistemas y computación, Ciencias de la computación o Ingeniería Mecatrónica.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Sede Bogotá en alguno de los siguientes programas curriculares: Diseño industrial, Diseño Gráfico, Ingeniería de sistemas y computación, Ciencias de la computación o Ingeniería Mecatrónica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1443",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado las asignaturas: introducción al derecho, teoría constitucional, derecho constitucional colombiano, derecho internacional público e investigación I",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado las asignaturas: introducción al derecho, teoría constitucional, derecho constitucional colombiano, derecho internacional público e investigación I",
+              "texto_original": "Haber cursado y aprobado las asignaturas: introducción al derecho, teoría constitucional, derecho constitucional colombiano, derecho internacional público e investigación I"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1442",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de Ingeniería Mecatrónica o Ingeniería Química de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante pregrado de Ingeniería Mecatrónica o Ingeniería Química de la Facultad de Ingeniería.",
+              "texto_original": "Estudiante pregrado de Ingeniería Mecatrónica o Ingeniería Química de la Facultad de Ingeniería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1441",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Civil",
+              "texto_original": "Estudiante de Ingeniería Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1440",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de los programas de posgrado del Área Curricular de Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de los programas de posgrado del Área Curricular de Farmacia",
+              "texto_original": "Estudiante de los programas de posgrado del Área Curricular de Farmacia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1439",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Formación académica en enfermería con formación superior al 80%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Formación académica en enfermería con formación superior al 80%.",
+              "texto_original": "Formación académica en enfermería con formación superior al 80%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1438",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% de su plan de estudios Haber cursado y aprobado las asignaturas: Introducción al Derecho, Teoría Constitucional, Teoría y Filosofía del Derecho, Derecho Constitucional Colombiano, e Investigación I",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% de su plan de estudios Haber cursado y aprobado las asignaturas: Introducción al Derecho, Teoría Constitucional, Teoría y Filosofía del Derecho, Derecho Constitucional Colombiano, e Investigación I",
+              "texto_original": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% de su plan de estudios Haber cursado y aprobado las asignaturas: Introducción al Derecho, Teoría Constitucional, Teoría y Filosofía del Derecho, Derecho Constitucional Colombiano, e Investigación I"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1437",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ciencias Económicas de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1436",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante mínimo de tercer semestre de maestría en biotecnología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante mínimo de tercer semestre de maestría en biotecnología",
+              "texto_original": "Ser estudiante mínimo de tercer semestre de maestría en biotecnología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1433",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Industrial",
+              "texto_original": "Estudiante de Ingeniería Industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1432",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Arquitectura",
+              "texto_original": "Estudiante de Arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1431",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ciencias Económicas",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1430",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de cuarto semestre del programa de maestría en biotecnología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de cuarto semestre del programa de maestría en biotecnología",
+              "texto_original": "Estudiante de cuarto semestre del programa de maestría en biotecnología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1429",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de carreras afines a las ciencias económicas, ingenierías y humanas, con experiencia en bases de datos y gestión de la información",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de carreras afines a las ciencias económicas, ingenierías y humanas, con experiencia en bases de datos y gestión de la información",
+              "texto_original": "Estudiante de pregrado de carreras afines a las ciencias económicas, ingenierías y humanas, con experiencia en bases de datos y gestión de la información"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1428",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del Doctorado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante del Doctorado en Geografía",
+              "texto_original": "Ser estudiante del Doctorado en Geografía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1427",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de Diseño Gráfico",
+              "texto_original": "Estudiante del programa de Diseño Gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1426",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa en Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa en Ciencia Política",
+              "texto_original": "Estudiante del programa en Ciencia Política"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
