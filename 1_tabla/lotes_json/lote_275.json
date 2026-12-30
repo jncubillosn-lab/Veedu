@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0798",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado",
+              "texto_original": "Estudiante de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0797",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la maestría en ingeniería – Geotecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrado de la maestría en ingeniería – Geotecnia",
+              "texto_original": "Estudiante de Posgrado de la maestría en ingeniería – Geotecnia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0796",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en economía, con avance en la carrera mínimo del 80%, con experiencia en proyectos del sector textil y economía popular",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en economía, con avance en la carrera mínimo del 80%, con experiencia en proyectos del sector textil y economía popular",
+              "texto_original": "Estudiante de pregrado en economía, con avance en la carrera mínimo del 80%, con experiencia en proyectos del sector textil y economía popular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0795",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería civil con más del 90% de avance",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de ingeniería civil con más del 90% de avance",
+              "texto_original": "Estudiante de ingeniería civil con más del 90% de avance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0794",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 70 en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 70 en el plan de estudios.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 70 en el plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0793",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 70 en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 70 en el plan de estudios.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 70 en el plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0792",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0791",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado: Maestría en Ingeniería Transporte.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrado: Maestría en Ingeniería Transporte.",
+              "texto_original": "Estudiante de Posgrado: Maestría en Ingeniería Transporte."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0790",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 80 en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 80 en el plan de estudios.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 80 en el plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0789",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Química con un avance igual o superior al 70% en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Química con un avance igual o superior al 70% en el plan de estudios.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Química con un avance igual o superior al 70% en el plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0788",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 70% en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 70% en el plan de estudios.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 70% en el plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0787",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 80% en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 80% en el plan de estudios.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 80% en el plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0786",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Mecánica con un avance igual o superior al 80% en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Mecánica con un avance igual o superior al 80% en el plan de estudios.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Mecánica con un avance igual o superior al 80% en el plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0785",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 60% e inferior al 80% en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 60% e inferior al 80% en el plan de estudios.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 60% e inferior al 80% en el plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0784",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 80% en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 80% en el plan de estudios.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 80% en el plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0783",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Ingeniería o Facultad de Ingeniería Agronómica de la Sede Bogotá de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Facultad de Ingeniería o Facultad de Ingeniería Agronómica de la Sede Bogotá de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de la Facultad de Ingeniería o Facultad de Ingeniería Agronómica de la Sede Bogotá de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0782",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 70% en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 70% en el plan de estudios.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá, perteneciente a la carrera Ingeniería Eléctrica con un avance igual o superior al 70% en el plan de estudios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0781",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado del programa de Ingeniería Civil de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 80% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado del programa de Ingeniería Civil de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 80% de su programa académico.",
+              "texto_original": "Estudiante de Pregrado del programa de Ingeniería Civil de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 80% de su programa académico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0780",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con avance superior al 60 % de la carrera, o estudiante de posgrado activo en el programa",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado con avance superior al 60 % de la carrera, o estudiante de posgrado activo en el programa",
+              "texto_original": "Estudiante de pregrado con avance superior al 60 % de la carrera, o estudiante de posgrado activo en el programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0779",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la maestría en Salud y Producción Animal",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la maestría en Salud y Producción Animal",
+              "texto_original": "Estudiante de la maestría en Salud y Producción Animal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0778",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de Derecho",
+              "texto_original": "Estudiante de Pregrado de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0777",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0776",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de alguno de los posgrados del Departamento de Ingeniería Civil y Agrícola, de los posgrados en Sistemas e Industrial con mínimo segundo semestre cursado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de alguno de los posgrados del Departamento de Ingeniería Civil y Agrícola, de los posgrados en Sistemas e Industrial con mínimo segundo semestre cursado.",
+              "texto_original": "Estudiante de alguno de los posgrados del Departamento de Ingeniería Civil y Agrícola, de los posgrados en Sistemas e Industrial con mínimo segundo semestre cursado."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0775",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Derecho o Ciencia Política de quinta matrícula en adelante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Derecho o Ciencia Política de quinta matrícula en adelante",
+              "texto_original": "Estudiante de pregrado en Derecho o Ciencia Política de quinta matrícula en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0774",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Derecho o Ciencia Política de cuarta matrícula en adelante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Derecho o Ciencia Política de cuarta matrícula en adelante",
+              "texto_original": "Estudiante de pregrado en Derecho o Ciencia Política de cuarta matrícula en adelante"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
