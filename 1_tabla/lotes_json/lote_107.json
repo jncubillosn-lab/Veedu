@@ -1,0 +1,479 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C2304",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Civil-Facultad de Minas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Minas"
+          ],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2303",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2302",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la facultad de Artes de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2301",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de maestría en Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2300",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en ingeniería de sistemas y computación de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2299",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de los programa en Nutrición e Ingeniería Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Nutrición",
+              "texto_original": "Nutrición"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2298",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la maestría en estudios de género, antropología o sociología de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en estudios de género, antropología o sociología",
+              "texto_original": "maestría en estudios de género, antropología o sociología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2297",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ADENDA 2025-C2297-1 del 23/10/2025 Por la cual se modifica el perfil de la convocatoria así: Estudiante activo en pregrado de Diseño Gráfico, Diseño Industrial o Artes Plásticas de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Artes Plásticas",
+              "texto_original": "Artes Plásticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2296",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado con habilidades en el manejo de herramientas de programación.",
+          "abierto_a_todos": "Estudiante de Posgrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades en el manejo de herramientas de programación",
+              "texto_original": "con habilidades en el manejo de herramientas de programación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2295",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2294",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2293",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "electrónica",
+              "texto_original": "electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2292",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DEL PROGRAMA DE ARQUITECTURA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2291",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Ser estudiante en estado activo del pregrado en sociología de la sede Bogotá.",
+          "abierto_a_todos": "Ser estudiante en estado activo",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2290",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Ser estudiante en estado activo de la Maestría en Estudios Políticos Latinoamericanos de la sede Bogotá.",
+          "abierto_a_todos": "Ser estudiante en estado activo",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Estudios Políticos Latinoamericanos",
+              "texto_original": "Maestría en Estudios Políticos Latinoamericanos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2289",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2288",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2287",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Maestría en Estructuras",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Estructuras",
+              "texto_original": "Maestría en Estructuras"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2286",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ciencias Agrarias",
+              "texto_original": "Maestría en Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2285",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "SEGUNDO SEMSTRE - MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "SEGUNDO SEMSTRE",
+              "texto_original": "SEGUNDO SEMSTRE"
+            },
+            {
+              "tipo": "otro",
+              "valor": "MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA",
+              "texto_original": "MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2284",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2283",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ÚLTIMO SEMESTRE - MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ÚLTIMO SEMESTRE",
+              "texto_original": "ÚLTIMO SEMESTRE"
+            },
+            {
+              "tipo": "otro",
+              "valor": "MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA",
+              "texto_original": "MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2282",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de ingeniería mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2281",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de arquitectura que haya cursado, al menos, un 85 % o más de su formación curricular.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un 85 % o más de su formación curricular",
+              "texto_original": "que haya cursado, al menos, un 85 % o más de su formación curricular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2280",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Ser estudiante de pregrado del Departamento de Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Departamento de Psicología",
+              "texto_original": "Departamento de Psicología"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
