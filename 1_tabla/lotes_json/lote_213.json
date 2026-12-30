@@ -1,0 +1,677 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2360",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: Maestría o Doctorado en Ciencias Agrarias - Fitopatología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular: Maestría o Doctorado en Ciencias Agrarias - Fitopatología",
+              "texto_original": "Área de formación o programa curricular: Maestría o Doctorado en Ciencias Agrarias - Fitopatología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2359",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado que haya cursado en el pregrado la asignatura Entomología y/o Manejo Integrado de Insectos Plaga aprobada con un puntaje igual o superior a 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado",
+              "texto_original": "Estudiante de posgrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado en el pregrado la asignatura Entomología y/o Manejo Integrado de Insectos Plaga aprobada con un puntaje igual o superior a 4.0",
+              "texto_original": "que haya cursado en el pregrado la asignatura Entomología y/o Manejo Integrado de Insectos Plaga aprobada con un puntaje igual o superior a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2358",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ciencias Agrarias (Maestría) que se encuentre mínimo en segunda matrícula (anexar reporte de SIA).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en Ciencias Agrarias (Maestría)",
+              "texto_original": "Estudiante de posgrado en Ciencias Agrarias (Maestría)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que se encuentre mínimo en segunda matrícula (anexar reporte de SIA)",
+              "texto_original": "que se encuentre mínimo en segunda matrícula (anexar reporte de SIA)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2357",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de las carreras de Matemáticas y Ciencias de la Computación, que hayan cursado al menos el 60% del plan de estudios. • PAPA igual o superior a 3.5 • No ostentar la calidad de monitor o becario de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas",
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de las carreras de",
+              "texto_original": "Estudiantes de las carreras de"
+            },
+            {
+              "tipo": "avance",
+              "valor": "que hayan cursado al menos el 60% del plan de estudios",
+              "texto_original": "que hayan cursado al menos el 60% del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "PAPA igual o superior a 3.5",
+              "texto_original": "PAPA igual o superior a 3.5"
+            },
+            {
+              "tipo": "otro",
+              "valor": "No ostentar la calidad de monitor o becario de la Universidad Nacional de Colombia",
+              "texto_original": "No ostentar la calidad de monitor o becario de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2356",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de las carreras de Matemáticas y Ciencias de la Computación, que hayan cursado al menos el 60% del plan de estudios. • PAPA igual o superior a 3.5 • No ostentar la calidad de monitor o becario de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas",
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de las carreras de",
+              "texto_original": "Estudiantes de las carreras de"
+            },
+            {
+              "tipo": "avance",
+              "valor": "que hayan cursado al menos el 60% del plan de estudios",
+              "texto_original": "que hayan cursado al menos el 60% del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "PAPA igual o superior a 3.5",
+              "texto_original": "PAPA igual o superior a 3.5"
+            },
+            {
+              "tipo": "otro",
+              "valor": "No ostentar la calidad de monitor o becario de la Universidad Nacional de Colombia",
+              "texto_original": "No ostentar la calidad de monitor o becario de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2355",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado en Física.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Pregrado en",
+              "texto_original": "Estudiantes de Pregrado en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2354",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de farmacia que haya cursado al menos el 60% de la carerra y tener un P.A.P.A. mínimo de 3,5 pregrado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "que haya cursado al menos el 60% de la carerra",
+              "texto_original": "que haya cursado al menos el 60% de la carerra"
+            },
+            {
+              "tipo": "otro",
+              "valor": "tener un P.A.P.A. mínimo de 3,5",
+              "texto_original": "tener un P.A.P.A. mínimo de 3,5"
+            },
+            {
+              "tipo": "otro",
+              "valor": "pregrado",
+              "texto_original": "pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2353",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de farmacia que haya cursado al menos el 60% de la carerra y tener un P.A.P.A. mínimo de 3,5 pregrado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "que haya cursado al menos el 60% de la carerra",
+              "texto_original": "que haya cursado al menos el 60% de la carerra"
+            },
+            {
+              "tipo": "otro",
+              "valor": "tener un P.A.P.A. mínimo de 3,5",
+              "texto_original": "tener un P.A.P.A. mínimo de 3,5"
+            },
+            {
+              "tipo": "otro",
+              "valor": "pregrado",
+              "texto_original": "pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2352",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Farmacia que haya cursado al menos el 85% de la carrera y haya cursado Farmacia Hospitalaria I Cod. 2015654 o Farmacia Hospitalaria Cod. 2029465",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "que haya cursado al menos el 85% de la carrera",
+              "texto_original": "que haya cursado al menos el 85% de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "haya cursado Farmacia Hospitalaria I Cod. 2015654 o Farmacia Hospitalaria Cod. 2029465",
+              "texto_original": "haya cursado Farmacia Hospitalaria I Cod. 2015654 o Farmacia Hospitalaria Cod. 2029465"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2351",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular de la Carrera de Estadística con mínimo el 50% de avance en el plan de estudio. El porcentaje de avance debe incluir la totalidad de los créditos exigidos en las Agrupaciones Fundamentación Matemático-Estadística, Programación y Guarda y Flujo de Datos y, preferiblemente (aunque no es un criterio excluyente) los créditos correspondientes a las asignaturas obligatorias de la Agrupación Núcleo Estadístico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular de la Carrera de",
+              "texto_original": "Ser estudiante regular de la Carrera de"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con mínimo el 50% de avance en el plan de estudio",
+              "texto_original": "con mínimo el 50% de avance en el plan de estudio"
+            },
+            {
+              "tipo": "otro",
+              "valor": "El porcentaje de avance debe incluir la totalidad de los créditos exigidos en las Agrupaciones Fundamentación Matemático-Estadística, Programación y Guarda y Flujo de Datos",
+              "texto_original": "El porcentaje de avance debe incluir la totalidad de los créditos exigidos en las Agrupaciones Fundamentación Matemático-Estadística, Programación y Guarda y Flujo de Datos"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente (aunque no es un criterio excluyente) los créditos correspondientes a las asignaturas obligatorias de la Agrupación Núcleo Estadístico",
+              "texto_original": "preferiblemente (aunque no es un criterio excluyente) los créditos correspondientes a las asignaturas obligatorias de la Agrupación Núcleo Estadístico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2350",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Biología, que haya cursado la asignatura taxonomía animal, con experiencia en reptiles escamados y manejo de material de colecciones científicas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado la asignatura taxonomía animal",
+              "texto_original": "que haya cursado la asignatura taxonomía animal"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con experiencia en reptiles escamados y manejo de material de colecciones científicas",
+              "texto_original": "con experiencia en reptiles escamados y manejo de material de colecciones científicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2349",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Biología, de sexto semestre en adelante, que haya cursado la asignatura de taxonomía de angiospermas y que tenga experiencia en manejo de colecciones de herbario.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de sexto semestre en adelante",
+              "texto_original": "de sexto semestre en adelante"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado la asignatura de taxonomía de angiospermas",
+              "texto_original": "que haya cursado la asignatura de taxonomía de angiospermas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que tenga experiencia en manejo de colecciones de herbario",
+              "texto_original": "que tenga experiencia en manejo de colecciones de herbario"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2348",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Biología que haya cursado las asignaturas de taxonomía animal y/o mastozoologia general",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado las asignaturas de taxonomía animal y/o mastozoologia general",
+              "texto_original": "que haya cursado las asignaturas de taxonomía animal y/o mastozoologia general"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2347",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de biología, con más del 80 % de asignaturas cursadas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con más del 80 % de asignaturas cursadas",
+              "texto_original": "con más del 80 % de asignaturas cursadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2345",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de biología, con más del 80 % de asignaturas cursadas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con más del 80 % de asignaturas cursadas",
+              "texto_original": "con más del 80 % de asignaturas cursadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2344",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de biología, con más del 80 % de asignaturas cursadas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con más del 80 % de asignaturas cursadas",
+              "texto_original": "con más del 80 % de asignaturas cursadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2346",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Derecho con avace programa 80% o más",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Derecho",
+              "texto_original": "Estudiante de Derecho"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con avace programa 80% o más",
+              "texto_original": "con avace programa 80% o más"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2343",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de biología, con más del 80 % de asignaturas cursadas, conocimiento herramientas TICS",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con más del 80 % de asignaturas cursadas",
+              "texto_original": "con más del 80 % de asignaturas cursadas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "conocimiento herramientas TICS",
+              "texto_original": "conocimiento herramientas TICS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2342",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 1: Ser estudiante activo de un programa de pregrado Haber visto y aprobado asignaturas en el área de Matemáticas Tener aprobado un 60% del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Perfil 1:",
+              "texto_original": "Perfil 1:"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de un programa de pregrado",
+              "texto_original": "Ser estudiante activo de un programa de pregrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber visto y aprobado asignaturas en el área de Matemáticas",
+              "texto_original": "Haber visto y aprobado asignaturas en el área de Matemáticas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener aprobado un 60% del plan de estudios",
+              "texto_original": "Tener aprobado un 60% del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2341",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Nutrición y Dietética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de",
+              "texto_original": "Estudiante de la carrera de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2340",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de las carreras de Geografía (F. de Ciencias Humanas) y/o Geología (F. de Ciencias), con más del 75% del avance del plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía",
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de las carreras de",
+              "texto_original": "Estudiante de Pregrado de las carreras de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "(F. de Ciencias Humanas) y/o",
+              "texto_original": "(F. de Ciencias Humanas) y/o"
+            },
+            {
+              "tipo": "otro",
+              "valor": "(F. de Ciencias)",
+              "texto_original": "(F. de Ciencias)"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con más del 75% del avance del plan de estudios",
+              "texto_original": "con más del 75% del avance del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2339",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Dirigida únicamente a estudiantes de los programas de Lingüística y Español y Filología Clásica y por lo tanto debe tener conocimiento del Plan de Estudios de Lingüística y Español y Filología Clásica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Dirigida únicamente a estudiantes de los programas de Lingüística y Español y Filología Clásica",
+              "texto_original": "Dirigida únicamente a estudiantes de los programas de Lingüística y Español y Filología Clásica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "por lo tanto debe tener conocimiento del Plan de Estudios de Lingüística y Español y Filología Clásica",
+              "texto_original": "por lo tanto debe tener conocimiento del Plan de Estudios de Lingüística y Español y Filología Clásica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2338",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de Geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2337",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en historia y teoría del arte, la arquitectura y la ciudad.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en historia y teoría del arte, la arquitectura y la ciudad.",
+              "texto_original": "Maestría en historia y teoría del arte, la arquitectura y la ciudad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2336",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "● Estudiantes de Maestría o Doctorado de los programas curriculares de Ciencias Humanas, Artes, Derecho, Ciencia Política, Ciencias Sociales y Economía de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Maestría o Doctorado de los programas curriculares de Ciencias Humanas, Artes, Derecho, Ciencia Política, Ciencias Sociales y Economía",
+              "texto_original": "Estudiantes de Maestría o Doctorado de los programas curriculares de Ciencias Humanas, Artes, Derecho, Ciencia Política, Ciencias Sociales y Economía"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
