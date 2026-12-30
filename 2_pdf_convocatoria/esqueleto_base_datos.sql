@@ -13,6 +13,8 @@
       Los errores que se hallen después van a correcciones.
   11. Con 25 documentos detenidos no se empieza ninguno nuevo hasta resolver alguno (tope ajustable).
   12. Textos conocidos: 18 de calibración y 19 de verificación; el cierre exige solo los de verificación.
+  13. Un texto armado con partes de varias lecturas vale si cada palabra, junto a una vecina, la leyeron igual
+      al menos dos métodos distintos. Que sean de distinto origen lo exige el programa al resolver las diferencias.
 */
 PRAGMA foreign_keys = ON;          -- activar en cada conexión
 PRAGMA recursive_triggers = ON;    -- activar en cada conexión
@@ -285,10 +287,21 @@ WHEN NEW.estado = 'cerrado' AND (EXISTS (SELECT 1 FROM lecturas_identificadas l 
     (SELECT 1 FROM transcripcion t WHERE t.archivo = l.archivo AND t.numero_cabecera = l.numero_cabecera AND t.numero_cuadro = l.numero_cuadro)))
 BEGIN SELECT RAISE(ABORT, 'hay lecturas que no pasaron a la transcripcion'); END;
 
+-- Respaldado = igual a una lectura completa, o armado con partes: cada palabra, junto a su vecina
+-- anterior o siguiente, tal como la leyeron al menos dos métodos distintos en ese mismo cuadro
 CREATE TRIGGER cierre_texto_sin_respaldo BEFORE UPDATE OF estado ON documentos
-WHEN NEW.estado = 'cerrado' AND (EXISTS (SELECT 1 FROM transcripcion t WHERE t.archivo = NEW.archivo AND t.estado_lectura = 'leido' AND NOT EXISTS
-    (SELECT 1 FROM lecturas_identificadas l WHERE l.archivo = t.archivo AND l.numero_cabecera = t.numero_cabecera AND l.numero_cuadro = t.numero_cuadro
-     AND trim(replace(replace(replace(replace(replace(replace(replace(l.texto,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) = trim(replace(replace(replace(replace(replace(replace(replace(t.contenido,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')))))
+WHEN NEW.estado = 'cerrado' AND (EXISTS (SELECT 1 FROM
+    (SELECT archivo, numero_cabecera, numero_cuadro, trim(replace(replace(replace(replace(replace(replace(replace(contenido,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) AS final,
+            '[' || replace(json_quote(trim(replace(replace(replace(replace(replace(replace(replace(contenido,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' '))), ' ', '","') || ']' AS palabras
+     FROM transcripcion WHERE archivo = NEW.archivo AND estado_lectura = 'leido') t
+    WHERE NOT EXISTS (SELECT 1 FROM lecturas_identificadas l WHERE l.archivo = t.archivo AND l.numero_cabecera = t.numero_cabecera AND l.numero_cuadro = t.numero_cuadro
+                      AND trim(replace(replace(replace(replace(replace(replace(replace(l.texto,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) = t.final)
+      AND EXISTS (SELECT 1 FROM json_each(t.palabras) p WHERE
+          (SELECT COUNT(DISTINCT l.metodo) FROM lecturas_identificadas l WHERE l.archivo = t.archivo AND l.numero_cabecera = t.numero_cabecera AND l.numero_cuadro = t.numero_cuadro
+           AND (CASE WHEN p.key > 0 THEN instr(' ' || trim(replace(replace(replace(replace(replace(replace(replace(l.texto,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) || ' ',
+                     ' ' || json_extract(t.palabras, '$[' || (p.key - 1) || ']') || ' ' || p.value || ' ') ELSE 0 END > 0
+                OR instr(' ' || trim(replace(replace(replace(replace(replace(replace(replace(l.texto,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) || ' ',
+                     ' ' || p.value || ' ' || json_extract(t.palabras, '$[' || (p.key + 1) || ']') || ' ') > 0)) < 2)))
 BEGIN SELECT RAISE(ABORT, 'hay texto transcrito que ningun metodo leyo'); END;
 
 CREATE TRIGGER cierre_validaciones BEFORE UPDATE OF estado ON documentos

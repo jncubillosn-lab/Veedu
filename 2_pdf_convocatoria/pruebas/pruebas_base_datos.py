@@ -37,6 +37,21 @@ check('cerrado: cambio',no(c,"UPDATE transcripcion SET contenido='x' WHERE archi
 check('cerrado: validacion',no(c,"UPDATE validaciones SET texto_leido='x' WHERE archivo='D'")=='documento cerrado')
 check('cerrado: borrar validacion',no(c,"DELETE FROM validaciones WHERE archivo='D'")=='documento cerrado')
 check('cerrado: reabrir',no(c,"UPDATE documentos SET estado='en_proceso' WHERE archivo='D'")=='un documento cerrado no se reabre')
+# texto armado con partes de varias lecturas
+def armado(lecturas,final):
+    c=db(); doc(c,'D'); rows=c.execute("SELECT numero_cabecera,cabecera,numero_cuadro FROM transcripcion WHERE archivo='D'").fetchall()
+    for m,x in lecturas.items():
+        for n,cab,cu in rows: lec(c,'D',m,n,cab,cu,x if n==4 else f'v{n}.{cu}')
+        c.execute("INSERT INTO validaciones SELECT 'D',?,referencia,texto FROM textos_conocidos",(m,))
+    for n,cab,cu in rows: c.execute(W,{'archivo':'D','numero_cabecera':n,'numero_cuadro':cu,'contenido':final if n==4 else f'v{n}.{cu}','estado':'leido'})
+    c.execute("UPDATE incidencias SET resuelta=1, resolucion='x'"); return no(c,close,('D',))
+sin='hay texto transcrito que ningun metodo leyo'
+R={'a':'Apoyo "a" la gestion de 2026 datos','b':'Apoyo "a" la gestión de 2O26 datos','c':'Apoya "a" la gestión de  2026\ndatos'}
+check('armado: cada palabra con dos lecturas, cierra',armado(R,'Apoyo "a" la gestión de 2026 datos') is None)
+check('armado: palabra de una sola lectura, no cierra',armado(R,'Apoyo "a" la gestión de 2O26 datos y') == sin and armado(R,'Apoya "a" la gestion de 2026 datos') == sin)
+check('armado: palabra que nadie leyo, no cierra',armado(R,'Apoyo "a" la gestión de 2027 datos')==sin)
+check('armado: palabras en otro orden, no cierra',armado(R,'datos 2026 de gestión la "a" Apoyo')==sin)
+check('igual a una lectura completa, cierra',armado(R,R['b']) is None)
 # correcciones
 cor="INSERT INTO correcciones (archivo,numero_cabecera,numero_cuadro,contenido_corregido,motivo) VALUES ('D',?,1,'nuevo',?)"
 check('correccion en cerrado',no(c,cor,(1,'error de lectura')) is None)

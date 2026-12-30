@@ -591,7 +591,7 @@ La clave es documento, cabecera y cuadro. Un cuadro solo está `leido` si tiene 
 | Avance | `marca_en_proceso` | El documento pasa a `en_proceso` con su primera lectura |
 | Cabeceras | `cabecera_desconocida`, `cabecera_contradictoria`, `cabecera_sin_posicion`, `cabecera_texto_difiere`, `confirma_cabecera`, `confirma_cabecera_posterior` | Identificación por dos vías |
 | Diferencias | `lecturas_distintas`, `texto_conocido_difiere`, `no_leido_insert`, `no_leido_update`, `cuadro_de_mas` | Toda diferencia deja incidencia |
-| Cierre del documento | `no_nace_cerrado`, `cierre_cabeceras`, `cierre_pendientes`, `cierre_incidencias`, `cierre_tres_lecturas`, `cierre_lectura_sin_cuadro`, `cierre_texto_sin_respaldo`, `cierre_validaciones` | Solo cierra si está completo, sin incidencias abiertas, con tres lecturas por cuadro y con cada texto respaldado por alguna lectura |
+| Cierre del documento | `no_nace_cerrado`, `cierre_cabeceras`, `cierre_pendientes`, `cierre_incidencias`, `cierre_tres_lecturas`, `cierre_lectura_sin_cuadro`, `cierre_texto_sin_respaldo`, `cierre_validaciones` | Solo cierra si está completo, sin incidencias abiertas, con tres lecturas por cuadro y con cada texto respaldado por una lectura completa o, palabra por palabra, por dos métodos distintos |
 | Documento cerrado | `cerrado_transcripcion_nueva`, `cerrado_transcripcion_cambio`, `cerrado_lecturas`, `cerrado_validaciones_nuevas`, `cerrado_validaciones_cambio`, `cerrado_validaciones_borrado`, `no_se_reabre` | No recibe registros ni se reabre. Los errores posteriores van a `correcciones` |
 | Lotes | `asigna_lote`, `cierre_automatico_lote`, `cierre_de_lote`, `lote_en_orden`, `tope_de_detenidos` | Lotes de 25 sin rechazar documentos ni acumular sin límite |
 
@@ -622,7 +622,7 @@ La clave es documento, cabecera y cuadro. Un cuadro solo está `leido` si tiene 
 | `cierre_incidencias` | `documentos` | Antes de cambiar el estado | Rechaza cerrar si hay incidencias sin resolver |
 | `cierre_tres_lecturas` | `documentos` | Antes de cambiar el estado | Rechaza cerrar si algún cuadro tiene menos de tres lecturas de métodos distintos |
 | `cierre_lectura_sin_cuadro` | `documentos` | Antes de cambiar el estado | Rechaza cerrar si alguna lectura no tiene su cuadro en `transcripcion` |
-| `cierre_texto_sin_respaldo` | `documentos` | Antes de cambiar el estado | Rechaza cerrar si algún texto transcrito no coincide con ninguna lectura |
+| `cierre_texto_sin_respaldo` | `documentos` | Antes de cambiar el estado | Rechaza cerrar si algún texto transcrito no está respaldado: ni es igual a una lectura completa, ni cada una de sus palabras, junto a una vecina, fue leída igual por al menos dos métodos distintos |
 | `cierre_validaciones` | `documentos` | Antes de cambiar el estado | Rechaza cerrar si a algún método le falta registrar un texto de verificación |
 | `cerrado_transcripcion_nueva` | `transcripcion` | Antes de crear | Rechaza cuadros nuevos en un documento cerrado |
 | `cerrado_transcripcion_cambio` | `transcripcion` | Antes de cambiar | Rechaza cambiar cuadros de un documento cerrado |
@@ -660,6 +660,7 @@ La clave es documento, cabecera y cuadro. Un cuadro solo está `leido` si tiene 
 10. Un documento cerrado no se reabre ni recibe registros en `transcripcion`, `lecturas` o `validaciones`.
 11. Con 25 documentos detenidos no se empieza ninguno nuevo. El tope es ajustable.
 12. Hay 18 textos de calibración y 19 de verificación. El cierre exige solo los de verificación.
+13. Un texto armado con partes de varias lecturas vale si cada palabra, junto a una vecina, la leyeron igual al menos dos métodos distintos. Que sean de distinto origen lo exige el programa al resolver las diferencias.
 
 ## 6.5 Relaciones entre tablas
 
@@ -999,7 +1000,7 @@ Cuando estas parejas coincidieron, siempre acertaron.
 # 10. Estado
 
 ## 10.1 Cerrado y en prueba
-- **Estructura de la base.** El esquema pasa 43 pruebas. Los registros de esas pruebas son inventados, existen solo en memoria mientras corren y no tocan `transcripcion_pdf_convocatoria.sqlite`.
+- **Estructura de la base.** El esquema pasa 48 pruebas. Los registros de esas pruebas son inventados, existen solo en memoria mientras corren y no tocan `transcripcion_pdf_convocatoria.sqlite`.
 
 **Desarrollado y en prueba, sin validar:**
 
@@ -1075,7 +1076,7 @@ cd C:\Veedu\2_pdf_convocatoria
 py -3.12 pruebas\pruebas_base_datos.py
 ```
 
-Debe responder `43 pasan; 0 fallan []`. No necesita ningún PDF, motor de OCR ni paquete adicional.
+Debe responder `48 pasan; 0 fallan []`. No necesita ningún PDF, motor de OCR ni paquete adicional.
 
 ## 12.5 Primer mensaje para la sesión nueva
 
@@ -1103,7 +1104,7 @@ Todos están en `2_pdf_convocatoria/`.
 | `HERRAMIENTAS.md` | Herramientas del método en prueba, con licencias y límites |
 | `informe_motores_ocr.md` | Resultado de la prueba de motores |
 | `.gitignore` | Permite subir `transcripcion_pdf_convocatoria.sqlite` |
-| `pruebas/pruebas_base_datos.py` | Las 43 pruebas del esquema. Corren en memoria |
+| `pruebas/pruebas_base_datos.py` | Las 48 pruebas del esquema. Corren en memoria |
 
 **Qué no está, a propósito:** lecturas y base de la prueba, escaneos simulados y los programas que los fabricaban, los PDF y la hoja de cálculo de Javier (sección 4.3), el video y los pesos de los motores.
 
@@ -1507,6 +1508,8 @@ Archivo `esqueleto_base_datos.sql`.
       Los errores que se hallen después van a correcciones.
   11. Con 25 documentos detenidos no se empieza ninguno nuevo hasta resolver alguno (tope ajustable).
   12. Textos conocidos: 18 de calibración y 19 de verificación; el cierre exige solo los de verificación.
+  13. Un texto armado con partes de varias lecturas vale si cada palabra, junto a una vecina, la leyeron igual
+      al menos dos métodos distintos. Que sean de distinto origen lo exige el programa al resolver las diferencias.
 */
 PRAGMA foreign_keys = ON;          -- activar en cada conexión
 PRAGMA recursive_triggers = ON;    -- activar en cada conexión
@@ -1779,10 +1782,21 @@ WHEN NEW.estado = 'cerrado' AND (EXISTS (SELECT 1 FROM lecturas_identificadas l 
     (SELECT 1 FROM transcripcion t WHERE t.archivo = l.archivo AND t.numero_cabecera = l.numero_cabecera AND t.numero_cuadro = l.numero_cuadro)))
 BEGIN SELECT RAISE(ABORT, 'hay lecturas que no pasaron a la transcripcion'); END;
 
+-- Respaldado = igual a una lectura completa, o armado con partes: cada palabra, junto a su vecina
+-- anterior o siguiente, tal como la leyeron al menos dos métodos distintos en ese mismo cuadro
 CREATE TRIGGER cierre_texto_sin_respaldo BEFORE UPDATE OF estado ON documentos
-WHEN NEW.estado = 'cerrado' AND (EXISTS (SELECT 1 FROM transcripcion t WHERE t.archivo = NEW.archivo AND t.estado_lectura = 'leido' AND NOT EXISTS
-    (SELECT 1 FROM lecturas_identificadas l WHERE l.archivo = t.archivo AND l.numero_cabecera = t.numero_cabecera AND l.numero_cuadro = t.numero_cuadro
-     AND trim(replace(replace(replace(replace(replace(replace(replace(l.texto,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) = trim(replace(replace(replace(replace(replace(replace(replace(t.contenido,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')))))
+WHEN NEW.estado = 'cerrado' AND (EXISTS (SELECT 1 FROM
+    (SELECT archivo, numero_cabecera, numero_cuadro, trim(replace(replace(replace(replace(replace(replace(replace(contenido,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) AS final,
+            '[' || replace(json_quote(trim(replace(replace(replace(replace(replace(replace(replace(contenido,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' '))), ' ', '","') || ']' AS palabras
+     FROM transcripcion WHERE archivo = NEW.archivo AND estado_lectura = 'leido') t
+    WHERE NOT EXISTS (SELECT 1 FROM lecturas_identificadas l WHERE l.archivo = t.archivo AND l.numero_cabecera = t.numero_cabecera AND l.numero_cuadro = t.numero_cuadro
+                      AND trim(replace(replace(replace(replace(replace(replace(replace(l.texto,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) = t.final)
+      AND EXISTS (SELECT 1 FROM json_each(t.palabras) p WHERE
+          (SELECT COUNT(DISTINCT l.metodo) FROM lecturas_identificadas l WHERE l.archivo = t.archivo AND l.numero_cabecera = t.numero_cabecera AND l.numero_cuadro = t.numero_cuadro
+           AND (CASE WHEN p.key > 0 THEN instr(' ' || trim(replace(replace(replace(replace(replace(replace(replace(l.texto,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) || ' ',
+                     ' ' || json_extract(t.palabras, '$[' || (p.key - 1) || ']') || ' ' || p.value || ' ') ELSE 0 END > 0
+                OR instr(' ' || trim(replace(replace(replace(replace(replace(replace(replace(l.texto,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) || ' ',
+                     ' ' || p.value || ' ' || json_extract(t.palabras, '$[' || (p.key + 1) || ']') || ' ') > 0)) < 2)))
 BEGIN SELECT RAISE(ABORT, 'hay texto transcrito que ningun metodo leyo'); END;
 
 CREATE TRIGGER cierre_validaciones BEFORE UPDATE OF estado ON documentos
@@ -2448,6 +2462,21 @@ check('cerrado: cambio',no(c,"UPDATE transcripcion SET contenido='x' WHERE archi
 check('cerrado: validacion',no(c,"UPDATE validaciones SET texto_leido='x' WHERE archivo='D'")=='documento cerrado')
 check('cerrado: borrar validacion',no(c,"DELETE FROM validaciones WHERE archivo='D'")=='documento cerrado')
 check('cerrado: reabrir',no(c,"UPDATE documentos SET estado='en_proceso' WHERE archivo='D'")=='un documento cerrado no se reabre')
+# texto armado con partes de varias lecturas
+def armado(lecturas,final):
+    c=db(); doc(c,'D'); rows=c.execute("SELECT numero_cabecera,cabecera,numero_cuadro FROM transcripcion WHERE archivo='D'").fetchall()
+    for m,x in lecturas.items():
+        for n,cab,cu in rows: lec(c,'D',m,n,cab,cu,x if n==4 else f'v{n}.{cu}')
+        c.execute("INSERT INTO validaciones SELECT 'D',?,referencia,texto FROM textos_conocidos",(m,))
+    for n,cab,cu in rows: c.execute(W,{'archivo':'D','numero_cabecera':n,'numero_cuadro':cu,'contenido':final if n==4 else f'v{n}.{cu}','estado':'leido'})
+    c.execute("UPDATE incidencias SET resuelta=1, resolucion='x'"); return no(c,close,('D',))
+sin='hay texto transcrito que ningun metodo leyo'
+R={'a':'Apoyo "a" la gestion de 2026 datos','b':'Apoyo "a" la gestión de 2O26 datos','c':'Apoya "a" la gestión de  2026\ndatos'}
+check('armado: cada palabra con dos lecturas, cierra',armado(R,'Apoyo "a" la gestión de 2026 datos') is None)
+check('armado: palabra de una sola lectura, no cierra',armado(R,'Apoyo "a" la gestión de 2O26 datos y') == sin and armado(R,'Apoya "a" la gestion de 2026 datos') == sin)
+check('armado: palabra que nadie leyo, no cierra',armado(R,'Apoyo "a" la gestión de 2027 datos')==sin)
+check('armado: palabras en otro orden, no cierra',armado(R,'datos 2026 de gestión la "a" Apoyo')==sin)
+check('igual a una lectura completa, cierra',armado(R,R['b']) is None)
 # correcciones
 cor="INSERT INTO correcciones (archivo,numero_cabecera,numero_cuadro,contenido_corregido,motivo) VALUES ('D',?,1,'nuevo',?)"
 check('correccion en cerrado',no(c,cor,(1,'error de lectura')) is None)
