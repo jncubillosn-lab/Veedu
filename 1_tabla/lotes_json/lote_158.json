@@ -1,0 +1,492 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1028",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Eléctrica o Ingeniería Electrónica para apoyo académico en la asignatura Cód. 2016493 Control",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "apoyo académico en la asignatura Cód. 2016493 Control",
+              "texto_original": "para apoyo académico en la asignatura Cód. 2016493 Control"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1027",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Eléctrica o Ingeniería Electrónica para apoyo académico en la asignatura 2016495 Electrónica Análoga I.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "apoyo académico en la asignatura 2016495 Electrónica Análoga I",
+              "texto_original": "para apoyo académico en la asignatura 2016495 Electrónica Análoga I"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1026",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Electrónica o Ingeniería Eléctrica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica",
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1025",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1024",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Ingeniería Eléctrica para apoyo en la asignatura 2016858 Laboratorio de conversión electromagnética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "apoyo en la asignatura 2016858 Laboratorio de conversión electromagnética",
+              "texto_original": "para apoyo en la asignatura 2016858 Laboratorio de conversión electromagnética"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1023",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Lingüística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1022",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes del programa de Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Zootecnia",
+              "texto_original": "Estudiantes del programa de Zootecnia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1021",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Dos estudiantes del programa de Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "Dos estudiantes",
+              "texto_original": "Dos estudiantes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1020",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en el área de Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Antropología",
+              "texto_original": "Estudiante de pregrado en el área de Antropología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1019",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de pregrado en Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1018",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de Lingüistica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1017",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Música o Música Instrumental",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Música o Música Instrumental",
+              "texto_original": "Estudiante activo del programa de Música o Música Instrumental"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1016",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado de Música o Música instrumental",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Música o Música instrumental",
+              "texto_original": "Estudiante activo del pregrado de Música o Música instrumental"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1015",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Derecho con avance de carrera del 40% o más en su programa.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "del 40% o más en su programa",
+              "texto_original": "con avance de carrera del 40% o más en su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1014",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Sociología con avance de carrera del 70% o más en su programa.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "del 70% o más en su programa",
+              "texto_original": "con avance de carrera del 70% o más en su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1013",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1012",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1011",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregardo en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1010",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del Doctorado en Agroecología de la Facultad de Ciencias Agrarias - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Agroecología",
+              "texto_original": "Doctorado en Agroecología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Ciencias Agrarias",
+              "texto_original": "Facultad de Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1009",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de cualquier programa de pregrado de la Sede Bogotá",
+          "abierto_a_todos": "Estudiante activo de cualquier programa de pregrado de la Sede Bogotá",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1008",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1007",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Arquitectura, haber cursado el Énfasis en Investigación y Proyecto Patrimonial 1 con nota superior a 4.3.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Arquitectura",
+              "texto_original": "Estudiante de Arquitectura"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Énfasis en Investigación y Proyecto Patrimonial 1",
+              "texto_original": "el Énfasis en Investigación y Proyecto Patrimonial 1"
+            },
+            {
+              "tipo": "otro",
+              "valor": "nota superior a 4.3",
+              "texto_original": "con nota superior a 4.3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1006",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en Química Farmacéutica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Química Farmacéutica",
+              "texto_original": "Profesional en Química Farmacéutica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1005",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de programas de pregrado de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1004",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ostentar el título de pregrado de Ingeniero Agrónomo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "título de pregrado de Ingeniero Agrónomo",
+              "texto_original": "Ostentar el título de pregrado de Ingeniero Agrónomo"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
