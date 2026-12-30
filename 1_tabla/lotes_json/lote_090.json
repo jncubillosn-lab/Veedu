@@ -1,0 +1,470 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0225",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Estudios Literarios, Lingüística, Sociología o Antropología de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estudios Literarios",
+            "Lingüística",
+            "Sociología",
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0224",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante facultades de Derecho, Ciencias Políticas y Sociales, Enfermería, Medicina, Odontología y Ciencias Humanas, y/o programa de Farmacia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales",
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Enfermería",
+            "Medicina",
+            "Odontología",
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0223",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0222",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Antropología, Sociología o Filosofía de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología",
+            "Sociología",
+            "Filosofía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0221",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería de sistemas y computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0220",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Gráfico de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0219",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería de sistemas y computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0218",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de los últimos semestres de Ingeniería Civil - Haber cursado y aprobado la materia de Costos y Presupuestos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de los últimos semestres",
+              "texto_original": "de los últimos semestres"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la materia de Costos y Presupuestos",
+              "texto_original": "Haber cursado y aprobado la materia de Costos y Presupuestos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0217",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "• Ser estudiante del Pregrado en Trabajo Social y haber cursado el 70% de la carrera de Trabajo Social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "el 70% de la carrera",
+              "texto_original": "haber cursado el 70% de la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0216",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "• Ser estudiante del Pregrado en Trabajo Social y estar en el 80% de avance del plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "el 80% de avance del plan de estudios",
+              "texto_original": "estar en el 80% de avance del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0215",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Matemáticas o Ciencias de la Computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas",
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0214",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería",
+              "texto_original": "Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0213",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "*Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas.",
+          "abierto_a_todos": "Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0212",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0211",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa Maestría en Ciencias Agrarias (Área Suelos y Aguas).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias Agrarias"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área Suelos y Aguas",
+              "texto_original": "(Área Suelos y Aguas)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0210",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del Programa de pregrado de la Facultad de Ingeniería civil, con un avance igual o superior al 80% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 80%",
+              "texto_original": "con un avance igual o superior al 80% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0209",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0208",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular de cualquier carrera de la Facultad de Ciencias Humanas, de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Ser estudiante regular de cualquier carrera de la Facultad de Ciencias Humanas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0207",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0206",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado de Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0205",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0204",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del programa de pregrado de Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0203",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del programa de pregrado de Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0202",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Medio Ambiente y Desarrollo de la Universidad Nacional de Colombia Sede Bogotá, deseable: estudiante que haya asistido y aprobado la Catedra Augusto Ángel Maya, con calificación igual o superior a 4.0",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "deseable: estudiante que haya asistido y aprobado la Catedra Augusto Ángel Maya",
+              "texto_original": "deseable: estudiante que haya asistido y aprobado la Catedra Augusto Ángel Maya"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con calificación igual o superior a 4.0",
+              "texto_original": "con calificación igual o superior a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0201",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Debe ser estudiante de pregrado de Antropología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
