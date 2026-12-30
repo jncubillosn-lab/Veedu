@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1099",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Derecho, Ciencias Políticas y Sociales, adscrito al programa de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Derecho, Ciencias Políticas y Sociales, adscrito al programa de Derecho",
+              "texto_original": "Estudiante de pregrado de Derecho, Ciencias Políticas y Sociales, adscrito al programa de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1098",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de la Maestría en Educación Artística de la Facultad de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de la Maestría en Educación Artística de la Facultad de Artes.",
+              "texto_original": "Ser estudiante de la Maestría en Educación Artística de la Facultad de Artes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1097",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con avance de carrera mas del 70% de carrera de ingeniería eléctrica y/o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado con avance de carrera mas del 70% de carrera de ingeniería eléctrica y/o electrónica",
+              "texto_original": "Estudiante de pregrado con avance de carrera mas del 70% de carrera de ingeniería eléctrica y/o electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1096",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Diseño Gráfico (que haya cursado más del 60% de la carrera)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Diseño Gráfico (que haya cursado más del 60% de la carrera)",
+              "texto_original": "Estudiante de la carrera de Diseño Gráfico (que haya cursado más del 60% de la carrera)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1095",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica.",
+              "texto_original": "Estudiante pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1094",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del programa Curricular de ingeniería de sistemas de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular del programa Curricular de ingeniería de sistemas de la Universidad Nacional de Colombia.",
+              "texto_original": "Ser estudiante regular del programa Curricular de ingeniería de sistemas de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1093",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en lenguas extranjeras que haya cursado al menos el 60% de los créditos del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en lenguas extranjeras que haya cursado al menos el 60% de los créditos del plan de estudios",
+              "texto_original": "Estudiante de pregrado en lenguas extranjeras que haya cursado al menos el 60% de los créditos del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1092",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la Facultad de Artes",
+              "texto_original": "Estudiante de posgrado de la Facultad de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1091",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Trabajo Social o Antropología o Sociología o Historia o Psicología o Derecho o Ciencia Política.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Trabajo Social o Antropología o Sociología o Historia o Psicología o Derecho o Ciencia Política.",
+              "texto_original": "Estudiante de Pregrado en Trabajo Social o Antropología o Sociología o Historia o Psicología o Derecho o Ciencia Política."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1090",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de Administración de Empresas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de Administración de Empresas.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de Administración de Empresas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1089",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado del programa de Terapia Ocupacional de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado del programa de Terapia Ocupacional de la Universidad Nacional de Colombia",
+              "texto_original": "Tener la calidad de estudiante de pregrado del programa de Terapia Ocupacional de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1088",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial, Química con un avance de carrera igual o mayor al 70% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas o Industrial, Química con un avance de carrera igual o mayor al 70% de su programa académico",
+              "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial, Química con un avance de carrera igual o mayor al 70% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1087",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Biología, Ingeniería Agronómica o Ingeniería Agrícola, con un porcentaje de avance de carrera de mínimo de 30%, con conocimientos en botánica y/o dendrología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Biología, Ingeniería Agronómica o Ingeniería Agrícola, con un porcentaje de avance de carrera de mínimo de 30%, con conocimientos en botánica y/o dendrología.",
+              "texto_original": "Estudiante de Pregrado en Biología, Ingeniería Agronómica o Ingeniería Agrícola, con un porcentaje de avance de carrera de mínimo de 30%, con conocimientos en botánica y/o dendrología."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1086",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado pregrado en Geografía. Estudiante de posgrado de la Maestría en Gobierno Urbano.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado pregrado en Geografía. Estudiante de posgrado de la Maestría en Gobierno Urbano.",
+              "texto_original": "Haber cursado pregrado en Geografía. Estudiante de posgrado de la Maestría en Gobierno Urbano."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1085",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ciencias de la Computación, Ingeniería de Sistemas y Computación, Administración de Sistemas Informáticos, Ingeniería de Sistemas e Informática o carreras afines o estudiante de posgrado profesional en Ciencias de la computación, ingeniería de sistemas o afines.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ciencias de la Computación, Ingeniería de Sistemas y Computación, Administración de Sistemas Informáticos, Ingeniería de Sistemas e Informática o carreras afines o estudiante de posgrado profesional en Ciencias de la computación, ingeniería de sistemas o afines.",
+              "texto_original": "Estudiante de pregrado en Ciencias de la Computación, Ingeniería de Sistemas y Computación, Administración de Sistemas Informáticos, Ingeniería de Sistemas e Informática o carreras afines o estudiante de posgrado profesional en Ciencias de la computación, ingeniería de sistemas o afines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1084",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Derecho, que haya completado un avance de 40% o superior en el plan de estudios, y que haya cursado la asignatura de Derecho Constitucional Colombiano y Derechos Reales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Derecho, que haya completado un avance de 40% o superior en el plan de estudios, y que haya cursado la asignatura de Derecho Constitucional Colombiano y Derechos Reales.",
+              "texto_original": "Estudiante de pregrado en Derecho, que haya completado un avance de 40% o superior en el plan de estudios, y que haya cursado la asignatura de Derecho Constitucional Colombiano y Derechos Reales."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1083",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia Estudiante de pregrado en Derecho o Ciencia Política, en modalidad de doble titulación con el pregrado de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia Estudiante de pregrado en Derecho o Ciencia Política, en modalidad de doble titulación con el pregrado de Diseño Gráfico",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia Estudiante de pregrado en Derecho o Ciencia Política, en modalidad de doble titulación con el pregrado de Diseño Gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1082",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Eléctrica o Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería Eléctrica o Electrónica",
+              "texto_original": "Estudiante de pregrado en Ingeniería Eléctrica o Electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1081",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Conocimientos en la norma ISO/IEC 17025 del 2017 Conocimiento en plaguicidas Conocimiento en técnicas cromatográficas Conocimiento en Sistemas de Gestión de calidad",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Conocimientos en la norma ISO/IEC 17025 del 2017 Conocimiento en plaguicidas Conocimiento en técnicas cromatográficas Conocimiento en Sistemas de Gestión de calidad",
+              "texto_original": "Conocimientos en la norma ISO/IEC 17025 del 2017 Conocimiento en plaguicidas Conocimiento en técnicas cromatográficas Conocimiento en Sistemas de Gestión de calidad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1080",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Estudios culturales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Estudios culturales.",
+              "texto_original": "Estudiante de Maestría en Estudios culturales."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1079",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas",
+              "texto_original": "Estudiante de Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1078",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante activo de pregrado en Derecho de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante activo de pregrado en Derecho de la Universidad Nacional de Colombia",
+              "texto_original": "Tener la calidad de estudiante activo de pregrado en Derecho de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1077",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de las siguientes carreras: Ingeniería de Sistemas y Computación o Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de las siguientes carreras: Ingeniería de Sistemas y Computación o Estadística",
+              "texto_original": "Estudiante de las siguientes carreras: Ingeniería de Sistemas y Computación o Estadística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1076",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregado en Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregado en Economía",
+              "texto_original": "Estudiante de pregado en Economía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1075",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado en cualquier área del conocimiento.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado en cualquier área del conocimiento.",
+              "texto_original": "Ser estudiante de pregrado en cualquier área del conocimiento."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
