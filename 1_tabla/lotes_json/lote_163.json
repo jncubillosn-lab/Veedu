@@ -1,0 +1,487 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0903",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0902",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0901",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Terapia Ocupacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Terapia Ocupacional"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0900",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de derecho con avance en la carrera mínimo del 65% (Certificado con la historia académica)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "avance en la carrera mínimo del 65%",
+              "texto_original": "avance en la carrera mínimo del 65%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Certificado con la historia académica",
+              "texto_original": "(Certificado con la historia académica)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0899",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0898",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Especialización en Animación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Especialización en Animación",
+              "texto_original": "Especialización en Animación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0897",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño gráfico, Artes Plásticas o Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Artes Plásticas",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0896",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa Curricular de Historia FCH",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "FCH",
+              "texto_original": "FCH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0895",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0894",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa de Posgrados Maestría en Historia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Historia",
+              "texto_original": "Maestría en Historia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0893",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0892",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Diseño Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0891",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar matriculado en la maestría en ingeniería - Recursos Hidráulicos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en ingeniería - Recursos Hidráulicos",
+              "texto_original": "maestría en ingeniería - Recursos Hidráulicos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0890",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en arquitectura con un 70% de avance de la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un 70% de avance de la carrera",
+              "texto_original": "con un 70% de avance de la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0889",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Facultad de Ciencias Humanas Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 4.6",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 4.6",
+              "texto_original": "Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 4.6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0888",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Antropología o Lingüística con un porcentaje de avance superior al 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología",
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un porcentaje de avance superior al 70%",
+              "texto_original": "con un porcentaje de avance superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0887",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ciencia Política o Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política",
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0886",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Ingeniería Química, Maestría en Ingeniería Química o Maestría en Ingeniería Ambiental",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Ingeniería Química",
+              "texto_original": "Doctorado en Ingeniería Química"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería Química",
+              "texto_original": "Maestría en Ingeniería Química"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería Ambiental",
+              "texto_original": "Maestría en Ingeniería Ambiental"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0885",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación: Estudiantes del Programa en Maestría en Medio Ambiente y Desarrollo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Medio Ambiente y Desarrollo",
+              "texto_original": "Maestría en Medio Ambiente y Desarrollo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0884",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Lingüística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0883",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0882",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de administración de empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0880",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DEL PROGRAMA DE ESTADÍSTICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0878",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional de las ciencias sociales, económicas, humanas, políticas, licenciaturas, artes o comunicación social, estudiante ACTIVA DE POSGRADO; PREFERIBLEMENTE DE LA ESCUELA DE ESTUDIOS DE GÉNERO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional de las ciencias sociales, económicas, humanas, políticas, licenciaturas, artes o comunicación social",
+              "texto_original": "Profesional de las ciencias sociales, económicas, humanas, políticas, licenciaturas, artes o comunicación social"
+            },
+            {
+              "tipo": "otro",
+              "valor": "estudiante ACTIVA DE POSGRADO",
+              "texto_original": "estudiante ACTIVA DE POSGRADO"
+            },
+            {
+              "tipo": "otro",
+              "valor": "PREFERIBLEMENTE DE LA ESCUELA DE ESTUDIOS DE GÉNERO",
+              "texto_original": "PREFERIBLEMENTE DE LA ESCUELA DE ESTUDIOS DE GÉNERO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0877",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Administración de Empresas, Contaduría Pública o Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
