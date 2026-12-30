@@ -1,0 +1,478 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0426",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0425",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculado en el pregrado de Ingeniería Civil, con avance de carrera del 90 %",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "avance de carrera del 90 %",
+              "texto_original": "con avance de carrera del 90 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0424",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0423",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la maestría de ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría de ingeniería industrial",
+              "texto_original": "la maestría de ingeniería industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0422",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería de sistemas,",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de sistemas",
+              "texto_original": "Ingeniería de sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0421",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0420",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de nutrición y dietética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0419",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Psicología de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0418",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería industrial con un avance superior al 60%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un avance superior al 60%",
+              "texto_original": "con un avance superior al 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0417",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante activo de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0416",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0415",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de estadística, con avance en plan de estudios superior o igual al 60%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "avance en plan de estudios superior o igual al 60%",
+              "texto_original": "con avance en plan de estudios superior o igual al 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0414",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de Ingeniería Agronómica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0413",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de últimos semestres de ingeniería civil que haya completado como mínimo el 80% de los créditos del plan de estudios. Es indispensable contar con una disponibilidad de 20 horas semanales para trabajo (Modalidad de las actividades: Mixta) en las actividades de apoyo al proyecto durante la etapa de ejecución y liquidación del proyecto.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "completado como mínimo el 80% de los créditos del plan de estudios",
+              "texto_original": "que haya completado como mínimo el 80% de los créditos del plan de estudios"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "disponibilidad de 20 horas semanales para trabajo",
+              "texto_original": "una disponibilidad de 20 horas semanales para trabajo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Modalidad de las actividades: Mixta",
+              "texto_original": "(Modalidad de las actividades: Mixta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0412",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Ingeniería de Sistemas y Computación o Doctorado en Industria y Organizaciones",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Ingeniería de Sistemas y Computación",
+              "texto_original": "Doctorado en Ingeniería de Sistemas y Computación"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Industria y Organizaciones",
+              "texto_original": "Doctorado en Industria y Organizaciones"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0411",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de las carreras de Contaduría Pública o Administración de empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública",
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0410",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0409",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0408",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Escuela de artes plásticas y visuales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Escuela de artes plásticas y visuales",
+              "texto_original": "la Escuela de artes plásticas y visuales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0407",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser profesional de núcleo básico en Medicina Veterinaria o Medicina Veterinaria y Zootecnia o afines.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Medicina Veterinaria y Zootecnia",
+              "texto_original": "Medicina Veterinaria y Zootecnia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "profesional de núcleo básico en Medicina Veterinaria o Medicina Veterinaria y Zootecnia o afines",
+              "texto_original": "Ser profesional de núcleo básico en Medicina Veterinaria o Medicina Veterinaria y Zootecnia o afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0406",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Postgrado en Maestría en Bioinformática",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Postgrado en Maestría en Bioinformática",
+              "texto_original": "Estudiante de Postgrado en Maestría en Bioinformática"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0405",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la especialización diseño, tránsito y seguridad vial-",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "especialización diseño, tránsito y seguridad vial",
+              "texto_original": "Estudiante de la especialización diseño, tránsito y seguridad vial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0404",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Postgrado en Maestría de Transporte",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Postgrado en Maestría de Transporte",
+              "texto_original": "Estudiante de Postgrado en Maestría de Transporte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0403",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0402",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la carrera ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
