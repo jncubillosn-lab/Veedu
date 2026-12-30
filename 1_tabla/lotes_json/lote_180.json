@@ -1,0 +1,532 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0476",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0475",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0474",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de posgrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de posgrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0473",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante con 80% o más en avance de carrera (Pregrado en Enfermería)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "80% o más en avance de carrera",
+              "texto_original": "con 80% o más en avance de carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0472",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Debe ser estudiante de pregrado de Química o de la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Ingeniería",
+              "texto_original": "de la Facultad de Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0471",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería Química, sede Bogotá con un avance mayor o igual a 60% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un avance mayor o igual a 60% de su programa académico",
+              "texto_original": "con un avance mayor o igual a 60% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0470",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en Arquitectura, Sociología, Ciencias Políticas o afines con conocimiento en temas de desarrollo urbano. - HABILITANTE",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en Arquitectura, Sociología, Ciencias Políticas o afines",
+              "texto_original": "Profesional en Arquitectura, Sociología, Ciencias Políticas o afines"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimiento en temas de desarrollo urbano",
+              "texto_original": "con conocimiento en temas de desarrollo urbano"
+            },
+            {
+              "tipo": "otro",
+              "valor": "HABILITANTE",
+              "texto_original": "HABILITANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0469",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante en Arquitectura - HABILITANTE",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "HABILITANTE",
+              "texto_original": "HABILITANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0468",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante desarrollando su Doctorado en Estudios Ambientales (IEA)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Estudios Ambientales (IEA)",
+              "texto_original": "Doctorado en Estudios Ambientales (IEA)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0467",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de derecho - HABILITANTE",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "HABILITANTE",
+              "texto_original": "HABILITANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0466",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0465",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante Pregrado en Ingeniería Civil - HABILITANTE",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "HABILITANTE",
+              "texto_original": "HABILITANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0464",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería",
+              "texto_original": "Estudiante de Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0463",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante en Geografía. - Habilitante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Habilitante",
+              "texto_original": "Habilitante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0462",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado en Filosofía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Posgrado en Filosofía",
+              "texto_original": "Estudiante de Posgrado en Filosofía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0461",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Filosofía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filosofía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0460",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero Civil - Especialista en Estructuras",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero Civil",
+              "texto_original": "Ingeniero Civil"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Especialista en Estructuras",
+              "texto_original": "Especialista en Estructuras"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0459",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes activo pertenecientes a la Línea de Admisión Especial Directa para el Fortalecimiento de la Permanencia de egresados de Instituciones Educativas Distritales (Línea Permanencia) del Programa Jóvenes a la U tercera y cuarta convocatoria (JU3 y JU4) quienes fueron admitidos en los periodos 2022-2 y 2023-1, de cualquier programa curricular de pregrado de la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Línea de Admisión Especial Directa para el Fortalecimiento de la Permanencia de egresados de Instituciones Educativas Distritales",
+              "texto_original": "Línea de Admisión Especial Directa para el Fortalecimiento de la Permanencia de egresados de Instituciones Educativas Distritales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Programa Jóvenes a la U tercera y cuarta convocatoria (JU3 y JU4)",
+              "texto_original": "Programa Jóvenes a la U tercera y cuarta convocatoria (JU3 y JU4)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "quienes fueron admitidos en los periodos 2022-2 y 2023-1",
+              "texto_original": "quienes fueron admitidos en los periodos 2022-2 y 2023-1"
+            },
+            {
+              "tipo": "otro",
+              "valor": "cualquier programa curricular de pregrado",
+              "texto_original": "de cualquier programa curricular de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0458",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado de ingeniería agrícola, civil, química o disciplinas afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agrícola",
+            "Ingeniería Civil",
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "disciplinas afines",
+              "texto_original": "disciplinas afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0457",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Contaduría Pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0456",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa Curricular de Farmacia con avance de 60% o más",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con avance de 60% o más",
+              "texto_original": "con avance de 60% o más"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0455",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de la Maestría en Filosofía y haber aprobado las actividades académicas “proyecto de tesis” y “seminario de investigación”",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Filosofía",
+              "texto_original": "la Maestría en Filosofía"
+            },
+            {
+              "tipo": "otro",
+              "valor": "actividades académicas “proyecto de tesis” y “seminario de investigación”",
+              "texto_original": "haber aprobado las actividades académicas “proyecto de tesis” y “seminario de investigación”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0454",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado de la Facultad de Ciencias.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0453",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Estudios Culturales o Maestría en Sociología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Estudios Culturales",
+              "texto_original": "Maestría en Estudios Culturales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Sociología",
+              "texto_original": "Maestría en Sociología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0452",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado activo",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
