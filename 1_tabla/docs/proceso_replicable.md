@@ -81,6 +81,17 @@ Una etiqueta no siempre es un error. Si el trozo es solo numeración, se acepta.
 
 **Regla general:** antes de cambiar código o reconstruir la base, consultar y obtener autorización. Reconstruir la base borra el estado no confirmado.
 
+## 6b. Cuando salta una alarma
+
+Una alarma es información, no un obstáculo. El procedimiento es:
+
+1. **No ignorar ni forzar.** Nada de `--no-verify`, ni `PERMITIR_CAMBIOS=1`, ni borrar una prueba sin autorización de Javier.
+2. **Identificar la causa.** Qué prueba falló, qué convocatoria y qué campo. La prueba indica dónde mirar.
+3. **Corregir solo lo afectado.** Se cambia la regla o el dato puntual, con el cambio más pequeño posible. No se reprocesan lotes ni se reconstruye la base.
+4. **Repetir todos los controles** y confirmar que la alarma desaparece sin crear otra.
+5. **Si la corrección cambia datos ya aprobados,** se informa a Javier antes de guardar, con la lista de diferencias de `comparar.py`.
+6. **Cuidado de la información:** cada dato sale de lo escrito en la tabla. Si la corrección no se puede respaldar con el texto de la celda, no se corrige: se deja la etiqueta.
+
 ## 7. Reconstrucción de la base
 
 Sirve para aplicar cambios de reglas a lotes ya cargados. No se borra la base a mano.
