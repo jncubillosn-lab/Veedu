@@ -9,8 +9,10 @@ Este documento reúne las herramientas, parámetros y reglas necesarios para rep
 - **Modelo:** Haiku (único modelo que interviene).
 - **Base:** SQLite `db/convocatorias.sqlite`, esquema en `db/schema.sql`, creación con `db/init_db.py`.
 - **Carga y cierre de lotes:** `db/cargar_tabla.py` y `db/ingerir_perfiles.py`.
-- **Controles:** `db/validar.py` (estructura y textos literales) y `db/integridad.py` (integridad física, claves, lotes, fechas, respaldo, perfiles y posgrado repetido). Ambos corren sin los JSON de `data/`.
-- **Automatización:** `.github/workflows/integridad.yml` corre los dos controles en cada cambio de `1_tabla/`.
+- **Controles:** `db/validar.py`, `db/integridad.py` y `db/comparar.py` (qué revisa cada uno, en la sección 10). Ninguno necesita los JSON de `data/`.
+- **Reconstrucción:** `db/reconstruir.py` (sección 7).
+- **Bloqueo antes de guardar:** `hooks/pre-commit` (sección 9).
+- **Automatización:** `.github/workflows/integridad.yml` corre los tres controles en cada cambio de `1_tabla/`.
 - **Referencia de carreras de pregrado:** `db/referencia_pregrado.csv`, con facultad, fuente oficial y fecha de consulta. La facultad de cada carrera de pregrado se infiere desde aquí.
 
 ## 2. Parámetros
@@ -30,7 +32,9 @@ Este documento reúne las herramientas, parámetros y reglas necesarios para rep
 2. Se escribe `1_tabla/lotes_json/lote_NNN.json` con el formato de `docs/instrucciones_extraccion.md`. Se toma el texto de cada convocatoria de `respaldo`, campo `programa_curricular`.
 3. `python3 1_tabla/db/ingerir_perfiles.py`: ingiere los perfiles y cierra el lote si está completo.
 4. `python3 1_tabla/db/validar.py --fuente 1_tabla/data/*.json`: debe responder "Controles sin errores.".
-5. Solo entonces se carga el siguiente lote.
+5. `python3 1_tabla/db/integridad.py`: debe responder "Pruebas de integridad sin fallos.".
+6. Commit del lote (el bloqueo de la sección 9 repite los controles) y push.
+7. Solo entonces se carga el siguiente lote.
 
 **Si `validar.py` falla en un lote:** se detiene el lote y se revisa convocatoria por convocatoria para marcar las que fallan. Se termina ese lote y después se vuelve a la carga por lotes.
 
@@ -38,7 +42,7 @@ Este documento reúne las herramientas, parámetros y reglas necesarios para rep
 
 ## 4. Reglas de extracción
 
-- **Texto literal.** `texto_original` y cada `valor` deben aparecer en la celda. `validar.py` normaliza espacios, pero no tildes ni mayúsculas. Cuando haya tildes descompuestas (NFD) o texto en mayúsculas, se copia el texto exacto desde `respaldo`.
+- **Texto literal.** `texto_original` y cada `valor` deben aparecer en la celda. Para `texto_original`, `ingerir_perfiles.py` normaliza espacios, pero no tildes ni mayúsculas. Cuando haya tildes descompuestas (NFD) o texto en mayúsculas, se copia el texto exacto desde `respaldo`. `validar.py` no revisa textos literales: eso lo hacen `ingerir_perfiles.py` al cargar e `integridad.py` después.
 - **Lo que se escribe en la celda se conserva.** La ortografía de carreras y facultades se mantiene como aparece en la fuente ("Ingeniería Eletrónica", "Artes Platicas"). No se corrige.
 - **Requisitos.** Lo que la celda exige (porcentaje de avance, asignaturas aprobadas, horario de disponibilidad, experiencia específica) va en `datos_adicionales`, con tipo `avance`, `habilidad` u `otro`.
 - **Notas del proceso de selección.** Frases como "esta información será constatada con..." no se registran. Son procedimiento y están fuera del alcance.
@@ -64,9 +68,12 @@ Una etiqueta no siempre es un error. Si el trozo es solo numeración, se acepta.
 
 | Síntoma | Causa habitual | Solución |
 |---|---|---|
-| `validar.py`: texto no aparece en la celda | Tildes NFD, mayúsculas o espacios distintos | Copiar el texto exacto desde `respaldo` (campo `programa_curricular`) |
-| `ingerir`: carreras descartadas por texto no encontrado | `texto_original` no es subcadena literal | Reemplazar por la cadena exacta de la celda |
-| `validar.py`: valor sin respaldo en el texto | El `texto_original` del dato no contiene el `valor` completo | Ampliar `texto_original` hasta que incluya el `valor` |
+| `ingerir`: "texto_original que no aparece en la tabla" | Tildes NFD, mayúsculas o espacios distintos | Copiar el texto exacto desde `respaldo` (campo `programa_curricular`) |
+| `ingerir`: "carrera sin respaldo en el texto" | El nombre no está en el `texto_original` del perfil | Usar las palabras de la celda |
+| `ingerir`: "valor sin respaldo en el texto" | El `texto_original` del dato no contiene el `valor` completo | Ampliar `texto_original` hasta que incluya el `valor` |
+| `integridad.py`: `lotes_completos` | Falta un lote en la base o su JSON | No seguir; recuperar la versión anterior desde git |
+| `integridad.py`: `columnas_vs_original` o `texto_literal` | La base no corresponde a lo escrito en la tabla | No seguir; revisar las convocatorias que nombra |
+| `comparar.py`: "cambió" o "desapareció" | Algo ya cargado es distinto a la versión anterior | Si no fue pedido, recuperar la base desde git. Si fue pedido, sección 9 |
 | `transcripcion_incompleta` solo con "1.", "2 (DOS" | Numeración de perfiles | Es aceptable |
 | `transcripcion_incompleta` con un requisito | Requisito sin campo | Agregarlo a `datos_adicionales` |
 | `transcripcion_incompleta` con palabra repetida en una carrera | Una carrera con la palabra repetida | Revisar que todas las apariciones estén en carreras, facultades o sedes |
@@ -76,18 +83,14 @@ Una etiqueta no siempre es un error. Si el trozo es solo numeración, se acepta.
 
 ## 7. Reconstrucción de la base
 
-Sirve para aplicar cambios de reglas a lotes ya cargados. Repetir el proceso completo en orden:
+Sirve para aplicar cambios de reglas a lotes ya cargados. No se borra la base a mano.
 
 ```bash
-rm 1_tabla/db/convocatorias.sqlite
-python3 1_tabla/db/init_db.py
-# por cada lote, en orden:
-python3 1_tabla/db/cargar_tabla.py 1_tabla/data/*.json
-python3 1_tabla/db/ingerir_perfiles.py
-python3 1_tabla/db/validar.py --fuente 1_tabla/data/*.json
+python3 1_tabla/db/reconstruir.py 1_tabla/data/*.json               # solo informa las diferencias
+python3 1_tabla/db/reconstruir.py 1_tabla/data/*.json --reemplazar  # requiere autorización expresa
 ```
 
-**Requiere autorización expresa antes de ejecutarse.**
+Construye la base en una copia temporal y la compara con la actual. Solo la reemplaza si la copia tiene todos los lotes cerrados y pasa las pruebas de integridad. Necesita los JSON de `data/`.
 
 ## 8. Estado para consultar
 
@@ -105,12 +108,20 @@ Al cierre del último punto de control (lote 35) había 875 convocatorias cargad
 - La base y los JSON de lote se añaden con `git add -f`, porque el `.gitignore` los excluye.
 - Un lote por commit, seguido de `git push origin main`.
 - `data/` no se sube al repositorio.
+- En cada copia nueva del repositorio se activa el bloqueo: `git config core.hooksPath 1_tabla/hooks`. Antes de guardar corre los tres controles sobre la base que se va a guardar, y si alguno falla no hay commit.
+- Si Javier pide cambiar algo ya cargado: se revisa la lista de diferencias de `comparar.py` y, con su autorización, se guarda con `PERMITIR_CAMBIOS=1 git commit ...`. En GitHub ese cambio aparece en rojo en "Lo ya cargado no desaparece ni cambia", y es lo esperado.
 
 ## 10. Qué comprueban los controles
 
-- `validar.py`: la estructura, que los textos citados aparezcan en la celda, y que enlaces y copias coincidan con la fuente si se usa `--fuente`.
-- `integridad.py`: integridad física y de claves foráneas, lotes cerrados y con numeración continua, conteos por lote, fechas ISO, tipos y estados permitidos, copia de respaldo de cada convocatoria y de cada perfil, tipos de datos adicionales, carreras de posgrado repetidas, y convocatorias de `lotes_json` presentes en la base. Informa las etiquetas, pero no falla por ellas.
-- Ninguno comprueba que no falte información. Para eso sirven las etiquetas.
+- `validar.py`: la estructura (conteos por lote, copias de respaldo, estado y tipo, perfiles, sedes y fechas). Con `--fuente` compara además enlaces y copias con la tabla original.
+- `integridad.py`: integridad física y de claves foráneas, lotes cerrados, consecutivos y completos frente a `lotes_json/`, fechas, tipos, estados, respaldo, posgrado repetido, columnas iguales a su copia original y texto literal. Los enlaces de carreras y facultades de cada perfil deben ser exactamente los que la carga produce con lo escrito. Informa las etiquetas, pero no falla por ellas.
+- `comparar.py`: que lo ya cargado no haya desaparecido ni cambiado frente a la versión anterior. Los lotes nuevos se admiten.
+
+**Límites:**
+
+- Ninguno comprueba que no falte información en la lectura. Para eso sirven las etiquetas.
+- `comparar.py` solo compara con la versión anterior. Si un commit dañado llegara a subirse, quedaría en rojo, pero el siguiente push se compararía contra él.
+- Los controles protegen contra errores, no contra alguien con permiso de escritura que decida cambiarlos.
 
 ## 11. Decisiones abiertas
 
@@ -169,7 +180,7 @@ Relaciones: `lotes` 1–N `convocatorias`; `convocatorias` 1–N `perfiles`; `pe
 - Calcula lo que la celda tiene y los perfiles no recogen (`sin_recoger`) y lo anota como `transcripcion_incompleta`.
 - `cerrar_lotes` cierra un lote cuando todas sus convocatorias tienen perfiles, completos o etiquetados.
 
-**Paso D. `validar.py` (controla).** Revisa la base y, con `--fuente`, compara contra la tabla original.
+**Paso D. Controles.** `validar.py`, `integridad.py` y `comparar.py` revisan la base (sección 10).
 
 ### 12.3 Consistencia
 

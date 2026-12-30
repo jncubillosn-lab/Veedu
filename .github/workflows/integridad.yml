@@ -23,6 +23,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 0
 
       - name: Configurar Python
         uses: actions/setup-python@v5
@@ -34,3 +35,11 @@ jobs:
 
       - name: Controles de calidad (estructura y textos literales)
         run: python3 1_tabla/db/validar.py
+
+      - name: Lo ya cargado no desaparece ni cambia
+        if: always()
+        env:
+          ANTES: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [ -z "$ANTES" ] || [ "$ANTES" = "0000000000000000000000000000000000000000" ]; then ANTES="HEAD~1"; fi
+          python3 1_tabla/db/comparar.py --desde "$ANTES"

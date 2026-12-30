@@ -15,7 +15,12 @@ Base de datos SQLite de este espacio, con la información extraída de la tabla 
 - `db/referencia_pregrado.csv`: carreras de pregrado de todas las sedes, con facultad, fuente oficial y fecha de consulta.
 - `db/cargar_tabla.py`: carga la tabla general en lotes de 25, con copia de cada celda y enlace.
 - `db/ingerir_perfiles.py`: ingiere los perfiles que Haiku extrae de cada lote (`lotes_json/`) e infiere la facultad de cada carrera de pregrado con la referencia.
-- `db/validar.py`: controles de calidad, opcionalmente contra el JSON de origen.
+- `db/validar.py`: controles de estructura, opcionalmente contra el JSON de origen.
+- `db/integridad.py`: pruebas de integridad y de texto literal.
+- `db/comparar.py`: avisa si algo ya cargado desapareció o cambió.
+- `db/reconstruir.py`: reconstruye en una copia temporal; solo reemplaza con `--reemplazar`.
+- `hooks/pre-commit`: bloquea el commit si un control falla. Activar en cada copia: `git config core.hooksPath 1_tabla/hooks`.
+- `docs/proceso_replicable.md`: proceso completo y solución de problemas.
 - `docs/especificacion.md`: reglas de normalización, respaldo, jerarquía y lotes.
 - `docs/instrucciones_extraccion.md`: formato de salida de Haiku y orden de trabajo por lote.
 - `lotes_json/`: salida de Haiku por lote, un archivo JSON por lote.

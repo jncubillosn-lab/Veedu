@@ -1,0 +1,20 @@
+#!/bin/sh
+# Bloquea el commit si la base que se va a guardar está dañada o cambió algo ya cargado.
+# Activar en cada copia del repositorio:  git config core.hooksPath 1_tabla/hooks
+# Saltar la comparación (solo con autorización de Javier):  PERMITIR_CAMBIOS=1 git commit ...
+raiz=$(git rev-parse --show-toplevel) || exit 1
+git diff --cached --quiet -- 1_tabla && exit 0
+
+tmp=$(mktemp -d) || exit 1
+trap 'rm -rf "$tmp"' EXIT
+if ! git show :1_tabla/db/convocatorias.sqlite > "$tmp/db.sqlite"; then
+    echo "Commit bloqueado: el commit dejaría el repositorio sin base."
+    exit 1
+fi
+
+python3 -B "$raiz/1_tabla/db/integridad.py" --ruta-db "$tmp/db.sqlite" &&
+python3 -B "$raiz/1_tabla/db/validar.py" --ruta-db "$tmp/db.sqlite" &&
+python3 -B "$raiz/1_tabla/db/comparar.py" --ruta-db "$tmp/db.sqlite" || {
+    echo "Commit bloqueado."
+    exit 1
+}

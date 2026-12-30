@@ -16,6 +16,11 @@ import pathlib
 import re
 import sqlite3
 import sys
+from collections import defaultdict
+
+from cargar_tabla import (clasificar_gasto, clave, limpiar, normalizar_estado,
+                          normalizar_fecha, normalizar_tipo)
+from ingerir_perfiles import ids_carrera, ids_facultad, palabras, respaldada
 
 RAIZ = pathlib.Path(__file__).resolve().parent
 RUTA_DB_DEFECTO = RAIZ / "convocatorias.sqlite"
@@ -24,13 +29,6 @@ CARPETA_LOTES_DEFECTO = RAIZ.parent / "lotes_json"
 RE_NUMERO = re.compile(r"^\d{4}-C\d+$")
 RE_FECHA = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 RE_FECHA_CIERRE = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$")
-
-
-def clave(texto: str) -> str:
-    """Minúsculas, sin tildes y sin espacios sobrantes."""
-    import unicodedata
-    base = unicodedata.normalize("NFD", texto)
-    return " ".join("".join(c for c in base if unicodedata.category(c) != "Mn").lower().split())
 
 
 class Informe:
@@ -126,19 +124,102 @@ def revisar(con: sqlite3.Connection, carpeta_lotes: pathlib.Path) -> Informe:
     r.aviso("etiquetas", f"transcripcion_incompleta: {conteo.get('transcripcion_incompleta', 0)}, "
                          f"informacion_incompleta: {conteo.get('informacion_incompleta', 0)}")
 
-    # 6. Coherencia con los JSON de lote, si están disponibles: cada convocatoria del lote existe en la base.
-    if carpeta_lotes.is_dir():
-        existentes = {c[0] for c in convs}
-        faltan = []
-        for archivo in sorted(carpeta_lotes.glob("lote_*.json")):
-            datos = json.loads(archivo.read_text(encoding="utf-8"))
-            for cv in datos.get("convocatorias", []):
-                if cv["numero"] not in existentes:
-                    faltan.append(cv["numero"])
-        if faltan:
-            r.aviso("lotes_json", f"{len(faltan)} convocatorias de lotes_json no están en la base todavía")
-        else:
-            r.ok("lotes_json")
+    # 6. Cada lote de la base tiene su JSON y cada JSON su lote. No depende de la versión anterior:
+    #    una base recortada o a medio reconstruir falla siempre.
+    celdas: dict[str, list[str]] = defaultdict(list)
+    originales: dict[str, dict[str, list[str]]] = defaultdict(lambda: defaultdict(list))
+    for numero, campo, texto in q("SELECT registro_id, campo, texto_original FROM respaldo "
+                                  "WHERE tabla_destino = 'convocatorias'"):
+        originales[numero][campo].append(texto or "")
+        if campo == "programa_curricular" and limpiar(texto):
+            celdas[numero].append(limpiar(texto))
+
+    en_json: dict[int, set[str]] = {}
+    for archivo in sorted(carpeta_lotes.glob("lote_*.json")):
+        datos = json.loads(archivo.read_text(encoding="utf-8"))
+        en_json[int(archivo.stem.split("_")[1])] = {cv["numero"] for cv in datos.get("convocatorias", [])}
+    en_base: dict[int, set[str]] = defaultdict(set)
+    for numero, lote in q("SELECT c.numero, l.numero_lote FROM convocatorias c JOIN lotes l ON l.id = c.lote_id"):
+        en_base[lote].add(numero)
+    problemas = [f"lote {n} sin su archivo JSON" for n in sorted(set(numeros) - set(en_json))]
+    problemas += [f"lote {n}: tiene JSON y no está en la base" for n in sorted(set(en_json) - set(numeros))]
+    for n in sorted(set(numeros) & set(en_json)):
+        faltan = en_json[n] - en_base[n]
+        sobran = {x for x in en_base[n] - en_json[n] if celdas[x]}
+        if faltan or sobran:
+            problemas.append(f"lote {n}: {len(faltan)} del JSON no están en la base, {len(sobran)} de la base "
+                             "no están en el JSON")
+    (r.ok if not problemas else lambda n: r.fallo(n, "; ".join(problemas[:5])))("lotes_completos")
+
+    # 7. Cada columna básica coincide con la copia original de su celda.
+    malas = []
+    columnas = ("tipo", "estado", "correo_responsable", "fecha_publicacion", "fecha_cierre", "nivel_gasto",
+                "pdf_convocatoria_enlace", "resultados_enlace")
+    for fila in q(f"SELECT c.numero, f.nombre, {', '.join('c.' + c for c in columnas)} FROM convocatorias c "
+                  "LEFT JOIN facultades f ON f.id = c.facultad_gasto_id"):
+        numero, facultad, v = fila[0], fila[1], dict(zip(columnas, fila[2:]))
+        o = originales[numero]
+        enlaces = {t for campo, textos in o.items() if campo.endswith("_enlace") for t in textos}
+        pruebas = {
+            "tipo": {normalizar_tipo(t) for t in o["tipo"]},
+            "estado": {normalizar_estado(t) for t in o["estado"]},
+            "correo_responsable": {limpiar(t) for t in o["correo_responsable"]},
+            "fecha_publicacion": {normalizar_fecha(t) for t in o["fecha_publicacion"]},
+            "fecha_cierre": {normalizar_fecha(t) for t in o["fecha_cierre"]},
+            "nivel_gasto": {clasificar_gasto(t)[1] for t in o["facultad_gasto"]},
+            "pdf_convocatoria_enlace": enlaces,
+            "resultados_enlace": enlaces | {limpiar(t) for t in o["resultados"]},
+        }
+        malas += [f"{numero} {c}" for c, admitidos in pruebas.items() if v[c] and v[c] not in admitidos]
+        if facultad and facultad not in {clasificar_gasto(t)[0] for t in o["facultad_gasto"]}:
+            malas.append(f"{numero} facultad_gasto")
+    (r.ok if not malas else lambda n: r.fallo(n, f"{len(malas)} no coinciden: {malas[:5]}"))("columnas_vs_original")
+
+    # 8. Texto literal: perfiles, carreras, facultades y datos salen de lo escrito en la celda.
+    copias: dict[tuple[str, str], list[str]] = defaultdict(list)
+    for tabla, registro, campo, texto in q("SELECT tabla_destino, registro_id, campo, texto_original FROM respaldo "
+                                           "WHERE tabla_destino <> 'convocatorias'"):
+        clave_copia = f"{tabla}.{campo}" if tabla == "perfiles" else tabla
+        copias[(clave_copia, registro)].append(texto)
+
+    # Los enlaces de cada perfil deben ser exactamente los que la carga produce con lo escrito.
+    # Se recalculan en una copia en memoria, porque esas funciones pueden insertar.
+    memoria = sqlite3.connect(":memory:")
+    con.backup(memoria)
+    niveles = dict(q("SELECT numero, COALESCE(tipo, 'Sin definir') FROM convocatorias"))
+
+    malos = []
+    for pid, numero, abierto in q("SELECT id, convocatoria_numero, abierto_a_todos FROM perfiles"):
+        texto = next(iter(copias[("perfiles.texto_original", str(pid))]), "")
+        if not texto or not any(texto in c for c in celdas[numero]):
+            malos.append(f"{numero}: texto del perfil que no está en la celda")
+        escrito_abierto = next(iter(copias[("perfiles.abierto_a_todos", str(pid))]), "")
+        if bool(abierto) != bool(escrito_abierto) or escrito_abierto not in texto:
+            malos.append(f"{numero}: abierto_a_todos sin su texto")
+        sedes = [i for (i,) in q("SELECT sede_id FROM perfil_sedes WHERE perfil_id = ?", pid)]
+        for relacion, columna, resolver in (
+                ("perfil_carreras", "carrera_id", lambda e: ids_carrera(memoria, e, niveles[numero], sedes)),
+                ("perfil_facultades", "facultad_id", lambda e: ids_facultad(memoria, e, sedes))):
+            escritos = copias[(relacion, str(pid))]
+            for e in escritos:
+                if not respaldada(e, texto):
+                    malos.append(f"{numero}: '{e}' no está en el texto")
+            esperados = {i for e in escritos for i in resolver(e)}
+            reales = {i for (i,) in q(f"SELECT {columna} FROM {relacion} WHERE perfil_id = ?", pid)}
+            if esperados != reales:
+                malos.append(f"{numero}: {relacion} no corresponde a lo escrito {escritos}")
+        for did, valor in q("SELECT id, valor FROM perfil_datos_adicionales WHERE perfil_id = ?", pid):
+            origen = next(iter(copias[("perfil_datos_adicionales", str(did))]), "")
+            if not origen or not any(origen in c for c in celdas[numero]) or not palabras(valor) <= palabras(origen):
+                malos.append(f"{numero}: dato sin respaldo '{valor}'")
+    for tabla, destino in (("perfiles.texto_original", "perfiles"),
+                           ("perfil_datos_adicionales", "perfil_datos_adicionales")):
+        existentes = {str(i) for (i,) in q(f"SELECT id FROM {destino}")}
+        borrados = [reg for (t, reg), v in copias.items() if t == tabla and v and reg not in existentes]
+        if borrados:
+            malos.append(f"{len(borrados)} registros borrados de {destino}")
+    memoria.close()
+    (r.ok if not malos else lambda n: r.fallo(n, f"{len(malos)} problemas: {malos[:5]}"))("texto_literal")
     return r
 
 
