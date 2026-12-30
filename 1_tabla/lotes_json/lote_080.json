@@ -1,0 +1,534 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0475",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0474",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de antropología, con avance superior al 45%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 45%",
+              "texto_original": "con avance superior al 45%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0473",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0472",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0471",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa académico: Maestría en Medio Ambiente y Desarrollo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0470",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante que esté cursando Ingeniería Eléctrica, que esté cursando o haya aprobado TRANSMISIÓN Y DISTRIBUCIÓN e INSTALACIONES ELÉCTRICAS",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que esté cursando o haya aprobado TRANSMISIÓN Y DISTRIBUCIÓN e INSTALACIONES ELÉCTRICAS",
+              "texto_original": "que esté cursando o haya aprobado TRANSMISIÓN Y DISTRIBUCIÓN e INSTALACIONES ELÉCTRICAS"
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "texto_original": "Estudiante que tenga un avance superior al 70% en sus estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 70%",
+              "texto_original": "que tenga un avance superior al 70% en sus estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0469",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Administración de Empresas o Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0468",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de Administración de Empresas, economia o Ingeniería Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Economía",
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0467",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar matriculado en la maestría en ingeniería - Recursos Hidráulicos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería - Recursos Hidráulicos"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0466",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Administración.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Administración"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0465",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero/a Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero/a Civil",
+              "texto_original": "Ingeniero/a Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0464",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Ciencia Política con perspectiva interdisciplinaria demostrada en título de pregrado en sociología o antropología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con perspectiva interdisciplinaria demostrada en título de pregrado en sociología o antropología",
+              "texto_original": "con perspectiva interdisciplinaria demostrada en título de pregrado en sociología o antropología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0463",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN INGENIERÍA MECÁNICA O MECATRÓNICA DE 8º SEMESTRE EN ADELANTE.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "8º semestre en adelante",
+              "texto_original": "DE 8º SEMESTRE EN ADELANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0462",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la facultad de Artes de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0461",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Educación de la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Educación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0460",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia de la carrera de Medicina que esté cursando o haya cursado Filología e idiomas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que esté cursando o haya cursado Filología e idiomas",
+              "texto_original": "que esté cursando o haya cursado Filología e idiomas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0459",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0458",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Biología, con más del 80 % de asignaturas cursadas, conocimiento herramientas TICS",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 80 % de asignaturas cursadas",
+              "texto_original": "con más del 80 % de asignaturas cursadas"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimiento herramientas TICS",
+              "texto_original": "conocimiento herramientas TICS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0457",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en diseño gráfico o de la Facultad de Artes con un 80% de avance en su carrera y un promedio superior a 3.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "80%",
+              "texto_original": "un 80% de avance en su carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "un promedio superior a 3.0",
+              "texto_original": "un promedio superior a 3.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0456",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Derecho perfil investigativo, Maestría en Derechos Humanos o Especialización en Justicia, Víctimas y Construcción de Paz.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Derecho",
+            "Maestría en Derechos Humanos",
+            "Especialización en Justicia, Víctimas y Construcción de Paz"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "perfil investigativo",
+              "texto_original": "perfil investigativo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0455",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Derecho o Ciencia Política.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0454",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Cine y Televisión o de la Facultad de Artes con al menos 80 % de avance en su programa académico y un promedio acumulado igual o superior a 3.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "al menos 80 % de avance en su programa académico",
+              "texto_original": "con al menos 80 % de avance en su programa académico"
+            },
+            {
+              "tipo": "otro",
+              "valor": "un promedio acumulado igual o superior a 3.0",
+              "texto_original": "un promedio acumulado igual o superior a 3.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0453",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Derecho o Ciencia Política.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0452",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0451",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de alguna de las carreras de la Facultad de Ciencias, que haya cursado asignaturas que oferta el Observatorio Astronómico Nacional, que tenga experiencia en conferencias divulgativas de astronomía y ciencia, en particular de la historia de la astronomía en nuestro país, con conocimiento en el idioma inglés, con disponibilidad de tres franjas horarias por semana (los viernes en la mañana y las demás a convenir). Manejo de herramientas de ofimática",
+          "abierto_a_todos": "Estudiante de alguna de las carreras de la Facultad de Ciencias",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado asignaturas que oferta el Observatorio Astronómico Nacional",
+              "texto_original": "que haya cursado asignaturas que oferta el Observatorio Astronómico Nacional"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en conferencias divulgativas de astronomía y ciencia",
+              "texto_original": "experiencia en conferencias divulgativas de astronomía y ciencia"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimiento en el idioma inglés",
+              "texto_original": "conocimiento en el idioma inglés"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con disponibilidad de tres franjas horarias por semana (los viernes en la mañana y las demás a convenir)",
+              "texto_original": "con disponibilidad de tres franjas horarias por semana (los viernes en la mañana y las demás a convenir)"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Manejo de herramientas de ofimática",
+              "texto_original": "Manejo de herramientas de ofimática"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
