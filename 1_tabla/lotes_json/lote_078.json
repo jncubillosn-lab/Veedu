@@ -1,0 +1,490 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0525",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0524",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0523",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0522",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0521",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0520",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0519",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Cine y televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0518",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculado en el pregrado en Derecho en el semestre 2026-1S",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en el semestre 2026-1S",
+              "texto_original": "en el semestre 2026-1S"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0517",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa de la Universidad Nacional de la Sede Bogotá",
+          "abierto_a_todos": "cualquier programa",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0516",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado en Diseño Gráfico con experiencia en diseño de contenido, manejo y administración de redes sociales para a la División de Actividad Física y Deporte",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en diseño de contenido, manejo y administración de redes sociales",
+              "texto_original": "con experiencia en diseño de contenido, manejo y administración de redes sociales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "para a la División de Actividad Física y Deporte",
+              "texto_original": "para a la División de Actividad Física y Deporte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0515",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado en Fisioterapia u otras ciencias de la Salud",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Fisioterapia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "u otras ciencias de la Salud",
+              "texto_original": "u otras ciencias de la Salud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0514",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado con conocimiento, experiencia e interés en actividades lúdicas y deportivas, con el fin de apoyar en la logística de los programas de la División de Actividad Física y Deporte",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "conocimiento, experiencia e interés en actividades lúdicas y deportivas",
+              "texto_original": "con conocimiento, experiencia e interés en actividades lúdicas y deportivas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con el fin de apoyar en la logística de los programas de la División de Actividad Física y Deporte",
+              "texto_original": "con el fin de apoyar en la logística de los programas de la División de Actividad Física y Deporte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0513",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado en carrera con núcleo de conocimiento en CIENCIAS DE LA SALUD",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "carrera con núcleo de conocimiento en CIENCIAS DE LA SALUD",
+              "texto_original": "carrera con núcleo de conocimiento en CIENCIAS DE LA SALUD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0512",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "a. Tener la calidad de estudiante de Derecho de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0511",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado perteneciente a los programas de Estudios Literarios o Español y Filología Clásica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estudios Literarios",
+            "Español y Filología Clásica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0510",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Contaduría Pública, Facultad de Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0509",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la especialización en salud y seguridad en el trabajo con pregrado en diseño industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "la especialización en salud y seguridad en el trabajo",
+              "texto_original": "la especialización en salud y seguridad en el trabajo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0508",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiantes de cualquier carrera de pregrado de la Universidad Nacional de Colombia sede Bogotá",
+          "abierto_a_todos": "cualquier carrera de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0507",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia con promedio igual o superior a 4.5",
+          "abierto_a_todos": "Estudiante de posgrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con promedio igual o superior a 4.5",
+              "texto_original": "con promedio igual o superior a 4.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0506",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculado en el pregrado en Derecho en el semestre 2026-1S",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en el semestre 2026-1S",
+              "texto_original": "en el semestre 2026-1S"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0505",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado perteneciente a los programas de Español y Filología Clásica o Lingüística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Español y Filología Clásica",
+            "Lingüística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0504",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado perteneciente al programa de Trabajo Social.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0503",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá con cupos a vincular de la siguiente manera:",
+          "abierto_a_todos": "cualquier programa curricular de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con cupos a vincular de la siguiente manera",
+              "texto_original": "con cupos a vincular de la siguiente manera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0502",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Un (1) estudiante del programa de pregrado Trabajo Social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "1",
+              "texto_original": "Un (1) estudiante del programa de pregrado Trabajo Social"
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "texto_original": "Un (1) estudiante del programa de pregrado Psicología o Trabajo Social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología",
+            "Trabajo Social"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "1",
+              "texto_original": "Un (1) estudiante del programa de pregrado Psicología o Trabajo Social"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0501",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE FARMACIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
