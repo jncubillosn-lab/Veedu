@@ -1,0 +1,584 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0928",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Ingeniería de Sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Estudiante activo del programa de Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0927",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Posgrado, Profesional en Nutrición y Dietética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Posgrado, Profesional en Nutrición y Dietética",
+              "texto_original": "Estudiante activo de Posgrado, Profesional en Nutrición y Dietética"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0926",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0925",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la carrera de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0924",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Posgrado, Profesional en Nutrición y Dietética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Posgrado, Profesional en Nutrición y Dietética",
+              "texto_original": "Estudiante activo de Posgrado, Profesional en Nutrición y Dietética"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0923",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener calidad de estudiante de pregrado de la Universidad Nacional de Colombia. Tener un Promedio Aritmético Ponderado Acumulado – P.A.P.A.- igual o superior a 3,5 para estudiantes de pregrado. No ostentar la calidad de monitor o becario de la Universidad Nacional de Colombia. Pertenecer al programa de pregrado en física, cualquier pregrado en Ingeniería, de la Facultad de Ciencias, e ingeniería Biomédica . Haber superado al menos el 60% del avance en pregrado, . Haber cursado al menos una asignatura de Biología o Química durante el pregrado . Mostrar interés por aplicaciones de la Física en áreas de las Ciencias Biológicas el cual puede ser demostrado con alguna participación en algún proyecto afín durante el pregrado, o asignaturas relacionadas en Biología, Química, Ingeniería Biomédica o en Física Médica Tener disponibilidad de tiempo en las horas de clase Lunes de 9 - 12",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [
+            "Física"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "al menos el 60% del avance en pregrado",
+              "texto_original": "Haber superado al menos el 60% del avance en pregrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Promedio Aritmético Ponderado Acumulado – P.A.P.A.- igual o superior a 3,5",
+              "texto_original": "Promedio Aritmético Ponderado Acumulado – P.A.P.A.- igual o superior a 3,5"
+            },
+            {
+              "tipo": "otro",
+              "valor": "No ostentar la calidad de monitor o becario de la Universidad Nacional de Colombia",
+              "texto_original": "No ostentar la calidad de monitor o becario de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "asignatura de Biología o Química",
+              "texto_original": "Haber cursado al menos una asignatura de Biología o Química durante el pregrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener disponibilidad de tiempo en las horas de clase Lunes de 9 - 12",
+              "texto_original": "Tener disponibilidad de tiempo en las horas de clase Lunes de 9 - 12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0922",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Biología, haber cursado y aprobado la asignatura de Etología y/o el curso de contexto 3, tener un PAPA de 3.5 o superior 4, haber cursado más del 50% de la carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "asignatura de Etología",
+              "texto_original": "haber cursado y aprobado la asignatura de Etología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "curso de contexto 3",
+              "texto_original": "el curso de contexto 3"
+            },
+            {
+              "tipo": "otro",
+              "valor": "PAPA de 3.5 o superior 4",
+              "texto_original": "tener un PAPA de 3.5 o superior 4"
+            },
+            {
+              "tipo": "avance",
+              "valor": "más del 50% de la carrera",
+              "texto_original": "haber cursado más del 50% de la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0921",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Filología e idiomas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filología e Idiomas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0920",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con un 80% de avance en su carrera y un promedio superior a 4.0. El estudiante debe contar con experiencia en el encendido y conexión de dispositivos de audio y video de auditorios, experiencia en temas de divulgación de la Facultad de Ciencias, gestión de redes sociales. El estudiante deberá poseer habilidades en la redacción de textos comunicativos. El estudiante deberá contar con disposición en los siguientes horarios: Lunes, martes, jueves y viernes de 2:00 - 6:00 p.m ; miércoles de 3:00 -7:00 p.m",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "80% de avance en su carrera",
+              "texto_original": "con un 80% de avance en su carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "promedio superior a 4.0",
+              "texto_original": "un promedio superior a 4.0"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en el encendido y conexión de dispositivos de audio y video de auditorios",
+              "texto_original": "contar con experiencia en el encendido y conexión de dispositivos de audio y video de auditorios"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "gestión de redes sociales",
+              "texto_original": "gestión de redes sociales"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades en la redacción de textos comunicativos",
+              "texto_original": "poseer habilidades en la redacción de textos comunicativos"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Lunes, martes, jueves y viernes de 2:00 - 6:00 p.m ; miércoles de 3:00 -7:00 p.m",
+              "texto_original": "Lunes, martes, jueves y viernes de 2:00 - 6:00 p.m ; miércoles de 3:00 -7:00 p.m"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0919",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0918",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en maestría de automatización",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría de automatización",
+              "texto_original": "maestría de automatización"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0917",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en derecho con más del 75% de avance, cursando doble titulación con Economía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "más del 75% de avance",
+              "texto_original": "con más del 75% de avance"
+            },
+            {
+              "tipo": "otro",
+              "valor": "doble titulación",
+              "texto_original": "cursando doble titulación con Economía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0916",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Medicina Veterinaria y de Zootecnia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina Veterinaria y de Zootecnia"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0915",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ULTIMO SEMESTRE - MAESTRÍA EN EPIDEMIOLOGÍA CLINICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "ULTIMO SEMESTRE",
+              "texto_original": "ULTIMO SEMESTRE"
+            },
+            {
+              "tipo": "otro",
+              "valor": "MAESTRÍA EN EPIDEMIOLOGÍA CLINICA",
+              "texto_original": "MAESTRÍA EN EPIDEMIOLOGÍA CLINICA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0914",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado mínimo el 30% de avance de un pregrado en la Facultad de Medicina de la Universidad Nacional de Colombia. - Con disponibilidad de 20 horas semanales de lunes a sábado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "30% de avance de un pregrado",
+              "texto_original": "Haber cursado mínimo el 30% de avance de un pregrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de 20 horas semanales de lunes a sábado",
+              "texto_original": "Con disponibilidad de 20 horas semanales de lunes a sábado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0913",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de posgrado en la Especialización en Tránsito, Diseño y Seguridad Vial de la Universidad Nacional de Colombia, Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Especialización en Tránsito, Diseño y Seguridad Vial",
+              "texto_original": "la Especialización en Tránsito, Diseño y Seguridad Vial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0912",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0911",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes (Preferencia de Cine y TV) 60% de avance",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Preferencia de Cine y TV",
+              "texto_original": "(Preferencia de Cine y TV)"
+            },
+            {
+              "tipo": "avance",
+              "valor": "60% de avance",
+              "texto_original": "60% de avance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0910",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Medicina veterinaria. De preferencia con un avance igual o superior al 50% y un P.A.P.A. igual o superior a 3.5",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 50%",
+              "texto_original": "De preferencia con un avance igual o superior al 50%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. igual o superior a 3.5",
+              "texto_original": "un P.A.P.A. igual o superior a 3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0909",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de ingeniería eléctrica, electrónica o ingeniería mecatrónica de 5 semestre o superior.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "electrónica",
+              "texto_original": "electrónica"
+            },
+            {
+              "tipo": "avance",
+              "valor": "5 semestre o superior",
+              "texto_original": "de 5 semestre o superior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0908",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería Química con 25% de avance en la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "25% de avance en la carrera",
+              "texto_original": "con 25% de avance en la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0907",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería eléctrica con un avance mayor al 85%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor al 85%",
+              "texto_original": "con un avance mayor al 85%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0906",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la carrera de Diseño industrial de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0905",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de fisioterapia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Fisioterapia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0904",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
