@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1425",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en Ingeniería de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría en Ingeniería de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de maestría en Ingeniería de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1424",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en arquitectura con más del 85% de avance. Se valorará positivamente si se encuentra realizando doble titulación con un programa de diseño.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en arquitectura con más del 85% de avance. Se valorará positivamente si se encuentra realizando doble titulación con un programa de diseño.",
+              "texto_original": "Estudiante de pregrado en arquitectura con más del 85% de avance. Se valorará positivamente si se encuentra realizando doble titulación con un programa de diseño."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1423",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante pregrado en Derecho",
+              "texto_original": "Estudiante pregrado en Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1422",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Doctorado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Doctorado en Derecho",
+              "texto_original": "Estudiante Doctorado en Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1421",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.Estudiantes activos/as del programa de pregrado de la Facultad de Derecho y Ciencias Políticas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.Estudiantes activos/as del programa de pregrado de la Facultad de Derecho y Ciencias Políticas.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.Estudiantes activos/as del programa de pregrado de la Facultad de Derecho y Ciencias Políticas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1420",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de Arquitectura de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado de Arquitectura de la Universidad Nacional de Colombia.",
+              "texto_original": "Ser estudiante de pregrado de Arquitectura de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1419",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado en Diseño Gráfico de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado en Diseño Gráfico de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de pregrado en Diseño Gráfico de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1418",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Médico graduado Conocimiento, experiencia o participación previa en las actividades relacionadas con temas de construcción de contenido virtuales. Pasante en Investigación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Médico graduado Conocimiento, experiencia o participación previa en las actividades relacionadas con temas de construcción de contenido virtuales. Pasante en Investigación",
+              "texto_original": "Médico graduado Conocimiento, experiencia o participación previa en las actividades relacionadas con temas de construcción de contenido virtuales. Pasante en Investigación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1417",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales con un avance de carrera no mayor al 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "-Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales con un avance de carrera no mayor al 60%",
+              "texto_original": "-Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales con un avance de carrera no mayor al 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1416",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la carrera de Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado de la carrera de Zootecnia",
+              "texto_original": "Ser estudiante de pregrado de la carrera de Zootecnia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1415",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ciencias Políticas o en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ciencias Políticas o en Derecho",
+              "texto_original": "Estudiante de Ciencias Políticas o en Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1414",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en Ciencias Políticas o en Derecho Estudiante de posgrados de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en Ciencias Políticas o en Derecho Estudiante de posgrados de la Facultad de Derecho, Ciencias Políticas y Sociales",
+              "texto_original": "Profesional en Ciencias Políticas o en Derecho Estudiante de posgrados de la Facultad de Derecho, Ciencias Políticas y Sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1413",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en contaduría con estudios de maestría en medio ambiente y desarrollo del primer semestre",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en contaduría con estudios de maestría en medio ambiente y desarrollo del primer semestre",
+              "texto_original": "Profesional en contaduría con estudios de maestría en medio ambiente y desarrollo del primer semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1412",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Universidad Nacional de colombia de pregrado en Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la Universidad Nacional de colombia de pregrado en Diseño Gráfico",
+              "texto_original": "Estudiante activo de la Universidad Nacional de colombia de pregrado en Diseño Gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1411",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado mínimo el 85 % de un pregrado de las Unidades Académicas Básicas (UAB) de Psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado mínimo el 85 % de un pregrado de las Unidades Académicas Básicas (UAB) de Psicología.",
+              "texto_original": "Haber cursado mínimo el 85 % de un pregrado de las Unidades Académicas Básicas (UAB) de Psicología."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1410",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ciencias políticas de último semestre con el 90% de avance en su programa curricular.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ciencias políticas de último semestre con el 90% de avance en su programa curricular.",
+              "texto_original": "Estudiante de pregrado de Ciencias políticas de último semestre con el 90% de avance en su programa curricular."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1409",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas",
+              "texto_original": "Estudiante de Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1408",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de las áreas de salud y producción animal de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de las áreas de salud y producción animal de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de pregrado de las áreas de salud y producción animal de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1407",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Salud Pública de la Facultad de Medicina",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Doctorado en Salud Pública de la Facultad de Medicina",
+              "texto_original": "Estudiante de Doctorado en Salud Pública de la Facultad de Medicina"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1406",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Pregrado en Medicina culminado 2. Estudiante de posgrado en salud (maestría o doctorado)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "1. Pregrado en Medicina culminado 2. Estudiante de posgrado en salud (maestría o doctorado)",
+              "texto_original": "1. Pregrado en Medicina culminado 2. Estudiante de posgrado en salud (maestría o doctorado)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1405",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1.Profesional de la salud graduado 2. Estudiante de posgrado en Salud Pública (maestría o doctorado)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "1.Profesional de la salud graduado 2. Estudiante de posgrado en Salud Pública (maestría o doctorado)",
+              "texto_original": "1.Profesional de la salud graduado 2. Estudiante de posgrado en Salud Pública (maestría o doctorado)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1404",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber participado en grupo de investigación, realizando práctica o pasantía en temas como acceso a la justicia, comisarías de familia, violencia en el contexto de familia o afines.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber participado en grupo de investigación, realizando práctica o pasantía en temas como acceso a la justicia, comisarías de familia, violencia en el contexto de familia o afines.",
+              "texto_original": "Haber participado en grupo de investigación, realizando práctica o pasantía en temas como acceso a la justicia, comisarías de familia, violencia en el contexto de familia o afines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1403",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia del programa de Trabajo social y/o Lingüística y/o Psicología y/o Sociología y/o Antropología con un avance igual o superior al 30% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la Universidad Nacional de Colombia del programa de Trabajo social y/o Lingüística y/o Psicología y/o Sociología y/o Antropología con un avance igual o superior al 30% de su programa académico.",
+              "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia del programa de Trabajo social y/o Lingüística y/o Psicología y/o Sociología y/o Antropología con un avance igual o superior al 30% de su programa académico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1402",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes activos/as del programa de pregrado en Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes activos/as del programa de pregrado en Ciencia Política",
+              "texto_original": "Estudiantes activos/as del programa de pregrado en Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1401",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener calidad de estudiante de la especialización de diseño y desarrollo de producto. Haber cursado asignaturas de diseño gráfico o tener conocimiento en diseño.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener calidad de estudiante de la especialización de diseño y desarrollo de producto. Haber cursado asignaturas de diseño gráfico o tener conocimiento en diseño.",
+              "texto_original": "Tener calidad de estudiante de la especialización de diseño y desarrollo de producto. Haber cursado asignaturas de diseño gráfico o tener conocimiento en diseño."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
