@@ -1,0 +1,543 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2610",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Debe ser estudiante de la Maestría Automatización Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Debe ser estudiante de la Maestría Automatización Industrial",
+              "texto_original": "Debe ser estudiante de la Maestría Automatización Industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2609",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Museología y Gestión del Patrimonio, de la Maestría en historia y teoría del arte, la arquitectura y la ciudad o del Doctorado en Arte y Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Maestría en Museología y Gestión del Patrimonio",
+              "texto_original": "Estudiante de la Maestría en Museología y Gestión del Patrimonio"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en historia y teoría del arte, la arquitectura y la ciudad",
+              "texto_original": "Maestría en historia y teoría del arte, la arquitectura y la ciudad"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Arte y Arquitectura",
+              "texto_original": "Doctorado en Arte y Arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2608",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ADENDA 2024-C2608-1 del 20/11/2024 Por la cual se modifica el Ítem 1 del perfil quedando así: 1. Ser estudiante de posgrado de las Facultades de: Ciencias Humanas; Derecho, Ciencias Políticas y Sociales, Artes o Ingeniería,",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ADENDA 2024-C2608-1 del 20/11/2024",
+              "texto_original": "ADENDA 2024-C2608-1 del 20/11/2024"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de posgrado de las Facultades de Ciencias Humanas; Derecho, Ciencias Políticas y Sociales, Artes o Ingeniería",
+              "texto_original": "Ser estudiante de posgrado de las Facultades de: Ciencias Humanas; Derecho, Ciencias Políticas y Sociales, Artes o Ingeniería,"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2607",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN QUIMICA FARMACÉUTICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "QUIMICA FARMACÉUTICA",
+              "texto_original": "QUIMICA FARMACÉUTICA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2606",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Ingeniería Química Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2605",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Ingeniería Mecánica Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2604",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de: Biología, Farmacia, Medicina, Veterinaria o Enfermeria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología",
+            "Farmacia",
+            "Medicina",
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Veterinaria",
+              "texto_original": "Veterinaria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2603",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en optometría, que encuentre realizando la Maestría en Neurociencias, con conocimientos en terapia visual y ortoptica, para apoyar una investigación relacionada con estrabismo en una población pediátrica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en optometría",
+              "texto_original": "Profesional en optometría"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Neurociencias",
+              "texto_original": "Maestría en Neurociencias"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos en terapia visual y ortoptica",
+              "texto_original": "con conocimientos en terapia visual y ortoptica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2602",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes activos de la Facultad de Ingeniería con avance de carrera mínimo del 75%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con avance de carrera mínimo del 75%",
+              "texto_original": "con avance de carrera mínimo del 75%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2601",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculado en Pregrado en Derecho 2024-2S",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2600",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría de la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría",
+              "texto_original": "Estudiante de maestría"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2599",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiantes de pregrado de la Facultad de Ingeniería -Avance superior al 50%. -Tener conocimiento en desarrollo front-end con React y manejo de bases de datos SQL",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "Avance superior al 50%",
+              "texto_original": "Avance superior al 50%"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Tener conocimiento en desarrollo front-end con React y manejo de bases de datos SQL",
+              "texto_original": "Tener conocimiento en desarrollo front-end con React y manejo de bases de datos SQL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2598",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado del programa de Geografía de la Universidad Nacional de Colombia - sede de La Paz.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "La Paz"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2597",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ciencias humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ciencias humanas",
+              "texto_original": "ciencias humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2596",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Maestría en Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular de Maestría en Arquitectura",
+              "texto_original": "Estudiante del programa curricular de Maestría en Arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2595",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Maestría en Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular de Maestría en Arquitectura",
+              "texto_original": "Estudiante del programa curricular de Maestría en Arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2594",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Doctorado en ingeniería eléctrica",
+              "texto_original": "Estudiante de Doctorado en ingeniería eléctrica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2593",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ciencias Humanas en la carrera de sociología. Con avance en su carrera del 60% y P.A.P.A mayor o igual a 3.5",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Humanas",
+              "texto_original": "Ciencias Humanas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Con avance en su carrera del 60%",
+              "texto_original": "Con avance en su carrera del 60%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A mayor o igual a 3.5",
+              "texto_original": "P.A.P.A mayor o igual a 3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2592",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Diseño de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Diseño de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de Maestría en Diseño de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2591",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Transporte, con formación académica en Ingeniería Civil, Ingeniería Ambiental, Ingeniería de Transporte y Vías, Ingeniería Topográfica y/o Ingeniería Industrial con especialización en Tránsito, Diseño y Seguridad Vial y experiencia general no inferior a 12 meses y manejo de base de datos georreferenciada.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Maestría en Transporte",
+              "texto_original": "Estudiante de la Maestría en Transporte"
+            },
+            {
+              "tipo": "otro",
+              "valor": "formación académica en Ingeniería Civil, Ingeniería Ambiental, Ingeniería de Transporte y Vías, Ingeniería Topográfica y/o Ingeniería Industrial con especialización en Tránsito, Diseño y Seguridad Vial y experiencia general no inferior a 12 meses y manejo de base de datos georreferenciada",
+              "texto_original": "con formación académica en Ingeniería Civil, Ingeniería Ambiental, Ingeniería de Transporte y Vías, Ingeniería Topográfica y/o Ingeniería Industrial con especialización en Tránsito, Diseño y Seguridad Vial y experiencia general no inferior a 12 meses y manejo de base de datos georreferenciada."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2590",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Física o Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física",
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2589",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante activo de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2588",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2587",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Civil o Agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Agrícola",
+              "texto_original": "Agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2586",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de biología, con más del 80 % de asignaturas cursadas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con más del 80 % de asignaturas cursadas",
+              "texto_original": "con más del 80 % de asignaturas cursadas"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
