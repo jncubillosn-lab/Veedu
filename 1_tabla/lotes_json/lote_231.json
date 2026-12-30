@@ -1,0 +1,639 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1903",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado de Diseño Industrial, Diseño Gráfico o Ingeniería de sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial",
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de pregrado de",
+              "texto_original": "Ser estudiante activo de pregrado de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o Ingeniería de sistemas",
+              "texto_original": "o Ingeniería de sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1902",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero/a Civil Estudiante de Maestría o Doctorado en áreas de Ingeniería Civil, de la Facultad de Ingeniería, de la Universidad Nacional de Colombia Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero/a Civil",
+              "texto_original": "Ingeniero/a Civil"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría o Doctorado en áreas de Ingeniería Civil, de la Facultad de Ingeniería, de la Universidad Nacional de Colombia Sede Bogotá",
+              "texto_original": "Estudiante de Maestría o Doctorado en áreas de Ingeniería Civil, de la Facultad de Ingeniería, de la Universidad Nacional de Colombia Sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1901",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Gráfico o Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1900",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria (corrección de estilo, diseño instruccional y pedagogía)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria",
+              "texto_original": "Conocimiento, experiencia o participación previa en las actividades relacionadas con la convocatoria"
+            },
+            {
+              "tipo": "otro",
+              "valor": "corrección de estilo, diseño instruccional y pedagogía",
+              "texto_original": "corrección de estilo, diseño instruccional y pedagogía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1899",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Matemáticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de",
+              "texto_original": "Estudiante de Pregrado de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1898",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de ingeniería Mecatrónica, electrónica, eléctrica, ciencias de la computación o ingenierías",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica",
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de",
+              "texto_original": "Tener la calidad de estudiante de pregrado de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "electrónica",
+              "texto_original": "electrónica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "eléctrica",
+              "texto_original": "eléctrica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o ingenierías",
+              "texto_original": "o ingenierías"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1897",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado de",
+              "texto_original": "Estudiante activo de pregrado de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1896",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de un programa de doctorado de la Universidad Nacional de Colombia Porcentaje mínimo de avance en la carrera 35% Conocimiento técnico de café: debe tener conocimientos certificados en temas de la cadena productiva de café, es decir sobre producción de café, barismo, catación. Conocimiento de investigación: experiencia en la publicación de artículos de investigación donde se analizan datos cuantitativos y de resultados de encuestas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de un programa de doctorado de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante activo de un programa de doctorado de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Porcentaje mínimo de avance en la carrera 35%",
+              "texto_original": "Porcentaje mínimo de avance en la carrera 35%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento técnico de café: debe tener conocimientos certificados en temas de la cadena productiva de café, es decir sobre producción de café, barismo, catación",
+              "texto_original": "Conocimiento técnico de café: debe tener conocimientos certificados en temas de la cadena productiva de café, es decir sobre producción de café, barismo, catación"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento de investigación: experiencia en la publicación de artículos de investigación donde se analizan datos cuantitativos y de resultados de encuestas",
+              "texto_original": "Conocimiento de investigación: experiencia en la publicación de artículos de investigación donde se analizan datos cuantitativos y de resultados de encuestas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1895",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa curricular de Ingeniería Agronómica de la Facultad de Ciencias Agrarias que tenga inscrita o haya aprobado el curso de Café y su contexto productivo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa curricular de",
+              "texto_original": "Estudiante activo del programa curricular de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de la Facultad de Ciencias Agrarias que tenga inscrita o haya aprobado el curso de Café y su contexto productivo",
+              "texto_original": "de la Facultad de Ciencias Agrarias que tenga inscrita o haya aprobado el curso de Café y su contexto productivo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1894",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de los programas de Artes, Ciencias, Ciencias Agrarias, Ciencias Humanas, Enfermería, Ingeniería, Odontología, Medicina, Medicina Veterinaria y de Zootecnia de la Universidad Nacional de Colombia en la Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de los programas de Artes, Ciencias, Ciencias Agrarias, Ciencias Humanas, Enfermería, Ingeniería, Odontología, Medicina, Medicina Veterinaria y de Zootecnia de la Universidad Nacional de Colombia en la Sede Bogotá",
+              "texto_original": "Estudiante de pregrado de los programas de Artes, Ciencias, Ciencias Agrarias, Ciencias Humanas, Enfermería, Ingeniería, Odontología, Medicina, Medicina Veterinaria y de Zootecnia de la Universidad Nacional de Colombia en la Sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1893",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de ingeniería civil",
+              "texto_original": "Estudiante de pregrado de ingeniería civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1892",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de",
+              "texto_original": "Estudiante de pregrado de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1891",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado de Nutrición Humana Estudiante de la Maestría en Soberanía y Seguridad Alimentaria y Nutricional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Pregrado de Nutrición Humana",
+              "texto_original": "Pregrado de Nutrición Humana"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Maestría en Soberanía y Seguridad Alimentaria y Nutricional",
+              "texto_original": "Estudiante de la Maestría en Soberanía y Seguridad Alimentaria y Nutricional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1890",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de Ciencias Políticas o Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de Ciencias Políticas o Derecho",
+              "texto_original": "Ser estudiante de Ciencias Políticas o Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1889",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de los pregrados de Antropología, Sociología o Geografía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología",
+            "Sociología",
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de los pregrados de",
+              "texto_original": "Ser estudiante de los pregrados de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1888",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de pregrado de Lingüística con Experiencia en interpretación y traducción en Lengua de Señas Colombiana. El candidato debe contar con experiencia demostrable en trabajo con la comunidad sorda.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de pregrado de",
+              "texto_original": "Estudiante del programa de pregrado de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con Experiencia en interpretación y traducción en Lengua de Señas Colombiana",
+              "texto_original": "con Experiencia en interpretación y traducción en Lengua de Señas Colombiana"
+            },
+            {
+              "tipo": "otro",
+              "valor": "El candidato debe contar con experiencia demostrable en trabajo con la comunidad sorda",
+              "texto_original": "El candidato debe contar con experiencia demostrable en trabajo con la comunidad sorda"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1887",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado con Experiencia demostrable en trabajo con la comunidad sorda, incluyendo la traducción de textos del español escrito a la LSC",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado con Experiencia demostrable en trabajo con la comunidad sorda, incluyendo la traducción de textos del español escrito a la LSC",
+              "texto_original": "Estudiante de Pregrado con Experiencia demostrable en trabajo con la comunidad sorda, incluyendo la traducción de textos del español escrito a la LSC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1886",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de semestres superiores (séptimo en adelante) de economía, diseño gráfico y diseño industrial Sociología, Antropología, Trabajo Social o Geografía, con experiencia en investigación cualitativa.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de semestres superiores (séptimo en adelante) de economía, diseño gráfico y diseño industrial",
+              "texto_original": "Estudiante de semestres superiores (séptimo en adelante) de economía, diseño gráfico y diseño industrial"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Sociología, Antropología, Trabajo Social o Geografía",
+              "texto_original": "Sociología, Antropología, Trabajo Social o Geografía"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con experiencia en investigación cualitativa",
+              "texto_original": "con experiencia en investigación cualitativa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1885",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de pregrado de ciencias de la computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular de pregrado de",
+              "texto_original": "Estudiante del programa curricular de pregrado de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1884",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Medicina, Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Medicina",
+              "texto_original": "Estudiante de pregrado de la Facultad de Medicina"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Sede Bogotá",
+              "texto_original": "Sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1883",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante con 80% o más en avance de carrera (Pregrado en Enfermería) Estar cursando o haber cursado la asignatura de cuidado de enfermería a la persona en condición aguda y crítica de salud.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "80% o más en avance de carrera",
+              "texto_original": "80% o más en avance de carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Pregrado en Enfermería",
+              "texto_original": "Pregrado en Enfermería"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estar cursando o haber cursado la asignatura de cuidado de enfermería a la persona en condición aguda y crítica de salud",
+              "texto_original": "Estar cursando o haber cursado la asignatura de cuidado de enfermería a la persona en condición aguda y crítica de salud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1882",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Diseño Gráfico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de",
+              "texto_original": "Estudiante de pregrado de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1881",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Pregrado, Facultad de Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Pregrado, Facultad de Derecho",
+              "texto_original": "Estudiante Pregrado, Facultad de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1880",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Posgrado en Ingeniería de sistemas y haber cursado y aprobado al menos el 10% del plan de estudios correspondiente.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de Posgrado en Ingeniería de sistemas",
+              "texto_original": "Estudiante activo de Posgrado en Ingeniería de sistemas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "haber cursado y aprobado al menos el 10% del plan de estudios correspondiente",
+              "texto_original": "haber cursado y aprobado al menos el 10% del plan de estudios correspondiente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1879",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional de Medicina, que se encuentre realizando la Maestría en Neurociencias.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional de Medicina",
+              "texto_original": "Profesional de Medicina"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que se encuentre realizando la Maestría en Neurociencias",
+              "texto_original": "que se encuentre realizando la Maestría en Neurociencias"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
