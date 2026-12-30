@@ -72,8 +72,8 @@ Una etiqueta no siempre es un error. Si el trozo es solo numeración, se acepta.
 | `ingerir`: "carrera sin respaldo en el texto" | El nombre no está en el `texto_original` del perfil | Usar las palabras de la celda |
 | `ingerir`: "valor sin respaldo en el texto" | El `texto_original` del dato no contiene el `valor` completo | Ampliar `texto_original` hasta que incluya el `valor` |
 | `integridad.py`: `lotes_completos` | Falta un lote en la base o su JSON | No seguir; recuperar la versión anterior desde git |
-| `integridad.py`: `columnas_vs_original` o `texto_literal` | La base no corresponde a lo escrito en la tabla | No seguir; revisar las convocatorias que nombra |
-| `comparar.py`: "cambió" o "desapareció" | Algo ya cargado es distinto a la versión anterior | Si no fue pedido, recuperar la base desde git. Si fue pedido, sección 9 |
+| `integridad.py`: `columnas_vs_original`, `texto_literal` o `recalculo` | La base no corresponde a lo escrito en la tabla o a `lotes_json/` | No seguir; revisar las convocatorias que nombra |
+| `comparar.py`: "cambió" o "desapareció" | Algo ya cargado es distinto a lo aprobado | Si no fue pedido, recuperar la base desde git. Si fue pedido, sección 9 |
 | `transcripcion_incompleta` solo con "1.", "2 (DOS" | Numeración de perfiles | Es aceptable |
 | `transcripcion_incompleta` con un requisito | Requisito sin campo | Agregarlo a `datos_adicionales` |
 | `transcripcion_incompleta` con palabra repetida en una carrera | Una carrera con la palabra repetida | Revisar que todas las apariciones estén en carreras, facultades o sedes |
@@ -109,18 +109,23 @@ Al cierre del último punto de control (lote 35) había 875 convocatorias cargad
 - Un lote por commit, seguido de `git push origin main`.
 - `data/` no se sube al repositorio.
 - En cada copia nueva del repositorio se activa el bloqueo: `git config core.hooksPath 1_tabla/hooks`. Antes de guardar corre los tres controles sobre la base que se va a guardar, y si alguno falla no hay commit.
-- Si Javier pide cambiar algo ya cargado: se revisa la lista de diferencias de `comparar.py` y, con su autorización, se guarda con `PERMITIR_CAMBIOS=1 git commit ...`. En GitHub ese cambio aparece en rojo en "Lo ya cargado no desaparece ni cambia", y es lo esperado.
+- El bloqueo revisa el contenido exacto del commit (base, `lotes_json/` y programas), no el de la carpeta.
+- **Punto de control:** `db/punto_de_control.txt` tiene el commit que Javier aprobó. Solo cambia con su autorización.
+- Si Javier pide cambiar algo ya cargado: se revisa la lista de diferencias de `comparar.py` y, con su autorización, se guarda con `PERMITIR_CAMBIOS=1 git commit ...`. Después se escribe el identificador completo de ese commit en `punto_de_control.txt` y se guarda igual. GitHub aparece en rojo hasta ese segundo commit.
 
 ## 10. Qué comprueban los controles
 
 - `validar.py`: la estructura (conteos por lote, copias de respaldo, estado y tipo, perfiles, sedes y fechas). Con `--fuente` compara además enlaces y copias con la tabla original.
 - `integridad.py`: integridad física y de claves foráneas, lotes cerrados, consecutivos y completos frente a `lotes_json/`, fechas, tipos, estados, respaldo, posgrado repetido, columnas iguales a su copia original y texto literal. Los enlaces de carreras y facultades de cada perfil deben ser exactamente los que la carga produce con lo escrito. Informa las etiquetas, pero no falla por ellas.
-- `comparar.py`: que lo ya cargado no haya desaparecido ni cambiado frente a la versión anterior. Los lotes nuevos se admiten.
+- `integridad.py` además repite la carga completa desde `respaldo` y `lotes_json/`, y exige el mismo resultado (prueba `recalculo`): detecta datos vaciados, etiquetas, anomalías o adendas borradas, y archivos de lote que no corresponden a la base.
+- `comparar.py`: que lo ya cargado no haya desaparecido ni cambiado frente al punto de control aprobado y, para lo añadido después, frente a como se guardó la primera vez. Los lotes nuevos se admiten.
 
 **Límites:**
 
 - Ninguno comprueba que no falte información en la lectura. Para eso sirven las etiquetas.
-- `comparar.py` solo compara con la versión anterior. Si un commit dañado llegara a subirse, quedaría en rojo, pero el siguiente push se compararía contra él.
+- Un commit dañado que se salte el bloqueo llega a `main`, pero GitHub sigue en rojo hasta que se repare.
+- Si se altera un dato y también su copia en `respaldo`, solo lo detecta `comparar.py`.
+- Hay 13 convocatorias de 2024 aún sin cargar con fechas escritas como "24/01/2024." o "06-02-24". `integridad.py` dará falsa alarma en ellas: resolverlo antes de cargar esos lotes.
 - Los controles protegen contra errores, no contra alguien con permiso de escritura que decida cambiarlos.
 
 ## 11. Decisiones abiertas

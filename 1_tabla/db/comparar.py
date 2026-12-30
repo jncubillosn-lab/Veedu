@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""Compara la base con una versión anterior: lo ya cargado no puede desaparecer ni cambiar.
+"""Compara la base con lo aprobado: lo ya cargado no puede desaparecer ni cambiar.
 
-Agregar convocatorias nuevas sí pasa. Se miran las que en la versión anterior estaban en un lote cerrado.
+La referencia es el punto de control aprobado por Javier (punto_de_control.txt) más lo que se añadió
+después, tal como quedó la primera vez. Agregar convocatorias nuevas sí pasa.
 No compara identificadores internos ni las horas de apertura y cierre de los lotes.
 
 Uso:
-    python3 1_tabla/db/comparar.py                        # contra el último commit (HEAD)
-    python3 1_tabla/db/comparar.py --desde <commit>
-    python3 1_tabla/db/comparar.py --anterior otra.sqlite
+    python3 1_tabla/db/comparar.py                        # contra lo aprobado
+    python3 1_tabla/db/comparar.py --desde <commit>       # contra un commit
+    python3 1_tabla/db/comparar.py --anterior otra.sqlite # contra un archivo
 
 PERMITIR_CAMBIOS=1 lista las diferencias sin fallar. Solo con autorización de Javier.
 Sale con 1 si hay diferencias y con 2 si no pudo comparar.
@@ -26,6 +27,8 @@ import tempfile
 RAIZ = pathlib.Path(__file__).resolve().parent
 RUTA_DB_DEFECTO = RAIZ / "convocatorias.sqlite"
 RUTA_EN_GIT = "1_tabla/db/convocatorias.sqlite"
+PUNTO_DE_CONTROL = RAIZ / "punto_de_control.txt"
+GIT = ["git", "-C", str(RAIZ.parent.parent)]
 
 
 def huella(ruta: pathlib.Path) -> tuple[dict[str, dict], set[str]]:
@@ -86,9 +89,8 @@ def huella(ruta: pathlib.Path) -> tuple[dict[str, dict], set[str]]:
     return salida, generales
 
 
-def diferencias(anterior: pathlib.Path, actual: pathlib.Path) -> tuple[list[str], int]:
-    """(diferencias, convocatorias revisadas)."""
-    antes, generales_antes = huella(anterior)
+def contrastar(antes: dict[str, dict], generales_antes: set[str], actual: pathlib.Path) -> tuple[list[str], int]:
+    """(diferencias, convocatorias revisadas) de la base actual frente a una referencia."""
     ahora, generales_ahora = huella(actual)
     salida, revisadas = [], 0
     for numero, a in sorted(antes.items()):
@@ -112,9 +114,44 @@ def diferencias(anterior: pathlib.Path, actual: pathlib.Path) -> tuple[list[str]
     return salida, revisadas
 
 
+def diferencias(anterior: pathlib.Path, actual: pathlib.Path) -> tuple[list[str], int]:
+    return contrastar(*huella(anterior), actual)
+
+
+def referencia_aprobada(carpeta: pathlib.Path) -> tuple[dict[str, dict], set[str], str, int]:
+    """Cada convocatoria como quedó la primera vez que se guardó en un lote cerrado, desde el punto de control.
+
+    Así un commit dañado no se vuelve la referencia de los siguientes.
+    """
+    aprobado = PUNTO_DE_CONTROL.read_text(encoding="utf-8").split()[0] if PUNTO_DE_CONTROL.exists() else ""
+    if not aprobado or subprocess.run(GIT + ["merge-base", "--is-ancestor", aprobado, "HEAD"],
+                                      capture_output=True).returncode:
+        print(f"No se pudo comparar: el punto de control '{aprobado}' no está en la historia de esta rama.")
+        sys.exit(2)
+    commits = subprocess.run(GIT + ["rev-list", "--reverse", "--topo-order", "--full-history",
+                                    f"{aprobado}..HEAD", "--", f":/{RUTA_EN_GIT}"],
+                             capture_output=True, check=True, text=True).stdout.split()
+    referencia, generales, versiones = {}, set(), 0
+    for commit in [aprobado, *commits]:
+        copia = carpeta / f"{commit}.sqlite"
+        if not version_de_git(commit, copia):
+            continue
+        convocatorias, propias = huella(copia)
+        copia.unlink()
+        versiones += 1
+        generales |= propias
+        for numero, datos in convocatorias.items():
+            if datos["datos básicos"]["estado_lote"] == "cerrado":
+                referencia.setdefault(numero, datos)
+    if not referencia:
+        print("No se pudo comparar: el punto de control no tiene convocatorias.")
+        sys.exit(2)
+    return referencia, generales, aprobado, versiones
+
+
 def version_de_git(ref: str, destino: pathlib.Path) -> bool:
     """Copia la base de ese commit. False si el commit no tenía base. Sale con 2 si el commit no existe."""
-    git = ["git", "-C", str(RAIZ.parent.parent)]
+    git = GIT
     if subprocess.run(git + ["rev-parse", "--verify", "--quiet", f"{ref}^{{commit}}"], capture_output=True).returncode:
         print(f"No se pudo comparar: no existe el commit '{ref}'.")
         sys.exit(2)
@@ -128,7 +165,7 @@ def version_de_git(ref: str, destino: pathlib.Path) -> bool:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--desde", default="HEAD")
+    parser.add_argument("--desde")
     parser.add_argument("--anterior", type=pathlib.Path)
     parser.add_argument("--ruta-db", type=pathlib.Path, default=RUTA_DB_DEFECTO)
     args = parser.parse_args()
@@ -137,16 +174,21 @@ def main() -> None:
         print(f"No existe la base: {args.ruta_db}")
         sys.exit(1)
     with tempfile.TemporaryDirectory() as carpeta:
-        anterior = args.anterior
-        if anterior is None:
-            anterior = pathlib.Path(carpeta) / "anterior.sqlite"
-            if not version_de_git(args.desde, anterior):
-                print(f"'{args.desde}' no tenía base: nada que comparar.")
-                return
-        elif not anterior.exists():
-            print(f"No se pudo comparar: no existe {anterior}")
-            sys.exit(2)
-        cambios, revisadas = diferencias(anterior, args.ruta_db)
+        if args.anterior or args.desde:
+            anterior = args.anterior
+            if anterior is None:
+                anterior = pathlib.Path(carpeta) / "anterior.sqlite"
+                if not version_de_git(args.desde, anterior):
+                    print(f"'{args.desde}' no tenía base: nada que comparar.")
+                    return
+            elif not anterior.exists():
+                print(f"No se pudo comparar: no existe {anterior}")
+                sys.exit(2)
+            cambios, revisadas = diferencias(anterior, args.ruta_db)
+        else:
+            referencia, generales, aprobado, versiones = referencia_aprobada(pathlib.Path(carpeta))
+            print(f"Punto de control aprobado: {aprobado[:7]}. Versiones de la base revisadas: {versiones}.")
+            cambios, revisadas = contrastar(referencia, generales, args.ruta_db)
 
     if not cambios:
         print(f"Sin cambios en lo ya cargado ({revisadas} convocatorias revisadas).")

@@ -36,10 +36,6 @@ jobs:
       - name: Controles de calidad (estructura)
         run: python3 1_tabla/db/validar.py
 
-      - name: Lo ya cargado no desaparece ni cambia
+      - name: Lo aprobado no desaparece ni cambia
         if: always()
-        env:
-          ANTES: ${{ github.event.pull_request.base.sha || github.event.before }}
-        run: |
-          if [ -z "$ANTES" ] || [ "$ANTES" = "0000000000000000000000000000000000000000" ]; then ANTES="HEAD~1"; fi
-          python3 1_tabla/db/comparar.py --desde "$ANTES"
+        run: python3 1_tabla/db/comparar.py

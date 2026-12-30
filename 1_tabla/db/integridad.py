@@ -11,16 +11,23 @@ Sale con código 1 si alguna prueba falla. Las pruebas que solo informan no hace
 from __future__ import annotations
 
 import argparse
+import contextlib
+import io
 import json
 import pathlib
 import re
 import sqlite3
 import sys
+import tempfile
 from collections import defaultdict
+from datetime import datetime, timedelta
 
-from cargar_tabla import (clasificar_gasto, clave, limpiar, normalizar_estado,
+from cargar_tabla import (COLUMNAS, Celda, Registro, clasificar_gasto, clave, combinar, conectar,
+                          construir_registro, insertar, limpiar, normalizar_estado,
                           normalizar_fecha, normalizar_tipo)
-from ingerir_perfiles import ids_carrera, ids_facultad, palabras, respaldada
+from comparar import diferencias
+from ingerir_perfiles import (celdas_programa, ids_carrera, ids_facultad, ingerir_convocatoria, palabras,
+                              respaldada)
 
 RAIZ = pathlib.Path(__file__).resolve().parent
 RUTA_DB_DEFECTO = RAIZ / "convocatorias.sqlite"
@@ -164,8 +171,8 @@ def revisar(con: sqlite3.Connection, carpeta_lotes: pathlib.Path) -> Informe:
             "tipo": {normalizar_tipo(t) for t in o["tipo"]},
             "estado": {normalizar_estado(t) for t in o["estado"]},
             "correo_responsable": {limpiar(t) for t in o["correo_responsable"]},
-            "fecha_publicacion": {normalizar_fecha(t) for t in o["fecha_publicacion"]},
-            "fecha_cierre": {normalizar_fecha(t) for t in o["fecha_cierre"]},
+            **{f: {v[f] for t in o[f] if misma_fecha(normalizar_fecha(t), v[f])}
+               for f in ("fecha_publicacion", "fecha_cierre")},
             "nivel_gasto": {clasificar_gasto(t)[1] for t in o["facultad_gasto"]},
             "pdf_convocatoria_enlace": enlaces,
             "resultados_enlace": enlaces | {limpiar(t) for t in o["resultados"]},
@@ -220,7 +227,69 @@ def revisar(con: sqlite3.Connection, carpeta_lotes: pathlib.Path) -> Informe:
             malos.append(f"{len(borrados)} registros borrados de {destino}")
     memoria.close()
     (r.ok if not malos else lambda n: r.fallo(n, f"{len(malos)} problemas: {malos[:5]}"))("texto_literal")
+
+    # 9. Todo lo guardado debe ser lo que sale al repetir la carga con las copias originales y lotes_json.
+    try:
+        cambios = recalcular(con, carpeta_lotes)
+    except Exception as error:   # un archivo dañado no puede dejar la prueba sin resultado
+        cambios = [f"no se pudo recalcular ({type(error).__name__}: {error})"]
+    (r.ok if not cambios else lambda n: r.fallo(n, f"{len(cambios)} diferencias: {cambios[:5]}"))("recalculo")
     return r
+
+
+def misma_fecha(escrita: str | None, guardada: str | None) -> bool:
+    """La fecha guardada sale del valor numérico de la celda; el texto visible puede omitir la hora o los segundos."""
+    if not escrita or not guardada:
+        return False
+    if "T" not in escrita:
+        return guardada[:10] == escrita
+    return abs(datetime.fromisoformat(escrita) - datetime.fromisoformat(guardada)) <= timedelta(minutes=1)
+
+
+def recalcular(con: sqlite3.Connection, carpeta_lotes: pathlib.Path) -> list[str]:
+    """Repite la carga en una base temporal, desde `respaldo` y lotes_json, y devuelve las diferencias.
+
+    `respaldo` no guarda el valor numérico de las fechas: se usa el texto visible de la celda.
+    """
+    filas: dict[tuple[str, int], dict[str, Celda]] = defaultdict(lambda: defaultdict(Celda))
+    for campo, texto, hoja, fila in con.execute(
+            "SELECT campo, texto_original, hoja_origen, fila_origen FROM respaldo "
+            "WHERE tabla_destino = 'convocatorias' ORDER BY id"):
+        if campo.endswith("_enlace"):
+            filas[(hoja, fila)][campo.removesuffix("_enlace")].enlaces.append(texto)
+        else:
+            filas[(hoja, fila)][campo].texto = texto
+    registros = [construir_registro(hoja, fila, [celdas[c] for c in sorted(COLUMNAS[hoja], key=COLUMNAS[hoja].get)])
+                 for (hoja, fila), celdas in filas.items()]
+    perfiles = {}
+    for archivo in sorted(carpeta_lotes.glob("lote_*.json")):
+        for conv in json.loads(archivo.read_text(encoding="utf-8"))["convocatorias"]:
+            perfiles.setdefault(conv["numero"], conv)
+
+    with tempfile.TemporaryDirectory() as carpeta, contextlib.redirect_stdout(io.StringIO()):
+        guardada, repetida = pathlib.Path(carpeta) / "guardada.sqlite", pathlib.Path(carpeta) / "repetida.sqlite"
+        copia = sqlite3.connect(guardada)
+        con.backup(copia)
+        copia.close()
+        nueva = conectar(repetida)
+        with nueva:
+            nueva.executemany("INSERT INTO lotes (id, numero_lote, cantidad_registros, estado, creado_en, cerrado_en) "
+                              "VALUES (?, ?, ?, ?, ?, ?)", con.execute(
+                                  "SELECT id, numero_lote, cantidad_registros, estado, creado_en, cerrado_en FROM lotes"))
+            lotes = dict(con.execute("SELECT numero, lote_id FROM convocatorias"))
+            for registro in combinar([x for x in registros if isinstance(x, Registro)]):
+                if registro.numero not in lotes:
+                    continue
+                insertar(nueva, registro, lotes[registro.numero])
+                for campo, valor in zip(("fecha_publicacion", "fecha_cierre"), con.execute(
+                        "SELECT fecha_publicacion, fecha_cierre FROM convocatorias WHERE numero = ?",
+                        (registro.numero,)).fetchone()):
+                    if misma_fecha(registro.datos.get(campo), valor):
+                        nueva.execute(f"UPDATE convocatorias SET {campo} = ? WHERE numero = ?", (valor, registro.numero))
+                if registro.numero in perfiles and celdas_programa(nueva, registro.numero):
+                    ingerir_convocatoria(nueva, perfiles[registro.numero])
+        nueva.close()
+        return diferencias(repetida, guardada)[0]
 
 
 def main() -> None:

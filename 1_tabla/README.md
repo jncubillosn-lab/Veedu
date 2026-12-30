@@ -17,7 +17,8 @@ Base de datos SQLite de este espacio, con la información extraída de la tabla 
 - `db/ingerir_perfiles.py`: ingiere los perfiles que Haiku extrae de cada lote (`lotes_json/`) e infiere la facultad de cada carrera de pregrado con la referencia.
 - `db/validar.py`: controles de estructura, opcionalmente contra el JSON de origen.
 - `db/integridad.py`: pruebas de integridad y de texto literal.
-- `db/comparar.py`: avisa si algo ya cargado desapareció o cambió.
+- `db/comparar.py`: avisa si algo ya cargado desapareció o cambió frente a lo aprobado.
+- `db/punto_de_control.txt`: commit aprobado por Javier. Solo cambia con su autorización.
 - `db/reconstruir.py`: reconstruye en una copia temporal; solo reemplaza con `--reemplazar`.
 - `hooks/pre-commit`: bloquea el commit si un control falla. Activar en cada copia: `git config core.hooksPath 1_tabla/hooks`.
 - `docs/proceso_replicable.md`: proceso completo y solución de problemas.
