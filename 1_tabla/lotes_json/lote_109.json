@@ -1,0 +1,525 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C2254",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería en recursos hidráulicos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería en recursos hidráulicos",
+              "texto_original": "Ingeniería en recursos hidráulicos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2253",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2252",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría, de la Universidad Nacional de Colombia, en administración de empresas o ciencias económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría",
+              "texto_original": "Estudiante de maestría"
+            },
+            {
+              "tipo": "otro",
+              "valor": "ciencias económicas",
+              "texto_original": "ciencias económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2251",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de español y filología clásica, estudios literarios o lingüística de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "español y filología clásica",
+              "texto_original": "español y filología clásica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "estudios literarios",
+              "texto_original": "estudios literarios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2250",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante activo de pregrado de Diseño Gráfico, Diseño Industrial o Artes Plásticas de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Artes Plásticas",
+              "texto_original": "Artes Plásticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2249",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de PREGRADO de la FACULTAD DE MEDICINA VETERINARIA Y DE ZOOTECNIA de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de PREGRADO",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina Veterinaria y de Zootecnia"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2248",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de antropología, sociología o Filosofía de la Universidad Nacional de Colombia,",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología",
+            "Sociología",
+            "Filosofía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2247",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2246",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2245",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de Ingeniería de Sistemas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2244",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Mecánica o Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2243",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudios Literarios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudios Literarios",
+              "texto_original": "Estudios Literarios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2242",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Maestría en Educación Artistica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Educación Artistica",
+              "texto_original": "Maestría en Educación Artistica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2241",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría de Ciencias Farmacología de la Facultad de Ciencias, que haya superado las asignaturas y actividades académicas obligatoria del plan de estudios, habiendo cursado las asignaturas técnicas de farmacología experimental y bioensayo y que cuente con experiencia en manejo de modelo de farmacología experimental antiparasitaria.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría de Ciencias Farmacología",
+              "texto_original": "Estudiante de Maestría de Ciencias Farmacología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya superado las asignaturas y actividades académicas obligatoria del plan de estudios",
+              "texto_original": "que haya superado las asignaturas y actividades académicas obligatoria del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "habiendo cursado las asignaturas técnicas de farmacología experimental y bioensayo",
+              "texto_original": "habiendo cursado las asignaturas técnicas de farmacología experimental y bioensayo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que cuente con experiencia en manejo de modelo de farmacología experimental antiparasitaria",
+              "texto_original": "que cuente con experiencia en manejo de modelo de farmacología experimental antiparasitaria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2240",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2239",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Lingüística con porcentaje de avance mayor al 60 %",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor al 60 %",
+              "texto_original": "con porcentaje de avance mayor al 60 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2238",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en arquitectura en modalidad BAPA en la Maestría en Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "modalidad BAPA en la Maestría en Arquitectura",
+              "texto_original": "en modalidad BAPA en la Maestría en Arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2237",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería electrónica con un porcentaje de avance mayor al 90%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mayor al 90%",
+              "texto_original": "con un porcentaje de avance mayor al 90%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2236",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de carrera de diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2235",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingenieria Mecatronica con un P.A.P.A. igual o superior a 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "un P.A.P.A. igual o superior a 4.0",
+              "texto_original": "con un P.A.P.A. igual o superior a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2234",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en Estudios Literarios y/o Lingüística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en Estudios Literarios y/o Lingüística",
+              "texto_original": "maestría en Estudios Literarios y/o Lingüística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2233",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Medio Ambiente y Desarrollo que haya cursado y aprobado la asignatura Cultura, Ambiente y Sociedad (Cód. 2019510).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado y aprobado la asignatura Cultura, Ambiente y Sociedad (Cód. 2019510)",
+              "texto_original": "que haya cursado y aprobado la asignatura Cultura, Ambiente y Sociedad (Cód. 2019510)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2232",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Diseño Gráfico o Artes Plásticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Artes Plásticas",
+              "texto_original": "Artes Plásticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2231",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiantes de quinta matrícula en delante de los programas de: Trabajo Social, Sociología o Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social",
+            "Sociología",
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "quinta matrícula en delante",
+              "texto_original": "quinta matrícula en delante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2230",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Quimica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Quimica",
+              "texto_original": "Quimica"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
