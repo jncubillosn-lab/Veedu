@@ -1,0 +1,552 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1829",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ingeniería - Recursos Hidráulicos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería - Recursos Hidráulicos",
+              "texto_original": "Maestría en Ingeniería - Recursos Hidráulicos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1828",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1827",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": "Estudiante activo de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1826",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1825",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería industrial, sistemas, economía, física, estadística o carreras afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial",
+            "Economía",
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "sistemas",
+              "texto_original": "sistemas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "física",
+              "texto_original": "física"
+            },
+            {
+              "tipo": "otro",
+              "valor": "carreras afines",
+              "texto_original": "carreras afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1824",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Habilidades, gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "Habilidades, gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje",
+              "texto_original": "Habilidades, gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1823",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del proyecto curricular de Antropología o Sociología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología",
+            "Sociología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1822",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de: Biología, Farmacia, Medicina, Veterinaria o Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología",
+            "Medicina",
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Farmacia",
+              "texto_original": "Farmacia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Veterinaria",
+              "texto_original": "Veterinaria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1821",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Derecho (perfil investigativo) o Maestria en Derechos Humanos y Derecho Internacional Humanitario (perfil profundización).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Derecho (perfil investigativo)",
+              "texto_original": "Maestría en Derecho (perfil investigativo)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestria en Derechos Humanos y Derecho Internacional Humanitario (perfil profundización)",
+              "texto_original": "Maestria en Derechos Humanos y Derecho Internacional Humanitario (perfil profundización)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1820",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de Sociología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrado",
+              "texto_original": "posgrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1819",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de los programas de Antropología y Farmacia de la Universidad Nacional de Colombia Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Farmacia",
+              "texto_original": "Farmacia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1818",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado en Terapia Ocupacional, Trabajo Social o Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Terapia Ocupacional",
+            "Trabajo Social",
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1817",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado con conocimiento y experiencia en actividades recreo deportivas y juzgamiento",
+          "abierto_a_todos": "Estudiante auxiliar de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "conocimiento y experiencia en actividades recreo deportivas y juzgamiento",
+              "texto_original": "con conocimiento y experiencia en actividades recreo deportivas y juzgamiento"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1816",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado en Diseño Gráfico con experiencia en diseño de contenido, manejo y administración de redes sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia en diseño de contenido, manejo y administración de redes sociales",
+              "texto_original": "con experiencia en diseño de contenido, manejo y administración de redes sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1815",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado con conocimiento, experiencia e interés en actividades lúdicas y deportivas",
+          "abierto_a_todos": "Estudiante auxiliar de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "conocimiento, experiencia e interés en actividades lúdicas y deportivas",
+              "texto_original": "con conocimiento, experiencia e interés en actividades lúdicas y deportivas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1814",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado en carrera con núcleo de conocimiento en CIENCIAS DE LA SALUD",
+          "abierto_a_todos": "Estudiante auxiliar de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "carrera con núcleo de conocimiento en CIENCIAS DE LA SALUD",
+              "texto_original": "en carrera con núcleo de conocimiento en CIENCIAS DE LA SALUD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1813",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante auxiliar de pregrado en Fisioterapia u otras ciencias de la Salud para realizar apoyo de actividades en los programas de la División de Actividad Física y Deporte.",
+          "abierto_a_todos": "Estudiante auxiliar de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Fisioterapia",
+              "texto_original": "Fisioterapia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "otras ciencias de la Salud",
+              "texto_original": "otras ciencias de la Salud"
+            },
+            {
+              "tipo": "otro",
+              "valor": "para realizar apoyo de actividades en los programas de la División de Actividad Física y Deporte",
+              "texto_original": "para realizar apoyo de actividades en los programas de la División de Actividad Física y Deporte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1812",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes del Programa de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Cine y Televisión",
+              "texto_original": "Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1811",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1810",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1809",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1808",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado en Psicología con un avance mínimo del 70% en el plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 70%",
+              "texto_original": "con un avance mínimo del 70% en el plan de estudios"
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "texto_original": "Preferiblemente haber cursado asignaturas relacionadas con psicología comunitaria y social, tales como: Investigación Acción Participativa (IAP), Psicología y Género, Representaciones Sociales o Psicología de las Actitudes, Adultez y Motivación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Preferiblemente haber cursado asignaturas relacionadas con psicología comunitaria y social",
+              "texto_original": "Preferiblemente haber cursado asignaturas relacionadas con psicología comunitaria y social"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Investigación Acción Participativa (IAP), Psicología y Género, Representaciones Sociales o Psicología de las Actitudes, Adultez y Motivación",
+              "texto_original": "Investigación Acción Participativa (IAP), Psicología y Género, Representaciones Sociales o Psicología de las Actitudes, Adultez y Motivación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1807",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de la Universidad Nacional de Colombia de Facultad de Artes",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1806",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier facultad de Ciencias Humanas",
+          "abierto_a_todos": "Estudiante de pregrado de cualquier facultad",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        },
+        {
+          "orden": 2,
+          "texto_original": "Habilidades con el manejo de office, bases de datos, herramientas G suite.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "Habilidades con el manejo de office, bases de datos, herramientas G suite",
+              "texto_original": "Habilidades con el manejo de office, bases de datos, herramientas G suite."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1805",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño gráfico o Artes Visua",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Artes Visua",
+              "texto_original": "Artes Visua"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
