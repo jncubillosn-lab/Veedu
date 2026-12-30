@@ -1,0 +1,551 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1053",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Ser estudiante activo de pregrado con dominio del idioma italiano en un nivel mínimo de C1, acreditado mediante certificado o reporte de horas de aprendizaje. La Coordinación Académica verificará y avalará los soportes presentados.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "dominio del idioma italiano en un nivel mínimo de C1",
+              "texto_original": "con dominio del idioma italiano en un nivel mínimo de C1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1052",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de nutrición y dietética.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "nutrición y dietética",
+              "texto_original": "Estudiante de pregrado del programa de nutrición y dietética"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1051",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de diseño industria de la facultad de artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "diseño industria",
+              "texto_original": "diseño industria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1050",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de la maestría en construcción de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en construcción",
+              "texto_original": "la maestría en construcción"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1049",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado perteneciente a los programas de Filología e Idiomas o Lingüística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filología e Idiomas",
+            "Lingüística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1048",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en fisioterapia, fonoaudiología, terapia ocupacional o nutrición y dietética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Fisioterapia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "fonoaudiología",
+              "texto_original": "fonoaudiología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "terapia ocupacional",
+              "texto_original": "terapia ocupacional"
+            },
+            {
+              "tipo": "otro",
+              "valor": "nutrición y dietética",
+              "texto_original": "nutrición y dietética"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1047",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado en Ciencias Agrarias, énfasis en Fitopatología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Agrarias, énfasis en Fitopatología",
+              "texto_original": "en Ciencias Agrarias, énfasis en Fitopatología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1046",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: estudiantes de Antropología, Ciencias Políticas y afines de la Universidad Nacional sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Antropología, Ciencias Políticas y afines",
+              "texto_original": "estudiantes de Antropología, Ciencias Políticas y afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1045",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial de la sede de Bogotá de la Universidad Nacional de Colombia, con un avance de carrera igual o superior al 50%, de su programa",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Estudiante de Ingeniería de Sistemas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 50%, de su programa",
+              "texto_original": "con un avance de carrera igual o superior al 50%, de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1044",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Licenciatura en Filología e Idiomas – inglés o de un posgrado afín que cuente con un nivel de suficiencia mínimo de C1, acreditado mediante certificado o reporte de horas de aprendizaje. La coordinación verificará y evaluará los soportes presentados. Se valorará positivamente a los estudiantes con experiencia relacionada con las actividades a desarrollar.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filología e Idiomas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Licenciatura en Filología e Idiomas – inglés",
+              "texto_original": "Licenciatura en Filología e Idiomas – inglés"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "nivel de suficiencia mínimo de C1, acreditado mediante certificado o reporte de horas de aprendizaje",
+              "texto_original": "que cuente con un nivel de suficiencia mínimo de C1, acreditado mediante certificado o reporte de horas de aprendizaje"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia relacionada con las actividades a desarrollar",
+              "texto_original": "Se valorará positivamente a los estudiantes con experiencia relacionada con las actividades a desarrollar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1043",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1042",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1041",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1040",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Derecho con experiencia e interés en asuntos de género.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "experiencia e interés en asuntos de género",
+              "texto_original": "con experiencia e interés en asuntos de género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1039",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de doble plan de estudios en Ciencia Politica y Derecho de la sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política",
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "doble plan de estudios",
+              "texto_original": "Estudiante de doble plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1038",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1037",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura de Seguridad Social con una nota mínima de 4.5",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "asignatura de Seguridad Social",
+              "texto_original": "la asignatura de Seguridad Social"
+            },
+            {
+              "tipo": "otro",
+              "valor": "nota mínima de 4.5",
+              "texto_original": "con una nota mínima de 4.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1036",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1035",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Electrónica o Ingeniería Mecatrónica para apoyo en la asignatura Electrónica Análoga I (Cód. 2016495)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "apoyo en la asignatura Electrónica Análoga I (Cód. 2016495)",
+              "texto_original": "para apoyo en la asignatura Electrónica Análoga I (Cód. 2016495)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1034",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Ingeniería Eléctrica para apoyo en la asignatura Laboratorio de Conversión Electromagnética (Cód. 2016858)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "apoyo en la asignatura Laboratorio de Conversión Electromagnética (Cód. 2016858)",
+              "texto_original": "para apoyo en la asignatura Laboratorio de Conversión Electromagnética (Cód. 2016858)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1033",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Ingeniería Eléctrica o Ingeniería Electrónica para apoyo en la asignatura Circuitos Eléctricos I (Cód. 2016489)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "apoyo en la asignatura Circuitos Eléctricos I (Cód. 2016489)",
+              "texto_original": "para apoyo en la asignatura Circuitos Eléctricos I (Cód. 2016489)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1032",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado la asignatura Derecho de las Relaciones Laborales, con una nota mínima de 4.5.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "asignatura Derecho de las Relaciones Laborales",
+              "texto_original": "la asignatura Derecho de las Relaciones Laborales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "nota mínima de 4.5",
+              "texto_original": "con una nota mínima de 4.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1031",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de maestría en Ingeniería eléctrica con pregrado en ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en Ingeniería eléctrica",
+              "texto_original": "Estudiante de posgrado de maestría en Ingeniería eléctrica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "pregrado en ingeniería eléctrica o electrónica",
+              "texto_original": "con pregrado en ingeniería eléctrica o electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1030",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Ingeniería Electrónica para Apoyo en la Asignatura Introducción a la Ingeniería Electrónica (Cód. 2016502)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "apoyo en la Asignatura Introducción a la Ingeniería Electrónica (Cód. 2016502)",
+              "texto_original": "para Apoyo en la Asignatura Introducción a la Ingeniería Electrónica (Cód. 2016502)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1029",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Eléctrica o Ingeniería Electrónica para Apoyo en la Asignatura “Campos Electromagnéticos” (Cód. 2016487).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Campos Electromagnéticos (Cód. 2016487)",
+              "texto_original": "“Campos Electromagnéticos” (Cód. 2016487)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
