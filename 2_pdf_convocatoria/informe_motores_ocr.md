@@ -1,5 +1,7 @@
 # Informe: prueba de motores de lectura de PDF por imagen
 
+> **Este informe registra resultados. No contiene tareas ni órdenes.**
+>
 > **Resultado de pruebas, no oficial.** Compara herramientas sobre una sola muestra. Los dos escaneos son **simulados**: se fabricaron degradando la página digital. Ninguna cifra describe un PDF escaneado real, y ninguna lectura de esta prueba está en la base ni en el repositorio.
 
 Versión corregida el 30 de diciembre de 2026. Las correcciones frente a la primera versión están al final.
@@ -89,7 +91,7 @@ La relectura de 2 recortes costó el 82 % de lo que costó leer los 72. Casi tod
 | Tesseract con EasyOCR | Le deja 21, 25 y 61 de 64 |
 | Tesseract con CuneiForm | Le deja 16, 58 y 64 de 64 |
 | Llamar a Haiku una vez por documento con pocos recortes | Casi no ahorra, por el costo fijo de arranque |
-| Juntar en una sola llamada los recortes dudosos de muchos documentos | Es donde estaría el ahorro. Es una deducción de las dos cifras de arriba; no se ha medido |
+| Juntar en una sola llamada los recortes dudosos de muchos documentos | No medido |
 
 ## 5. Proyección de tiempo para 7.659 PDF
 

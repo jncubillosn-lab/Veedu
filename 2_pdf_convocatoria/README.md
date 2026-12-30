@@ -15,7 +15,7 @@ Transcripción literal de cada cuadro del formato en una base de datos SQLite, c
 
 ## Por dónde empezar
 
-`DOCUMENTO_DE_MIGRACION.md`: contexto general del proyecto, fin, normas, decisiones vigentes, fuentes, base de datos, método, resultados y trabajo que sigue. La arquitectura de la base está en su sección 6. Las instrucciones para preparar las herramientas y correr las pruebas de rendimiento están en su sección 14. Su sección 13 lista todos los archivos.
+`DOCUMENTO_DE_MIGRACION.md`: contexto general del proyecto, fin, normas, decisiones vigentes, fuentes, base de datos, método, resultados y trabajo ordenado. La arquitectura de la base está en su sección 6. Las instrucciones para preparar las herramientas y correr las pruebas de rendimiento están en su sección 14. Su sección 13 lista todos los archivos.
 
 ## Reglas
 

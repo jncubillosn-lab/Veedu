@@ -47,8 +47,8 @@ Las secciones 8 y 9 resumen resultados de **pruebas**. Hablan de cómo se compor
 7. Método de lectura
 8. Prueba del método con un documento (no oficial)
 9. Prueba de motores y consumo de Haiku (no oficial)
-10. Estado: qué está hecho, qué está abierto y qué no se ha verificado
-11. Trabajo que sigue
+10. Estado: qué está hecho, cómo rige hoy cada punto y qué no se ha verificado
+11. Trabajo ordenado
 12. Cómo arrancar en Claude Code
 13. Inventario de archivos
 14. Pruebas de rendimiento: preparación y ejecución
@@ -139,16 +139,7 @@ Cada espacio lo trabaja un proceso distinto, dentro de su carpeta. Los espacios 
 
 **Documentos de la raíz que están desactualizados:** `README.md`, la carpeta `db/` y `docs/especificacion_base_datos.md` describen la primera versión del proyecto, anterior a los cinco espacios. `CLAUDE.md` es vigente para los demás espacios, con las diferencias de la sección 2.2.
 
-## 0.8 Qué no está escrito en ninguna parte
-Esto no se encontró en el repositorio ni en las instrucciones del proyecto. No se supone:
-- Qué preguntas concretas debe responder la veeduría con la base final.
-- Quién la va a consultar y por qué medio.
-- Qué distingue en detalle a la base optimizada (espacio 5) de la integrada (espacio 4).
-- Un plazo de entrega.
-
-Solo Javier puede definirlo. No impide continuar las pruebas de la sección 14.
-
-## 0.9 Origen de esta sección
+## 0.8 Origen de esta sección
 
 | Contenido | Origen |
 |---|---|
@@ -271,6 +262,8 @@ Son las instrucciones vigentes del proyecto en claude.ai, copiadas literalmente.
 > 7.2. Corregir un punto no autoriza a cambiar los demás.
 
 ## 2.1 Precisiones que Javier dio en el chat
+- **Lo que no está dicho no está ordenado.** No se llena, no se interpreta como tarea y no se deja planteado como duda. Se deja como está y se sigue con lo ordenado.
+- **Las instrucciones no se sobrepasan.** Un vacío en este documento no autoriza a actuar.
 - **"Un solo modelo" se refiere a Claude.** El único modelo de Claude que interviene es Haiku. Las tecnologías de otros desarrolladores que sean gratuitas y corran localmente están permitidas, aunque sean modelos de visión.
 - **No complicar con escenarios imaginarios.** Es una transcripción: lo importante es que se preserve la información.
 - **No llamar fallo a lo que aún no existe.** Al revisar, se separan los fallos de lo ya construido del trabajo por hacer.
@@ -288,7 +281,7 @@ Claude Code lee automáticamente el `CLAUDE.md` de la raíz, que tiene una versi
 | Extractor | "Un solo extractor de PDF: pdfplumber." | Herramientas libres y locales de extracción, OCR y comparación, documentadas en `HERRAMIENTAS.md`. La capa de texto del PDF no se usa como lectura |
 | Normas 1 a 7 | No aparecen | Obligatorias |
 
-No se modificó ese archivo porque está fuera de este espacio y rige también a los demás. Mientras no se actualice, **en `2_pdf_convocatoria/` manda este documento**.
+No se modificó ese archivo porque está fuera de este espacio y rige también a los demás. **En `2_pdf_convocatoria/` manda este documento.**
 
 ---
 
@@ -332,10 +325,10 @@ Mensaje de Javier del 30 de diciembre de 2026, que orienta lo que sigue:
 
 > "lo que pasa es lo siguiente el metodo actual es muy tonto, pues los archivos que son faciles de leer tienen una carga alta pues tienen una validacion exesiva con herramientas ya especializadas pero para los que son scaneados no tenemos nada diferente a ti con tu gasto en haiku por lo cual quedamos con una unica fuente, por lo que te propongo algo ordena todas las herramientas disponibles no nos importa el tema de las ñ o que no sean perfectas para todos los casos desde que se puedan ejecutar y aporten valor para algunos casos nos sirven ya con ese catalogo de herramientas vamos a generar una rutas de trabajo, entre esas herramientas tambien mide que impacto tienen en tu consumo, si elevan tu consumo o lo reducen"
 
-El catálogo y la medición están en la sección 9. Las rutas de trabajo están por definir: Javier decidió después hacer primero las pruebas de la sección 14.
+El catálogo y la medición están en la sección 9. Después de ese mensaje, Javier ordenó hacer las pruebas de la sección 14. Definir rutas no es parte de este trabajo.
 
 ## 3.7 Sobre las pruebas de rendimiento
-24. Las rutas de trabajo **no se definen todavía**. Primero se obtienen datos.
+24. Las rutas de trabajo **no se definen** en este trabajo. Se obtienen datos.
 25. No se instala todo lo catalogado: solo las herramientas que Javier eligió (sección 14.4).
 26. Se prueban por separado y en combinación de configuraciones.
 27. Todas trabajan con el mismo paquete de unas 20 convocatorias, elegidas al azar.
@@ -383,23 +376,20 @@ También entregó como inspiración, no como fuente de datos, un video (`Claude_
 ## 4.4 Base de `1_tabla/`: referencia, no fuente
 `1_tabla/db/convocatorias.sqlite` guarda en la tabla `convocatorias` el nombre y el enlace de cada PDF (`pdf_convocatoria_nombre`, `pdf_convocatoria_enlace`). En el corte consultado tenía 6.850 convocatorias (22 abiertas y 6.828 cerradas), con 6.849 enlaces, y seguía cargando lotes.
 
-Dos cuidados si se piensa usar:
+No se usa como fuente por dos razones:
 - La carga no estaba completa: faltaban las convocatorias más antiguas.
 - Guarda una fila por número de convocatoria. Como hay números repetidos en la hoja, no sirve por sí sola para listar todos los PDF.
 
-La fuente de enlaces sigue siendo la hoja de cálculo. Usar esta base en su lugar sería una decisión nueva.
+La fuente de enlaces es la hoja de cálculo. Esta base no se usa.
 
-## 4.5 Qué fuentes se requieren para continuar
+## 4.5 Fuentes que usan las pruebas ordenadas
 
-| Se requiere | Para qué | Estado |
-|---|---|---|
-| `2026-C2451.pdf` | Repetir la prueba del método y de los motores | Lo tiene Javier |
-| Varios PDF escaneados reales | Medir la lectura de escaneados. Todo lo medido hasta ahora es simulado | No se tiene ninguno. El paquete aleatorio puede traer algunos |
-| 20 PDF sorteados | Pruebas de rendimiento | Se descargan al aprobar el bloque de permisos (sección 14.2) |
-| Autorización para descargar los demás PDF de Drive | Transcribir las convocatorias | No se ha dado |
-| Lista de la columna D con enlace, hoja y fila | Registrar los documentos en orden, de más reciente a más antiguo | Ubicada, no extraída como archivo |
-| Ejemplos de formatos antiguos | Conocer sus variaciones | Se revisan al llegar a ellos |
-| Pesos de PaddleOCR-VL y GLM-OCR | Correr los dos modelos que Javier ordenó | Bloqueados en el chat; se descargan de internet en el equipo |
+| Fuente | Para qué |
+|---|---|
+| Columna D de las dos hojas | Sorteo del paquete |
+| 20 PDF sorteados | Pruebas de rendimiento. Se descargan al aprobar el bloque de permisos (sección 14.2) |
+| `2026-C2451.pdf`, que tiene Javier | Comprobación de una página por herramienta |
+| Modelos de PaddleOCR-VL y GLM-OCR | Correr esos dos lectores |
 
 ---
 
@@ -877,7 +867,7 @@ Tampoco indica cuál de varias correcciones de un mismo cuadro es la vigente: po
 
 # 7. Método de lectura
 
-**En prueba, sin validar.** Este es el método construido hasta ahora. Javier señaló que carga demasiado los documentos fáciles y deja a los escaneados con una sola fuente (sección 3.6), así que es el punto de partida para definir las rutas, no el definitivo.
+**En prueba, sin validar.** Este es el método construido hasta ahora. Javier señaló que carga demasiado los documentos fáciles y deja a los escaneados con una sola fuente (sección 3.6). No es el método definitivo.
 
 ## 7.1 Pasos
 1. **Página a imagen.** `recorte.py` convierte cada página a 300 puntos por pulgada con pypdfium2. Usa solo lo visible.
@@ -912,7 +902,7 @@ python lectura.py hojas  DOCUMENTO.pdf salida    # hojas para Haiku
 python lectura.py cargar DOCUMENTO.pdf salida    # carga la base y escribe comparacion.md
 ```
 
-**Comportamiento que hay que conocer:** `cargar` crea en la carpeta de salida una base para ese solo documento y, si ya existe una, la reemplaza. Esa base es de prueba y no se sube al repositorio ni se copia a `transcripcion_pdf_convocatoria.sqlite`. Todavía no hay un programa que acumule varios documentos en una base única.
+**Comportamiento que hay que conocer:** `cargar` crea en la carpeta de salida una base para ese solo documento y, si ya existe una, la reemplaza. Esa base es de prueba y no se sube al repositorio ni se copia a `transcripcion_pdf_convocatoria.sqlite`. Cada ejecución trabaja un solo documento.
 
 ## 7.6 Errores encontrados y corregidos
 | Qué falló | Qué quedó afectado | Corrección |
@@ -994,7 +984,7 @@ Cuando estas parejas coincidieron, siempre acertaron.
 | Relectura de 2 recortes | 74.664 |
 
 - **Los OCR no gastan tokens.** Bajan el consumo solo si evitan llamadas a Haiku.
-- **El costo fijo de cada llamada domina.** Mandar pocos recortes por documento, en una llamada por documento, casi no ahorra. El ahorro estaría en juntar recortes de muchos documentos en una sola llamada. Es una deducción y falta medirla.
+- **El costo fijo de cada llamada domina.** Mandar pocos recortes por documento, en una llamada por documento, casi no ahorra. Las pruebas de la sección 14 miden qué pasa al juntar recortes de varios documentos en una llamada.
 - **Las cifras son del chat.** En Claude Code el costo fijo puede ser distinto y hay que medirlo de nuevo.
 
 ## 9.4 Modelos de visión locales por correr
@@ -1003,8 +993,6 @@ Cuando estas parejas coincidieron, siempre acertaron.
 |---|---|---|
 | PaddleOCR-VL (0,9 mil millones de parámetros) | Apache 2.0 | **Javier ordenó instalarlo y correrlo.** El programa se instaló en el chat; sus pesos estaban bloqueados |
 | GLM-OCR (0,9 mil millones) | MIT, con un componente Apache 2.0 | **Javier ordenó instalarlo y correrlo.** La instalación se interrumpió al decidir pasar a Code |
-| DeepSeek-OCR (3 mil millones) | MIT | No ordenado. Pesado para el equipo |
-| Surya 2 (650 millones) | Código Apache 2.0; pesos gratis para investigación y uso personal | No ordenado |
 
 ---
 
@@ -1018,17 +1006,17 @@ Cuando estas parejas coincidieron, siempre acertaron.
 - Programas de lectura: leyeron completa una muestra digital.
 - Comparación de 10 motores: con esa misma muestra y dos escaneos simulados.
 
-## 10.2 Preguntas abiertas para Javier
-1. **¿Bastan dos lecturas iguales para dar por bueno un cuadro?** Se propuso que sí, registrando la diferencia de la tercera como resuelta. No hubo respuesta. Hoy `cargar.py` transcribe con dos, pero la diferencia impide cerrar el documento.
-2. **¿Se mantiene la exigencia de tres lecturas por cuadro?** Está en el supuesto 8 y en la regla `cierre_tres_lecturas`. Si una ruta para documentos fáciles usa solo dos motores, esa regla impedirá cerrarlos y habría que cambiarla.
-3. **¿El texto interno del PDF valida lo leído en la imagen?** Se propuso que valide, pero que nunca transcriba por sí solo. No hubo respuesta. En las pruebas solo califica.
-4. **¿Se actualiza el `CLAUDE.md` de la raíz?** Ver sección 2.2.
-5. **¿Se corrige el cierre de documentos incompletos?** La base deja cerrar un documento al que le faltan cuadros si no se abrieron antes sus 31 espacios (sección 6.9). Solución propuesta: que el cierre exija todos los cuadros fijos y casillas.
-6. **¿Se protege el formato base?** Hoy se pueden cambiar o borrar sus textos (sección 6.9). Solución propuesta: reglas que lo impidan.
-
-Las preguntas 1 a 3 se pueden responder con los datos de las pruebas.
+## 10.2 Cómo rige hoy cada punto
+1. **Cierre de un documento:** exige tres lecturas por cuadro y ninguna incidencia abierta.
+2. **Texto interno del PDF:** solo califica lecturas. No transcribe.
+3. **Estructura de la base:** cerrada. No se modifica. Sus límites conocidos están en la sección 6.9.
+4. **Datos de la base:** ninguno. No se carga nada.
+5. **`CLAUDE.md` de la raíz:** no se modifica.
+6. **Descarga de PDF:** solo los 20 del paquete, con el bloque de permisos aprobado.
 
 ## 10.3 No verificado
+Es un registro de lo que no se ha comprobado. No es una lista de tareas.
+
 - Ningún PDF escaneado real.
 - Haiku sobre imágenes degradadas.
 - Detección de cuadros en escaneos o páginas inclinadas.
@@ -1039,21 +1027,15 @@ Las preguntas 1 a 3 se pueden responder con los datos de las pruebas.
 ## 10.4 Límites conocidos de lo construido
 - Los recortes dependen de las líneas del formato U.FT.05.007.013, versión 2.0.
 - En el formato en blanco con líneas incompletas, los tres cuadros de la fecha se unieron en uno.
-- Los programas trabajan un documento a la vez; falta el que registra documentos, recorre lotes y acumula en una sola base.
+- Los programas trabajan un documento a la vez.
 
 ---
 
-# 11. Trabajo que sigue
+# 11. Trabajo ordenado
 
-1. **Preparar las herramientas y correr las pruebas de rendimiento.** *Ordenado por Javier.* Instrucciones en la sección 14. Incluye PaddleOCR-VL y GLM-OCR, y la medición de Haiku en Claude Code.
+Hay **una sola tarea ordenada**: preparar las herramientas elegidas y correr las pruebas de rendimiento, con las instrucciones de la sección 14.
 
-Lo siguiente **no está ordenado** y espera decisión de Javier después de ver los resultados:
-
-2. **Definir las rutas de trabajo.**
-3. **Conseguir más escaneados reales**, si el paquete aleatorio trae pocos.
-4. **Ajustar la base** según las respuestas de la sección 10.2.
-5. **Programa de lotes** que registre los documentos en orden y acumule en una sola base.
-6. **Validar el proceso.** Hasta que Javier lo confirme, nada entra a la base.
+Al entregar el informe de la sección 14.9, el trabajo termina. No hay más tareas.
 
 ---
 
@@ -1105,9 +1087,9 @@ Debe responder `43 pasan; 0 fallan []`. No necesita ningún PDF, motor de OCR ni
 
 > Trabajas solo en `2_pdf_convocatoria/`, en la rama `2-pdf-convocatoria`; no toques las otras áreas, la raíz ni las demás ramas. Lee completo `2_pdf_convocatoria/DOCUMENTO_DE_MIGRACION.md`; los límites en GitHub de su sección 1.4 no se levantan con ninguna aprobación general. Donde difiera del `CLAUDE.md` de la raíz, manda ese documento. La base `transcripcion_pdf_convocatoria.sqlite` está vacía y así se queda.
 >
-> Tu tarea es la sección 14: preparar las herramientas elegidas y correr las pruebas de rendimiento, individuales y en combinación, con un mismo paquete de 20 convocatorias al azar. No definas rutas.
+> Tu única tarea es la sección 14: preparar las herramientas elegidas y correr las pruebas de rendimiento, individuales y en combinación, con un mismo paquete de 20 convocatorias al azar. No definas rutas.
 >
-> Tu primera respuesta debe traer, en un solo bloque, todos los permisos de la sección 14.2 y los dos límites que debo fijar. No instales ni descargues nada antes de que lo apruebe. Cuando lo apruebe, trabaja de forma autónoma hasta entregar el informe de la sección 14.9 y detente ahí. No subas nada al repositorio.
+> Tu primera respuesta debe traer, en un solo bloque, todos los permisos de la sección 14.2 y los dos límites que debo fijar. No instales ni descargues nada antes de que lo apruebe. Cuando lo apruebe, trabaja de forma autónoma hasta entregar el informe de la sección 14.9 y detente ahí. No subas nada al repositorio. Lo que no esté escrito en el documento no está ordenado: no lo llenes, no lo propongas y no lo dejes como duda.
 
 ---
 
@@ -1135,7 +1117,7 @@ Todos están en `2_pdf_convocatoria/`.
 
 # 14. Pruebas de rendimiento: preparación y ejecución
 
-**Objetivo:** medir con datos reales cada herramienta por separado y en combinación, para que Javier decida después las rutas de trabajo. **Estas pruebas no deciden rutas, no validan el proceso y no cargan datos a la base.**
+**Objetivo:** medir con datos reales cada herramienta por separado y en combinación, para que Javier tenga datos. **Estas pruebas no deciden rutas, no validan el proceso y no cargan datos a la base.**
 
 Cada instrucción indica su origen:
 
@@ -1143,7 +1125,7 @@ Cada instrucción indica su origen:
 |---|---|
 | **Chat** | Se instaló y funcionó en el chat, en Ubuntu 24.04 |
 | **Oficial** | Sale de la documentación oficial (sección 14.10). No se ha ejecutado en este proyecto |
-| **Diseño** | Es una propuesta de método de este documento. No es una orden literal de Javier |
+| **Diseño** | Método fijado en este documento para cumplir la orden. Se sigue como está escrito |
 
 ## 14.1 Orden de trabajo
 1. Presentar a Javier **todos los permisos en un solo bloque** (14.2) y esperar su respuesta. Antes de eso no se instala ni se descarga nada.
@@ -1189,11 +1171,11 @@ La sesión nueva copia esta tabla en su primer mensaje. Javier responde una sola
 
 ## 14.3 Preparar el equipo
 
-**Sistema.** Se propone Ubuntu 24.04 dentro de Windows, con WSL 2. Es el mismo sistema del chat y permite instalar CuneiForm desde sus paquetes. Claude Code funciona dentro de WSL 2.
+**Sistema.** Ubuntu 24.04 dentro de Windows, con WSL 2. Es el mismo sistema del chat y permite instalar CuneiForm desde sus paquetes. Claude Code funciona dentro de WSL 2.
 
 | Paso | Dónde | Orden | Origen |
 |---|---|---|---|
-| 1 | PowerShell como administrador | `wsl --install -d Ubuntu-24.04` | Propuesta; confirmar el nombre con `wsl --list --online` |
+| 1 | PowerShell como administrador | `wsl --install -d Ubuntu-24.04` | Diseño. El nombre exacto se ve con `wsl --list --online` |
 | 2 | Dentro de Ubuntu | `curl -fsSL https://claude.ai/install.sh \| bash` | Oficial |
 | 3 | Dentro de Ubuntu | `curl -fsSL https://ollama.com/install.sh \| sh` | Oficial |
 | 4 | Dentro de Ubuntu | Los dos comandos de "Paquetes de Ubuntu" (14.4) | Chat |
@@ -1230,7 +1212,7 @@ Si la sesión de Code corre en la nube en lugar del equipo de Javier, estos siti
 | 4. Lectura visual con OCR | Tesseract, RapidOCR 3.10.1, CuneiForm, EasyOCR |
 | 5. Lectura visual con modelos de visión | Haiku, PaddleOCR-VL, GLM-OCR |
 
-**Supuesto declarado.** En la orden de Javier el punto 1 llegó dos veces y el punto 2, "Lectura del texto del PDF", no llegó. Se interpretó así: no se instala nada adicional para el punto 2, y el texto interno del PDF se usa **solo para calificar** las lecturas, como en el chat, con pypdfium2. No participa como lector ni entra a ninguna combinación.
+**Texto interno del PDF.** Se lee con pypdfium2 y sirve **solo para calificar** las lecturas. No participa como lector ni entra a ninguna combinación. No se instala nada adicional para leerlo.
 
 ### Paquetes de Ubuntu
 
@@ -1454,7 +1436,7 @@ Las variantes que cambian la imagen (resolución o recortes) sí necesitan su pr
 | Una herramienta supera el límite B | La detiene, conserva lo leído e informa cuántos documentos alcanzó |
 | Haiku llega al límite A | Lo detiene e informa cuántos recortes alcanzó |
 | Un documento detiene un programa | Lo anota y sigue con el siguiente |
-| Hace falta algo que no está en 14.2 | No lo hace. Lo deja en la lista de pendientes y sigue con lo demás |
+| Hace falta algo que no está en 14.2 | No lo hace. Lo anota en el informe como no realizado y sigue con lo demás |
 
 **Dónde queda todo:** en `~/pruebas_pdf_convocatoria/`, fuera del repositorio.
 
@@ -1472,9 +1454,10 @@ programas/     programas de la prueba
 4. Tabla de combinaciones.
 5. Consumo de Haiku.
 6. Lista de diferencias que Javier debe revisar, con su recorte.
-7. Qué datos hay para decidir las rutas, sin decidirlas.
 
-Al entregar el informe, la sesión se detiene. Subir programas o informe al repositorio, cargar datos o definir rutas requiere una orden nueva.
+El informe presenta resultados. No propone rutas, tareas ni cambios.
+
+Al entregar el informe, la sesión se detiene. No sube programas ni informe al repositorio, no carga datos y no define rutas.
 
 ## 14.10 Fuentes de estas instrucciones
 
