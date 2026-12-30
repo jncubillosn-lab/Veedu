@@ -1,0 +1,500 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1353",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Medicina Veterinaria o Diseño Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Medicina Veterinaria o Diseño Industrial",
+              "texto_original": "Medicina Veterinaria o Diseño Industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1352",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa académico de Ingeniería Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1351",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Practicante de ingeniería agronómica de la Universidad Nacional de Colombia - sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Practicante de ingeniería agronómica",
+              "texto_original": "Practicante de ingeniería agronómica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1350",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1349",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DEL PROGRAMA DE ESTADÍSTICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1348",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1347",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas y/o de la facultad de Ciencias Humanas y/o de la facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas",
+            "Facultad de Ciencias Humanas",
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1346",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa Maestría en Ciencias Agrarias (Área Suelos y Aguas)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ciencias Agrarias (Área Suelos y Aguas)",
+              "texto_original": "Maestría en Ciencias Agrarias (Área Suelos y Aguas)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1345",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Administración de empresas, contaduría pública o economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Administración de empresas, contaduría pública",
+              "texto_original": "Administración de empresas, contaduría pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1344",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de POSGRADO activo de la Universidad Nacional de Colombia. Con un avance igual o superior al 30% de su programa académico. En uno de los siguientes programas curriculares académicos: Maestría en diseño o especialización en animación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 30% de su programa académico",
+              "texto_original": "Con un avance igual o superior al 30% de su programa académico"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en diseño o especialización en animación",
+              "texto_original": "Maestría en diseño o especialización en animación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1343",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de posgrado de Ingeniería Agronómica de la maestría en gestión y desarrollo rural, línea de investigación en desarrollo rural.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería Agronómica",
+              "texto_original": "Ingeniería Agronómica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "maestría en gestión y desarrollo rural",
+              "texto_original": "maestría en gestión y desarrollo rural"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1342",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN INGENIERÍA QUÍMICA DE 8º SEMESTRE EN ADELANTE.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "8º semestre en adelante",
+              "texto_original": "DE 8º SEMESTRE EN ADELANTE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1341",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ciencias Humanas o de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Humanas o de Artes",
+              "texto_original": "Ciencias Humanas o de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1340",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ADENDA 2025-C1340-1 del 17/06/2025 Por la cual se modifica el porcentaje de avance del programa asi: Estudiante de pregrado del programa de ingeniería Civil con un avance igual o superior al 70% de su programa",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 70% de su programa",
+              "texto_original": "con un avance igual o superior al 70% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1339",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular Formación en Ciencias Sociales o Humanidades.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Formación en Ciencias Sociales o Humanidades",
+              "texto_original": "Formación en Ciencias Sociales o Humanidades"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1338",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la Facultad de Ingeniería del programa de Sistemas y Computación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Sistemas y Computación",
+              "texto_original": "Sistemas y Computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1337",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría del Plan Investigación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría del Plan Investigación",
+              "texto_original": "Maestría del Plan Investigación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1336",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener un avance de carrera de mínimo 20% o segunda matrícula.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo 20%",
+              "texto_original": "un avance de carrera de mínimo 20%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "segunda matrícula",
+              "texto_original": "segunda matrícula"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1335",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1334",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Medicina de la Universidad Nacional de Colombia, que haya cursado y aprobado el 50% o más del plan de estudios correspondiente",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "50% o más del plan de estudios correspondiente",
+              "texto_original": "que haya cursado y aprobado el 50% o más del plan de estudios correspondiente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1333",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1332",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Se requiere un o una estudiante de pregrado del programa de Derecho que tenga interés en afianzar sus conocimientos en Derecho de Familia e Infancia y Adolescencia, con disposición para el trabajo en equipo, alto grado de responsabilidad, seriedad y honestidad. Además, deberá cumplir con los siguientes requisitos:",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Derecho de Familia e Infancia y Adolescencia",
+              "texto_original": "Derecho de Familia e Infancia y Adolescencia"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "disposición para el trabajo en equipo, alto grado de responsabilidad, seriedad y honestidad",
+              "texto_original": "con disposición para el trabajo en equipo, alto grado de responsabilidad, seriedad y honestidad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1331",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa de pregrado de la Sede Bogotá.",
+          "abierto_a_todos": "Estudiantes de cualquier programa de pregrado de la Sede Bogotá",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1330",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1329",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
