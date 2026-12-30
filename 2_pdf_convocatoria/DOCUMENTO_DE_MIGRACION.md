@@ -1,0 +1,1755 @@
+# Documento de migración: espacio `2_pdf_convocatoria`
+
+**Punto de corte:** 30 de diciembre de 2026.
+**De:** chat del proyecto "Extractor de información" en claude.ai.
+**A:** espacio de trabajo en Claude Code.
+**Repositorio:** `https://github.com/jncubillosn-lab/Veedu`, rama `2-pdf-convocatoria`, carpeta `2_pdf_convocatoria/`.
+
+## Cómo usar este documento
+
+Es la referencia para continuar el trabajo sin el chat anterior. Reúne el fin del espacio, las normas, las decisiones vigentes, las fuentes, la base de datos, el método, los resultados y lo que sigue. Los anexos traen el código completo, idéntico al de los archivos del repositorio.
+
+**Qué no se pudo recuperar:** el texto exacto de la instrucción que se le dio a Haiku para leer las hojas en el piloto. Se conservan lo que recibió, lo que respondió y las reglas de esa lectura (sección 7.4), pero la frase literal no quedó guardada en ningún archivo.
+
+### Contenido
+1. Fin y alcance
+2. Normas de cumplimiento obligatorio
+3. Decisiones vigentes
+4. Fuentes de información
+5. Qué se transcribe: el formato base
+6. Base de datos
+7. Método de lectura
+8. Resultados del piloto 2026-C2451
+9. Motores evaluados y consumo de Haiku
+10. Estado: qué está hecho, qué está abierto y qué no se ha verificado
+11. Trabajo que sigue
+12. Cómo arrancar en Claude Code
+13. Inventario de archivos
+
+Anexo A. Esquema completo de la base de datos
+Anexo B. Programas de lectura
+Anexo C. Pruebas de la base de datos
+
+---
+
+# 1. Fin y alcance
+
+## 1.1 Fin
+Transcribir de forma **literal, palabra por palabra**, cada PDF de publicación de convocatoria de Estudiantes Auxiliares de la Universidad Nacional de Colombia, Sede Bogotá, y guardarlo en una base de datos estandarizada, ordenado por las cabeceras del propio formato y sin perder información.
+
+El producto es la transcripción. Normalizar, interpretar o cruzar los datos es otro trabajo y no se hace en este espacio.
+
+## 1.2 Lugar dentro del proyecto
+El proyecto tiene cinco espacios:
+
+| Espacio | Función |
+|---|---|
+| `1_tabla/` | Extraer la información de la tabla general |
+| **`2_pdf_convocatoria/`** | **Extraer el PDF de publicación de convocatoria. Es el único que corresponde a este trabajo** |
+| `3_pdf_resultados/` | Extraer el PDF de publicación de resultados |
+| `4_base_transcripcion/` | Integrar las bases, con la transcripción sin modificar datos |
+| `5_base_optimizada/` | Integrar la base optimizada para el proyecto |
+
+Todas las fuentes deben cumplir los mismos parámetros de rigurosidad, porque una menos rigurosa degrada el producto final. Antes de atacar un problema se piensan el método, la verificación y la integración: "pensamos dos veces para actuar una".
+
+## 1.3 Límites
+- Se trabaja solo dentro de `2_pdf_convocatoria/`.
+- La base de este espacio es nueva y propia, independiente de la de `1_tabla/`. Solo comparten identificadores.
+- Solo vale lo que se ve en la página. Son PDF de lectura humana: lo que no se ve no es válido.
+- Sin costos adicionales al plan de Claude: ninguna API de pago.
+
+---
+
+# 2. Normas de cumplimiento obligatorio
+
+Son las instrucciones vigentes del proyecto en claude.ai, copiadas literalmente.
+
+> NO TOMAS INICIATIVA EN NADA, SI NO SE TIENE EL REQUERIMIENTO DIRECTO NO SE HACE.
+>
+> PEDIR PLANEAR O COMENTAR UNA INTENCION NO ES UNA ORDEN A EJECUTAR LO QUE QUIERAS SIN CONSUNTAR O VALIDAR PRIMERO
+>
+> **1. Objetivo y reglas**
+>
+> El proceso extrae y ordena la información de las convocatorias, siempre con el texto original que respalda cada dato.
+>
+> Un solo modelo de lenguaje o visión: Haiku, con su consumo de tokens limitado por lote. Se permiten herramientas libres y locales de extracción, OCR y comparación, documentadas en el espacio que las usa.
+>
+> • Tres fuentes: la tabla general, el PDF de convocatoria y el PDF de resultados.
+> • Orden: de la convocatoria más reciente a la más antigua.
+> • Lotes de 25: cada lote se cierra y se añade a la base antes de seguir.
+> • Sin juicios: se registra lo escrito. No se evalúa a aspirantes ni se destacan casos.
+>
+> **Normas de cumplimiento obligatorio**
+>
+> **1. Órdenes**
+>
+> 1.1. Sin una orden directa no se ejecuta, no se crea y no se modifica nada. Planear, comentar o preguntar no es una orden.
+> 1.2. Se trabaja solo en `2_pdf_convocatoria/`.
+> 1.3. Se hace exactamente lo pedido. No se agregan tablas, columnas, metadatos, etapas ni herramientas que no se pidieron. Si algo parece necesario, se propone aparte y se espera aprobación.
+>
+> **2. Decisiones y correcciones**
+>
+> 2.1. Toda corrección o decisión aprobada es obligatoria en esa respuesta y en todos los entregables posteriores.
+> 2.2. Cada entregable parte de las decisiones vigentes, nunca de una versión anterior ya corregida.
+> 2.3. Lo ya decidido no se vuelve a preguntar ni se cambia. Si una orden nueva contradice una decisión anterior, se señala antes de actuar.
+>
+> **3. Entregas completas**
+>
+> 3.1. Prohibido resumir, recortar o abreviar un entregable, salvo que se pida.
+> 3.2. Prohibido reemplazar partes con "...", "etc.", "igual que antes" o ejemplos en lugar del total.
+> 3.3. Si el contenido no cabe en el chat, se entrega completo en un archivo y se dice qué está solo en el archivo.
+> 3.4. Si algo queda incompleto, se declara al inicio: qué falta y por qué.
+>
+> **4. Preservación de la información**
+>
+> 4.1. La transcripción es literal. No se normaliza, corrige, traduce, completa ni interpreta. Todo dato es texto.
+> 4.2. El formato base manda: no se elimina ni se fusiona ninguna cabecera o cuadro.
+> 4.3. Las cabeceras variables no tienen tope de cuadros. Nunca se sobrescribe.
+> 4.4. Nada se descarta en silencio. Lo que no encaje en la estructura detiene ese documento, se reporta y se consulta.
+> 4.5. Lo que no se pueda leer se marca como no leído. No se inventa.
+>
+> **5. Supuestos y dudas**
+>
+> 5.1. Ningún supuesto queda oculto: se declara antes de usarlo.
+> 5.2. Si la duda puede alterar o hacer perder información, se pregunta antes de avanzar.
+>
+> **6. Verificación antes de entregar**
+>
+> 6.1. El entregable se compara punto por punto contra las decisiones vigentes.
+> 6.2. Se prueban los casos que podrían hacer perder información, no solo los conteos.
+> 6.3. Se informa qué se verificó, qué no se verificó y qué incumple todavía.
+>
+> **7. Errores**
+>
+> 7.1. Sin disculpas. Se dice qué falló, qué quedó afectado y cómo se corrige.
+> 7.2. Corregir un punto no autoriza a cambiar los demás.
+
+## 2.1 Precisiones que Javier dio en el chat
+- **"Un solo modelo" se refiere a Claude.** El único modelo de Claude que interviene es Haiku. Las tecnologías de otros desarrolladores que sean gratuitas y corran localmente están permitidas, aunque sean modelos de visión.
+- **No complicar con escenarios imaginarios.** Es una transcripción: lo importante es que se preserve la información.
+- **No llamar fallo a lo que aún no existe.** Al revisar, se separan los fallos de lo ya construido del trabajo por hacer.
+- **Un fallo se presenta con su solución,** no solo enumerado.
+- **Acciones amplias o destructivas** sobre la base o el repositorio (reconstruir desde cero, borrar, sobrescribir, revertir commits) requieren autorización expresa.
+- **Trato:** de tú.
+
+## 2.2 Diferencia con el `CLAUDE.md` del repositorio
+Claude Code lee automáticamente el `CLAUDE.md` de la raíz, que tiene una versión anterior de las reglas:
+
+| Tema | `CLAUDE.md` de la raíz | Norma vigente en este espacio |
+|---|---|---|
+| Modelos | "Un solo modelo de IA: Haiku. Ningún otro modelo interviene." | Haiku es el único modelo de Claude; se permiten otras tecnologías libres y locales |
+| Extractor | "Un solo extractor de PDF: pdfplumber." | Herramientas libres y locales de extracción, OCR y comparación, documentadas en `HERRAMIENTAS.md`. La capa de texto del PDF no se usa como lectura |
+| Normas 1 a 7 | No aparecen | Obligatorias |
+
+No se modificó ese archivo porque está fuera de este espacio y rige también a los demás. Mientras no se actualice, **en `2_pdf_convocatoria/` manda este documento**.
+
+---
+
+# 3. Decisiones vigentes
+
+## 3.1 Sobre la transcripción
+1. El orden es de la convocatoria más reciente a la más antigua.
+2. Todo dato es texto. No hay fechas, números ni valores convertidos.
+3. La cabecera de cada dato es la del cuadro de la tabla del formato.
+4. Los cuadros vacíos junto a cada cabecera del formato en blanco son el contenido variable: ahí van los datos.
+5. Todas las cabeceras están en la base. No se quita ninguna.
+6. Los cuadros de una cabecera variable pueden ser muchos más que los de la muestra. Siempre debe haber espacio, sin sobrescribir.
+7. La página en la que aparece un dato no importa.
+8. El formato base no cambia. Las convocatorias más antiguas pueden tener variaciones; se revisan al llegar a ellas.
+9. No se añaden metadatos que nadie pidió.
+
+## 3.2 Sobre los textos conocidos ("piedra de Rosetta")
+10. Los textos fijos del formato se usan como referencia, separados en dos mitades: una de **calibración**, que es el patrón para interpretar el texto leído por imagen, y otra de **verificación**, que comprueba que se leyó bien. La mitad de verificación nunca se le entrega al lector.
+
+## 3.3 Sobre el control del proceso
+11. La base guarda la marca de lectura y los parámetros de control que retroalimentan el proceso.
+12. Una cabecera mal leída no detiene el documento: se identifica con redundancia, por posición y por texto.
+13. Las correcciones van en una tabla aparte, con el valor y el motivo. El original se conserva.
+14. Un documento cerrado no admite registros nuevos.
+15. El documento 26 no se rechaza. Hay procesos de cierre que no bloquean el trabajo ni dejan acumular sin límite.
+16. No se añade una regla que impida editar el texto de una incidencia: era complicar con escenarios imaginarios.
+
+## 3.4 Sobre la lectura
+17. No se valida nada sobre texto invisible.
+18. No se cruza lo leído con la tabla general: nadie lo pidió.
+19. Se mide en un piloto cuántas incidencias produce la comparación estricta.
+20. EasyOCR reemplazó a la versión anterior de RapidOCR porque esta no tenía ñ ni varias tildes. Javier precisó después que esa imperfección **no descarta** una herramienta: sirve toda la que se pueda ejecutar y aporte en algunos casos.
+
+## 3.5 Última instrucción sobre el método
+Mensaje de Javier del 30 de diciembre de 2026, que orienta lo que sigue:
+
+> "lo que pasa es lo siguiente el metodo actual es muy tonto, pues los archivos que son faciles de leer tienen una carga alta pues tienen una validacion exesiva con herramientas ya especializadas pero para los que son scaneados no tenemos nada diferente a ti con tu gasto en haiku por lo cual quedamos con una unica fuente, por lo que te propongo algo ordena todas las herramientas disponibles no nos importa el tema de las ñ o que no sean perfectas para todos los casos desde que se puedan ejecutar y aporten valor para algunos casos nos sirven ya con ese catalogo de herramientas vamos a generar una rutas de trabajo, entre esas herramientas tambien mide que impacto tienen en tu consumo, si elevan tu consumo o lo reducen"
+
+El catálogo y la medición están en la sección 9. Las rutas de trabajo están por definir.
+
+---
+
+# 4. Fuentes de información
+
+## 4.1 Lista de enlaces: fuente de los PDF
+- **Hoja de cálculo:** "Convocatorias Estudiantes Auxiliares - Sede Bogotá", Google Sheets, identificador `1CrALPAeLvFuoS3SZAh1sKlMyS3Xv9EBbuREqB9L60iM`, pestaña `gid=351433209`.
+- **Dónde están los enlaces:** en la **columna D** de las dos hojas, como vínculos inteligentes a PDF en Google Drive.
+
+| Hoja | Valores en la columna D | Enlaces únicos | Observación |
+|---|---|---|---|
+| Convocatorias Abiertas | 22 | 22 | De 2026-C2451 a 2026-C2415 |
+| Convocatorias Cerradas | 7.639 | 7.637 | 2 valores sin enlace; 13 números de convocatoria repetidos |
+
+- **Total:** unos 7.659 PDF, con un peso estimado de 1,6 GB.
+- De esa columna solo importa el contenido de los PDF.
+- **Autorización:** la hoja se consultó solo en modo de lectura para ubicar la columna. **Abrir o descargar los PDF de Drive no está autorizado todavía**; requiere una orden directa.
+- **Copia local:** Javier también entregó una copia de la hoja en un archivo.
+
+## 4.2 PDF de convocatoria: fuente de contenido
+- **Formato conocido:** U.FT.05.007.013, versión 2.0, de 3 páginas.
+- Algunos PDF pueden ser escaneados y no tener texto. No se sabe cuántos.
+- Los de años anteriores pueden usar otras versiones del formato. No se sabe cuáles.
+
+## 4.3 Archivos de muestra que entregó Javier
+
+| Archivo | Uso | SHA-256 |
+|---|---|---|
+| `2026-C2451.pdf` | Muestra digital completa. Es la del piloto y la evaluación | `476191d3bad3a2659a86a2fde89c8aa6aab86acffac4238a317f0c7e030f8801` |
+| `2026-C2451_blanco.pdf` (primera entrega) | Formato sin contenido | `c976ea3129df15c6a98f507ebd07e5b8f634e21c82bd4a89a9e26d868f0da0da` |
+| `2026-C2451_blanco.pdf` (segunda entrega) | Formato sin contenido; con ella se probó la detección de cuadros | `2b353d0352c2d9e6be82f3e3943ab04e2be0e9a5a6b5678a6efc3f1ae5d6df9c` |
+| `2026-C2451_blanco_page-0001.pdf` | Formato en blanco, solo como imagen | `535bcbb214787adead30353b83c77e26ad36be7bc7f16d8f500a2a1fab833280` |
+| `Copia_de_Convocatorias_Estudiantes_Auxiliares_-_Sede_Bogot_` | Copia de la hoja de cálculo | `14f15a15227b3da03670299ee494f5a81b4c26c1cc29c65f1c325359f44c759e` |
+
+**Estos archivos no se subieron al repositorio**, que es público. Hay que llevarlos aparte.
+
+También entregó como inspiración, no como fuente de datos, un video (`Claude_Code_The_S-Tier_OCR_AI_Agent_2026_Audit.mp4`) y el enlace `https://www.youtube.com/watch?v=yjEZ6rIeA7c`.
+
+## 4.4 Base de `1_tabla/`: referencia, no fuente
+`1_tabla/db/convocatorias.sqlite` guarda en la tabla `convocatorias` el nombre y el enlace de cada PDF (`pdf_convocatoria_nombre`, `pdf_convocatoria_enlace`). En el corte consultado tenía 6.850 convocatorias (22 abiertas y 6.828 cerradas), con 6.849 enlaces, y seguía cargando lotes.
+
+Dos cuidados si se piensa usar:
+- La carga no estaba completa: faltaban las convocatorias más antiguas.
+- Guarda una fila por número de convocatoria. Como hay números repetidos en la hoja, no sirve por sí sola para listar todos los PDF.
+
+La fuente de enlaces sigue siendo la hoja de cálculo. Usar esta base en su lugar sería una decisión nueva.
+
+## 4.5 Qué fuentes se requieren para continuar
+
+| Se requiere | Para qué | Estado |
+|---|---|---|
+| `2026-C2451.pdf` | Repetir el piloto y probar motores | Lo tiene Javier |
+| Varios PDF escaneados reales | Diseñar y medir la ruta de escaneados. Todo lo medido hasta ahora es simulado | No se tiene ninguno |
+| Autorización para descargar PDF de Drive | Hacer el piloto de 25 documentos | No se ha dado |
+| Lista de la columna D con enlace, hoja y fila | Registrar los documentos en orden, de más reciente a más antiguo | Ubicada, no extraída como archivo |
+| Ejemplos de formatos antiguos | Conocer sus variaciones | Se revisan al llegar a ellos |
+| Pesos de PaddleOCR-VL y GLM-OCR | Correr los dos modelos que Javier ordenó | Bloqueados en el chat; se descargan de internet en el equipo |
+
+---
+
+# 5. Qué se transcribe: el formato base
+
+El formato tiene 22 cabeceras. Los cuadros fijos y de opciones siempre están; los variables empiezan con 1 y no tienen tope.
+
+| N.º | Cabecera | Tipo | Cuadros base |
+|---|---|---|---|
+| 1 | Número de la Convocatoria | fijo | 1 |
+| 2 | Fecha de publicación de la convocatoria | fijo | 3 (día, mes y año) |
+| 3 | Nombre Facultad, dependencia o proyecto que convoca | fijo | 1 |
+| 4 | Nombre de la convocatoria | fijo | 1 |
+| 5 | Tipo de estudiante | opciones | 2 |
+| 6 | Tipo de actividades a desarrollar en la convocatoria | opciones | 5 |
+| 7 | No. de estudiantes a vincular | fijo | 1 |
+| 8 | Requisitos generales (Art. 2 Acuerdo CSU 024 de 2022) | fijo | 1, con texto impreso |
+| 9 | Perfil requerido | variable | sin tope |
+| 10 | Actividades a desarrollar | variable | sin tope |
+| 11 | Modalidad de las actividades | opciones | 3 |
+| 12 | Disponibilidad de tiempo requerida | variable | sin tope |
+| 13 | Estímulo económico mensual | variable | sin tope |
+| 14 | Duración de la vinculación | variable | sin tope |
+| 15 | Forma de Selección | variable | sin tope |
+| 16 | Términos para la presentación de documentos | variable | sin tope |
+| 17 | Fecha de cierre de la convocatoria | variable | sin tope |
+| 18 | Documentación requerida | variable | sin tope |
+| 19 | Documentos opcionales (no pueden ser modificatorios) | variable | sin tope |
+| 20 | Responsable de la convocatoria | variable | sin tope |
+| 21 | Criterios de evaluación | variable | sin tope |
+| 22 | Fecha límite de Publicación de Resultados | fijo | 1 |
+
+**Opciones impresas**
+
+| Cabecera | Opciones, en orden |
+|---|---|
+| 5. Tipo de estudiante | 1 Pregrado · 2 Posgrado |
+| 6. Tipo de actividades | 1 Docencia (Apoyo Académico) · 2 Apoyo a proyectos investigación o extensión · 3 Gestión Administrativa · 4 Bienestar universitario · 5 Otro |
+| 11. Modalidad | 1 Presencial · 2 Virtual · 3 Mixta |
+
+**Otros textos fijos:** logo, encabezado, pie de página, dos párrafos de datos personales y el texto impreso de la cabecera 8. Su contenido completo está en el Anexo A.
+
+Al abrir un documento se crean **31 cuadros**: 19 de los tipos fijo y opciones, y 12 variables que empiezan en 1. La muestra 2026-C2451 terminó con 38.
+
+---
+
+# 6. Base de datos
+
+**Motor:** SQLite. **Esquema:** `esqueleto_base_datos.sql` (Anexo A). Tiene 10 tablas, 3 vistas, 1 índice y 39 reglas automáticas.
+
+En **cada conexión** hay que activar:
+
+```sql
+PRAGMA foreign_keys = ON;
+PRAGMA recursive_triggers = ON;
+```
+
+Sin ellas, parte de las protecciones no actúa.
+
+## 6.1 Tablas
+
+### Formato base: no cambia entre documentos
+
+**`cabeceras`**: las 22 cabeceras.
+
+| Columna | Contenido |
+|---|---|
+| `numero_cabecera` | Posición en el formato, de 1 a 22. Clave |
+| `cabecera` | Texto literal |
+| `tipo_cuadros` | `fijo`, `opciones` o `variable` |
+| `cuadros_base` | Cuadros que trae el formato. Vacío en las variables: sin tope |
+| `texto_impreso` | Texto que ya viene impreso en el cuadro (solo la cabecera 8) |
+
+**`opciones`**: las 10 opciones con casilla.
+
+| Columna | Contenido |
+|---|---|
+| `numero_cabecera`, `numero_cuadro` | A qué cabecera y casilla corresponde. Clave |
+| `opcion` | Texto literal |
+
+**`textos_fijos`**: logo, encabezado, pie y párrafos de datos personales.
+
+| Columna | Contenido |
+|---|---|
+| `elemento` | Nombre del elemento. Clave |
+| `texto` | Texto literal |
+
+### Datos
+
+**`lotes`**
+
+| Columna | Contenido |
+|---|---|
+| `numero_lote` | Clave |
+| `estado` | `abierto` o `cerrado` |
+
+**`documentos`**: un registro por PDF.
+
+| Columna | Contenido |
+|---|---|
+| `archivo` | Número de convocatoria + `_` + identificador de Drive. Clave |
+| `numero_lote` | Lo asigna la base |
+| `estado` | `pendiente`, `en_proceso`, `detenido` o `cerrado` |
+
+**`transcripcion`**: el producto. Una fila por cuadro.
+
+| Columna | Contenido |
+|---|---|
+| `archivo` | Documento |
+| `numero_cabecera`, `cabecera` | Cabecera del cuadro |
+| `numero_cuadro` | 1, 2, 3 y siguientes, sin máximo |
+| `opcion` | Texto de la opción, si es casilla |
+| `contenido` | Texto literal leído |
+| `estado_lectura` | `pendiente`, `leido`, `en_blanco` o `no_leido` |
+
+La clave es documento, cabecera y cuadro. Un cuadro solo está `leido` si tiene contenido, y solo tiene contenido si está `leido`.
+
+### Control del proceso
+
+**`lecturas`**: todo lo que leyó cada método, incluso cabeceras desconocidas.
+
+| Columna | Contenido |
+|---|---|
+| `archivo`, `metodo` | Documento y herramienta que leyó |
+| `numero_cabecera_posicion` | Cabecera según su lugar en la página. 0 = no ubicada |
+| `cabecera_leida` | Texto de la cabecera tal como lo leyó ese método |
+| `numero_cuadro`, `texto` | Cuadro y texto leído |
+| `estado_lectura` | `leido`, `en_blanco` o `no_leido` |
+
+**`correcciones`**: cambios posteriores sin tocar el original.
+
+| Columna | Contenido |
+|---|---|
+| `id` | Clave |
+| `archivo`, `numero_cabecera`, `numero_cuadro` | Cuadro corregido. Debe existir |
+| `contenido_corregido` | Valor nuevo |
+| `motivo` | Obligatorio |
+
+**`validaciones`**: lo que leyó cada método en el lugar de cada texto conocido.
+
+| Columna | Contenido |
+|---|---|
+| `archivo`, `metodo`, `referencia` | Qué documento, qué método y qué texto conocido. Clave |
+| `texto_leido` | Vacío = no lo encontró |
+
+**`incidencias`**: lo que hay que revisar.
+
+| Columna | Contenido |
+|---|---|
+| `id`, `archivo`, `tipo` | Identificación |
+| `cabecera`, `numero_cuadro`, `metodo`, `detalle` | Dónde ocurrió y qué se leyó |
+| `resuelta`, `resolucion` | 0 o 1, y qué se decidió. No se puede resolver sin escribir la resolución |
+
+| Tipo de incidencia | Cuándo aparece | Efecto |
+|---|---|---|
+| `cabecera_desconocida` | Ni la posición ni el texto la identifican | Guarda lo leído y detiene el documento |
+| `cabecera_contradictoria` | Posición y texto señalan cabeceras distintas | Guarda lo leído y detiene el documento |
+| `cabecera_sin_posicion` | Solo el texto la identifica | Queda registrada como resuelta |
+| `cabecera_texto_difiere` | Solo la posición la identifica | Sigue leyendo; se resuelve sola si otro método leyó bien la cabecera |
+| `lecturas_distintas` | Dos métodos leyeron distinto el mismo cuadro | Impide cerrar hasta resolverla |
+| `texto_conocido_difiere` | Un texto de verificación no coincide | Impide cerrar hasta resolverla |
+| `no_leido` | Un cuadro no se pudo leer | Impide cerrar hasta resolverla |
+| `cuadro_de_mas` | Una cabecera fija o de opciones trae más cuadros de los del formato | Guarda el dato e impide cerrar hasta resolverla |
+
+## 6.2 Vistas
+- **`lecturas_identificadas`**: cada lectura con su cabecera definitiva, por posición y, si no la hay, por texto.
+- **`textos_conocidos`**: los 37 textos fijos (`referencia`, `texto`) con su `grupo`, calibración o verificación.
+- **`resultado_validaciones`**: compara lo leído con `texto_esperado` y da el `resultado`: coincide, difiere o ausente.
+
+### Reparto de los 37 textos conocidos
+
+| Calibración (18) | Verificación (19) |
+|---|---|
+| Cabeceras impares: 1, 3, 5, 7, 9, 11, 13, 15, 17, 19 y 21 | Cabeceras pares: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20 y 22 |
+| Opciones 5.1, 5.2, 11.1, 11.2 y 11.3 | Opciones 6.1, 6.2, 6.3, 6.4 y 6.5 |
+| Texto impreso de la cabecera 8 | Pie de página |
+| Encabezado | Datos personales, párrafos 1 y 2 |
+
+## 6.3 Reglas automáticas
+
+| Grupo | Reglas | Qué garantizan |
+|---|---|---|
+| Preservación | `no_sobrescribir`, `no_borrar_transcripcion`, `no_cambiar_lectura`, `no_borrar_lectura`, `no_borrar_incidencia`, `no_cambiar_correccion`, `no_borrar_correccion` | Nada transcrito se sobrescribe ni se borra |
+| Avance | `marca_en_proceso` | El documento pasa a `en_proceso` con su primera lectura |
+| Cabeceras | `cabecera_desconocida`, `cabecera_contradictoria`, `cabecera_sin_posicion`, `cabecera_texto_difiere`, `confirma_cabecera`, `confirma_cabecera_posterior` | Identificación por dos vías |
+| Diferencias | `lecturas_distintas`, `texto_conocido_difiere`, `no_leido_insert`, `no_leido_update`, `cuadro_de_mas` | Toda diferencia deja incidencia |
+| Cierre del documento | `no_nace_cerrado`, `cierre_cabeceras`, `cierre_pendientes`, `cierre_incidencias`, `cierre_tres_lecturas`, `cierre_lectura_sin_cuadro`, `cierre_texto_sin_respaldo`, `cierre_validaciones` | Solo cierra si está completo, sin incidencias abiertas, con tres lecturas por cuadro y con cada texto respaldado por alguna lectura |
+| Documento cerrado | `cerrado_transcripcion_nueva`, `cerrado_transcripcion_cambio`, `cerrado_lecturas`, `cerrado_validaciones_nuevas`, `cerrado_validaciones_cambio`, `cerrado_validaciones_borrado`, `no_se_reabre` | No recibe registros ni se reabre. Los errores posteriores van a `correcciones` |
+| Lotes | `asigna_lote`, `cierre_automatico_lote`, `cierre_de_lote`, `lote_en_orden`, `tope_de_detenidos` | Lotes de 25 sin rechazar documentos ni acumular sin límite |
+
+### Funcionamiento de los lotes
+1. Al registrar un documento, la base lo pone en el lote abierto con espacio. El número 26 pasa al lote siguiente.
+2. Un lote de 25 se cierra solo cuando todos sus documentos están `cerrado` o `detenido`.
+3. No se empieza un lote mientras el anterior siga abierto.
+4. Un documento `detenido` no bloquea su lote y se puede retomar.
+5. Con 25 documentos detenidos no se empieza ninguno nuevo hasta resolver alguno.
+6. El último lote, si tiene menos de 25, se cierra a mano con la misma condición.
+
+## 6.4 Supuestos declarados en el esquema
+1. Las casillas se transcriben como se ven: ☒ o ☐. El signo ⛝ de la capa de texto equivale a ☒.
+2. `archivo` = número de convocatoria + `_` + identificador de Drive, porque hay números repetidos.
+3. Una celda de cabecera vacía continúa la cabecera anterior. Es el caso de "Perfil requerido".
+4. Los saltos de línea se guardan como se leen. Al **comparar** se ignoran solo saltos, tabulaciones y espacios repetidos.
+5. Las cabeceras se guardan y comparan en una sola línea.
+6. Del pie de página se valida "Código" y "Versión"; la numeración de página no, porque varía.
+7. El logo es imagen: se guarda en `textos_fijos`, pero no se usa para validar.
+8. Un documento se cierra solo con tres lecturas de métodos distintos por cuadro.
+9. Una cabecera se identifica por posición y por texto. Una vía basta para seguir leyendo. Si el texto difiere y ningún otro método lo confirma, la incidencia queda abierta.
+10. Un documento cerrado no se reabre ni recibe registros en `transcripcion`, `lecturas` o `validaciones`.
+11. Con 25 documentos detenidos no se empieza ninguno nuevo. El tope es ajustable.
+12. Hay 18 textos de calibración y 19 de verificación. El cierre exige solo los de verificación.
+
+---
+
+# 7. Método de lectura
+
+Este es el método construido y probado. Javier señaló que carga demasiado los documentos fáciles y deja a los escaneados con una sola fuente (sección 3.5), así que es el punto de partida para definir las rutas, no el definitivo.
+
+## 7.1 Pasos
+1. **Página a imagen.** `recorte.py` convierte cada página a 300 puntos por pulgada con pypdfium2. Usa solo lo visible.
+2. **Limpieza de color.** Los resaltados claros pasan a blanco. El texto de color, como los enlaces azules, se conserva.
+3. **Ubicación de cuadros.** OpenCV detecta las líneas de la tabla y separa cada celda. Si queda tinta dentro de la tabla y fuera de todo cuadro, el documento se **detiene**: nada se descarta en silencio.
+4. **Asignación a cabeceras.** `lectura.py` asigna cada cuadro a su cabecera por posición. En la primera fila, la tercera celda es la cabecera "Fecha de publicación".
+5. **Tres lecturas independientes:** Tesseract, EasyOCR y Haiku.
+6. **Carga.** `cargar.py` guarda las tres lecturas y transcribe un cuadro cuando al menos dos coinciden. Si ninguna coincide, queda `pendiente`.
+7. **Cierre.** Se intenta cerrar el documento. Si una regla lo impide, queda `detenido`.
+8. **Reporte.** Se escribe la comparación completa, cuadro por cuadro.
+
+## 7.2 Calibración
+Cada OCR prueba variantes de imagen (tamaño original, ampliada, reducida o en blanco y negro) sobre los 18 textos de calibración y se queda con la que mejor acierta. En empate usa la imagen sin alterar.
+
+## 7.3 Casillas
+Las lee un detector propio, no el OCR. Junto a Tesseract se mide la tinta dentro de la casilla; junto a EasyOCR se comprueba si hay dos diagonales; Haiku las lee por su cuenta.
+
+## 7.4 Lectura con Haiku
+- **Qué recibe:** hojas con recortes numerados (`hoja1.png` a `hoja6.png` en la muestra). `indice.json` dice a qué cuadro corresponde cada número.
+- **Qué no recibe:** ningún texto conocido, ni la lectura de los otros motores.
+- **Qué devuelve:** `haiku_crudo.json`, con el número del recorte como clave y el texto literal como valor. Un recorte ilegible se devuelve como `NO_LEIDO`.
+- **Casillas:** ☒ o ☐. Si la casilla y la opción están en el mismo recorte, devuelve las dos.
+- **Relectura en el piloto:** los recortes 32 (pie de página) y 72 (párrafo 2 de datos personales) se leyeron una segunda vez. Las respuestas están en `haiku_correccion.json` y ya forman parte de `haiku_crudo.json`.
+- **La instrucción literal que recibió no se conserva.** Hay que redactarla de nuevo con estas reglas y dejarla en el espacio.
+
+## 7.5 Órdenes de los programas
+
+```bash
+python lectura.py ocr    DOCUMENTO.pdf salida    # Tesseract y EasyOCR
+python lectura.py hojas  DOCUMENTO.pdf salida    # hojas para Haiku
+# Haiku lee salida/hoja*.png y escribe salida/haiku_crudo.json
+python lectura.py cargar DOCUMENTO.pdf salida    # carga la base y escribe comparacion.md
+```
+
+**Comportamiento que hay que conocer:** `cargar` crea en la carpeta de salida una base para ese solo documento y, si ya existe una, la reemplaza. Todavía no hay un programa que acumule varios documentos en una base única.
+
+## 7.6 Errores encontrados y corregidos
+| Qué falló | Qué quedó afectado | Corrección |
+|---|---|---|
+| La limpieza de color borraba el texto azul | Se perdía un enlace subrayado | Se usa la luminosidad y se conserva el texto de color |
+| El recorte del pie incluía la última fila de la tabla | Pie de la página 1 | El pie empieza debajo de la tabla |
+| La versión anterior de RapidOCR no tenía ñ, Á, Ú ni Ñ | Toda su lectura | Se cambió por EasyOCR |
+
+---
+
+# 8. Resultados del piloto 2026-C2451
+
+Es el único documento leído completo.
+
+| Medida | Resultado |
+|---|---|
+| Cabeceras ubicadas | 22 de 22 |
+| Cuadros | 38 |
+| Coinciden las tres lecturas | 21 |
+| Coinciden dos | 14. En los 14, la distinta fue EasyOCR |
+| No coincide ninguna | 3 |
+| Estado del documento | `detenido` |
+
+**Textos de verificación acertados:** Tesseract 18 de 19, EasyOCR 16 de 19 y Haiku 19 de 19.
+
+**Tiempos:** Tesseract 15,7 segundos y EasyOCR 72,5 segundos, ambos con calibración.
+
+## 8.1 Cuadros pendientes
+En los tres, la lectura de Haiku es la que coincide con la capa de texto del PDF, usada solo como comprobación.
+
+| Cuadro | Por qué difieren |
+|---|---|
+| 8.1 Requisitos generales | Tesseract y EasyOCR fallan en signos y letras del texto largo |
+| 16.1 Términos para la presentación | El correo: Tesseract `dircur_fobogWWunal.edu.co`, EasyOCR `dircur_fobog@unaledu.co`, Haiku `dircur_fobog@unal.edu.co` |
+| 20.1 Responsable | El correo: Tesseract `apforeron(unal.edu.co`, EasyOCR `apforeron@unaLeduco;`, Haiku `apforeron@unal.edu.co` |
+
+## 8.2 Incidencias de la comparación estricta
+
+| Tipo | Cantidad | Estado |
+|---|---|---|
+| `lecturas_distintas` | 34 | Abiertas |
+| `texto_conocido_difiere` | 4 (3 de EasyOCR, 1 de Tesseract) | Abiertas |
+| `cabecera_texto_difiere` | 1 | Resuelta sola |
+
+Son 38 incidencias abiertas en un documento limpio. A ese ritmo, un lote de 25 dejaría cerca de 950. Es una proyección a partir de un solo documento.
+
+## 8.3 La base del piloto
+Está en `piloto_2026-C2451/base.sqlite`: 1 documento, 38 cuadros, 114 lecturas, 111 validaciones, 39 incidencias y ninguna corrección.
+
+**Es una base de prueba, no la base definitiva.** Su `archivo` es `2026-C2451`, sin el identificador de Drive que exige el supuesto 2, porque el PDF se entregó directamente en el chat. La base definitiva se crea desde `esqueleto_base_datos.sql`.
+
+---
+
+# 9. Motores evaluados y consumo de Haiku
+
+El informe completo es `informe_motores_ocr.md`. Lo esencial para decidir las rutas:
+
+## 9.1 Catálogo
+
+| Motor | Digital | Escaneo bueno simulado | Escaneo malo simulado | Segundos | Dónde aporta |
+|---|---|---|---|---|---|
+| Tesseract 5.3.4 | 60 de 64 | 60 | 34 | 6,6 | Base para todo |
+| RapidOCR 3.10.1 | 57 | 51 | 34 | 127,8 | Correos, enlaces y escaneos |
+| CuneiForm 1.1.0 | 48 | 6 | 0 | 2,8 | Segunda lectura muy rápida en páginas limpias |
+| EasyOCR 1.7.2 | 43 | 40 | 4 | 42,8 | Segunda lectura actual, superada por RapidOCR |
+| Calamari 2.3.1 | 34 | 32 | 5 | 33,7 | Poco: modelo en inglés |
+| Ocrad 0.28 | 30 | 4 | 0 | 0,2 | Poco: solo páginas limpias |
+| GOCR 0.52 | 27 | 11 | 0 | 0,8 | Poco: solo páginas limpias |
+| OnnxTR parseq | 21 | 22 | 10 | 86,9 | Poco: sin á, í, ó, ú ni ñ |
+| OnnxTR crnn | 21 | 21 | 8 | 63,4 | Poco: sin á, í, ó, ú ni ñ |
+| RapidOCR 1.2.3 | 15 | 21 | 7 | 36,7 | Reemplazado por 3.10.1 |
+
+## 9.2 Cuánto le dejan a Haiku
+Recortes, de 64, en los que dos motores no se ponen de acuerdo:
+
+| Pareja | Digital | Escaneo bueno | Escaneo malo |
+|---|---|---|---|
+| Tesseract y RapidOCR 3.10.1 | 9 | 16 | 34 |
+| Tesseract y CuneiForm | 16 | 58 | 64 |
+| Tesseract y EasyOCR | 21 | 25 | 61 |
+
+Cuando estas parejas coincidieron, siempre acertaron.
+
+## 9.3 Consumo de Haiku
+
+| Llamada | Tokens |
+|---|---|
+| 72 recortes de un documento completo | 91.577 |
+| Relectura de 2 recortes | 74.664 |
+
+- **Los OCR no gastan tokens.** Bajan el consumo solo si evitan llamadas a Haiku.
+- **El costo fijo de cada llamada domina.** Mandar pocos recortes por documento, en una llamada por documento, casi no ahorra. El ahorro estaría en juntar recortes de muchos documentos en una sola llamada. Es una deducción y falta medirla.
+- **Las cifras son del chat.** En Claude Code el costo fijo puede ser distinto y hay que medirlo de nuevo.
+
+## 9.4 Modelos de visión locales por correr
+
+| Modelo | Licencia | Estado |
+|---|---|---|
+| PaddleOCR-VL (0,9 mil millones de parámetros) | Apache 2.0 | **Javier ordenó instalarlo y correrlo.** El programa se instaló en el chat; sus pesos estaban bloqueados |
+| GLM-OCR (0,9 mil millones) | MIT, con un componente Apache 2.0 | **Javier ordenó instalarlo y correrlo.** La instalación se interrumpió al decidir pasar a Code |
+| DeepSeek-OCR (3 mil millones) | MIT | No ordenado. Pesado para el equipo |
+| Surya 2 (650 millones) | Código Apache 2.0; pesos gratis para investigación y uso personal | No ordenado |
+
+---
+
+# 10. Estado
+
+## 10.1 Hecho y verificado
+- Esquema de la base: 43 pruebas con datos sintéticos, todas aprobadas.
+- Programas de lectura: leen la muestra completa.
+- Piloto: la base se vuelve a generar idéntica desde los archivos del repositorio.
+- Evaluación de 10 motores: la calificación se repite idéntica desde el repositorio.
+
+## 10.2 Preguntas abiertas para Javier
+1. **¿Bastan dos lecturas iguales para dar por bueno un cuadro?** Se propuso que sí, registrando la diferencia de la tercera como resuelta. No hubo respuesta. Hoy `cargar.py` transcribe con dos, pero la diferencia impide cerrar el documento.
+2. **¿Se mantiene la exigencia de tres lecturas por cuadro?** Está en el supuesto 8 y en la regla `cierre_tres_lecturas`. Si una ruta para documentos fáciles usa solo dos motores, esa regla impedirá cerrarlos y habría que cambiarla.
+3. **¿Se autoriza la descarga de PDF de Drive?** Y cuáles: el lote de 25 más reciente, o una selección con escaneados.
+4. **¿Se actualiza el `CLAUDE.md` de la raíz?** Ver sección 2.2.
+
+## 10.3 No verificado
+- Ningún PDF escaneado real.
+- Haiku sobre imágenes degradadas.
+- Detección de cuadros en escaneos o páginas inclinadas.
+- Formatos anteriores a la versión 2.0.
+- Instalación y ejecución en Windows.
+- Más de un documento por llamada a Haiku.
+
+## 10.4 Límites conocidos de lo construido
+- Los recortes dependen de las líneas del formato U.FT.05.007.013, versión 2.0.
+- En el formato en blanco con líneas incompletas, los tres cuadros de la fecha se unieron en uno.
+- Los programas trabajan un documento a la vez; falta el que registra documentos, recorre lotes y acumula en una sola base.
+
+---
+
+# 11. Trabajo que sigue
+
+Ninguno de estos puntos está ordenado, salvo donde se indica. Cada uno espera orden directa.
+
+1. **Correr PaddleOCR-VL y GLM-OCR** sobre la misma muestra y añadirlos al catálogo. *Ordenado por Javier; se detuvo para migrar.*
+2. **Definir las rutas de trabajo** con el catálogo. *Es el objetivo que planteó Javier; las rutas se acuerdan con él.* Los datos disponibles permiten discutir:
+   - cómo distinguir un documento fácil de uno escaneado,
+   - qué motores usa cada ruta,
+   - en qué momento entra Haiku y con qué agrupación de recortes.
+3. **Conseguir escaneados reales** para medir la ruta que hoy no tiene datos.
+4. **Medir el consumo de Haiku en Claude Code**, incluida la agrupación de recortes de varios documentos.
+5. **Ajustar el cierre** según las respuestas a las preguntas 1 y 2 de la sección 10.2.
+6. **Programa de lotes** que registre los documentos en orden y acumule en una sola base.
+7. **Piloto de 25 documentos.** La medición de incidencias en un piloto está aprobada; la descarga de los PDF no.
+
+---
+
+# 12. Cómo arrancar en Claude Code
+
+## 12.1 Obtener el trabajo
+La rama principal que muestra GitHub por defecto es `esqueleto-base-datos`, que es una versión vieja. Hay que pedir esta rama por su nombre:
+
+```bash
+git clone -b 2-pdf-convocatoria https://github.com/jncubillosn-lab/Veedu
+cd Veedu/2_pdf_convocatoria
+```
+
+La rama salió de `main`. El chat de `1_tabla/` sigue subiendo lotes a `main`, así que este espacio no debe escribir allí sin coordinarlo.
+
+## 12.2 Equipo de Javier
+Windows, Intel i3-10100 (4 núcleos, 8 hilos), 24 GB de memoria, disco NVMe y tarjeta GTX 650 Ti de 2 GB, que no sirve para modelos de visión actuales. Todo corre en el procesador.
+
+## 12.3 Versiones con las que funcionó
+Ubuntu 24.04, Python 3.13.18.
+
+| Componente | Versión |
+|---|---|
+| pypdfium2 | 5.15.2 |
+| OpenCV (`opencv-python`) | 5.0.0.93 |
+| NumPy | 2.5.3 |
+| pytesseract | 0.3.13 |
+| Tesseract, con el idioma `spa` | 5.3.4 |
+| EasyOCR | 1.7.2 |
+| PyTorch | 2.16.0 |
+| RapidOCR | 3.10.1 |
+| ONNX Runtime | 1.29.0 |
+| OnnxTR | 0.10.0 |
+| Calamari, en un entorno aparte con Python 3.10 | 2.3.1 |
+
+En Windows, Tesseract se instala como programa, con el idioma español. CuneiForm, Ocrad y GOCR se instalaron desde los paquetes de Ubuntu; no se comprobó si hay versión para Windows.
+
+## 12.4 Comprobar que todo llegó bien
+
+```bash
+python pruebas/pruebas_base_datos.py
+```
+
+Debe responder `43 pasan; 0 fallan []`. No necesita ningún PDF, motor de OCR ni paquete adicional.
+
+Con `2026-C2451.pdf` a mano, y con pypdfium2, OpenCV y NumPy instalados, se puede repetir la calificación de motores:
+
+```bash
+# Windows (PowerShell):  $env:PDF_MUESTRA = "C:\ruta\2026-C2451.pdf"
+# Linux:                 export PDF_MUESTRA=/ruta/2026-C2451.pdf
+python evaluacion_motores/calificar.py
+```
+
+## 12.5 Primer mensaje para la sesión nueva
+
+> Trabajas solo en `2_pdf_convocatoria/`, en la rama `2-pdf-convocatoria`. Lee completo `2_pdf_convocatoria/DOCUMENTO_DE_MIGRACION.md`: contiene las normas, las decisiones vigentes, la base de datos y el estado del trabajo. Donde difiera del `CLAUDE.md` de la raíz, manda ese documento. No ejecutes, instales ni modifiques nada todavía. Cuando termines, dime qué entendiste del punto en que quedamos y qué necesitas de mí.
+
+---
+
+# 13. Inventario de archivos
+
+Todos están en `2_pdf_convocatoria/`.
+
+| Archivo | Contenido |
+|---|---|
+| `README.md` | Entrada al espacio |
+| `DOCUMENTO_DE_MIGRACION.md` | Este documento |
+| `esqueleto_base_datos.sql` | Esquema, formato base y sentencias de carga |
+| `recorte.py` | Página a imagen y ubicación de cuadros |
+| `lectura.py` | Asignación a cabeceras, OCR, calibración, casillas y hojas para Haiku |
+| `cargar.py` | Comparación de lecturas, carga en la base y reporte |
+| `HERRAMIENTAS.md` | Herramientas del método construido, con licencias y límites |
+| `informe_motores_ocr.md` | Evaluación de los motores, corregida |
+| `.gitignore` | Permite subir la base del piloto |
+| `pruebas/pruebas_base_datos.py` | Las 43 pruebas del esquema |
+| `piloto_2026-C2451/base.sqlite` | Base del piloto |
+| `piloto_2026-C2451/comparacion.md` | Cada cuadro con su transcripción y las lecturas que difieren |
+| `piloto_2026-C2451/tesseract.json`, `easyocr.json`, `haiku_crudo.json` | Las tres lecturas originales |
+| `piloto_2026-C2451/haiku_correccion.json`, `hoja_correccion.png` | Relectura de los recortes 32 y 72 |
+| `piloto_2026-C2451/indice.json` | A qué cuadro corresponde cada recorte |
+| `piloto_2026-C2451/hoja1.png` a `hoja6.png` | Hojas que leyó Haiku |
+| `evaluacion_motores/comun.py` | Recortes, degradación simulada y texto de referencia |
+| `evaluacion_motores/correr.py` | Corre un motor sobre las tres versiones |
+| `evaluacion_motores/calificar.py` | Califica y compara motores |
+| `evaluacion_motores/calificacion.txt` | Resultado completo de la calificación |
+| `evaluacion_motores/resultados/` | Las lecturas completas de los 10 motores, un archivo JSON por motor |
+
+**Cambio al subirlos:** en las pruebas y en los programas de evaluación se reemplazaron las rutas fijas del chat por rutas relativas y variables de entorno. Se volvieron a ejecutar las pruebas y la calificación, con el mismo resultado; `correr.py` no se volvió a ejecutar completo.
+
+**Qué quedó fuera:** los PDF y la hoja de cálculo de Javier (sección 4.3), el video, los pesos de los motores y las versiones intermedias del esquema.
+
+---
+
+# Anexo A. Esquema completo de la base de datos
+
+Archivo `esqueleto_base_datos.sql`.
+
+```sql
+/* SUPUESTOS DECLARADOS
+   1. Las casillas se transcriben como se ven: ☒ o ☐. El signo ⛝ de la capa de texto equivale a ☒.
+   2. archivo = número de convocatoria + '_' + identificador de Drive (hay números repetidos).
+   3. Una celda de cabecera vacía continúa la cabecera anterior (caso de "Perfil requerido").
+   4. Los saltos de línea se guardan como se leen. Al COMPARAR se ignoran solo saltos, tabulaciones y espacios repetidos.
+   5. Las cabeceras se guardan y se comparan en una sola línea.
+   6. Del pie de página se valida "Código ... Versión"; la numeración de página no, porque varía.
+   7. El logo es imagen: se guarda en textos_fijos, pero no se usa para validar.
+   8. Un documento se cierra solo con tres lecturas de métodos distintos por cuadro.
+   9. Una cabecera se identifica por dos vías: su posición en el formato y su texto. Una vía basta para
+      seguir leyendo. Si el texto difiere y ningún otro método lo confirma, la incidencia queda abierta.
+  10. Un documento cerrado no se reabre ni recibe registros en transcripcion, lecturas o validaciones.
+      Los errores que se hallen después van a correcciones.
+  11. Con 25 documentos detenidos no se empieza ninguno nuevo hasta resolver alguno (tope ajustable).
+  12. Textos conocidos: 18 de calibración y 19 de verificación; el cierre exige solo los de verificación.
+*/
+PRAGMA foreign_keys = ON;          -- activar en cada conexión
+PRAGMA recursive_triggers = ON;    -- activar en cada conexión
+
+CREATE TABLE cabeceras (
+    numero_cabecera INTEGER PRIMARY KEY,
+    cabecera        TEXT    NOT NULL,
+    tipo_cuadros    TEXT    NOT NULL CHECK (tipo_cuadros IN ('fijo','opciones','variable')),
+    cuadros_base    INTEGER,          -- NULL = variable, sin tope
+    texto_impreso   TEXT
+);
+
+CREATE TABLE opciones (
+    numero_cabecera INTEGER NOT NULL REFERENCES cabeceras,
+    numero_cuadro   INTEGER NOT NULL,
+    opcion          TEXT    NOT NULL,
+    PRIMARY KEY (numero_cabecera, numero_cuadro)
+);
+
+CREATE TABLE textos_fijos (
+    elemento TEXT PRIMARY KEY,
+    texto    TEXT NOT NULL
+);
+
+-- ===== DATOS =====
+CREATE TABLE lotes (
+    numero_lote INTEGER PRIMARY KEY,
+    estado      TEXT NOT NULL DEFAULT 'abierto' CHECK (estado IN ('abierto','cerrado'))
+);
+
+CREATE TABLE documentos (
+    archivo     TEXT PRIMARY KEY,
+    numero_lote INTEGER REFERENCES lotes,   -- lo asigna la base
+    estado      TEXT NOT NULL DEFAULT 'pendiente'
+                CHECK (estado IN ('pendiente','en_proceso','detenido','cerrado'))
+);
+
+CREATE TABLE transcripcion (
+    archivo         TEXT    NOT NULL REFERENCES documentos,
+    numero_cabecera INTEGER NOT NULL REFERENCES cabeceras,
+    cabecera        TEXT    NOT NULL,
+    numero_cuadro   INTEGER NOT NULL CHECK (numero_cuadro >= 1),   -- sin máximo
+    opcion          TEXT,
+    contenido       TEXT    NOT NULL DEFAULT '',
+    estado_lectura  TEXT    NOT NULL DEFAULT 'pendiente'
+                    CHECK (estado_lectura IN ('pendiente','leido','en_blanco','no_leido')),
+    PRIMARY KEY (archivo, numero_cabecera, numero_cuadro),
+    CHECK ((estado_lectura = 'leido') = (contenido <> ''))
+);
+
+-- ===== CONTROL DEL PROCESO =====
+-- Todo lo que lee cada método entra aquí primero, incluso cabeceras desconocidas
+CREATE TABLE lecturas (
+    archivo        TEXT    NOT NULL REFERENCES documentos,
+    metodo         TEXT    NOT NULL,
+    numero_cabecera_posicion INTEGER NOT NULL DEFAULT 0 CHECK (numero_cabecera_posicion >= 0),  -- 0 = no ubicada
+    cabecera_leida TEXT    NOT NULL,
+    numero_cuadro  INTEGER NOT NULL CHECK (numero_cuadro >= 1),
+    texto          TEXT    NOT NULL DEFAULT '',
+    estado_lectura TEXT    NOT NULL CHECK (estado_lectura IN ('leido','en_blanco','no_leido')),
+    PRIMARY KEY (archivo, metodo, numero_cabecera_posicion, cabecera_leida, numero_cuadro),
+    CHECK ((estado_lectura = 'leido') = (texto <> ''))
+);
+CREATE UNIQUE INDEX una_lectura_por_posicion ON lecturas (archivo, metodo, numero_cabecera_posicion, numero_cuadro)
+    WHERE numero_cabecera_posicion > 0;
+
+-- numero_cabecera: por posición y, si no la hay, por texto. 0 = desconocida
+CREATE VIEW lecturas_identificadas AS
+    SELECT l.*,
+           COALESCE((SELECT numero_cabecera FROM cabeceras WHERE numero_cabecera = l.numero_cabecera_posicion),
+                    (SELECT numero_cabecera FROM cabeceras WHERE trim(replace(replace(replace(replace(replace(replace(replace(cabecera,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) = trim(replace(replace(replace(replace(replace(replace(replace(l.cabecera_leida,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' '))),
+                    0) AS numero_cabecera
+    FROM lecturas l;
+
+-- Correcciones: el original de transcripcion se conserva
+CREATE TABLE correcciones (
+    id                  INTEGER PRIMARY KEY,
+    archivo             TEXT    NOT NULL,
+    numero_cabecera     INTEGER NOT NULL,
+    numero_cuadro       INTEGER NOT NULL,
+    contenido_corregido TEXT    NOT NULL,
+    motivo              TEXT    NOT NULL CHECK (motivo <> ''),
+    FOREIGN KEY (archivo, numero_cabecera, numero_cuadro)
+        REFERENCES transcripcion (archivo, numero_cabecera, numero_cuadro)
+);
+
+-- Lo que cada método leyó en el lugar de cada texto conocido
+CREATE TABLE validaciones (
+    archivo     TEXT NOT NULL REFERENCES documentos,
+    metodo      TEXT NOT NULL,
+    referencia  TEXT NOT NULL,
+    texto_leido TEXT NOT NULL,      -- vacío = no lo encontró
+    PRIMARY KEY (archivo, metodo, referencia)
+);
+
+CREATE TABLE incidencias (
+    id              INTEGER PRIMARY KEY,
+    archivo         TEXT NOT NULL REFERENCES documentos,
+    tipo            TEXT NOT NULL CHECK (tipo IN ('cabecera_desconocida','cuadro_de_mas','no_leido',
+                                                  'lecturas_distintas','texto_conocido_difiere',
+                                                  'cabecera_texto_difiere','cabecera_contradictoria',
+                                                  'cabecera_sin_posicion')),
+    cabecera        TEXT,
+    numero_cuadro   INTEGER,
+    metodo          TEXT,
+    detalle         TEXT NOT NULL,
+    resuelta        INTEGER NOT NULL DEFAULT 0 CHECK (resuelta IN (0,1)),
+    resolucion      TEXT NOT NULL DEFAULT '',   -- qué se decidió: retroalimenta el proceso
+    CHECK (resuelta = 0 OR resolucion <> '')
+);
+
+-- grupo 'calibracion': ajusta la lectura. grupo 'verificacion': comprueba; nunca se entrega al lector
+CREATE VIEW textos_conocidos (referencia, texto, grupo) AS
+    SELECT 'Cabecera ' || numero_cabecera, cabecera,
+           CASE WHEN numero_cabecera % 2 = 1 THEN 'calibracion' ELSE 'verificacion' END FROM cabeceras
+    UNION ALL SELECT 'Opción ' || numero_cabecera || '.' || numero_cuadro, opcion,
+           CASE WHEN numero_cabecera IN (5, 11) THEN 'calibracion' ELSE 'verificacion' END FROM opciones
+    UNION ALL SELECT 'Texto impreso ' || numero_cabecera, texto_impreso, 'calibracion'
+           FROM cabeceras WHERE texto_impreso IS NOT NULL
+    UNION ALL SELECT elemento, texto,
+           CASE WHEN elemento = 'Encabezado' THEN 'calibracion' ELSE 'verificacion' END
+           FROM textos_fijos WHERE elemento <> 'Logo (es imagen)';
+
+CREATE VIEW resultado_validaciones AS
+    SELECT v.archivo, v.metodo, v.referencia,
+           CASE WHEN v.texto_leido = '' THEN 'ausente'
+                WHEN trim(replace(replace(replace(replace(replace(replace(replace(v.texto_leido,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) = trim(replace(replace(replace(replace(replace(replace(replace(k.texto,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) THEN 'coincide'
+                ELSE 'difiere' END AS resultado,
+           v.texto_leido, k.texto AS texto_esperado
+    FROM validaciones v LEFT JOIN textos_conocidos k USING (referencia);
+
+-- ===== REGLAS AUTOMÁTICAS =====
+CREATE TRIGGER no_sobrescribir BEFORE UPDATE ON transcripcion
+WHEN OLD.estado_lectura NOT IN ('pendiente','no_leido')
+BEGIN SELECT RAISE(ABORT, 'el cuadro ya fue transcrito'); END;
+
+CREATE TRIGGER no_borrar_transcripcion BEFORE DELETE ON transcripcion
+BEGIN SELECT RAISE(ABORT, 'no se borra'); END;
+CREATE TRIGGER no_cambiar_lectura BEFORE UPDATE ON lecturas
+BEGIN SELECT RAISE(ABORT, 'una lectura no se modifica'); END;
+CREATE TRIGGER no_borrar_lectura BEFORE DELETE ON lecturas
+BEGIN SELECT RAISE(ABORT, 'no se borra'); END;
+CREATE TRIGGER no_borrar_incidencia BEFORE DELETE ON incidencias
+BEGIN SELECT RAISE(ABORT, 'no se borra'); END;
+
+CREATE TRIGGER marca_en_proceso BEFORE INSERT ON lecturas
+BEGIN UPDATE documentos SET estado = 'en_proceso' WHERE archivo = NEW.archivo AND estado = 'pendiente'; END;
+
+-- Ni la posición ni el texto identifican: se guarda y se detiene el documento
+CREATE TRIGGER cabecera_desconocida AFTER INSERT ON lecturas
+WHEN (SELECT numero_cabecera FROM cabeceras WHERE numero_cabecera = NEW.numero_cabecera_posicion) IS NULL AND (SELECT numero_cabecera FROM cabeceras WHERE trim(replace(replace(replace(replace(replace(replace(replace(cabecera,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) = trim(replace(replace(replace(replace(replace(replace(replace(NEW.cabecera_leida,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' '))) IS NULL
+BEGIN
+    INSERT INTO incidencias (archivo, tipo, cabecera, numero_cuadro, metodo, detalle)
+    VALUES (NEW.archivo, 'cabecera_desconocida', NEW.cabecera_leida, NEW.numero_cuadro, NEW.metodo, NEW.texto);
+    UPDATE documentos SET estado = 'detenido' WHERE archivo = NEW.archivo;
+END;
+
+-- Posición y texto señalan cabeceras distintas: se detiene el documento
+CREATE TRIGGER cabecera_contradictoria AFTER INSERT ON lecturas
+WHEN (SELECT numero_cabecera FROM cabeceras WHERE numero_cabecera = NEW.numero_cabecera_posicion) <> (SELECT numero_cabecera FROM cabeceras WHERE trim(replace(replace(replace(replace(replace(replace(replace(cabecera,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) = trim(replace(replace(replace(replace(replace(replace(replace(NEW.cabecera_leida,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')))
+BEGIN
+    INSERT INTO incidencias (archivo, tipo, cabecera, numero_cuadro, metodo, detalle)
+    VALUES (NEW.archivo, 'cabecera_contradictoria', NEW.cabecera_leida, NEW.numero_cuadro, NEW.metodo,
+            'posición ' || NEW.numero_cabecera_posicion || ': ' || NEW.texto);
+    UPDATE documentos SET estado = 'detenido' WHERE archivo = NEW.archivo;
+END;
+
+-- Solo el texto identifica: queda registrado, no frena
+CREATE TRIGGER cabecera_sin_posicion AFTER INSERT ON lecturas
+WHEN (SELECT numero_cabecera FROM cabeceras WHERE numero_cabecera = NEW.numero_cabecera_posicion) IS NULL AND (SELECT numero_cabecera FROM cabeceras WHERE trim(replace(replace(replace(replace(replace(replace(replace(cabecera,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) = trim(replace(replace(replace(replace(replace(replace(replace(NEW.cabecera_leida,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' '))) IS NOT NULL
+BEGIN
+    INSERT INTO incidencias (archivo, tipo, cabecera, numero_cuadro, metodo, detalle, resuelta, resolucion)
+    VALUES (NEW.archivo, 'cabecera_sin_posicion', NEW.cabecera_leida, NEW.numero_cuadro, NEW.metodo, NEW.texto,
+            1, 'identificada por el texto exacto');
+END;
+
+-- Solo la posición identifica: se resuelve sola si otro método leyó bien esa cabecera
+CREATE TRIGGER cabecera_texto_difiere AFTER INSERT ON lecturas
+WHEN (SELECT numero_cabecera FROM cabeceras WHERE numero_cabecera = NEW.numero_cabecera_posicion) IS NOT NULL AND (SELECT numero_cabecera FROM cabeceras WHERE trim(replace(replace(replace(replace(replace(replace(replace(cabecera,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) = trim(replace(replace(replace(replace(replace(replace(replace(NEW.cabecera_leida,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' '))) IS NULL
+BEGIN
+    INSERT INTO incidencias (archivo, tipo, cabecera, numero_cuadro, metodo, detalle)
+    VALUES (NEW.archivo, 'cabecera_texto_difiere', (SELECT cabecera FROM cabeceras WHERE numero_cabecera = (SELECT numero_cabecera FROM cabeceras WHERE numero_cabecera = NEW.numero_cabecera_posicion)), NEW.numero_cuadro, NEW.metodo, NEW.cabecera_leida);
+END;
+
+CREATE TRIGGER confirma_cabecera AFTER INSERT ON incidencias
+WHEN NEW.tipo = 'cabecera_texto_difiere' AND EXISTS (SELECT 1 FROM lecturas l, cabeceras c
+     WHERE c.cabecera = NEW.cabecera AND l.archivo = NEW.archivo AND l.metodo <> NEW.metodo
+     AND trim(replace(replace(replace(replace(replace(replace(replace(l.cabecera_leida,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) = trim(replace(replace(replace(replace(replace(replace(replace(c.cabecera,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')))
+BEGIN
+    UPDATE incidencias SET resuelta = 1, resolucion = 'cabecera confirmada por otro método' WHERE id = NEW.id;
+END;
+
+CREATE TRIGGER confirma_cabecera_posterior AFTER INSERT ON lecturas
+WHEN (SELECT numero_cabecera FROM cabeceras WHERE trim(replace(replace(replace(replace(replace(replace(replace(cabecera,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) = trim(replace(replace(replace(replace(replace(replace(replace(NEW.cabecera_leida,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' '))) IS NOT NULL
+BEGIN
+    UPDATE incidencias SET resuelta = 1, resolucion = 'cabecera confirmada por el método ' || NEW.metodo
+    WHERE archivo = NEW.archivo AND tipo = 'cabecera_texto_difiere' AND resuelta = 0 AND metodo <> NEW.metodo
+      AND cabecera = (SELECT cabecera FROM cabeceras WHERE numero_cabecera = (SELECT numero_cabecera FROM cabeceras WHERE trim(replace(replace(replace(replace(replace(replace(replace(cabecera,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) = trim(replace(replace(replace(replace(replace(replace(replace(NEW.cabecera_leida,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' '))));
+END;
+
+CREATE TRIGGER lecturas_distintas AFTER INSERT ON lecturas
+WHEN EXISTS (SELECT 1 FROM lecturas_identificadas l WHERE l.archivo = NEW.archivo AND l.numero_cabecera > 0
+             AND l.numero_cabecera = (SELECT numero_cabecera FROM lecturas_identificadas WHERE archivo = NEW.archivo AND metodo = NEW.metodo
+         AND numero_cabecera_posicion = NEW.numero_cabecera_posicion AND cabecera_leida = NEW.cabecera_leida
+         AND numero_cuadro = NEW.numero_cuadro)
+             AND l.numero_cuadro = NEW.numero_cuadro AND l.metodo <> NEW.metodo
+             AND (l.estado_lectura <> NEW.estado_lectura OR trim(replace(replace(replace(replace(replace(replace(replace(l.texto,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) <> trim(replace(replace(replace(replace(replace(replace(replace(NEW.texto,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' '))))
+BEGIN
+    INSERT INTO incidencias (archivo, tipo, cabecera, numero_cuadro, metodo, detalle)
+    VALUES (NEW.archivo, 'lecturas_distintas',
+            (SELECT cabecera FROM cabeceras WHERE numero_cabecera = (SELECT numero_cabecera FROM lecturas_identificadas WHERE archivo = NEW.archivo AND metodo = NEW.metodo
+         AND numero_cabecera_posicion = NEW.numero_cabecera_posicion AND cabecera_leida = NEW.cabecera_leida
+         AND numero_cuadro = NEW.numero_cuadro)),
+            NEW.numero_cuadro, NEW.metodo, NEW.texto);
+END;
+
+CREATE TRIGGER texto_conocido_difiere AFTER INSERT ON validaciones
+WHEN COALESCE((SELECT grupo FROM textos_conocidos WHERE referencia = NEW.referencia), 'verificacion') = 'verificacion'
+     AND NOT EXISTS (SELECT 1 FROM textos_conocidos k WHERE k.referencia = NEW.referencia
+                 AND trim(replace(replace(replace(replace(replace(replace(replace(k.texto,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) = trim(replace(replace(replace(replace(replace(replace(replace(NEW.texto_leido,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')))
+BEGIN
+    INSERT INTO incidencias (archivo, tipo, metodo, detalle)
+    VALUES (NEW.archivo, 'texto_conocido_difiere', NEW.metodo, NEW.referencia || ': ' || NEW.texto_leido);
+END;
+
+CREATE TRIGGER no_leido_insert AFTER INSERT ON transcripcion
+WHEN NEW.estado_lectura = 'no_leido'
+BEGIN
+    INSERT INTO incidencias (archivo, tipo, cabecera, numero_cuadro, detalle)
+    VALUES (NEW.archivo, 'no_leido', NEW.cabecera, NEW.numero_cuadro, 'cuadro no leído');
+END;
+
+CREATE TRIGGER no_leido_update AFTER UPDATE ON transcripcion
+WHEN NEW.estado_lectura = 'no_leido'
+BEGIN
+    INSERT INTO incidencias (archivo, tipo, cabecera, numero_cuadro, detalle)
+    VALUES (NEW.archivo, 'no_leido', NEW.cabecera, NEW.numero_cuadro, 'cuadro no leído');
+END;
+
+CREATE TRIGGER cuadro_de_mas AFTER INSERT ON transcripcion
+WHEN NEW.numero_cuadro > (SELECT cuadros_base FROM cabeceras WHERE numero_cabecera = NEW.numero_cabecera)
+BEGIN
+    INSERT INTO incidencias (archivo, tipo, cabecera, numero_cuadro, detalle)
+    VALUES (NEW.archivo, 'cuadro_de_mas', NEW.cabecera, NEW.numero_cuadro, NEW.contenido);
+END;
+
+-- ===== CIERRE DE UN DOCUMENTO =====
+CREATE TRIGGER no_nace_cerrado BEFORE INSERT ON documentos WHEN NEW.estado = 'cerrado'
+BEGIN SELECT RAISE(ABORT, 'no se crea cerrado'); END;
+
+CREATE TRIGGER cierre_cabeceras BEFORE UPDATE OF estado ON documentos
+WHEN NEW.estado = 'cerrado' AND ((SELECT COUNT(DISTINCT numero_cabecera) FROM transcripcion WHERE archivo = NEW.archivo) < (SELECT COUNT(*) FROM cabeceras))
+BEGIN SELECT RAISE(ABORT, 'faltan cabeceras'); END;
+
+CREATE TRIGGER cierre_pendientes BEFORE UPDATE OF estado ON documentos
+WHEN NEW.estado = 'cerrado' AND (EXISTS (SELECT 1 FROM transcripcion WHERE archivo = NEW.archivo AND estado_lectura = 'pendiente'))
+BEGIN SELECT RAISE(ABORT, 'hay cuadros pendientes'); END;
+
+CREATE TRIGGER cierre_incidencias BEFORE UPDATE OF estado ON documentos
+WHEN NEW.estado = 'cerrado' AND (EXISTS (SELECT 1 FROM incidencias WHERE archivo = NEW.archivo AND resuelta = 0))
+BEGIN SELECT RAISE(ABORT, 'hay incidencias sin resolver'); END;
+
+CREATE TRIGGER cierre_tres_lecturas BEFORE UPDATE OF estado ON documentos
+WHEN NEW.estado = 'cerrado' AND (EXISTS (SELECT 1 FROM transcripcion t WHERE t.archivo = NEW.archivo AND
+    (SELECT COUNT(DISTINCT metodo) FROM lecturas_identificadas l WHERE l.archivo = t.archivo AND l.numero_cabecera = t.numero_cabecera AND l.numero_cuadro = t.numero_cuadro) < 3))
+BEGIN SELECT RAISE(ABORT, 'hay cuadros sin tres lecturas'); END;
+
+CREATE TRIGGER cierre_lectura_sin_cuadro BEFORE UPDATE OF estado ON documentos
+WHEN NEW.estado = 'cerrado' AND (EXISTS (SELECT 1 FROM lecturas_identificadas l WHERE l.archivo = NEW.archivo AND NOT EXISTS
+    (SELECT 1 FROM transcripcion t WHERE t.archivo = l.archivo AND t.numero_cabecera = l.numero_cabecera AND t.numero_cuadro = l.numero_cuadro)))
+BEGIN SELECT RAISE(ABORT, 'hay lecturas que no pasaron a la transcripcion'); END;
+
+CREATE TRIGGER cierre_texto_sin_respaldo BEFORE UPDATE OF estado ON documentos
+WHEN NEW.estado = 'cerrado' AND (EXISTS (SELECT 1 FROM transcripcion t WHERE t.archivo = NEW.archivo AND t.estado_lectura = 'leido' AND NOT EXISTS
+    (SELECT 1 FROM lecturas_identificadas l WHERE l.archivo = t.archivo AND l.numero_cabecera = t.numero_cabecera AND l.numero_cuadro = t.numero_cuadro
+     AND trim(replace(replace(replace(replace(replace(replace(replace(l.texto,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) = trim(replace(replace(replace(replace(replace(replace(replace(t.contenido,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')))))
+BEGIN SELECT RAISE(ABORT, 'hay texto transcrito que ningun metodo leyo'); END;
+
+CREATE TRIGGER cierre_validaciones BEFORE UPDATE OF estado ON documentos
+WHEN NEW.estado = 'cerrado' AND (EXISTS (SELECT 1 FROM (SELECT DISTINCT metodo FROM lecturas WHERE archivo = NEW.archivo) m, textos_conocidos k
+    WHERE k.grupo = 'verificacion' AND NOT EXISTS (SELECT 1 FROM validaciones v WHERE v.archivo = NEW.archivo AND v.metodo = m.metodo AND v.referencia = k.referencia)))
+BEGIN SELECT RAISE(ABORT, 'faltan validaciones de textos conocidos'); END;
+
+-- ===== DOCUMENTO CERRADO =====
+CREATE TRIGGER cerrado_transcripcion_nueva BEFORE INSERT ON transcripcion
+WHEN (SELECT estado FROM documentos WHERE archivo = NEW.archivo) = 'cerrado'
+BEGIN SELECT RAISE(ABORT, 'documento cerrado'); END;
+CREATE TRIGGER cerrado_transcripcion_cambio BEFORE UPDATE ON transcripcion
+WHEN (SELECT estado FROM documentos WHERE archivo = OLD.archivo) = 'cerrado'
+BEGIN SELECT RAISE(ABORT, 'documento cerrado'); END;
+CREATE TRIGGER cerrado_lecturas BEFORE INSERT ON lecturas
+WHEN (SELECT estado FROM documentos WHERE archivo = NEW.archivo) = 'cerrado'
+BEGIN SELECT RAISE(ABORT, 'documento cerrado'); END;
+CREATE TRIGGER cerrado_validaciones_nuevas BEFORE INSERT ON validaciones
+WHEN (SELECT estado FROM documentos WHERE archivo = NEW.archivo) = 'cerrado'
+BEGIN SELECT RAISE(ABORT, 'documento cerrado'); END;
+CREATE TRIGGER cerrado_validaciones_cambio BEFORE UPDATE ON validaciones
+WHEN (SELECT estado FROM documentos WHERE archivo = OLD.archivo) = 'cerrado'
+BEGIN SELECT RAISE(ABORT, 'documento cerrado'); END;
+CREATE TRIGGER cerrado_validaciones_borrado BEFORE DELETE ON validaciones
+WHEN (SELECT estado FROM documentos WHERE archivo = OLD.archivo) = 'cerrado'
+BEGIN SELECT RAISE(ABORT, 'documento cerrado'); END;
+CREATE TRIGGER no_se_reabre BEFORE UPDATE OF estado ON documentos
+WHEN OLD.estado = 'cerrado' AND NEW.estado <> 'cerrado'
+BEGIN SELECT RAISE(ABORT, 'un documento cerrado no se reabre'); END;
+
+CREATE TRIGGER no_cambiar_correccion BEFORE UPDATE ON correcciones
+BEGIN SELECT RAISE(ABORT, 'una correccion no se modifica; se registra otra'); END;
+CREATE TRIGGER no_borrar_correccion BEFORE DELETE ON correcciones
+BEGIN SELECT RAISE(ABORT, 'no se borra'); END;
+
+-- ===== LOTES DE 25 =====
+-- Registrar el documento 26 no se rechaza: entra al lote siguiente
+CREATE TRIGGER asigna_lote AFTER INSERT ON documentos
+BEGIN
+    INSERT INTO lotes (numero_lote)
+    SELECT n FROM (SELECT COALESCE(MAX(numero_lote), 0) + 1 AS n FROM lotes)
+    WHERE NOT EXISTS (SELECT 1 FROM lotes l WHERE l.estado = 'abierto'
+                      AND (SELECT COUNT(*) FROM documentos d WHERE d.numero_lote = l.numero_lote) < 25);
+    UPDATE documentos SET numero_lote =
+        (SELECT MIN(l.numero_lote) FROM lotes l WHERE l.estado = 'abierto'
+         AND (SELECT COUNT(*) FROM documentos d WHERE d.numero_lote = l.numero_lote) < 25)
+    WHERE archivo = NEW.archivo;
+END;
+
+-- El lote se cierra solo cuando sus 25 documentos están cerrados o detenidos
+CREATE TRIGGER cierre_automatico_lote AFTER UPDATE OF estado ON documentos
+BEGIN
+    UPDATE lotes SET estado = 'cerrado'
+    WHERE numero_lote = NEW.numero_lote AND estado = 'abierto'
+      AND (SELECT COUNT(*) FROM documentos WHERE numero_lote = NEW.numero_lote) = 25
+      AND NOT EXISTS (SELECT 1 FROM documentos WHERE numero_lote = NEW.numero_lote
+                      AND estado IN ('pendiente','en_proceso'));
+END;
+
+-- El último lote (menos de 25) se cierra a mano, con la misma condición
+CREATE TRIGGER cierre_de_lote BEFORE UPDATE OF estado ON lotes
+WHEN NEW.estado = 'cerrado' AND EXISTS (SELECT 1 FROM documentos WHERE numero_lote = NEW.numero_lote
+                                        AND estado IN ('pendiente','en_proceso'))
+BEGIN SELECT RAISE(ABORT, 'el lote tiene documentos sin terminar'); END;
+
+CREATE TRIGGER lote_en_orden BEFORE UPDATE OF estado ON documentos
+WHEN OLD.estado = 'pendiente' AND NEW.estado = 'en_proceso'
+     AND EXISTS (SELECT 1 FROM lotes WHERE estado = 'abierto' AND numero_lote < NEW.numero_lote)
+BEGIN SELECT RAISE(ABORT, 'el lote anterior sigue abierto'); END;
+
+CREATE TRIGGER tope_de_detenidos BEFORE UPDATE OF estado ON documentos
+WHEN OLD.estado = 'pendiente' AND NEW.estado = 'en_proceso'
+     AND (SELECT COUNT(*) FROM documentos WHERE estado = 'detenido') >= 25
+BEGIN SELECT RAISE(ABORT, 'hay 25 documentos detenidos: resolver antes de empezar otro'); END;
+
+-- ===== FORMATO BASE =====
+INSERT INTO cabeceras (numero_cabecera, cabecera, tipo_cuadros, cuadros_base) VALUES
+( 1, 'Número de la Convocatoria',                             'fijo',     1),
+( 2, 'Fecha de publicación de la convocatoria',               'fijo',     3),
+( 3, 'Nombre Facultad, dependencia o proyecto que convoca',   'fijo',     1),
+( 4, 'Nombre de la convocatoria',                             'fijo',     1),
+( 5, 'Tipo de estudiante',                                    'opciones', 2),
+( 6, 'Tipo de actividades a desarrollar en la convocatoria',  'opciones', 5),
+( 7, 'No. de estudiantes a vincular',                         'fijo',     1),
+( 8, 'Requisitos generales (Art. 2 Acuerdo CSU 024 de 2022)', 'fijo',     1),
+( 9, 'Perfil requerido',                                      'variable', NULL),
+(10, 'Actividades a desarrollar',                             'variable', NULL),
+(11, 'Modalidad de las actividades',                          'opciones', 3),
+(12, 'Disponibilidad de tiempo requerida',                    'variable', NULL),
+(13, 'Estímulo económico mensual',                            'variable', NULL),
+(14, 'Duración de la vinculación',                            'variable', NULL),
+(15, 'Forma de Selección',                                    'variable', NULL),
+(16, 'Términos para la presentación de documentos',           'variable', NULL),
+(17, 'Fecha de cierre de la convocatoria',                    'variable', NULL),
+(18, 'Documentación requerida',                               'variable', NULL),
+(19, 'Documentos opcionales (no pueden ser modificatorios)',  'variable', NULL),
+(20, 'Responsable de la convocatoria',                        'variable', NULL),
+(21, 'Criterios de evaluación',                               'variable', NULL),
+(22, 'Fecha límite de Publicación de Resultados',             'fijo',     1);
+
+INSERT INTO opciones (numero_cabecera, numero_cuadro, opcion) VALUES
+( 5, 1, 'Pregrado'),
+( 5, 2, 'Posgrado'),
+( 6, 1, 'Docencia (Apoyo Académico)'),
+( 6, 2, 'Apoyo a proyectos investigación o extensión'),
+( 6, 3, 'Gestión Administrativa'),
+( 6, 4, 'Bienestar universitario'),
+( 6, 5, 'Otro'),
+(11, 1, 'Presencial'),
+(11, 2, 'Virtual'),
+(11, 3, 'Mixta');
+
+UPDATE cabeceras SET texto_impreso = 'a. Tener la calidad de estudiante de pregrado o postgrado de la Universidad Nacional de
+Colombia.
+b. Si las actividades a desarrollar están relacionadas con docencia, el estudiante deberá tener
+un Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 3.5. para
+estudiantes de pregrado, e igual o superior a 4.0 para estudiantes de posgrado
+c. Si las actividades a desarrollar están relacionadas con investigación, extensión, bienestar
+universitario o de gestión administrativa el estudiante deberá tener un Promedio Aritmético
+Ponderado Acumulado P.A.P.A. igual o superior a 3.0. para estudiantes de pregrado, e igual o
+superior a 4.0 para estudiantes de posgrado
+d. No ostentar la calidad de monitor académico o becario, salvo para aquellos estudiantes que
+obtuvieron la beca de posgrado por la distinción de Grado de Honor de la Universidad
+Nacional de Colombia.
+e. No tener calidad de funcionario público (administrativo o docente de planta) de la
+Universidad Nacional de Colombia.
+f. Durante el periodo lectivo el Estudiante Auxiliar debe mantener la calidad de estudiante e
+inscrita al menos la carga mínima exigida por el Estatuto Estudiantil.
+g. No haber tenido sanciones disciplinarias.
+PARÁGRAFO 1. La figura de Estudiante Auxiliar podrá ser compatible con las modalidades de
+apoyo a estudiantes en las cuales no se reciba una retribución económica por la realización de
+actividades y que el desempeño como Estudiante Auxiliar no interfiera con el normal
+desarrollo de su actividad académica.
+PARÁGRAFO 2. Para los estudiantes de posgrado que se encuentren matriculados en el primer
+periodo académico de un programa de posgrado cumplir una de las siguientes condiciones, de
+acuerdo con el tipo de admisión, así:
+1. Admisión regular. Se privilegia a los que hayan obtenido los mayores puntajes de admisión.
+2. Haber sido admitido por admisión automática, según el literal c del artículo 57 del Acuerdo
+008 de 2008 del Consejo Superior Universitario - Estatuto Estudiantil en sus disposiciones
+académicas.
+3. Admisión mediante tránsito entre programas de posgrado, tener un promedio académico
+igual o superior a 4.0 en el programa de posgrado desde el cual se aprobó el tránsito.'
+WHERE numero_cabecera = 8;
+
+INSERT INTO textos_fijos (elemento, texto) VALUES
+('Logo (es imagen)', 'UNIVERSIDAD
+NACIONAL
+DE COLOMBIA'),
+('Encabezado', 'Macroproceso: Formación
+Proceso: Gestión Administrativa de Apoyo a la Formación
+Formato convocatoria estudiantes auxiliares'),
+('Pie de página', 'Código: U.FT.05.007.013 Versión: 2.0'),
+('Datos personales, párrafo 1', 'Los estudiantes que se postulen para la presente convocatoria aceptan que sus datos personales (nombre completo y/o documento de
+identificación, BPM o puntaje de admisión y P.A.P.A) sean publicados al momento de dar a conocer los resultados del proceso de selección por
+los canales de divulgación que la Universidad disponga para tal fin.'),
+('Datos personales, párrafo 2', 'En el marco normativo de la Ley 1581 de 2012, la Universidad Nacional de Colombia se permite informar que la información personal
+recolectada mediante la presente Convocatoria de Estudiantes Auxiliares se rige bajo los principios rectores del Régimen de Protección de
+Datos de la Universidad Nacional, Resolución de Rectoría No. 207 de 2021, en especial el de Legalidad y Veracidad o calidad, la cual puede ser
+consultada en http://www.legal.unal.edu.co/rlunal/home/doc.jsp?d_i=97992. Sus datos se encuentran bajo medidas que garantizan la
+seguridad, confidencialidad e integridad. Puede ejercer sus derechos como titular a conocer, actualizar, rectificar y revocar las autorizaciones
+dadas a las finalidades aplicables a través de los canales dispuestos y disponibles en https://unal.edu.co/ o en el e-mail
+protecdatos_na@unal.edu.co.');
+
+/* SENTENCIAS DE CARGA
+
+-- Registrar un PDF (en orden: del más reciente al más antiguo)
+INSERT INTO documentos (archivo) VALUES (:archivo);
+
+-- Abrir sus cuadros
+WITH RECURSIVE espacios(numero_cabecera, numero_cuadro, cuadros_base) AS (
+    SELECT numero_cabecera, 1, COALESCE(cuadros_base, 1) FROM cabeceras
+    UNION ALL
+    SELECT numero_cabecera, numero_cuadro + 1, cuadros_base FROM espacios WHERE numero_cuadro < cuadros_base
+)
+INSERT INTO transcripcion (archivo, numero_cabecera, cabecera, numero_cuadro, opcion)
+SELECT :archivo, e.numero_cabecera, c.cabecera, e.numero_cuadro, o.opcion
+FROM espacios e JOIN cabeceras c USING (numero_cabecera)
+LEFT JOIN opciones o USING (numero_cabecera, numero_cuadro);
+
+-- Al escribir un cuadro (también crea el cuadro 2, 3, ... en cabeceras variables)
+INSERT INTO transcripcion (archivo, numero_cabecera, cabecera, numero_cuadro, contenido, estado_lectura)
+VALUES (:archivo, :numero_cabecera, (SELECT cabecera FROM cabeceras WHERE numero_cabecera = :numero_cabecera),
+        :numero_cuadro, :contenido, :estado)
+ON CONFLICT (archivo, numero_cabecera, numero_cuadro)
+DO UPDATE SET contenido = excluded.contenido, estado_lectura = excluded.estado_lectura;
+
+-- Guardar lo que lee un método
+INSERT INTO lecturas (archivo, metodo, numero_cabecera_posicion, cabecera_leida, numero_cuadro, texto, estado_lectura)
+VALUES (:archivo, :metodo, :posicion, :cabecera_leida, :numero_cuadro, :texto, :estado);
+
+-- Al terminar un documento: intentar cerrarlo; si una regla lo rechaza, marcarlo detenido
+UPDATE documentos SET estado = 'cerrado'  WHERE archivo = :archivo;
+UPDATE documentos SET estado = 'detenido' WHERE archivo = :archivo;   -- solo si el anterior falló
+
+-- Cerrar el último lote
+UPDATE lotes SET estado = 'cerrado' WHERE numero_lote = :numero_lote;
+*/
+```
+
+---
+
+# Anexo B. Programas de lectura
+
+## `recorte.py`
+
+````python
+"""Imagen visible de cada página -> cuadros del formato, en orden de lectura.
+No usa la capa de texto del PDF: solo lo que se ve."""
+import sys, json
+import numpy as np, cv2, pypdfium2 as pdfium
+
+DPI = 300
+
+def paginas(pdf):
+    d = pdfium.PdfDocument(pdf)
+    for i in range(len(d)):
+        rgb = np.array(d[i].render(scale=DPI / 72).to_pil().convert('RGB'))
+        luz = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
+        luz[(rgb.max(axis=2) >= 200) & (luz >= 90)] = 255   # resaltado de color = fondo; el texto de color se conserva
+        yield luz
+
+def lineas(gris):
+    tinta = (gris < 128).astype(np.uint8) * 255
+    h = cv2.morphologyEx(tinta, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_RECT, (90, 1)))
+    v = cv2.morphologyEx(tinta, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_RECT, (1, 45)))
+    return cv2.dilate(h | v, np.ones((3, 3), np.uint8))
+
+def cuadros(gris):
+    rej = lineas(gris)
+    cont, _ = cv2.findContours(rej, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+    tablas = [cv2.boundingRect(c) for c in cont]
+    tablas = [t for t in tablas if t[2] > gris.shape[1] * 0.6 and t[3] > 60]
+    salida = []
+    for tx, ty, tw, th in sorted(tablas, key=lambda t: t[1]):
+        hueco = (rej[ty:ty + th, tx:tx + tw] == 0).astype(np.uint8)
+        n, _, st, _ = cv2.connectedComponentsWithStats(hueco, connectivity=4)
+        for x, y, w, h, area in st[1:]:
+            if w > 30 and h > 25 and area > 0.9 * w * h:
+                salida.append((tx + x, ty + y, w, h))
+        # nada se descarta en silencio: toda tinta de la tabla debe quedar dentro de algún cuadro
+        resto = ((gris[ty:ty + th, tx:tx + tw] < 128) & (rej[ty:ty + th, tx:tx + tw] == 0)).astype(np.uint8)
+        for x, y, w, h in salida:
+            if x >= tx and ty <= y < ty + th: resto[y - ty:y - ty + h, x - tx:x - tx + w] = 0
+        if resto.sum() > 150:
+            raise SystemExit(f'DETENIDO: hay tinta fuera de los cuadros en la tabla {(tx, ty, tw, th)}')
+    return salida, [(tx, ty, tw, th) for tx, ty, tw, th in tablas]
+
+if __name__ == '__main__':
+    for p, g in enumerate(paginas(sys.argv[1]), 1):
+        c, t = cuadros(g)
+        print('pagina', p, 'tablas', t, 'cuadros', len(c))
+        for x, y, w, h in sorted(c, key=lambda r: (r[1], r[0])):
+            print('   ', x, y, w, h)
+````
+
+## `lectura.py`
+
+````python
+"""Lectura de un PDF de convocatoria sobre la imagen visible.
+  python lectura.py ocr    PDF SALIDA   -> lecturas de Tesseract y EasyOCR
+  python lectura.py hojas  PDF SALIDA   -> hojas de recortes numerados para el lector de visión (Haiku)
+  python lectura.py cargar PDF SALIDA   -> carga las tres lecturas en la base y reporta
+"""
+import sys, os, json, re, time, sqlite3, difflib
+import numpy as np, cv2
+from recorte import paginas, cuadros
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+ESQUEMA = os.path.join(AQUI, 'esqueleto_base_datos.sql')
+OPCIONES = {5: 2, 6: 5, 11: 3}          # cabeceras de opciones del formato base
+
+def una_linea(t): return ' '.join(t.split())
+def norm(t): return ' '.join(t.replace('⛝', '☒').split())
+
+def interior(g, r, m=5):
+    x, y, w, h = r
+    return g[y + m:y + h - m, x + m:x + w - m]
+
+def hay_tinta(c): return int((c < 128).sum()) > 30
+
+def ajustar(c, pad=20):
+    ys, xs = np.where(c < 160)
+    if len(xs) == 0: return c
+    c = c[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
+    return cv2.copyMakeBorder(c, pad, pad, pad, pad, cv2.BORDER_CONSTANT, value=255)
+
+# ---------- estructura: qué recorte corresponde a qué cabecera y cuadro (posición) ----------
+def estructura(pdf):
+    imgs = list(paginas(pdf))
+    cab, val, regiones, pos = {}, {}, [], 0
+    for p, g in enumerate(imgs):
+        celdas, tablas = cuadros(g)
+        izq = min(t[0] for t in tablas)
+        celdas.sort(key=lambda r: (r[1], r[0]))
+        encabezados = []                                   # (celda, numero)
+        fila1 = sorted([r for r in celdas if p == 0 and abs(r[1] - celdas[0][1]) < 15], key=lambda r: r[0])
+        columna = [r for r in celdas if abs(r[0] - izq) < 25]
+        if fila1: columna.insert(1, fila1[2])              # formato base: 3.ª celda de la fila 1 es cabecera
+        for r in columna:
+            if hay_tinta(interior(g, r)):
+                pos += 1
+                cab[pos] = (p, r)
+            encabezados.append((r, pos))
+        usadas = {r for r, _ in encabezados}
+        for r in celdas:
+            if r in usadas: continue
+            cy = r[1] + r[3] / 2
+            posibles = [(e, n) for e, n in encabezados if e[0] < r[0] and e[1] - 5 <= cy <= e[1] + e[3] + 5]
+            if not posibles: raise SystemExit(f'DETENIDO: cuadro sin cabecera en la página {p+1}: {r}')
+            _, n = max(posibles, key=lambda t: t[0][0])
+            val.setdefault(n, []).append((p, r))
+        H, W = g.shape
+        arriba, abajo = min(t[1] for t in tablas), max(t[1] + t[3] for t in tablas)
+        regiones.append(('Encabezado', p, (0, 0, int(W * .6), arriba - 10)))
+        y_pie = max(int(H * .9), abajo + 8)
+        regiones.append(('Pie de página', p, (0, y_pie, int(W * .62), H - y_pie)))
+        if p == len(imgs) - 1:
+            for i, rr in enumerate(parrafos(g, abajo + 20, int(H * .9)), 1):
+                regiones.append((f'Datos personales, párrafo {i}', p, rr))
+    return imgs, cab, val, regiones
+
+def parrafos(g, y0, y1):
+    zona = g[y0:y1] < 128
+    filas, ini = [], None
+    for i, hay in enumerate(list(zona.any(axis=1)) + [False]):
+        if hay and ini is None: ini = i
+        if not hay and ini is not None:
+            if i - ini > 8:
+                xs = np.where(zona[ini:i].any(axis=0))[0]
+                filas.append((ini, i, xs.min(), xs.max()))
+            ini = None
+    if not filas: return []
+    margen = max(f[3] for f in filas)
+    grupos, actual = [], []
+    for f in filas:
+        actual.append(f)
+        if f[3] < margen * .9: grupos.append(actual); actual = []   # línea corta = fin de párrafo
+    if actual: grupos.append(actual)
+    return [(min(f[2] for f in gr) - 10, y0 + gr[0][0] - 10,
+             max(f[3] for f in gr) - min(f[2] for f in gr) + 20, gr[-1][1] - gr[0][0] + 20) for gr in grupos]
+
+# ---------- casillas ----------
+def casilla(c):
+    _, b = cv2.threshold(c, 128, 255, cv2.THRESH_BINARY_INV)
+    cont, _ = cv2.findContours(b, cv2.RETR_LIST, cv2.CHAIN_APPROX_SIMPLE)
+    cand = [cv2.boundingRect(k) for k in cont]
+    cand = [r for r in cand if 24 <= r[2] <= 60 and 24 <= r[3] <= 60 and .85 < r[2] / r[3] < 1.18]
+    return max(cand, key=lambda r: r[2] * r[3]) if cand else None
+
+def por_tinta(c, r):
+    x, y, w, h = r; m = int(w * .22)
+    return '☒' if (c[y + m:y + h - m, x + m:x + w - m] < 128).mean() > .10 else '☐'
+
+def por_diagonales(c, r):
+    x, y, w, h = r
+    d = cv2.dilate((c < 128).astype(np.uint8), np.ones((3, 3), np.uint8))
+    t = np.linspace(.22, .78, 25)
+    a = np.mean([d[int(y + v * h), int(x + v * w)] for v in t])
+    b = np.mean([d[int(y + v * h), int(x + (1 - v) * w)] for v in t])
+    return '☒' if min(a, b) > .6 else '☐'
+
+# ---------- motores de OCR ----------
+def preparar(c, escala, binarizar):
+    c = ajustar(c)
+    if escala != 1: c = cv2.resize(c, None, fx=escala, fy=escala, interpolation=cv2.INTER_CUBIC)
+    if binarizar: _, c = cv2.threshold(c, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
+    return c
+
+def motor_tesseract():
+    import pytesseract
+    def leer(img):
+        for psm in (6, 7, 10, 8):
+            t = pytesseract.image_to_string(img, lang='spa', config=f'--psm {psm}').strip()
+            if t: return t
+        return ''
+    return leer
+
+def motor_easyocr():
+    import easyocr
+    r = easyocr.Reader(['es'], gpu=False, verbose=False)
+    def leer(img):
+        res = r.readtext(img, detail=1) or r.recognize(img, detail=1)
+        cajas = sorted(([np.mean([p[1] for p in b]), min(p[0] for p in b), max(p[1] for p in b) - min(p[1] for p in b), t]
+                        for b, t, _ in res), key=lambda c: c[0])
+        lineas = []
+        for c in cajas:
+            if lineas and abs(c[0] - np.mean([k[0] for k in lineas[-1]])) < c[2] * .6: lineas[-1].append(c)
+            else: lineas.append([c])
+        return '\n'.join(' '.join(k[3] for k in sorted(l, key=lambda k: k[1])) for l in lineas).strip()
+    return leer
+
+def conocidos():
+    db = sqlite3.connect(':memory:'); db.executescript(open(ESQUEMA, encoding='utf-8').read())
+    return {r: (t, g) for r, t, g in db.execute('SELECT referencia, texto, grupo FROM textos_conocidos')}
+
+def recortes_de_calibracion(imgs, cab, val, regiones, K):
+    lista = []
+    for n, (p, r) in cab.items():
+        if K[f'Cabecera {n}'][1] == 'calibracion': lista.append((f'Cabecera {n}', interior(imgs[p], r)))
+    for n in (5, 11):
+        V, k = val[n], OPCIONES[n]
+        for i in range(k):
+            p, r = V[i + k] if len(V) == 2 * k else V[i]
+            c = interior(imgs[p], r).copy(); q = casilla(c)
+            if q: x, y, w, h = q; c[y - 3:y + h + 3, x - 3:x + w + 3] = 255
+            lista.append((f'Opción {n}.{i+1}', c))
+    p, r = val[8][0]; lista.append(('Texto impreso 8', interior(imgs[p], r)))
+    nombre, p, r = next(x for x in regiones if x[0] == 'Encabezado')
+    lista.append(('Encabezado', imgs[p][r[1]:r[1] + r[3], r[0]:r[0] + r[2]]))
+    return lista
+
+def calibrar(leer, variantes, muestras, K):
+    notas = []
+    for v in variantes:
+        s = [difflib.SequenceMatcher(None, norm(K[ref][0]), norm(leer(preparar(c, *v))), autojunk=False).ratio()
+             for ref, c in muestras]
+        notas.append((sum(s) / len(s), v))
+        print('   variante', v, 'acierto en calibración %.4f' % notas[-1][0], flush=True)
+    mejor = max(n for n, _ in notas)
+    return next(v for n, v in notas if n >= mejor - .002)   # en empate gana el primero: imagen sin alterar
+
+def leer_documento(leer, detector, v, imgs, cab, val, regiones, K):
+    sal = {'cabeceras': {}, 'cuadros': {}, 'validaciones': {}}
+    for n, (p, r) in cab.items():
+        t = leer(preparar(interior(imgs[p], r), *v))
+        sal['cabeceras'][n] = una_linea(t); sal['validaciones'][f'Cabecera {n}'] = t
+    def texto(p, r):
+        c = interior(imgs[p], r)
+        if not hay_tinta(c): return ['', 'en_blanco']
+        t = leer(preparar(c, *v))
+        return [t, 'leido' if t else 'no_leido']
+    for n, V in sorted(val.items()):
+        if n not in OPCIONES:
+            for k, (p, r) in enumerate(V, 1): sal['cuadros'][f'{n}.{k}'] = texto(p, r)
+            continue
+        k = OPCIONES[n]
+        if len(V) not in (k, 2 * k): raise SystemExit(f'DETENIDO: la cabecera {n} tiene {len(V)} cuadros')
+        for i in range(k):
+            p, r = V[i]; c = interior(imgs[p], r).copy(); q = casilla(c)
+            sal['cuadros'][f'{n}.{i+1}'] = [detector(c, q), 'leido'] if q else ['', 'no_leido']
+            if len(V) == 2 * k: p, r = V[i + k]; c = interior(imgs[p], r).copy()
+            elif q: x, y, w, h = q; c[y - 3:y + h + 3, x - 3:x + w + 3] = 255
+            sal['validaciones'][f'Opción {n}.{i+1}'] = leer(preparar(c, *v))
+    sal['validaciones']['Texto impreso 8'] = sal['cuadros']['8.1'][0]
+    for nombre, p, (x, y, w, h) in regiones:
+        t = leer(preparar(imgs[p][y:y + h, x:x + w], *v))
+        if nombre == 'Pie de página': t = re.sub(r'\s*P[áa]gina.*', '', t, flags=re.S)
+        previo = sal['validaciones'].get(nombre)
+        if previo is None or norm(previo) == norm(K[nombre][0]): sal['validaciones'][nombre] = t
+    return sal
+
+def ocr(pdf, out):
+    K = conocidos(); E = estructura(pdf)
+    muestras = recortes_de_calibracion(*E, K)
+    planes = [('tesseract', motor_tesseract, por_tinta, [(1, False), (1.5, False), (1, True), (.75, False)]),
+              ('easyocr', motor_easyocr, por_diagonales, [(1, False), (.75, False), (.5, False)])]
+    for nombre, motor, det, variantes in planes:
+        leer = motor(); print(nombre, flush=True); t0 = time.time()
+        v = calibrar(leer, variantes, muestras, K); t1 = time.time()
+        sal = leer_documento(leer, det, v, *E, K)
+        sal['_ajuste'] = v; sal['_segundos_calibrar'] = round(t1 - t0, 1); sal['_segundos_leer'] = round(time.time() - t1, 1)
+        json.dump(sal, open(f'{out}/{nombre}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        print('   ajuste elegido', v, 'calibrar', sal['_segundos_calibrar'], 's; leer', sal['_segundos_leer'], 's', flush=True)
+
+# ---------- hojas para el lector de visión ----------
+def piezas(pdf):
+    imgs, cab, val, regiones = estructura(pdf)
+    lista, vistos = [], set()
+    for n, (p, r) in cab.items(): lista.append((p, r[1], r[0], ('cab', n), interior(imgs[p], r)))
+    for n, V in val.items():
+        k = OPCIONES.get(n)
+        for i, (p, r) in enumerate(V):
+            c = interior(imgs[p], r)
+            if not hay_tinta(c): continue
+            if not k: rol = ('val', f'{n}.{i+1}')
+            elif len(V) == k: rol = ('comb', f'{n}.{i+1}')
+            elif i < k: rol = ('cas', f'{n}.{i+1}')
+            else: rol = ('eti', f'{n}.{i-k+1}')
+            lista.append((p, r[1], r[0], rol, c))
+    for nombre, p, (x, y, w, h) in regiones:
+        if nombre in vistos: continue
+        vistos.add(nombre)
+        lista.append((p, y, x, ('reg', nombre), imgs[p][y:y + h, x:x + w]))
+    return sorted(lista, key=lambda t: t[:3])
+
+def hojas(pdf, out):
+    indice, hoja, alto, num, bloques = {}, 1, 0, 0, []
+    ANCHO = 1280
+    def cerrar():
+        nonlocal bloques, hoja, alto
+        cv2.imwrite(f'{out}/hoja{hoja}.png', np.vstack(bloques)); bloques, alto = [], 0; hoja += 1
+    for p, y, x, rol, c in piezas(pdf):
+        num += 1; ident = f'{num:02d}'; indice[ident] = rol
+        c = ajustar(c, 10); f = min(.5, (ANCHO - 100) / c.shape[1])
+        c = cv2.resize(c, None, fx=f, fy=f, interpolation=cv2.INTER_AREA)
+        b = np.full((max(c.shape[0], 34) + 8, ANCHO), 255, np.uint8)
+        b[4:4 + c.shape[0], 90:90 + c.shape[1]] = c
+        cv2.putText(b, ident, (10, 28), cv2.FONT_HERSHEY_SIMPLEX, .9, 0, 2)
+        b[-2:] = 0; b[:, 78:80] = 0
+        if alto + b.shape[0] > 1100 and bloques: cerrar()
+        bloques.append(b); alto += b.shape[0]
+    cerrar()
+    json.dump(indice, open(f'{out}/indice.json', 'w', encoding='utf-8'), ensure_ascii=False)
+    print(len(indice), 'recortes en', hoja - 1, 'hojas')
+
+if __name__ == '__main__':
+    orden, pdf, out = sys.argv[1:4]
+    os.makedirs(out, exist_ok=True)
+    if orden == 'ocr': ocr(pdf, out)
+    elif orden == 'hojas': hojas(pdf, out)
+    else:
+        from cargar import cargar; cargar(pdf, out)
+````
+
+## `cargar.py`
+
+````python
+"""Carga las tres lecturas en la base. Nada se elige por un solo método:
+se transcribe solo cuando al menos dos coinciden; si no, el cuadro queda pendiente."""
+import json, sqlite3, os, re
+from lectura import ESQUEMA, norm, una_linea, OPCIONES
+
+METODOS = ('tesseract', 'easyocr', 'haiku')
+
+def de_haiku(out):
+    crudo = json.load(open(f'{out}/haiku_crudo.json', encoding='utf-8'))
+    indice = json.load(open(f'{out}/indice.json', encoding='utf-8'))
+    s = {'cabeceras': {}, 'cuadros': {}, 'validaciones': {}}
+    for ident, (rol, ref) in indice.items():
+        t = crudo.get(ident, 'NO_LEIDO')
+        if t == 'NO_LEIDO': t = ''
+        estado = 'leido' if t else 'no_leido'
+        if rol == 'cab':
+            s['cabeceras'][str(ref)] = una_linea(t); s['validaciones'][f'Cabecera {ref}'] = t
+        elif rol == 'val':
+            s['cuadros'][ref] = [t, estado]
+            if ref == '8.1': s['validaciones']['Texto impreso 8'] = t
+        elif rol == 'cas':
+            s['cuadros'][ref] = [t.strip(), estado]
+        elif rol == 'eti':
+            s['validaciones'][f'Opción {ref}'] = t
+        elif rol == 'comb':
+            m = re.search('[☒☐]', t)
+            s['cuadros'][ref] = [m.group(0), 'leido'] if m else ['', 'no_leido']
+            s['validaciones'][f'Opción {ref}'] = re.sub('[☒☐]', '', t).strip()
+        elif rol == 'reg':
+            if ref == 'Pie de página': t = re.sub(r'\s*P[áa]gina.*', '', t, flags=re.S)
+            s['validaciones'][ref] = t
+    return s
+
+def cargar(pdf, out):
+    lect = {m: json.load(open(f'{out}/{m}.json', encoding='utf-8')) for m in METODOS[:2]}
+    lect['haiku'] = de_haiku(out)
+    ruta = f'{out}/base.sqlite'
+    if os.path.exists(ruta): os.remove(ruta)
+    db = sqlite3.connect(ruta, isolation_level=None)
+    sql = open(ESQUEMA, encoding='utf-8').read(); db.executescript(sql)
+    abrir = sql[sql.index('WITH RECURSIVE'):]; abrir = abrir[:abrir.index(';') + 1]
+    arch = os.path.splitext(os.path.basename(pdf))[0]
+    db.execute('INSERT INTO documentos (archivo) VALUES (?)', (arch,))
+    db.execute(abrir, {'archivo': arch})
+    escribir = """INSERT INTO transcripcion (archivo, numero_cabecera, cabecera, numero_cuadro, contenido, estado_lectura)
+      VALUES (?, ?, (SELECT cabecera FROM cabeceras WHERE numero_cabecera = ?), ?, ?, ?)
+      ON CONFLICT (archivo, numero_cabecera, numero_cuadro)
+      DO UPDATE SET contenido = excluded.contenido, estado_lectura = excluded.estado_lectura"""
+    for m in METODOS:
+        for clave, (t, e) in lect[m]['cuadros'].items():
+            n, k = map(int, clave.split('.'))
+            db.execute('INSERT INTO lecturas (archivo, metodo, numero_cabecera_posicion, cabecera_leida, numero_cuadro, texto, estado_lectura) VALUES (?,?,?,?,?,?,?)',
+                       (arch, m, n, lect[m]['cabeceras'].get(str(n), ''), k, t, e))
+        for ref, (in_t) in [(r, x) for r, x in lect[m]['validaciones'].items()]:
+            db.execute('INSERT INTO validaciones VALUES (?,?,?,?)', (arch, m, ref, in_t))
+        faltan = db.execute("SELECT referencia FROM textos_conocidos WHERE referencia NOT IN (SELECT referencia FROM validaciones WHERE metodo = ?)", (m,)).fetchall()
+        for (ref,) in faltan:
+            db.execute('INSERT INTO validaciones VALUES (?,?,?,?)', (arch, m, ref, ''))
+    claves = sorted({c for m in METODOS for c in lect[m]['cuadros']}, key=lambda c: tuple(map(int, c.split('.'))))
+    acuerdo = {3: 0, 2: 0, 1: 0}
+    for c in claves:
+        n, k = map(int, c.split('.'))
+        ls = [lect[m]['cuadros'].get(c) for m in METODOS]
+        grupos = {}
+        for x in ls:
+            if x: grupos.setdefault((norm(x[0]), x[1]), []).append(x)
+        llave, mejor = max(grupos.items(), key=lambda g: len(g[1]))
+        acuerdo[len(mejor)] += 1
+        h = lect['haiku']['cuadros'].get(c)
+        if h and h in mejor: mejor = [h] + mejor             # entre iguales, los saltos de línea de Haiku
+        if len(mejor) >= 2: db.execute(escribir, (arch, n, n, k, mejor[0][0], mejor[0][1]))
+        else: db.execute(escribir, (arch, n, n, k, '', 'pendiente'))
+    try:
+        db.execute("UPDATE documentos SET estado = 'cerrado' WHERE archivo = ?", (arch,)); cierre = 'cerrado'
+    except sqlite3.DatabaseError as e:
+        db.execute("UPDATE documentos SET estado = 'detenido' WHERE archivo = ?", (arch,)); cierre = f'detenido: {e}'
+    print('cuadros:', len(claves), '| coinciden los 3:', acuerdo[3], '| coinciden 2:', acuerdo[2], '| ninguno:', acuerdo[1])
+    print('estado:', cierre)
+    print('validaciones de verificación:')
+    for m in METODOS:
+        r = db.execute("""SELECT SUM(resultado='coincide'), COUNT(*) FROM resultado_validaciones v JOIN textos_conocidos k USING (referencia)
+                          WHERE k.grupo='verificacion' AND v.metodo=?""", (m,)).fetchone()
+        print('  ', m, f'{r[0]} de {r[1]}')
+    print('incidencias:', db.execute('SELECT tipo, resuelta, COUNT(*) FROM incidencias GROUP BY 1,2').fetchall())
+    # informe completo: cada cuadro con sus tres lecturas
+    with open(f'{out}/comparacion.md', 'w', encoding='utf-8') as f:
+        f.write(f'# Comparación de lecturas: {arch}\n\nEstado en la base: {cierre}\n\n## Cuadros\n')
+        for c in claves:
+            n, k = map(int, c.split('.'))
+            cab, t, e = db.execute('SELECT cabecera, contenido, estado_lectura FROM transcripcion WHERE archivo=? AND numero_cabecera=? AND numero_cuadro=?', (arch, n, k)).fetchone()
+            v = [lect[m]['cuadros'].get(c, ['', 'sin lectura']) for m in METODOS]
+            iguales = len({(norm(x[0]), x[1]) for x in v}) == 1
+            f.write(f'\n### {n}. {cab} · cuadro {k} — {"coinciden los tres" if iguales else "DIFIEREN"}\n')
+            f.write(f'\nTranscrito ({e}):\n```\n{t}\n```\n')
+            if not iguales:
+                for m, x in zip(METODOS, v): f.write(f'\n{m} ({x[1]}):\n```\n{x[0]}\n```\n')
+        f.write('\n## Textos conocidos que difieren (verificación y calibración)\n')
+        for m, ref, res, leido, g in db.execute("""SELECT v.metodo, v.referencia, v.resultado, v.texto_leido, k.grupo
+                FROM resultado_validaciones v JOIN textos_conocidos k USING (referencia) WHERE resultado<>'coincide' ORDER BY 1,2"""):
+            f.write(f'\n### {m} · {ref} ({g}) — {res}\n```\n{leido}\n```\n')
+````
+
+---
+
+# Anexo C. Pruebas de la base de datos
+
+Archivo `pruebas/pruebas_base_datos.py`.
+
+````python
+import sqlite3, os
+S=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','esqueleto_base_datos.sql'),encoding='utf-8').read()
+L=S[S.index('WITH RECURSIVE'):]; OPEN=L[:L.index(';')+1]
+W=L[L.index('INSERT INTO transcripcion (archivo, numero_cabecera, cabecera, numero_cuadro, contenido'):]; W=W[:W.index(';')+1]
+M=('a','b','c'); ok=[];bad=[]
+def check(n,c): (ok if c else bad).append(n)
+def db():
+    c=sqlite3.connect(':memory:',isolation_level=None); c.executescript(S); return c
+def no(c,sql,p=()):
+    try: c.execute(sql,p); return None
+    except sqlite3.DatabaseError as e: return str(e)
+def v(c,q,p=()): return c.execute(q,p).fetchone()[0]
+def doc(c,a): c.execute("INSERT INTO documentos (archivo) VALUES (?)",(a,)); c.execute(OPEN,{'archivo':a})
+def lec(c,a,m,pos,cab,cu,txt,est='leido'):
+    c.execute("INSERT INTO lecturas (archivo,metodo,numero_cabecera_posicion,cabecera_leida,numero_cuadro,texto,estado_lectura) VALUES (?,?,?,?,?,?,?)",(a,m,pos,cab,cu,txt,est))
+def fill(c,a,methods=M,alter=None):
+    rows=c.execute("SELECT numero_cabecera,cabecera,numero_cuadro FROM transcripcion WHERE archivo=? ORDER BY 1,3",(a,)).fetchall()
+    for m in methods:
+        for n,cab,cu in rows:
+            pos,h=(n,cab)
+            if alter: pos,h=alter(m,n,pos,h)
+            lec(c,a,m,pos,h,cu,f'v{n}.{cu}')
+    for n,cab,cu in rows:
+        c.execute(W,{'archivo':a,'numero_cabecera':n,'numero_cuadro':cu,'contenido':f'v{n}.{cu}','estado':'leido'})
+    for m in methods:
+        c.execute("INSERT INTO validaciones SELECT ?,?,referencia,texto FROM textos_conocidos",(a,m))
+close="UPDATE documentos SET estado='cerrado' WHERE archivo=?"
+state=lambda c,a: v(c,"SELECT estado FROM documentos WHERE archivo=?",(a,))
+
+c=db(); check('37 textos conocidos',v(c,"SELECT COUNT(*) FROM textos_conocidos")==37)
+doc(c,'D'); check('31 espacios',v(c,"SELECT COUNT(*) FROM transcripcion")==31); fill(c,'D')
+check('cierra completo',no(c,close,('D',)) is None and v(c,"SELECT COUNT(*) FROM incidencias")==0)
+# cerrado
+check('cerrado: lectura',no(c,"INSERT INTO lecturas (archivo,metodo,cabecera_leida,numero_cuadro,texto,estado_lectura) VALUES ('D','d','x',1,'x','leido')")=='documento cerrado')
+check('cerrado: cuadro nuevo',no(c,W,{'archivo':'D','numero_cabecera':9,'numero_cuadro':2,'contenido':'x','estado':'leido'})=='documento cerrado')
+check('cerrado: cambio',no(c,"UPDATE transcripcion SET contenido='x' WHERE archivo='D' AND numero_cabecera=1") is not None)
+check('cerrado: validacion',no(c,"UPDATE validaciones SET texto_leido='x' WHERE archivo='D'")=='documento cerrado')
+check('cerrado: borrar validacion',no(c,"DELETE FROM validaciones WHERE archivo='D'")=='documento cerrado')
+check('cerrado: reabrir',no(c,"UPDATE documentos SET estado='en_proceso' WHERE archivo='D'")=='un documento cerrado no se reabre')
+# correcciones
+cor="INSERT INTO correcciones (archivo,numero_cabecera,numero_cuadro,contenido_corregido,motivo) VALUES ('D',?,1,'nuevo',?)"
+check('correccion en cerrado',no(c,cor,(1,'error de lectura')) is None)
+check('original intacto',v(c,"SELECT contenido FROM transcripcion WHERE archivo='D' AND numero_cabecera=1")=='v1.1')
+check('correccion sin motivo',no(c,cor,(1,'')) is not None)
+check('correccion de cuadro inexistente',no(c,cor,(99,'x')) is not None)
+check('correccion no se cambia',no(c,"UPDATE correcciones SET motivo='z'") is not None)
+check('correccion no se borra',no(c,"DELETE FROM correcciones") is not None)
+# cabeceras: redundancia
+for who in M:
+    c=db(); doc(c,'D'); fill(c,'D',alter=lambda m,n,p,h:(p,'Numero de la Convocatoria') if (m==who and n==1) else (p,h))
+    check(f'cabecera mal leida por {who}: no detiene y cierra',state(c,'D')=='en_proceso' and no(c,close,('D',)) is None)
+c=db(); doc(c,'D'); fill(c,'D',alter=lambda m,n,p,h:(p,'Numero mal') if n==1 else (p,h))
+check('mal leida por los tres: sigue leyendo, no cierra',state(c,'D')=='en_proceso' and no(c,close,('D',))=='hay incidencias sin resolver')
+c=db(); doc(c,'D'); fill(c,'D',alter=lambda m,n,p,h:(0,h) if (m=='a' and n==4) else (p,h))
+check('sin posicion, texto exacto: cierra',no(c,close,('D',)) is None and v(c,"SELECT COUNT(*) FROM incidencias WHERE tipo='cabecera_sin_posicion'")==1)
+c=db(); doc(c,'D'); lec(c,'D','a',0,'Cabecera nueva',1,'dato')
+check('desconocida: guarda y detiene',state(c,'D')=='detenido' and v(c,"SELECT detalle FROM incidencias")=='dato')
+c=db(); doc(c,'D'); lec(c,'D','a',9,'Actividades a desarrollar',1,'dato')
+check('contradictoria: detiene',state(c,'D')=='detenido' and v(c,"SELECT tipo FROM incidencias")=='cabecera_contradictoria')
+c=db(); doc(c,'D'); lec(c,'D','a',9,'',1,'uno'); lec(c,'D','a',10,'',1,'dos')
+check('dos cabeceras ilegibles no chocan',v(c,"SELECT COUNT(*) FROM lecturas")==2)
+# regresiones
+c=db(); doc(c,'D'); lec(c,'D','a',1,'Número de la Convocatoria',1,'2026  C\n1'); lec(c,'D','b',1,'Número de la Convocatoria',1,'2026 C 1')
+check('solo espacios: sin incidencia',v(c,"SELECT COUNT(*) FROM incidencias")==0)
+lec(c,'D','c',1,'Número de la Convocatoria',1,'2026 C1'); check('diferencia real: incidencia',v(c,"SELECT COUNT(*) FROM incidencias WHERE tipo='lecturas_distintas'")==1)
+c.execute("INSERT INTO validaciones VALUES ('D','a','Cabecera 2','Fecha de publicacion')"); check('validador',v(c,"SELECT COUNT(*) FROM incidencias WHERE tipo='texto_conocido_difiere'")==1)
+c.execute("INSERT INTO validaciones VALUES ('D','a','Cabecera 1','x')"); check('calibracion no crea incidencia',v(c,"SELECT COUNT(*) FROM incidencias WHERE tipo='texto_conocido_difiere'")==1)
+w=lambda n,cu,t,e: c.execute(W,{'archivo':'D','numero_cabecera':n,'numero_cuadro':cu,'contenido':t,'estado':e})
+w(3,1,'','en_blanco'); check('en blanco sin incidencia',v(c,"SELECT COUNT(*) FROM incidencias WHERE tipo='no_leido'")==0)
+w(4,1,'','no_leido'); check('no leido con incidencia',v(c,"SELECT COUNT(*) FROM incidencias WHERE tipo='no_leido'")==1)
+w(1,2,'x','leido'); check('cuadro de mas',v(c,"SELECT COUNT(*) FROM incidencias WHERE tipo='cuadro_de_mas'")==1)
+check('no sobrescribe',no(c,W,{'archivo':'D','numero_cabecera':1,'numero_cuadro':2,'contenido':'y','estado':'leido'})=='el cuadro ya fue transcrito')
+for i in range(1,51): w(9,i,f'p{i}','leido')
+check('50 cuadros',v(c,"SELECT COUNT(*) FROM transcripcion WHERE numero_cabecera=9")==50)
+# lotes
+c=db()
+for i in range(1,61): doc(c,f'D{i:02}')
+check('26 no se rechaza; lotes 25/25/10',[r[0] for r in c.execute("SELECT COUNT(*) FROM documentos GROUP BY numero_lote ORDER BY numero_lote")]==[25,25,10])
+est=lambda a,e: no(c,"UPDATE documentos SET estado=? WHERE archivo=?",(e,a))
+check('lote 2 espera al 1',est('D26','en_proceso')=='el lote anterior sigue abierto')
+check('no cierra lote con pendientes',no(c,"UPDATE lotes SET estado='cerrado' WHERE numero_lote=1") is not None)
+for i in range(1,26): est(f'D{i:02}','detenido')
+check('lote 1 se cierra solo con detenidos',v(c,"SELECT estado FROM lotes WHERE numero_lote=1")=='cerrado')
+check('tope 25 detenidos',(est('D26','en_proceso') or '').startswith('hay 25'))
+check('detenido se puede retomar',est('D01','en_proceso') is None)
+check('bajo el tope continua',est('D26','en_proceso') is None)
+c=db(); 
+for i in range(1,31): doc(c,f'D{i:02}')
+for i in range(1,26): doc_i=f'D{i:02}'; c.execute("UPDATE documentos SET estado='detenido' WHERE archivo=?",(doc_i,))
+for i in range(26,31): c.execute("UPDATE documentos SET estado='detenido' WHERE archivo=?",(f'D{i:02}',))
+check('ultimo lote se cierra a mano',v(c,"SELECT estado FROM lotes WHERE numero_lote=2")=='abierto' and no(c,"UPDATE lotes SET estado='cerrado' WHERE numero_lote=2") is None)
+doc(c,'D31'); check('tras cierre manual abre lote 3',v(c,"SELECT numero_lote FROM documentos WHERE archivo='D31'")==3)
+# cierre tras cierre de lote, documento completo en lote 2
+c=db()
+for i in range(1,27): doc(c,f'D{i:02}')
+for i in range(1,26): fill(c,f'D{i:02}'); c.execute(close,(f'D{i:02}',))
+check('25 cerrados cierran el lote',v(c,"SELECT estado FROM lotes WHERE numero_lote=1")=='cerrado')
+fill(c,'D26'); check('documento 26 se procesa y cierra',no(c,close,('D26',)) is None)
+print(len(ok),'pasan;',len(bad),'fallan',bad)
+````
