@@ -1,0 +1,813 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2081",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado y aprobado el 60% de las asignaturas de su plan de estudio de cine y televisión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado el 60% de las asignaturas de su plan de estudio de cine y televisión",
+              "texto_original": "Haber cursado y aprobado el 60% de las asignaturas de su plan de estudio de cine y televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2080",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería.",
+              "texto_original": "Estudiante de Pregrado en Ingeniería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2079",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 1 – Fundamentos de física 1 (UN) Estudiante de la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "1",
+              "texto_original": "Perfil 1 – Fundamentos de física 1 (UN)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Facultad de Ingeniería",
+              "texto_original": "Estudiante de la Facultad de Ingeniería"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería.",
+              "texto_original": "Estudiante de Pregrado en Ingeniería."
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "texto_original": "Perfil 2 – Programación 4 (CUATRO) Estudiantes de Ingeniería de Sistemas y Computación, Industrial, Mecánica o Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "4",
+              "texto_original": "Perfil 2 – Programación 4 (CUATRO)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Ingeniería de Sistemas y Computación, Industrial, Mecánica o Mecatrónica",
+              "texto_original": "Estudiantes de Ingeniería de Sistemas y Computación, Industrial, Mecánica o Mecatrónica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería.",
+              "texto_original": "Estudiante de Pregrado en Ingeniería."
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "texto_original": "Perfil 3 - Circuitos, señales y control 4 (CUATRO) Estudiantes de Ingeniería Eléctrica o Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "4",
+              "texto_original": "Perfil 3 - Circuitos, señales y control 4 (CUATRO)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Ingeniería Eléctrica o Electrónica",
+              "texto_original": "Estudiantes de Ingeniería Eléctrica o Electrónica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería.",
+              "texto_original": "Estudiante de Pregrado en Ingeniería."
+            }
+          ]
+        },
+        {
+          "orden": 4,
+          "texto_original": "Perfil 4 – Química 2 (DOS) Estudiantes de Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "2",
+              "texto_original": "Perfil 4 – Química 2 (DOS)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Ingeniería Química",
+              "texto_original": "Estudiantes de Ingeniería Química"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería.",
+              "texto_original": "Estudiante de Pregrado en Ingeniería."
+            }
+          ]
+        },
+        {
+          "orden": 5,
+          "texto_original": "Perfil 5 – Termodinámica y transferencia de calor y masa 1 (UN) Estudiante de Ingeniería Química o de Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "1",
+              "texto_original": "Perfil 5 – Termodinámica y transferencia de calor y masa 1 (UN)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Química o de Química",
+              "texto_original": "Estudiante de Ingeniería Química o de Química"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería.",
+              "texto_original": "Estudiante de Pregrado en Ingeniería."
+            }
+          ]
+        },
+        {
+          "orden": 6,
+          "texto_original": "Perfil 6 – Estructuras, suelos e hidráulica 1 (UN) Estudiante de Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "1",
+              "texto_original": "Perfil 6 – Estructuras, suelos e hidráulica 1 (UN)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Civil",
+              "texto_original": "Estudiante de Ingeniería Civil"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería.",
+              "texto_original": "Estudiante de Pregrado en Ingeniería."
+            }
+          ]
+        },
+        {
+          "orden": 7,
+          "texto_original": "Perfil 7 – Dinámica, estática y dibujo básico 1 (UN) Estudiante de Ingeniería Mecánica o Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "1",
+              "texto_original": "Perfil 7 – Dinámica, estática y dibujo básico 1 (UN)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Mecánica o Mecatrónica",
+              "texto_original": "Estudiante de Ingeniería Mecánica o Mecatrónica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería.",
+              "texto_original": "Estudiante de Pregrado en Ingeniería."
+            }
+          ]
+        },
+        {
+          "orden": 8,
+          "texto_original": "Perfil 8 – Matemáticas 5 (CINCO) Estudiantes de la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "5",
+              "texto_original": "Perfil 8 – Matemáticas 5 (CINCO)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de la Facultad de Ingeniería",
+              "texto_original": "Estudiantes de la Facultad de Ingeniería"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería.",
+              "texto_original": "Estudiante de Pregrado en Ingeniería."
+            }
+          ]
+        },
+        {
+          "orden": 9,
+          "texto_original": "Perfil 9 - Inferencia estadística y Probabilidad 1 (UN) Estudiante de Ingeniería Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "1",
+              "texto_original": "Perfil 9 - Inferencia estadística y Probabilidad 1 (UN)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Industrial",
+              "texto_original": "Estudiante de Ingeniería Industrial"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería.",
+              "texto_original": "Estudiante de Pregrado en Ingeniería."
+            }
+          ]
+        },
+        {
+          "orden": 10,
+          "texto_original": "Perfil 9 - Inferencia estadística y Probabilidad 1 (UN) Estudiante de Ingeniería Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "1",
+              "texto_original": "Perfil 9 - Inferencia estadística y Probabilidad 1 (UN)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Industrial.",
+              "texto_original": "Estudiante de Ingeniería Industrial."
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería.",
+              "texto_original": "Estudiante de Pregrado en Ingeniería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2078",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del programa de",
+              "texto_original": "Estudiante de pregrado del programa de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2077",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del programa de",
+              "texto_original": "Estudiante de pregrado del programa de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2076",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de Diseño Gráfico, artes plásticas o carreras afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de",
+              "texto_original": "Ser estudiante activo de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o carreras afines",
+              "texto_original": "o carreras afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2075",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier programa de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de cualquier programa de la",
+              "texto_original": "Estudiante de pregrado de cualquier programa de la"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2074",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de la sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de la sede Bogotá",
+              "texto_original": "Ser estudiante activo de la sede Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2073",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Terapia Ocupacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de Terapia Ocupacional",
+              "texto_original": "Estudiante del programa de Terapia Ocupacional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2072",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del pregrado en Sociología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del pregrado en",
+              "texto_original": "Estudiante activo del pregrado en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2071",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de doctorado en Administración con pregrado en Administración de Empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de doctorado en Administración con pregrado en",
+              "texto_original": "Estudiante de doctorado en Administración con pregrado en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2070",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Filología en idiomas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Filología en idiomas",
+              "texto_original": "Estudiante de Filología en idiomas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2069",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en cualquier programa de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Estudiante activo de pregrado en cualquier programa de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2068",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE PREGRADO FACULTAD DE INGENIERÍA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE PREGRADO",
+              "texto_original": "ESTUDIANTE PREGRADO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2067",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Antropología, Sociología, Filosofía, Filología Clásica, Lingüística o Estudios Literarios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología",
+            "Sociología",
+            "Filosofía",
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Filología Clásica",
+              "texto_original": "Filología Clásica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudios Literarios",
+              "texto_original": "Estudios Literarios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2066",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Gráfico, con avance de carrera del 70% o más.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con avance de carrera del 70% o más",
+              "texto_original": "con avance de carrera del 70% o más"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2065",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ciencia Política o Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ciencia Política o Derecho",
+              "texto_original": "Estudiante de Ciencia Política o Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2064",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Antropología o Lingüística con un porcentaje de avance superior al 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología",
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un porcentaje de avance superior al 70%",
+              "texto_original": "con un porcentaje de avance superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2063",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de semestres superiores (séptimo en adelante) de diseño gráfico, diseño industrial y programa de Artes plásticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de semestres superiores (séptimo en adelante) de diseño gráfico, diseño industrial y programa de Artes plásticas",
+              "texto_original": "Estudiante de semestres superiores (séptimo en adelante) de diseño gráfico, diseño industrial y programa de Artes plásticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2062",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Pregrado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del Pregrado en",
+              "texto_original": "Estudiante del Pregrado en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2061",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de posgrado de la maestría en estudios políticos o estudios políticos latinoaméricanos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la maestría en estudios políticos o estudios políticos latinoaméricanos",
+              "texto_original": "Estudiante de posgrado de la maestría en estudios políticos o estudios políticos latinoaméricanos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2060",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado o posgrado de las Facultad de Artes, con buen P.A.P.A y, con un porcentaje de avance de carrera igual o superior al 70%. (porcentaje de avance aplica únicamente para pregrado)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado o posgrado de las Facultad de Artes",
+              "texto_original": "Estudiantes de pregrado o posgrado de las Facultad de Artes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con buen P.A.P.A",
+              "texto_original": "con buen P.A.P.A"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un porcentaje de avance de carrera igual o superior al 70%",
+              "texto_original": "con un porcentaje de avance de carrera igual o superior al 70%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "(porcentaje de avance aplica únicamente para pregrado)",
+              "texto_original": "(porcentaje de avance aplica únicamente para pregrado)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2059",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de posgrado de la maestría en estudios políticos o estudios políticos latinoaméricanos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la maestría en estudios políticos o estudios políticos latinoaméricanos.",
+              "texto_original": "Estudiante de posgrado de la maestría en estudios políticos o estudios políticos latinoaméricanos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2058",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de las Facultades de: Ciencias Humanas; Derecho, Ciencias Políticas y Sociales o Ingeniería, con un porcentaje de avance de carrera igual o superior al 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado de las Facultades de: Ciencias Humanas; Derecho, Ciencias Políticas y Sociales o Ingeniería",
+              "texto_original": "Ser estudiante de pregrado de las Facultades de: Ciencias Humanas; Derecho, Ciencias Políticas y Sociales o Ingeniería"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un porcentaje de avance de carrera igual o superior al 70%",
+              "texto_original": "con un porcentaje de avance de carrera igual o superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2057",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Sede Bogotá de cualquier área del conocimiento.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Sede Bogotá de cualquier área del conocimiento",
+              "texto_original": "Estudiante de pregrado de la Sede Bogotá de cualquier área del conocimiento"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
