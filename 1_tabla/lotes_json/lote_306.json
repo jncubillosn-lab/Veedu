@@ -1,0 +1,464 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-CO125",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular Estadística",
+              "texto_original": "Estudiante del programa curricular Estadística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0021",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado de las Facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Pregrado de las Facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiantes de Pregrado de las Facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0020",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado de las Facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Pregrado de las Facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiantes de Pregrado de las Facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0019",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Administración de empresas o Psicología de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Administración de empresas o Psicología de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de Administración de empresas o Psicología de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0018",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0017",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes de la Universidad Nacional de Colombia, preferiblemente de diseño",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Artes de la Universidad Nacional de Colombia, preferiblemente de diseño",
+              "texto_original": "Estudiante de pregrado de la Facultad de Artes de la Universidad Nacional de Colombia, preferiblemente de diseño"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0016",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE LA MAESTRÍA EN URBANISMO.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE LA MAESTRÍA EN URBANISMO.",
+              "texto_original": "ESTUDIANTE DE LA MAESTRÍA EN URBANISMO."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0015",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Agronomía o en Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Agronomía o en Biología",
+              "texto_original": "Estudiante de pregrado en Agronomía o en Biología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0014",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de doctorado en Ciencias Agrarias Estudiante con maestría en bioinformática.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de doctorado en Ciencias Agrarias Estudiante con maestría en bioinformática.",
+              "texto_original": "Estudiante de doctorado en Ciencias Agrarias Estudiante con maestría en bioinformática."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0013",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de Diseño Gráfico de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado de Diseño Gráfico de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante activo de pregrado de Diseño Gráfico de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0012",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de antropología con promedio superior a 4.5",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de antropología con promedio superior a 4.5",
+              "texto_original": "Estudiantes de antropología con promedio superior a 4.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0011",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado",
+              "texto_original": "Estudiante de Pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0010",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado",
+              "texto_original": "Estudiante de Pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0009",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrado de la Facultad de Artes",
+              "texto_original": "Estudiante de Posgrado de la Facultad de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0008",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de ingeniería o la Facultad de Ciencias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de ingeniería o la Facultad de Ciencias",
+              "texto_original": "Estudiante de pregrado de la Facultad de ingeniería o la Facultad de Ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0007",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Industrial de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Diseño Industrial de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de Diseño Industrial de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0006",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Economía de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Economía de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de Economía de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0005",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0004",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado de la Sede Bogotá con disponibilidad de tiempo para una misma jornada (mañanas o tardes) durante toda la semana incluidos algunos fines de semana según programación (horarios requeridos: de 8:00 a 12:00 ó de 13:00 a 17:00 horas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Pregrado de la Sede Bogotá con disponibilidad de tiempo para una misma jornada (mañanas o tardes) durante toda la semana incluidos algunos fines de semana según programación (horarios requeridos: de 8:00 a 12:00 ó de 13:00 a 17:00 horas.",
+              "texto_original": "Estudiantes de Pregrado de la Sede Bogotá con disponibilidad de tiempo para una misma jornada (mañanas o tardes) durante toda la semana incluidos algunos fines de semana según programación (horarios requeridos: de 8:00 a 12:00 ó de 13:00 a 17:00 horas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0003",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería.",
+              "texto_original": "Estudiante de Pregrado en Ingeniería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0002",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería. Perfil 1 Fundamentos de física Perfil 2 Programación Perfil 3 - Circuitos, señales y control Perfil 4 Química Perfil 5 Termodinámica y transferencia de calor y masa Perfil 6 Estructuras, suelos e hidráulica Perfil 7 Dinámica, estática y dibujo básico Perfil 8 Matemáticas Perfil 9 - Inferencia estadística y Probabilidad",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería. Perfil 1 Fundamentos de física Perfil 2 Programación Perfil 3 - Circuitos, señales y control Perfil 4 Química Perfil 5 Termodinámica y transferencia de calor y masa Perfil 6 Estructuras, suelos e hidráulica Perfil 7 Dinámica, estática y dibujo básico Perfil 8 Matemáticas Perfil 9 - Inferencia estadística y Probabilidad",
+              "texto_original": "Estudiante de Pregrado en Ingeniería. Perfil 1 Fundamentos de física Perfil 2 Programación Perfil 3 - Circuitos, señales y control Perfil 4 Química Perfil 5 Termodinámica y transferencia de calor y masa Perfil 6 Estructuras, suelos e hidráulica Perfil 7 Dinámica, estática y dibujo básico Perfil 8 Matemáticas Perfil 9 - Inferencia estadística y Probabilidad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0001",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Medicina de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Medicina de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Medicina de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024 C-0126",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Filología e Idiomas - inglés Habilidad para el manejo de grupos y audiencia, fluidez y dominio de la lengua inglesa en contextos académicos. Nivel C1 (Certificado o reporte de horas de aprendizaje)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de Filología e Idiomas - inglés Habilidad para el manejo de grupos y audiencia, fluidez y dominio de la lengua inglesa en contextos académicos. Nivel C1 (Certificado o reporte de horas de aprendizaje)",
+              "texto_original": "Estudiante activo de Filología e Idiomas - inglés Habilidad para el manejo de grupos y audiencia, fluidez y dominio de la lengua inglesa en contextos académicos. Nivel C1 (Certificado o reporte de horas de aprendizaje)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
