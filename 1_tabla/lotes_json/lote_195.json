@@ -1,0 +1,489 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0100",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0099",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0098",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0097",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ADENDA 2025-C0097-1 DEL 20/01/2025 Por la cual se modifica el perfil: -Estudiante de posgrado en instituciones jurídico-penales. -Programa curricular Estudiante de Especialización en instituciones penales Sede Bogotá. -Haber cursado la asignatura de derecho procesal penal Cod 2015355, y haber tenido una calificación de 4.5 o superior. -Experiencia relacionada con los temas de la asignatura, como la vinculación a grupos de investigación y laboral acorde.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ADENDA 2025-C0097-1 DEL 20/01/2025",
+              "texto_original": "ADENDA 2025-C0097-1 DEL 20/01/2025"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en instituciones jurídico-penales y demás requisitos de la adenda",
+              "texto_original": "-Estudiante de posgrado en instituciones jurídico-penales. -Programa curricular Estudiante de Especialización en instituciones penales Sede Bogotá. -Haber cursado la asignatura de derecho procesal penal Cod 2015355, y haber tenido una calificación de 4.5 o superior. -Experiencia relacionada con los temas de la asignatura, como la vinculación a grupos de investigación y laboral acorde."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0096",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0095",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado del programa de Geografía de la Universidad Nacional de Colombia - sede de La Paz.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "La Paz"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0094",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de Maestría y/o doctorado del programa de Salud pública de la universidad Nacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de Maestría y/o doctorado del programa de Salud pública",
+              "texto_original": "Ser estudiante de Maestría y/o doctorado del programa de Salud pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0093",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de alguno de los programas de posgrado de la Universidad Nacional de Colombia Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de alguno de los programas de posgrado",
+              "texto_original": "Ser estudiante activo de alguno de los programas de posgrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0092",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de ingeniería de sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de sistemas",
+              "texto_original": "ingeniería de sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0091",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "facultades de Ciencias Económicas o Ciencias",
+              "texto_original": "facultades de Ciencias Económicas o Ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0090",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes de la Universidad Nacional de Colombia, preferiblemente diseño.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente diseño",
+              "texto_original": "preferiblemente diseño"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0089",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Practicante de ingeniería agronómica de la Universidad Nacional de Colombia - sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0088",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del doctorado en ciencias humanas y sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del doctorado en ciencias humanas y sociales",
+              "texto_original": "Estudiante del doctorado en ciencias humanas y sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0087",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de los programas de Antropología, sociología, trabajo Social, de la Facultad de Ciencias Humanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Antropología",
+            "Sociología",
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0086",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0085",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0084",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0083",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Filología e Idiomas (Inglés, Francés y Alemán) que hayan aprobado mínimo el 40 % del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filología e Idiomas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "que hayan aprobado mínimo el 40 % del plan de estudios",
+              "texto_original": "que hayan aprobado mínimo el 40 % del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Inglés, Francés y Alemán",
+              "texto_original": "(Inglés, Francés y Alemán)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0082",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la carrera de Artes plástica y visuales de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Artes plástica y visuales",
+              "texto_original": "Artes plástica y visuales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0081",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de segundo semestre en adelante de posgrado con pregrado en ingeniería eléctrica, mecánica, química o afines.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "Estudiante de segundo semestre en adelante de posgrado con pregrado en ingeniería eléctrica, mecánica, química o afines",
+              "texto_original": "Estudiante de segundo semestre en adelante de posgrado con pregrado en ingeniería eléctrica, mecánica, química o afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0080",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Se requiere un estudiante de pregrado en economía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "Se requiere un estudiante",
+              "texto_original": "Se requiere un estudiante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0079",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de alguno de los programas de pregrado de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0078",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular en Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular",
+              "texto_original": "Área de formación o programa curricular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0077",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado con pregrado en diseño industrial que haya cursado y aprobado las materias dirección organizacional, economía e industria, gerencia de proyectos de diseño y observatorio de diseño VII.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado con pregrado en diseño industrial",
+              "texto_original": "Estudiante de posgrado con pregrado en diseño industrial"
+            },
+            {
+              "tipo": "otro",
+              "valor": "dirección organizacional, economía e industria, gerencia de proyectos de diseño y observatorio de diseño VII",
+              "texto_original": "dirección organizacional, economía e industria, gerencia de proyectos de diseño y observatorio de diseño VII"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0076",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la carrera de Diseño industrial de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
