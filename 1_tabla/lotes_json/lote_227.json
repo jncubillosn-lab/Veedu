@@ -1,0 +1,744 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2003",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Profesional en Ingeniería Química En estado de avance de la Maestría superior al 50% Experiencia en trabajo experimental Experiencia en el desarrollo de métodos analíticos empleando HPLC",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Profesional en Ingeniería Química",
+              "texto_original": "Profesional en Ingeniería Química"
+            },
+            {
+              "tipo": "avance",
+              "valor": "En estado de avance de la Maestría superior al 50%",
+              "texto_original": "En estado de avance de la Maestría superior al 50%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Experiencia en trabajo experimental",
+              "texto_original": "Experiencia en trabajo experimental"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Experiencia en el desarrollo de métodos analíticos empleando HPLC",
+              "texto_original": "Experiencia en el desarrollo de métodos analíticos empleando HPLC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2002",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Diseño Gráfico (que haya cursado más del 60% de la carrera). Demostrar experiencia en diseño y la diagramación de piezas gráficas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de",
+              "texto_original": "Estudiante de la carrera de"
+            },
+            {
+              "tipo": "avance",
+              "valor": "que haya cursado más del 60% de la carrera",
+              "texto_original": "que haya cursado más del 60% de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Demostrar experiencia en diseño y la diagramación de piezas gráficas",
+              "texto_original": "Demostrar experiencia en diseño y la diagramación de piezas gráficas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2001",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado que se encuentre cursando primer o segundo semestre del programa de matemáticas o estadística de cualquier sede de la universidad. Deseable: Con experiencia en manejo de información o documentación. Excelente redacción y manejo del Paquete de ofimática, principalmente Excel.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas",
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado que se encuentre cursando primer o segundo semestre del programa de",
+              "texto_original": "Estudiante de pregrado que se encuentre cursando primer o segundo semestre del programa de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Deseable: Con experiencia en manejo de información o documentación",
+              "texto_original": "Deseable: Con experiencia en manejo de información o documentación"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Excelente redacción y manejo del Paquete de ofimática, principalmente Excel",
+              "texto_original": "Excelente redacción y manejo del Paquete de ofimática, principalmente Excel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2000",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de psicología o ciencias políticas. Con habilidades en atención psicosocial. Interés en educación o psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de psicología o ciencias políticas",
+              "texto_original": "Estudiantes de psicología o ciencias políticas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Con habilidades en atención psicosocial",
+              "texto_original": "Con habilidades en atención psicosocial"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Interés en educación o psicología",
+              "texto_original": "Interés en educación o psicología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1999",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la facultad de ingeniería y de la facultad de ciencias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de la facultad de ingeniería y de la facultad de ciencias",
+              "texto_original": "Estudiantes de la facultad de ingeniería y de la facultad de ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1998",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes Diseño Gráfico y de Diseño Industrial. Haber cursado y aprobado el 60% o más del plan de estudios de la carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la",
+              "texto_original": "Estudiante de la"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado el 60% o más del plan de estudios de la carrera",
+              "texto_original": "Haber cursado y aprobado el 60% o más del plan de estudios de la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1997",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar cursando programa Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estar cursando programa",
+              "texto_original": "Estar cursando programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1996",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Eléctrica y/o Electrónica, con un avance de la historia académica del pregrado mayor al 60% y menor al 80%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Eléctrica y/o Electrónica",
+              "texto_original": "Estudiante de Ingeniería Eléctrica y/o Electrónica"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance de la historia académica del pregrado mayor al 60% y menor al 80%",
+              "texto_original": "con un avance de la historia académica del pregrado mayor al 60% y menor al 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1995",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Filología en idiomas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Filología en idiomas",
+              "texto_original": "Estudiante de Filología en idiomas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1994",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Filosofía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filosofía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en",
+              "texto_original": "Estudiante de pregrado en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1993",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes en Biología o Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología",
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes en",
+              "texto_original": "Estudiantes en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1992",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de sexto semestre en adelante. Pertenecer al programa de música instrumental del conservatorio de música. Tener experiencia en grabación tanto en audio y video de agrupaciones sinfónicas con solistas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de sexto semestre en adelante",
+              "texto_original": "Estudiante de sexto semestre en adelante"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Pertenecer al programa de música instrumental del conservatorio de música",
+              "texto_original": "Pertenecer al programa de música instrumental del conservatorio de música"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener experiencia en grabación tanto en audio y video de agrupaciones sinfónicas con solistas",
+              "texto_original": "Tener experiencia en grabación tanto en audio y video de agrupaciones sinfónicas con solistas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1991",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica Haber cursado y aprobado al menos el 70% del plan de estudios correspondiente. Preferiblemente tener Inglés nivel B2 o superior",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de Pregrado en",
+              "texto_original": "Estudiante activo de Pregrado en"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado al menos el 70% del plan de estudios correspondiente",
+              "texto_original": "Haber cursado y aprobado al menos el 70% del plan de estudios correspondiente"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Preferiblemente tener Inglés nivel B2 o superior",
+              "texto_original": "Preferiblemente tener Inglés nivel B2 o superior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1990",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Medicina",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Medicina",
+              "texto_original": "Estudiante de Medicina"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1989",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Pregrado en Ingeniería Mecánica o Ingeniería Mecatrónica Haber cursado y aprobado al menos el 30% del plan de estudios correspondiente. Habilidad de comunicación escrita Manejo de herramientas informáticas de oficina, de publicidad o de ingeniería. Manejo de herramientas de Google Manejo y conocimiento en programación de computadores Preferiblemente tener Inglés nivel B2 o superior Deseable experiencia como estudiante auxiliar o becario (opcional) Buen trato personal, responsabilidad y cumplimiento",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de Pregrado en",
+              "texto_original": "Estudiante activo de Pregrado en"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado al menos el 30% del plan de estudios correspondiente",
+              "texto_original": "Haber cursado y aprobado al menos el 30% del plan de estudios correspondiente"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Habilidad de comunicación escrita",
+              "texto_original": "Habilidad de comunicación escrita"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Manejo de herramientas informáticas de oficina, de publicidad o de ingeniería",
+              "texto_original": "Manejo de herramientas informáticas de oficina, de publicidad o de ingeniería"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Manejo de herramientas de Google",
+              "texto_original": "Manejo de herramientas de Google"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Manejo y conocimiento en programación de computadores",
+              "texto_original": "Manejo y conocimiento en programación de computadores"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Preferiblemente tener Inglés nivel B2 o superior",
+              "texto_original": "Preferiblemente tener Inglés nivel B2 o superior"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Deseable experiencia como estudiante auxiliar o becario (opcional)",
+              "texto_original": "Deseable experiencia como estudiante auxiliar o becario (opcional)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Buen trato personal, responsabilidad y cumplimiento",
+              "texto_original": "Buen trato personal, responsabilidad y cumplimiento"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1988",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Diseño Gráfico. 2. Haber cursado y aprobado por lo menos el 60% del plan de estudios. 3. Habilidades para el manejo de Suite de Adobe, principalmente Illustrator, Photoshop, Premiere Pro y After Effects. 4. Experiencia y conocimiento en Motion Graphics.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de",
+              "texto_original": "Estudiante de pregrado de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado por lo menos el 60% del plan de estudios",
+              "texto_original": "Haber cursado y aprobado por lo menos el 60% del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Habilidades para el manejo de Suite de Adobe, principalmente Illustrator, Photoshop, Premiere Pro y After Effects",
+              "texto_original": "Habilidades para el manejo de Suite de Adobe, principalmente Illustrator, Photoshop, Premiere Pro y After Effects"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Experiencia y conocimiento en Motion Graphics",
+              "texto_original": "Experiencia y conocimiento en Motion Graphics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1987",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Cine y TV o Diseño gráfico, con un avance superior al 65% de su plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Cine y TV o",
+              "texto_original": "Estudiante de Cine y TV o"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance superior al 65% de su plan de estudios",
+              "texto_original": "con un avance superior al 65% de su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1986",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Medicina de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la",
+              "texto_original": "Estudiante de pregrado de la"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de la Universidad Nacional de Colombia",
+              "texto_original": "de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1985",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la Facultad de Ingeniería Admitido por programa de admisión PAES-PEAMA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de la",
+              "texto_original": "Estudiante de Pregrado de la"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Admitido por programa de admisión PAES-PEAMA",
+              "texto_original": "Admitido por programa de admisión PAES-PEAMA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1984",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Administración de empresas, con avance en la carrera mínimo del 40%, que haya cursado la materia Teoría organizacional l, con una nota igual o superior a 4,5",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en",
+              "texto_original": "Estudiante de pregrado en"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con avance en la carrera mínimo del 40%",
+              "texto_original": "con avance en la carrera mínimo del 40%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado la materia Teoría organizacional l, con una nota igual o superior a 4,5",
+              "texto_original": "que haya cursado la materia Teoría organizacional l, con una nota igual o superior a 4,5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1983",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Conocimientos específicos y experiencia que tiene el estudiante en cursos y trabajo de grado en el área de alimentos Estudiante de últimos semestres de Ingeniería Química Conocimiento en pruebas de calidad de alimentos, especialmente medida instrumental del color",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Conocimientos específicos y experiencia que tiene el estudiante en cursos y trabajo de grado en el área de alimentos",
+              "texto_original": "Conocimientos específicos y experiencia que tiene el estudiante en cursos y trabajo de grado en el área de alimentos"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de últimos semestres de Ingeniería Química",
+              "texto_original": "Estudiante de últimos semestres de Ingeniería Química"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento en pruebas de calidad de alimentos, especialmente medida instrumental del color",
+              "texto_original": "Conocimiento en pruebas de calidad de alimentos, especialmente medida instrumental del color"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1982",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería eléctrica. Haber cursado y aprobado la asignatura de Alumbrado Público.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería eléctrica.",
+              "texto_original": "Estudiante de Ingeniería eléctrica."
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura de Alumbrado Público",
+              "texto_original": "Haber cursado y aprobado la asignatura de Alumbrado Público"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1981",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la ciencias políticas, derecho, administración, sociología o trabajo social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la ciencias políticas, derecho, administración, sociología o trabajo social",
+              "texto_original": "Estudiante de pregrado de la ciencias políticas, derecho, administración, sociología o trabajo social"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1980",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales que haya cursado y aprobado como mínimo el 70% del plan de estudios del respectivo programa curricular, o de otras Facultades en la modalidad de doble titulación cuyo primer Programa haya sido de la Facultad de Derecho, Ciencias políticas y Sociales. - Conocimiento de la malla curricular de pregrado en Derecho y Ciencia Política, así como de la normativa general de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la",
+              "texto_original": "Estudiante de pregrado de la"
+            },
+            {
+              "tipo": "avance",
+              "valor": "que haya cursado y aprobado como mínimo el 70% del plan de estudios del respectivo programa curricular",
+              "texto_original": "que haya cursado y aprobado como mínimo el 70% del plan de estudios del respectivo programa curricular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o de otras Facultades en la modalidad de doble titulación cuyo primer Programa haya sido de la Facultad de Derecho, Ciencias políticas y Sociales",
+              "texto_original": "o de otras Facultades en la modalidad de doble titulación cuyo primer Programa haya sido de la Facultad de Derecho, Ciencias políticas y Sociales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento de la malla curricular de pregrado en Derecho y Ciencia Política, así como de la normativa general de la Universidad Nacional de Colombia",
+              "texto_original": "Conocimiento de la malla curricular de pregrado en Derecho y Ciencia Política, así como de la normativa general de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1979",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales o de otras Facultades de la Universidad Nacional de Colombia que haya cursado y aprobado un Programa Curricular de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales. - Conocimiento de la malla curricular de pregrado en Ciencia Política, así como de La normativa general de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la",
+              "texto_original": "Estudiante de posgrado de la"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o de otras Facultades de la Universidad Nacional de Colombia que haya cursado y aprobado un Programa Curricular de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales",
+              "texto_original": "o de otras Facultades de la Universidad Nacional de Colombia que haya cursado y aprobado un Programa Curricular de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento de la malla curricular de pregrado en Ciencia Política, así como de La normativa general de la Universidad Nacional de Colombia",
+              "texto_original": "Conocimiento de la malla curricular de pregrado en Ciencia Política, así como de La normativa general de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
