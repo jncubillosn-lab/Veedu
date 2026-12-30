@@ -1,0 +1,518 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C1225",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1224",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1223",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Electrónica de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1222",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1221",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Filología e Idiomas con un avance de carrera mínimo de 70 %",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filología e Idiomas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo de 70 %",
+              "texto_original": "con un avance de carrera mínimo de 70 %"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1220",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de la Universidad Nacional de Colombia de las Facultades de Ciencias, Ciencias Económicas e Ingeniería, con conocimientos en estadística, manejo de bases de datos y/o en la gestión administrativa, sistematización y estructuración de informes.",
+          "abierto_a_todos": "Ser estudiante activo de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias",
+            "Facultad de Ciencias Económicas",
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "con conocimientos en estadística, manejo de bases de datos y/o en la gestión administrativa, sistematización y estructuración de informes",
+              "texto_original": "con conocimientos en estadística, manejo de bases de datos y/o en la gestión administrativa, sistematización y estructuración de informes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1219",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "medicina veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1218",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Sociología de la Sede de Bogotá con un porcentaje de avance en su plan de estudios superior al 60%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance en su plan de estudios superior al 60%",
+              "texto_original": "con un porcentaje de avance en su plan de estudios superior al 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1217",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "pregrado en Ingeniería",
+              "texto_original": "pregrado en Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1216",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ciencia Política de la sede de Bogotá, con un porcentaje de avance en su plan de estudios superior al 60%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance en su plan de estudios superior al 60%",
+              "texto_original": "con un porcentaje de avance en su plan de estudios superior al 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1215",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería en sistemas o afín al desarrollo de software",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ingeniería en sistemas o afín al desarrollo de software",
+              "texto_original": "ingeniería en sistemas o afín al desarrollo de software"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1214",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes activos de posgrado de la Maestría en Estudios Políticos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Estudios Políticos",
+              "texto_original": "Maestría en Estudios Políticos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1213",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1212",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Artes Plásticas de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1211",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes activos de los programas de pregrado en Economía, Sociología, Trabajo Social, Historia, Antropología, Filosofía, Derecho o Ciencia Política, con un porcentaje de avance en su plan de estudios superior del 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía",
+            "Sociología",
+            "Trabajo Social",
+            "Historia",
+            "Antropología",
+            "Filosofía",
+            "Derecho",
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance en su plan de estudios superior del 60%",
+              "texto_original": "con un porcentaje de avance en su plan de estudios superior del 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1210",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado matriculado en algún programa de las facultades de Ciencias Humanas, Ciencias e Ingeniería.",
+          "abierto_a_todos": "Estudiante de posgrado matriculado en algún programa",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Ciencias",
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1209",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado matriculado/a en Maestría en Comunicación, Maestría en Escrituras Creativas, Maestría en Artes Plásticas y Visuales, Maestría en Diseño o programas afines de las facultades de Ciencias Humanas o Artes de la Universidad Nacional de Colombia Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Comunicación, Maestría en Escrituras Creativas, Maestría en Artes Plásticas y Visuales, Maestría en Diseño",
+              "texto_original": "Maestría en Comunicación, Maestría en Escrituras Creativas, Maestría en Artes Plásticas y Visuales, Maestría en Diseño"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o programas afines",
+              "texto_original": "o programas afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1208",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado matriculado/a en Maestría en Administración, Maestría en Administración Pública, Maestría en Gestión de Organizaciones o programas afines de la Universidad Nacional de Colombia Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Administración, Maestría en Administración Pública, Maestría en Gestión de Organizaciones",
+              "texto_original": "Maestría en Administración, Maestría en Administración Pública, Maestría en Gestión de Organizaciones"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o programas afines",
+              "texto_original": "o programas afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1207",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes Universidad Nacional",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1206",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la Facultad de Enfermería sede Bogotá.",
+          "abierto_a_todos": "Estudiante de Pregrado de la Facultad de Enfermería",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Enfermería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1205",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Medicina Veterinaria (haber cursado sexto semestre)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "haber cursado sexto semestre",
+              "texto_original": "haber cursado sexto semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1204",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado mínimo el 20 % de avance de un pregrado en Ingeniería Industrial de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 20 % de avance de un pregrado",
+              "texto_original": "Haber cursado mínimo el 20 % de avance de un pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1203",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1202",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de 5 o 6 semestre del programa de Ingeniería de Sistemas y Computación de la Sede Bogotá de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de 5 o 6 semestre",
+              "texto_original": "de 5 o 6 semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1201",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "• Estudiante con avance igual o superior al 75% de la carrera de Trabajo Social.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 75% de la carrera",
+              "texto_original": "avance igual o superior al 75% de la carrera"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
