@@ -1,0 +1,526 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2410",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de ingeniería de sistemas, mecatrónica, ciencias de la computación o afines.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de ingeniería de sistemas",
+              "texto_original": "Estudiantes de ingeniería de sistemas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "mecatrónica",
+              "texto_original": "mecatrónica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o afines",
+              "texto_original": "o afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2409",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Por favor presentar su oferta de acuerdo a las actividades a realizar, podrá usar la plantilla que se encuentra en el siguiente enlace: https://drive.google.com/drive/folders/1uk1p1sdp9dfhmvmglZKuXpXFlGOv7xDw - Está no deberá estar dentro de los topes establecidos por Resolución 1436 de 2022 de Rectoría. https://legal.unal.edu.co/rlunal/home/doc.jsp?d_i=103262",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Por favor presentar su oferta de acuerdo a las actividades a realizar, podrá usar la plantilla que se encuentra en el siguiente enlace: https://drive.google.com/drive/folders/1uk1p1sdp9dfhmvmglZKuXpXFlGOv7xDw",
+              "texto_original": "Por favor presentar su oferta de acuerdo a las actividades a realizar, podrá usar la plantilla que se encuentra en el siguiente enlace: https://drive.google.com/drive/folders/1uk1p1sdp9dfhmvmglZKuXpXFlGOv7xDw"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Está no deberá estar dentro de los topes establecidos por Resolución 1436 de 2022 de Rectoría",
+              "texto_original": "Está no deberá estar dentro de los topes establecidos por Resolución 1436 de 2022 de Rectoría"
+            },
+            {
+              "tipo": "otro",
+              "valor": "https://legal.unal.edu.co/rlunal/home/doc.jsp?d_i=103262",
+              "texto_original": "https://legal.unal.edu.co/rlunal/home/doc.jsp?d_i=103262"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2408",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Estadística últimos semestres",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "últimos semestres",
+              "texto_original": "últimos semestres"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2407",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener un avance de carrera igual o superior al 50% en el programa de Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener un avance de carrera igual o superior al 50% en el programa de Derecho",
+              "texto_original": "Tener un avance de carrera igual o superior al 50% en el programa de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2406",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2405",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en un programa académico acorde al área del lenguaje: Lingüística, Licenciatura en español y filología clásica, Fonoaudiología. Puede estar haciendo doble titulación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en un programa académico acorde al área del lenguaje: Lingüística, Licenciatura en español y filología clásica, Fonoaudiología",
+              "texto_original": "Estudiante de pregrado en un programa académico acorde al área del lenguaje: Lingüística, Licenciatura en español y filología clásica, Fonoaudiología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Puede estar haciendo doble titulación",
+              "texto_original": "Puede estar haciendo doble titulación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2404",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado con pregrado en diseño industrial que haya cursado y aprobado las materias dirección organizacional, economía e industria, gerencia de proyectos de diseño y observatorio de diseño VII.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado con pregrado en diseño industrial",
+              "texto_original": "Estudiante de posgrado con pregrado en diseño industrial"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado y aprobado las materias dirección organizacional, economía e industria, gerencia de proyectos de diseño y observatorio de diseño VII",
+              "texto_original": "que haya cursado y aprobado las materias dirección organizacional, economía e industria, gerencia de proyectos de diseño y observatorio de diseño VII"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2403",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas con porcentaje de avance mínimo del 70%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo/a de pregrado",
+              "texto_original": "Estudiante activo/a de pregrado"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con porcentaje de avance mínimo del 70%",
+              "texto_original": "con porcentaje de avance mínimo del 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2402",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular del Programa Curricular Pregrado en Historia de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2401",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en ciencias Bioquímicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en ciencias Bioquímicas",
+              "texto_original": "Estudiante de Maestría en ciencias Bioquímicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2400",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "\"Estudiante de Doctorado en Ingeniería - Sistemas y Computación. *El estimulo económico por los 40 días de vinculación es de $3.900.000*\"",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Doctorado en Ingeniería - Sistemas y Computación",
+              "texto_original": "Estudiante de Doctorado en Ingeniería - Sistemas y Computación"
+            },
+            {
+              "tipo": "otro",
+              "valor": "El estimulo económico por los 40 días de vinculación es de $3.900.000",
+              "texto_original": "El estimulo económico por los 40 días de vinculación es de $3.900.000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2399",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa académico de Ciencias de la Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2398",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "• Estudiante de alguno de los programas de pregrado de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de alguno de los programas de pregrado",
+              "texto_original": "Estudiante de alguno de los programas de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2397",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2396",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2395",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Medicina Veterinaria que haya cursado y aprobado las materias: Inmunología, biología molecular, bacteriología y micología y preferiblemente Salud pública.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado y aprobado las materias: Inmunología, biología molecular, bacteriología y micología y preferiblemente Salud pública",
+              "texto_original": "que haya cursado y aprobado las materias: Inmunología, biología molecular, bacteriología y micología y preferiblemente Salud pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2394",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado de la Universidad Nacional de Colombia - Bogotá en Trabajo social o Antropología.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social",
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado de la Universidad Nacional de Colombia - Bogotá",
+              "texto_original": "Ser estudiante de pregrado de la Universidad Nacional de Colombia - Bogotá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2393",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ULTIMO SEMESTRE DE LA MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ULTIMO SEMESTRE DE LA MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA",
+              "texto_original": "ULTIMO SEMESTRE DE LA MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2392",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2391",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de cualquier programa de pregrado de la Universidad Nacional",
+          "abierto_a_todos": "Ser estudiante activo de cualquier programa de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2390",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de cualquier programa de pregrado de la Universidad Nacional de Colombia (sede Bogotá).",
+          "abierto_a_todos": "Estudiante de cualquier programa de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2389",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del Pregrado de Cine y Televisión o del Pregrado de Derecho, Ciencias Políticas y Sociales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo del Pregrado de",
+              "texto_original": "Ser estudiante activo del Pregrado de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o del Pregrado de Derecho, Ciencias Políticas y Sociales",
+              "texto_original": "o del Pregrado de Derecho, Ciencias Políticas y Sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2388",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier carrera",
+          "abierto_a_todos": "Estudiante de pregrado de cualquier carrera",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2387",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Agronómica de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2386",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de posgrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo de posgrado de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante activo de posgrado de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
