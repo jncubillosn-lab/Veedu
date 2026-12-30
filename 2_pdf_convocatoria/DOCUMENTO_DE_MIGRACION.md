@@ -186,7 +186,7 @@ Rigen siempre, también durante el trabajo autónomo. Ninguna aprobación genera
 5. Cambiar la configuración del repositorio: visibilidad, accesos, rama por defecto, automatizaciones y bloqueos.
 6. Ejecutar los programas de otros espacios que escriben en sus bases.
 
-**Comprobación obligatoria antes de cada subida.** Este comando lista lo que se tocó fuera de la carpeta. Debe responder `Dentro del alcance`:
+**Comprobación obligatoria antes de cada subida.** Se ejecuta en Git Bash, que se instala con Git para Windows. Este comando lista lo que se tocó fuera de la carpeta. Debe responder `Dentro del alcance`:
 
 ```bash
 git fetch origin
@@ -1042,14 +1042,7 @@ Al entregar el informe de la sección 14.9, el trabajo termina. No hay más tare
 # 12. Cómo arrancar en Claude Code
 
 ## 12.1 Obtener el trabajo
-La rama principal que muestra GitHub por defecto es `esqueleto-base-datos`, que es una versión vieja. Hay que pedir esta rama por su nombre:
-
-```bash
-git clone -b 2-pdf-convocatoria https://github.com/jncubillosn-lab/Veedu
-cd Veedu/2_pdf_convocatoria
-```
-
-La rama salió de `main`. El chat de `1_tabla/` sigue subiendo lotes a `main`, así que este espacio no debe escribir allí sin coordinarlo.
+Los pasos están en la sección 14.3. La rama se pide por su nombre, `2-pdf-convocatoria`, porque GitHub muestra por defecto una versión vieja (`esqueleto-base-datos`).
 
 ## 12.2 Equipo de Javier
 Windows, Intel i3-10100 (4 núcleos, 8 hilos), 24 GB de memoria, disco NVMe y tarjeta GTX 650 Ti de 2 GB, que no sirve para modelos de visión actuales. Todo corre en el procesador.
@@ -1073,12 +1066,13 @@ Ubuntu 24.04, Python 3.13.18.
 
 Esta tabla registra lo que se usó en el chat. **No es la lista de instalación:** solo se instala lo de la sección 14.4.
 
-En Windows, Tesseract se instala como programa, con el idioma español. CuneiForm, Ocrad y GOCR se instalaron desde los paquetes de Ubuntu; no se comprobó si hay versión para Windows.
+Estas versiones corrieron en el entorno Linux del chat. **El trabajo nuevo se hace en Windows**, con los pasos de la sección 14.3.
 
 ## 12.4 Comprobar que todo llegó bien
 
-```bash
-python pruebas/pruebas_base_datos.py
+```powershell
+cd C:\Veedu\2_pdf_convocatoria
+py -3.12 pruebas\pruebas_base_datos.py
 ```
 
 Debe responder `43 pasan; 0 fallan []`. No necesita ningún PDF, motor de OCR ni paquete adicional.
@@ -1123,7 +1117,7 @@ Cada instrucción indica su origen:
 
 | Marca | Significado |
 |---|---|
-| **Chat** | Se instaló y funcionó en el chat, en Ubuntu 24.04 |
+| **Chat** | Funcionó en el chat, que corre en Linux. En Windows no se ha ejecutado |
 | **Oficial** | Sale de la documentación oficial (sección 14.10). No se ha ejecutado en este proyecto |
 | **Diseño** | Método fijado en este documento para cumplir la orden. Se sigue como está escrito |
 
@@ -1144,14 +1138,14 @@ La sesión nueva copia esta tabla en su primer mensaje. Javier responde una sola
 
 | N.º | Permiso | Para qué | Alcance |
 |---|---|---|---|
-| 1 | Usar los paquetes de Ubuntu que Javier instala en 14.3 | Poppler, Tesseract, CuneiForm y los entornos de Python | Solo la lista de 14.4. La sesión no usa `sudo` |
+| 1 | Usar los programas que Javier instala en 14.3 | Poppler, Tesseract, Python y Git | Solo esos. La sesión no instala programas de Windows |
 | 2 | Instalar paquetes de Python | Las demás herramientas | Solo la lista de 14.4, en dos entornos aislados |
 | 3 | Usar Ollama, que Javier instala en 14.3 | Correr GLM-OCR | Solo con GLM-OCR |
 | 4 | Descargar modelos | EasyOCR, PaddleOCR-VL y GLM-OCR | Solo esos modelos |
 | 5 | Conectarse a los sitios de 14.3 | Instalar y descargar | Solo esos sitios |
 | 6 | Leer la columna D de la hoja de cálculo | Hacer el sorteo | Solo lectura |
 | 7 | Descargar de Drive los PDF sorteados | Formar el paquete | 20 PDF. Si alguno no se puede abrir, su reemplazo según 14.6 |
-| 8 | Crear la carpeta `~/pruebas_pdf_convocatoria/` | Guardar paquete, lecturas y resultados | Fuera del repositorio |
+| 8 | Crear la carpeta `C:\pruebas_pdf_convocatoria\` | Guardar paquete, lecturas y resultados | Fuera del repositorio |
 | 9 | Usar Haiku para leer recortes del paquete | Medir su lectura y su consumo | Hasta el límite A |
 | 10 | Correr sin pedir más confirmaciones | Trabajo autónomo | Hasta entregar el informe |
 
@@ -1171,84 +1165,106 @@ La sesión nueva copia esta tabla en su primer mensaje. Javier responde una sola
 
 ## 14.3 Preparar el equipo
 
-**Sistema.** Ubuntu 24.04 dentro de Windows, con WSL 2. Es el mismo sistema del chat y permite instalar CuneiForm desde sus paquetes. Claude Code funciona dentro de WSL 2.
+El equipo es **Windows** y todo se instala y corre en Windows. No se usa Ubuntu, WSL, Docker ni ninguna máquina virtual.
 
-| Paso | Dónde | Orden | Origen |
-|---|---|---|---|
-| 1 | PowerShell como administrador | `wsl --install -d Ubuntu-24.04` | Diseño. El nombre exacto se ve con `wsl --list --online` |
-| 2 | Dentro de Ubuntu | `curl -fsSL https://claude.ai/install.sh \| bash` | Oficial |
-| 3 | Dentro de Ubuntu | `curl -fsSL https://ollama.com/install.sh \| sh` | Oficial |
-| 4 | Dentro de Ubuntu | Los dos comandos de "Paquetes de Ubuntu" (14.4) | Chat |
-| 5 | Dentro de Ubuntu | `git clone -b 2-pdf-convocatoria https://github.com/jncubillosn-lab/Veedu` | Chat |
-| 6 | En `Veedu/2_pdf_convocatoria` | `claude --permission-mode auto` | Oficial |
+**Paso 1. Instalar los programas.** En PowerShell, una línea a la vez. Lo que ya esté instalado se omite.
 
-**Los seis pasos los hace Javier antes de empezar.** Los pasos 1 a 4 piden contraseña o ejecutan un instalador descargado, algo que frenaría el trabajo autónomo: el modo automático de Claude Code bloquea por defecto descargar y ejecutar código. Si alguno falta al abrir la sesión, se incluye en el primer mensaje con los permisos.
+```powershell
+winget install -e --id Git.Git
+winget install -e --id Python.Python.3.12
+winget install -e --id oschwartz10612.Poppler
+winget install -e --id Ollama.Ollama
+winget install -e --id UB-Mannheim.TesseractOCR -i
+```
 
-**Modo automático.** Ejecuta sin preguntar, con una revisión de seguridad en segundo plano. Si bloquea tres acciones seguidas o veinte en total, vuelve a preguntar. Por eso conviene que los instaladores queden hechos antes. No se usa el modo que omite todos los permisos.
+El último abre el instalador de Tesseract. En **Additional language data** hay que marcar **Spanish**; sin eso no lee español.
+
+**Paso 2. Dejar listas las variables.** En PowerShell:
+
+```powershell
+[Environment]::SetEnvironmentVariable("Path", [Environment]::GetEnvironmentVariable("Path","User") + ";C:\Program Files\Tesseract-OCR", "User")
+[Environment]::SetEnvironmentVariable("PYTHONUTF8", "1", "User")
+```
+
+La primera permite encontrar Tesseract. La segunda evita errores de Python con tildes, ñ, ☒ y ☐ en Windows.
+
+**Paso 3. Comprobar.** Cerrar PowerShell, abrir uno nuevo y ejecutar:
+
+```powershell
+git --version
+py -3.12 --version
+pdfinfo -v
+ollama --version
+tesseract --list-langs
+```
+
+Los cinco deben responder, y el último debe mostrar `spa`.
+
+**Paso 4. Traer el trabajo.**
+
+```powershell
+cd C:\
+git clone -b 2-pdf-convocatoria https://github.com/jncubillosn-lab/Veedu
+```
+
+**Paso 5. Abrir Claude Code.** En la aplicación de Claude, pestaña **Code**, abrir la carpeta `C:\Veedu` y elegir el modo **Auto** en el selector de modo. Desde una terminal es lo mismo con `claude --permission-mode auto` dentro de esa carpeta. Después se pega el mensaje de la sección 12.5.
+
+**Los cinco pasos los hace Javier antes de empezar.** Si alguno falta al abrir la sesión, se incluye en el primer mensaje con los permisos.
+
+**Modo automático.** Ejecuta sin preguntar, con una revisión de seguridad en segundo plano. Si bloquea tres acciones seguidas o veinte en total, vuelve a preguntar. No se usa el modo que omite todos los permisos.
 
 **La aprobación de 14.2 y el modo automático son cosas distintas.** La primera es la autorización de Javier; el segundo evita que el programa pregunte por cada orden. Se necesitan las dos.
 
+**Origen de los pasos.** Los identificadores de Poppler, Tesseract y Ollama salen del catálogo de WinGet; el uso de Claude Code en Windows, de su documentación oficial. **Nada de esto se ha ejecutado todavía en el equipo de Javier:** en el chat las herramientas corrieron en Linux.
+
 **Sitios a los que se conecta**
 
-| Sitio | Para qué | Origen |
-|---|---|---|
-| `archive.ubuntu.com`, `security.ubuntu.com` | Paquetes de Ubuntu | Repositorios normales de Ubuntu |
-| `pypi.org`, `files.pythonhosted.org` | Paquetes de Python | Chat |
-| `github.com` y su servicio de descargas | Repositorio y modelos de EasyOCR | Chat |
-| `huggingface.co`, `modelscope.cn`, `aistudio.baidu.com`, `paddle-model-ecology.bj.bcebos.com` | Modelos de PaddleOCR-VL. El programa intentó estos cuatro en el chat y estaban bloqueados | Chat |
-| `ollama.com` y su registro de modelos | Ollama y GLM-OCR | Oficial |
-| `docs.google.com`, `drive.google.com` | Hoja de cálculo y PDF | Fuente del proyecto |
-
-Si la sesión de Code corre en la nube en lugar del equipo de Javier, estos sitios deben permitirse en su configuración de red. En el chat, los de modelos estaban bloqueados y por eso no se pudo probar PaddleOCR-VL.
+| Sitio | Para qué |
+|---|---|
+| `pypi.org`, `files.pythonhosted.org` | Paquetes de Python |
+| `github.com` y su servicio de descargas | Repositorio, Poppler y modelos de EasyOCR |
+| `huggingface.co`, `modelscope.cn`, `aistudio.baidu.com`, `paddle-model-ecology.bj.bcebos.com` | Modelos de PaddleOCR-VL |
+| `ollama.com` y su registro de modelos | GLM-OCR |
+| `docs.google.com`, `drive.google.com` | Hoja de cálculo y PDF |
 
 ## 14.4 Herramientas elegidas e instalación
 
-**Solo se instalan estas.** Son las que Javier eligió. Quedan fuera PyMuPDF, unpaper, ImageMagick, Calamari, Ocrad, GOCR, OnnxTR, RapidOCR 1.2.3, Kraken, Surya, DeepSeek-OCR y RapidFuzz.
+**Solo se instalan estas.** Son las que Javier eligió, menos CuneiForm. Quedan fuera PyMuPDF, unpaper, ImageMagick, Calamari, Ocrad, GOCR, OnnxTR, RapidOCR 1.2.3, Kraken, Surya, DeepSeek-OCR y RapidFuzz.
 
 | Propósito | Herramientas |
 |---|---|
 | 1. Lectura de metadatos | Poppler (`pdfinfo`, `pdffonts`, `pdfimages`), pypdfium2, pdfplumber |
 | 3. Preparación de la imagen y ubicación de cuadros | pypdfium2, OpenCV, img2table |
-| 4. Lectura visual con OCR | Tesseract, RapidOCR 3.10.1, CuneiForm, EasyOCR |
+| 4. Lectura visual con OCR | Tesseract, RapidOCR 3.10.1, EasyOCR |
 | 5. Lectura visual con modelos de visión | Haiku, PaddleOCR-VL, GLM-OCR |
 
 **Texto interno del PDF.** Se lee con pypdfium2 y sirve **solo para calificar** las lecturas. No participa como lector ni entra a ninguna combinación. No se instala nada adicional para leerlo.
 
-### Paquetes de Ubuntu
-
-```bash
-sudo apt-get update
-sudo apt-get install -y python3-venv python3-pip poppler-utils tesseract-ocr tesseract-ocr-spa cuneiform
-```
-
-Origen: Chat. CuneiForm está en el repositorio `universe` de Ubuntu. Es el paso 4 de 14.3: lo ejecuta Javier.
+**CuneiForm no se instala.** Javier lo eligió, pero en Windows no se encontró una descarga oficial vigente: solo un programa antiguo en un sitio de descargas de terceros. No se instala desde ahí ni se busca un reemplazo.
 
 ### Entorno 1: metadatos, imagen y OCR
 
-```bash
-python3 -m venv ~/pruebas_pdf_convocatoria/entorno_ocr
-source ~/pruebas_pdf_convocatoria/entorno_ocr/bin/activate
-pip install pypdfium2==5.15.2 pdfplumber==0.11.11 opencv-python==5.0.0.93 numpy==2.5.3 img2table==2.0.0 pytesseract==0.3.13 rapidocr==3.10.1 onnxruntime==1.29.0 easyocr==1.7.2
+```powershell
+py -3.12 -m venv C:\pruebas_pdf_convocatoria\entorno_ocr
+C:\pruebas_pdf_convocatoria\entorno_ocr\Scripts\python.exe -m pip install pypdfium2==5.15.2 pdfplumber==0.11.11 opencv-python==5.0.0.93 opencv-contrib-python==5.0.0.93 opencv-python-headless==5.0.0.93 numpy==2.5.3 img2table==2.0.0 pytesseract==0.3.13 rapidocr==3.10.1 onnxruntime==1.29.0 easyocr==1.7.2
 ```
 
-Origen: Chat, con esas versiones y Python 3.13. Ubuntu 24.04 trae Python 3.12, con el que no se han probado. Si alguna versión no tiene paquete para 3.12, se instala la más cercana y se anota cuál quedó.
+Origen: Chat, con esas versiones. Se comprobó en PyPI que todas tienen paquete para Windows de 64 bits con Python 3.12 y que son compatibles entre sí. Las tres variantes de OpenCV van con la misma versión porque comparten carpeta y se sobrescriben.
 
 ### Entorno 2: PaddleOCR-VL
 
-```bash
-python3 -m venv ~/pruebas_pdf_convocatoria/entorno_paddle
-source ~/pruebas_pdf_convocatoria/entorno_paddle/bin/activate
-pip install paddlepaddle
-pip install -U "paddleocr[doc-parser]"
+```powershell
+py -3.12 -m venv C:\pruebas_pdf_convocatoria\entorno_paddle
+C:\pruebas_pdf_convocatoria\entorno_paddle\Scripts\python.exe -m pip install paddlepaddle==3.3.1 "paddleocr[doc-parser]==3.8.0"
 ```
 
-Origen: Oficial. En el chat se instaló `paddleocr` sin el complemento `doc-parser`, que es el que trae este lector. Va en un entorno aparte para que sus dependencias no cambien las del entorno 1.
+Origen: Oficial. Se comprobó en PyPI que tienen paquete para Windows de 64 bits con Python 3.12 y que son compatibles entre sí. Va en un entorno aparte para que sus dependencias no cambien las del entorno 1.
 
-**Riesgo conocido:** la documentación de PaddleOCR 3.3.2 indica que funciona en procesador x64 con PaddlePaddle y que admite Python 3.8 a 3.12. Una página de PaddleX 3.3 dice lo contrario sobre el procesador, y la de PaddleX 3.7 no lo aclara. La comprobación de una página (14.5) lo resuelve.
+**Riesgo conocido:** la documentación de PaddleOCR 3.3.2 indica que funciona en procesador x64 con PaddlePaddle. Una página de PaddleX 3.3 dice lo contrario, y la de PaddleX 3.7 no lo aclara. La comprobación de una página (14.5) lo resuelve.
 
 ### GLM-OCR
 
-```bash
+```powershell
 ollama pull glm-ocr:bf16
 ollama pull glm-ocr:q8_0
 ```
@@ -1264,7 +1280,7 @@ Antes del paquete, cada herramienta procesa **una página** de `2026-C2451.pdf`.
 
 ### Metadatos
 
-```bash
+```powershell
 pdfinfo documento.pdf
 pdffonts documento.pdf
 pdfimages -list documento.pdf
@@ -1297,7 +1313,6 @@ for tabla in Image(src="pagina.png").extract_tables(implicit_rows=False, borderl
 |---|---|---|
 | Tesseract | Idioma `spa`; modos de página 6, 7, 10 y 8, en ese orden, hasta obtener texto | Ampliada 1,5 veces; reducida a 0,75; blanco y negro |
 | RapidOCR 3.10.1 | Modelos incluidos (PP-OCRv6) | Ampliada 1,5 veces; reducida a 0,75 |
-| CuneiForm | Idioma `spa` | Ampliada 1,5 veces; blanco y negro |
 | EasyOCR | `Reader(['es'], gpu=False)` | Reducida a 0,75 y a 0,5 |
 
 **RapidOCR: error que ya ocurrió en el chat.** Si una llamada usa `use_det=False`, el lector queda así para las siguientes y falla. Se indican siempre los tres valores:
@@ -1307,12 +1322,6 @@ from rapidocr import RapidOCR
 lector = RapidOCR(params={"Global.log_level": "error"})
 r = lector(imagen, use_det=True, use_cls=True, use_rec=True)
 if not r.txts: r = lector(imagen, use_det=False, use_cls=False, use_rec=True)
-```
-
-**CuneiForm** se ejecuta como programa y deja el texto en un archivo:
-
-```bash
-cuneiform -l spa -o salida.txt recorte.png
 ```
 
 **EasyOCR y RapidOCR** devuelven fragmentos con posición. Se ordenan por renglón y luego de izquierda a derecha antes de comparar. `lectura.py` ya lo hace para EasyOCR.
@@ -1411,8 +1420,8 @@ Origen: Diseño. **No requieren volver a leer:** se calculan con las lecturas gu
 |---|---|
 | OpenCV o img2table, con cada OCR | Con qué recortes lee mejor cada uno |
 | Resolución de 200, 300 o 400, con cada OCR | Cuánta calidad se gana y cuánto tiempo cuesta |
-| Dos OCR: las 6 parejas | Cuánto se resuelve sin gastar tokens |
-| Un OCR y un modelo de visión local: las 8 parejas | Si dan una segunda fuente a los escaneados |
+| Dos OCR: las 3 parejas | Cuánto se resuelve sin gastar tokens |
+| Un OCR y un modelo de visión local: las 6 parejas | Si dan una segunda fuente a los escaneados |
 | Los dos modelos de visión locales | Si se equivocan igual o distinto |
 | Tres lectores distintos | Cuánto mejora una tercera lectura y cuánto tiempo agrega |
 | Cualquiera de las anteriores más Haiku en los cuadros sin acuerdo | Consumo real de cada camino |
@@ -1438,7 +1447,7 @@ Las variantes que cambian la imagen (resolución o recortes) sí necesitan su pr
 | Un documento detiene un programa | Lo anota y sigue con el siguiente |
 | Hace falta algo que no está en 14.2 | No lo hace. Lo anota en el informe como no realizado y sigue con lo demás |
 
-**Dónde queda todo:** en `~/pruebas_pdf_convocatoria/`, fuera del repositorio.
+**Dónde queda todo:** en `C:\pruebas_pdf_convocatoria\`, fuera del repositorio.
 
 ```
 paquete/       los 20 PDF y lista.csv
@@ -1467,9 +1476,12 @@ Al entregar el informe, la sesión se detiene. No sube programas ni informe al r
 | PaddleOCR-VL: versiones recientes | `https://paddlepaddle.github.io/PaddleX/3.7/en/pipeline_usage/tutorials/ocr_pipelines/PaddleOCR-VL.html` |
 | PaddleOCR-VL: advertencia sobre el procesador | `https://paddlepaddle.github.io/PaddleX/3.3/en/pipeline_usage/tutorials/ocr_pipelines/PaddleOCR-VL.html` |
 | GLM-OCR | `https://github.com/zai-org/GLM-OCR` y `https://ollama.com/library/glm-ocr` |
-| Ollama: instalación y lectura de imágenes | `https://docs.ollama.com/linux` y `https://docs.ollama.com/api/generate` |
+| Ollama: instalación y lectura de imágenes | `https://docs.ollama.com/windows` y `https://docs.ollama.com/api/generate` |
 | img2table | `https://pypi.org/project/img2table` |
-| Claude Code: instalación y WSL 2 | `https://code.claude.com/docs/en/overview` y `https://code.claude.com/docs/en/desktop-wsl` |
+| Claude Code en Windows | `https://code.claude.com/docs/en/setup` |
+| Tesseract en Windows | `https://github.com/UB-Mannheim/tesseract/wiki` |
+| Poppler en Windows | `https://github.com/oschwartz10612/poppler-windows` |
+| PaddlePaddle en Windows | `https://pypi.org/project/paddlepaddle/` |
 | Claude Code: modo automático | `https://code.claude.com/docs/en/permission-modes` |
 | Versiones y errores conocidos de los OCR | Pruebas de este chat |
 
