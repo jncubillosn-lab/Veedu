@@ -1,0 +1,500 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0401",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0400",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Economia de la sede Medellin.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0399",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestria en enfermeria, doctorado en enfermeria, maestría en psicología, doctorado en psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestria en enfermeria",
+              "texto_original": "Maestria en enfermeria"
+            },
+            {
+              "tipo": "otro",
+              "valor": "doctorado en enfermeria",
+              "texto_original": "doctorado en enfermeria"
+            },
+            {
+              "tipo": "otro",
+              "valor": "maestría en psicología",
+              "texto_original": "maestría en psicología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "doctorado en psicología",
+              "texto_original": "doctorado en psicología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0398",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de doctorado en física.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "doctorado en física",
+              "texto_original": "doctorado en física"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0397",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0396",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en el programa de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0395",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Enfermería, Odontología o Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería",
+            "Odontología",
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0394",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0393",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado de Geología Estudiante de Pregrado de Geología con conocimientos en geología e hidrogeología. Se requiere buena comunicación interpersonal, uso de herramientas ofimáticas y capacidad de resolución de problemas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos en geología e hidrogeología",
+              "texto_original": "conocimientos en geología e hidrogeología"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "buena comunicación interpersonal, uso de herramientas ofimáticas y capacidad de resolución de problemas",
+              "texto_original": "buena comunicación interpersonal, uso de herramientas ofimáticas y capacidad de resolución de problemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0392",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado mínimo el 50 % de avance de un pregrado en Medicina o Ingenieria de la Universidad Nacional de Colombia, Tener habilidades de comunicación efectiva y orientada al servicio.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "pregrado en Medicina o Ingenieria de la Universidad Nacional de Colombia",
+              "texto_original": "un pregrado en Medicina o Ingenieria de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 50 % de avance",
+              "texto_original": "Haber cursado mínimo el 50 % de avance"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades de comunicación efectiva y orientada al servicio",
+              "texto_original": "Tener habilidades de comunicación efectiva y orientada al servicio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0391",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular en Ingeniería química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0390",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado de Biología o Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología",
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0389",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0388",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en el Programa de Ingeniería de Sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0387",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado de Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0386",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado de Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0385",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado de Ingeniería Agronómica o Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica",
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0384",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Contaduría Pública con un avance igual o superior al 80% de su programa",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con un avance igual o superior al 80% de su programa",
+              "texto_original": "con un avance igual o superior al 80% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0383",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Doctorado en Estudios Urbanos y Territoriales de la Sede Medellín",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Estudios Urbanos y Territoriales",
+              "texto_original": "Estudiante del programa de Doctorado en Estudios Urbanos y Territoriales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0382",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Vincular un (1) estudiante de pregrado en Ingeniería Industrial, Ingeniería de Sistemas, Diseño Grafico, Diseño Industrial de la Universidad Nacional de Colombia, para apoyar las actividades del Comité Editorial de la Revista Acta Odontológica Colombiana.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Diseño Grafico",
+              "texto_original": "Diseño Grafico"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0381",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Ingeniería Mecánica de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0380",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia en Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0379",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0378",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Vincular un (1) estudiante de pregrado de la de la Facultad de Odontología de la Universidad Nacional de Colombia, para apoyar las actividades del Comité Editorial de la Revista Acta Odontológica Colombiana.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Odontología",
+              "texto_original": "la Facultad de Odontología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0377",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Economía, administración o contaduría pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía",
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "administración",
+              "texto_original": "administración"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
