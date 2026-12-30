@@ -1,0 +1,502 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0826",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Biología, con más del 80 % de asignaturas cursadas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con más del 80 % de asignaturas cursadas",
+              "texto_original": "con más del 80 % de asignaturas cursadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0825",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Biología, con más del 80 % de asignaturas cursadas, conocimiento en herramientas TICS.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con más del 80 % de asignaturas cursadas",
+              "texto_original": "con más del 80 % de asignaturas cursadas"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimiento en herramientas TICS",
+              "texto_original": "conocimiento en herramientas TICS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0824",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de cualquier carrera, con avance superior al 50%, beneficiarios de los Programas Ser Pilo Paga o Generación E.",
+          "abierto_a_todos": "Estudiantes de pregrado de cualquier carrera",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con avance superior al 50%",
+              "texto_original": "con avance superior al 50%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "beneficiarios de los Programas Ser Pilo Paga o Generación E",
+              "texto_original": "beneficiarios de los Programas Ser Pilo Paga o Generación E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0823",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la facultad de artes o de la facultad de ciencias humanas, con mínimo dos semestres cursados o más, de su respectivo posgrado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes",
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "estudiante de posgrado",
+              "texto_original": "Estudiante de posgrado"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con mínimo dos semestres cursados o más, de su respectivo posgrado",
+              "texto_original": "con mínimo dos semestres cursados o más, de su respectivo posgrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0822",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de posgrado de la Universidad Nacional de Colombia – Sede Bogotá",
+          "abierto_a_todos": "Ser estudiante activo de posgrado de la Universidad Nacional de Colombia",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0821",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": "Ser estudiante activo de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0820",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de cualquier carrera",
+          "abierto_a_todos": "Estudiante activo de pregrado de cualquier carrera",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0819",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa curricular pregrado de la UNAL sede Bogotá.",
+          "abierto_a_todos": "Estudiantes de cualquier programa curricular pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0818",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de cualquier programa de pregrado de la Universidad Nacional de Colombia (sede Bogotá).",
+          "abierto_a_todos": "Estudiante de cualquier programa de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0817",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0816",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de programas de posgrado: (i) Especialización en Justicia, Víctimas y Construcción de Paz. (ii) Especialización en Acción sin Daño y Construcción de Paz. (iii) Especialización en Análisis de Políticas Públicas. (iv) Maestría en Políticas Públicas. (v) Maestría en Antropología. (vi) Maestría en Trabajo Social con Énfasis en Familia y Redes Sociales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Especialización en Justicia, Víctimas y Construcción de Paz",
+              "texto_original": "Especialización en Justicia, Víctimas y Construcción de Paz"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Especialización en Acción sin Daño y Construcción de Paz",
+              "texto_original": "Especialización en Acción sin Daño y Construcción de Paz"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Especialización en Análisis de Políticas Públicas",
+              "texto_original": "Especialización en Análisis de Políticas Públicas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Políticas Públicas",
+              "texto_original": "Maestría en Políticas Públicas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Antropología",
+              "texto_original": "Maestría en Antropología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Trabajo Social con Énfasis en Familia y Redes Sociales",
+              "texto_original": "Maestría en Trabajo Social con Énfasis en Familia y Redes Sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0815",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado mínimo el 60% de la carrera, preferiblemente de Arquitectura.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 60% de la carrera",
+              "texto_original": "Haber cursado mínimo el 60% de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente de Arquitectura",
+              "texto_original": "preferiblemente de Arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0814",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier carrera de pregrado de la U. Nacional de Colombia.",
+          "abierto_a_todos": "Estudiantes de cualquier carrera de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0813",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de cualquier carrera, con avance superior al 5%, beneficiarios de los Programas Ser Pilo Paga o Generación E.",
+          "abierto_a_todos": "Estudiantes de pregrado de cualquier carrera",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con avance superior al 5%",
+              "texto_original": "con avance superior al 5%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "beneficiarios de los Programas Ser Pilo Paga o Generación E",
+              "texto_original": "beneficiarios de los Programas Ser Pilo Paga o Generación E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0812",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0811",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0810",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0809",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0808",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0807",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0806",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "facultad de Ingeniería",
+              "texto_original": "facultad de Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0805",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0804",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Haber cursado y aprobado la asignatura lengua Coreana I o II con una calificación de 4.0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "asignatura lengua Coreana I o II",
+              "texto_original": "la asignatura lengua Coreana I o II"
+            },
+            {
+              "tipo": "otro",
+              "valor": "calificación de 4.0",
+              "texto_original": "calificación de 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0803",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en ingeniería mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en ingeniería mecánica",
+              "texto_original": "maestría en ingeniería mecánica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0802",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
