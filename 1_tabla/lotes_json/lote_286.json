@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0523",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Civil y agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Civil y agrícola",
+              "texto_original": "Estudiante de Ingeniería Civil y agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0522",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ciencias de la Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ciencias de la Computación",
+              "texto_original": "Estudiante de pregrado en Ciencias de la Computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0521",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 1 Estudiante para el Grupo de Estudio Autónomo en Introducción a la Ciencia Política, Métodos Cuantitativos y Cualitativos y Diseño de Investigación Estudiante de pregrado de Ciencia Política que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Ciencia Política. Perfil 2 Estudiante para el Grupo de Estudio Autónomo en Agrupamiento Privado Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho. Perfil 3 Estudiante para el Grupo de Estudio Autónomo en Agrupamiento Penal / Publico Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho. Perfil 4 Estudiante para el Grupo de Estudio Autónomo en Agrupamiento Fundamentación Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho. Perfil 5 Estudiante para el Grupo de Estudio Autónomo en Preparatorios y Pasantías Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Perfil 1 Estudiante para el Grupo de Estudio Autónomo en Introducción a la Ciencia Política, Métodos Cuantitativos y Cualitativos y Diseño de Investigación Estudiante de pregrado de Ciencia Política que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Ciencia Política. Perfil 2 Estudiante para el Grupo de Estudio Autónomo en Agrupamiento Privado Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho. Perfil 3 Estudiante para el Grupo de Estudio Autónomo en Agrupamiento Penal / Publico Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho. Perfil 4 Estudiante para el Grupo de Estudio Autónomo en Agrupamiento Fundamentación Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho. Perfil 5 Estudiante para el Grupo de Estudio Autónomo en Preparatorios y Pasantías Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho.",
+              "texto_original": "Perfil 1 Estudiante para el Grupo de Estudio Autónomo en Introducción a la Ciencia Política, Métodos Cuantitativos y Cualitativos y Diseño de Investigación Estudiante de pregrado de Ciencia Política que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Ciencia Política. Perfil 2 Estudiante para el Grupo de Estudio Autónomo en Agrupamiento Privado Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho. Perfil 3 Estudiante para el Grupo de Estudio Autónomo en Agrupamiento Penal / Publico Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho. Perfil 4 Estudiante para el Grupo de Estudio Autónomo en Agrupamiento Fundamentación Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho. Perfil 5 Estudiante para el Grupo de Estudio Autónomo en Preparatorios y Pasantías Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0520",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 1 Estudiante de pregrado de los programas de Economía, Estadística o Ciencia Política de la Universidad Nacional de Colombia que haya cursado y aprobado como mínimo el 80% del plan de estudios del respectivo programa curricular. Perfil 2 Estudiante de pregrado de los programas de Economía, Estadística o Ciencia Política de la Universidad Nacional de Colombia que haya cursado y aprobado como mínimo el 80% del plan de estudios del respectivo programa curricular.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Perfil 1 Estudiante de pregrado de los programas de Economía, Estadística o Ciencia Política de la Universidad Nacional de Colombia que haya cursado y aprobado como mínimo el 80% del plan de estudios del respectivo programa curricular. Perfil 2 Estudiante de pregrado de los programas de Economía, Estadística o Ciencia Política de la Universidad Nacional de Colombia que haya cursado y aprobado como mínimo el 80% del plan de estudios del respectivo programa curricular.",
+              "texto_original": "Perfil 1 Estudiante de pregrado de los programas de Economía, Estadística o Ciencia Política de la Universidad Nacional de Colombia que haya cursado y aprobado como mínimo el 80% del plan de estudios del respectivo programa curricular. Perfil 2 Estudiante de pregrado de los programas de Economía, Estadística o Ciencia Política de la Universidad Nacional de Colombia que haya cursado y aprobado como mínimo el 80% del plan de estudios del respectivo programa curricular."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0519",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Geografía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Pregrado en Geografía",
+              "texto_original": "Pregrado en Geografía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0518",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería industrial, con avance en la carrera mínimo 90%, con experiencia en proyectos del sector textil y economía popular",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ingeniería industrial, con avance en la carrera mínimo 90%, con experiencia en proyectos del sector textil y economía popular",
+              "texto_original": "Estudiante de pregrado en ingeniería industrial, con avance en la carrera mínimo 90%, con experiencia en proyectos del sector textil y economía popular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0517",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Mecánica",
+              "texto_original": "Estudiante de pregrado de Ingeniería Mecánica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0516",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Mecatrónica de la Universidad Nacional de Colombia, con experiencia en manufactura aditiva de materiales cerámicos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Mecatrónica de la Universidad Nacional de Colombia, con experiencia en manufactura aditiva de materiales cerámicos.",
+              "texto_original": "Estudiante de pregrado de Ingeniería Mecatrónica de la Universidad Nacional de Colombia, con experiencia en manufactura aditiva de materiales cerámicos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0515",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Civil",
+              "texto_original": "Estudiante de pregrado de Ingeniería Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0514",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Civil",
+              "texto_original": "Estudiante de pregrado de Ingeniería Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0513",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Civil",
+              "texto_original": "Estudiante de pregrado de Ingeniería Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0512",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Civil",
+              "texto_original": "Estudiante de pregrado de Ingeniería Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0511",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Civil",
+              "texto_original": "Estudiante de pregrado de Ingeniería Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0510",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Civil",
+              "texto_original": "Estudiante de pregrado de Ingeniería Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0509",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Trabajo Social de novena matrícula en adelante.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Trabajo Social de novena matrícula en adelante.",
+              "texto_original": "Estudiante de Trabajo Social de novena matrícula en adelante."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0508",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría de Recursos Hidráulicos de la UNAL, Profesional en Ingeniero/a civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de maestría de Recursos Hidráulicos de la UNAL, Profesional en Ingeniero/a civil",
+              "texto_original": "Estudiante de maestría de Recursos Hidráulicos de la UNAL, Profesional en Ingeniero/a civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0507",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado del programa de Ingeniería Agrícola de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 85% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado del programa de Ingeniería Agrícola de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 85% de su programa académico.",
+              "texto_original": "Estudiante de Pregrado del programa de Ingeniería Agrícola de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 85% de su programa académico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0506",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber completado más del 50 % del programa de Filología e Idiomas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber completado más del 50 % del programa de Filología e Idiomas",
+              "texto_original": "Haber completado más del 50 % del programa de Filología e Idiomas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0505",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber completado mínimo el 50 % del programa de pregrado de Ingeniería de Sistema y Computación, Facultad de Ingeniería, Universidad Nacional de Colombia, Sede Bogotá́",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber completado mínimo el 50 % del programa de pregrado de Ingeniería de Sistema y Computación, Facultad de Ingeniería, Universidad Nacional de Colombia, Sede Bogotá́",
+              "texto_original": "Haber completado mínimo el 50 % del programa de pregrado de Ingeniería de Sistema y Computación, Facultad de Ingeniería, Universidad Nacional de Colombia, Sede Bogotá́"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0504",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener conocimientos en la asignatura DESARROLLO ECONOMICO – 2016001 – Grupo 1",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener conocimientos en la asignatura DESARROLLO ECONOMICO – 2016001 – Grupo 1",
+              "texto_original": "Tener conocimientos en la asignatura DESARROLLO ECONOMICO – 2016001 – Grupo 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0503",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Agronómica",
+              "texto_original": "Estudiante de Ingeniería Agronómica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0502",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de doctorado en física.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de doctorado en física.",
+              "texto_original": "Estudiante de doctorado en física."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0501",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Sociología, con un P.A.P.A igual o superior a 3.5",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Sociología, con un P.A.P.A igual o superior a 3.5",
+              "texto_original": "Estudiante de la carrera de Sociología, con un P.A.P.A igual o superior a 3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0500",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia UNAL",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia UNAL",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia UNAL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0499",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Coordinación Curricular de Pregrado Enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Coordinación Curricular de Pregrado Enfermería",
+              "texto_original": "Coordinación Curricular de Pregrado Enfermería"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
