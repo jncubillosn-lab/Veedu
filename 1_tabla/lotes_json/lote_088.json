@@ -1,0 +1,496 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0275",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0274",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Derecho o doble titulación con Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "doble titulación con Derecho",
+              "texto_original": "doble titulación con Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0273",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0272",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0271",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias Agrarias"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0270",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de Diseño gráfico, Diseño Industrial o Artes Visuales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial",
+            "Artes Visuales"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0269",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "INGENIERO QUÍMICO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "INGENIERO QUÍMICO",
+              "texto_original": "INGENIERO QUÍMICO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0268",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Industrial de pregrado de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0267",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0266",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de alguno de los programas curriculares de la Facultad de Ciencias Económicas con un P.A.P.A. igual o superior a 3.5 y que tenga un avance mínimo del 40% en el plan de estudios",
+          "abierto_a_todos": "Estudiante de alguno de los programas curriculares de la Facultad de Ciencias Económicas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. igual o superior a 3.5",
+              "texto_original": "con un P.A.P.A. igual o superior a 3.5"
+            },
+            {
+              "tipo": "avance",
+              "valor": "avance mínimo del 40%",
+              "texto_original": "que tenga un avance mínimo del 40% en el plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0265",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Administración de Empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0264",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0263",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la maestría en ciencias farmacología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en ciencias farmacología",
+              "texto_original": "maestría en ciencias farmacología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0262",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Físico Estudiante de Doctorado en Ciencias Física",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Ciencias Física"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Físico",
+              "texto_original": "Físico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0261",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Lingüística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0260",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en automatización industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Automatización Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0259",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0258",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado en Psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0257",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0256",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes, Cine y Televisión o de carreras afines a los conocimientos solicitados con mínimo un 60% de avance en la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "carreras afines a los conocimientos solicitados",
+              "texto_original": "carreras afines a los conocimientos solicitados"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo un 60%",
+              "texto_original": "con mínimo un 60% de avance en la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0255",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Gráfico o de carreras afines a los conocimientos solicitados con mínimo un 50% de avance en la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "carreras afines a los conocimientos solicitados",
+              "texto_original": "carreras afines a los conocimientos solicitados"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo un 50%",
+              "texto_original": "con mínimo un 50% de avance en la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0254",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de pregrado en Filosofía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filosofía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0253",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia en alguno de los programas de Español y lenguas clásicas, Lingüística, Filología e idiomas o Literatura.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística",
+            "Literatura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Español y lenguas clásicas",
+              "texto_original": "Español y lenguas clásicas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Filología e idiomas",
+              "texto_original": "Filología e idiomas"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "Seis (6) estudiantes de 20 horas / Semana, y un (1) estudiante de 10 horas / Semana",
+              "texto_original": "Seis (6) estudiantes de 20 horas / Semana, y un (1) estudiante de 10 horas / Semana"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0252",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de Medicina",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0251",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de los siguientes programas de pregrado: Matemáticas, Ciencias de la Computación o Estadística, con al menos el 50% de créditos aprobados en el programa.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas",
+            "Ciencias de la Computación",
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "al menos el 50% de créditos aprobados",
+              "texto_original": "con al menos el 50% de créditos aprobados en el programa"
+            },
+            {
+              "tipo": "otro",
+              "valor": "En caso de doble titulación el aspirante debe certificar el cumplimiento de al menos el 50% en alguno de los programas mencionados",
+              "texto_original": "En caso de doble titulación el aspirante debe certificar el cumplimiento de al menos el 50% en alguno de los programas mencionados."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
