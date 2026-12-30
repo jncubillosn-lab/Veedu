@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0898",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño Gráfico de 7mo semestre que haya cursado y aprobado 78% de avance de la carrera y aprobado las asignaturas Foto 2, Imagen Dinámica, Énfasis en Animación 1 y toda la línea de ilustración y talleres.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Diseño Gráfico de 7mo semestre que haya cursado y aprobado 78% de avance de la carrera y aprobado las asignaturas Foto 2, Imagen Dinámica, Énfasis en Animación 1 y toda la línea de ilustración y talleres.",
+              "texto_original": "Estudiante de Diseño Gráfico de 7mo semestre que haya cursado y aprobado 78% de avance de la carrera y aprobado las asignaturas Foto 2, Imagen Dinámica, Énfasis en Animación 1 y toda la línea de ilustración y talleres."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0897",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de especialización o maestría en estudios de género o afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de especialización o maestría en estudios de género o afines",
+              "texto_original": "Estudiante de especialización o maestría en estudios de género o afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0896",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero civil",
+              "texto_original": "Ingeniero civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0895",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Medicina veterinaria.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Medicina veterinaria.",
+              "texto_original": "Estudiante de Medicina veterinaria."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0894",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de posgrado en Derecho de la Facultad de Derecho, Ciencias Políticas y Sociales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de posgrado en Derecho de la Facultad de Derecho, Ciencias Políticas y Sociales.",
+              "texto_original": "Estudiante activo de posgrado en Derecho de la Facultad de Derecho, Ciencias Políticas y Sociales."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0893",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en Derecho de la Facultad de Derecho, Ciencias Políticas y Sociales. Avance mínimo de la carrera del 60%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado en Derecho de la Facultad de Derecho, Ciencias Políticas y Sociales. Avance mínimo de la carrera del 60%.",
+              "texto_original": "Estudiante activo de pregrado en Derecho de la Facultad de Derecho, Ciencias Políticas y Sociales. Avance mínimo de la carrera del 60%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0892",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Agrícola con interés en continuar con el posgrado en el programa de maestría en Biosistemas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería Agrícola con interés en continuar con el posgrado en el programa de maestría en Biosistemas.",
+              "texto_original": "Estudiante de pregrado en Ingeniería Agrícola con interés en continuar con el posgrado en el programa de maestría en Biosistemas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0891",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Química, con un avance de carrera entre el 25% y el 80% con conocimientos en la gestión de residuos peligrosos (químicos, posconsumo y radiactivos), manejo ambientalmente seguro de sustancias químicas y cultura ambiental.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Química, con un avance de carrera entre el 25% y el 80% con conocimientos en la gestión de residuos peligrosos (químicos, posconsumo y radiactivos), manejo ambientalmente seguro de sustancias químicas y cultura ambiental.",
+              "texto_original": "Estudiante de Pregrado en Química, con un avance de carrera entre el 25% y el 80% con conocimientos en la gestión de residuos peligrosos (químicos, posconsumo y radiactivos), manejo ambientalmente seguro de sustancias químicas y cultura ambiental."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0890",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería de Sistemas e Industrial y Civil y Agrícola de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 60% de su programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería de Sistemas e Industrial y Civil y Agrícola de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 60% de su programa académico.",
+              "texto_original": "Estudiante de pregrado de Ingeniería de Sistemas e Industrial y Civil y Agrícola de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 60% de su programa académico."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0889",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ciencias Políticas, Derecho, Historia, Antropología o Sociología, preferiblemente admitido por el programa Peama Orinoquía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ciencias Políticas, Derecho, Historia, Antropología o Sociología, preferiblemente admitido por el programa Peama Orinoquía.",
+              "texto_original": "Estudiante de Ciencias Políticas, Derecho, Historia, Antropología o Sociología, preferiblemente admitido por el programa Peama Orinoquía."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0888",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial, civil o agrícola con un avance de carrera igual o mayor al 70% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas o Industrial, civil o agrícola con un avance de carrera igual o mayor al 70% de su programa académico",
+              "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial, civil o agrícola con un avance de carrera igual o mayor al 70% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0887",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado del programa de Ingeniería de Sistemas o Industrial, Eléctrica o electrónica de la sede Bogotá de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado del programa de Ingeniería de Sistemas o Industrial, Eléctrica o electrónica de la sede Bogotá de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de Pregrado del programa de Ingeniería de Sistemas o Industrial, Eléctrica o electrónica de la sede Bogotá de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0886",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Geología, Geografía o Ingeniería Civil, con conocimientos en geología e hidrogeología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de Geología, Geografía o Ingeniería Civil, con conocimientos en geología e hidrogeología.",
+              "texto_original": "Estudiante de Pregrado de Geología, Geografía o Ingeniería Civil, con conocimientos en geología e hidrogeología."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0885",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Industrial",
+              "texto_original": "Estudiante de pregrado de Ingeniería Industrial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0884",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial, Eléctrica o Electrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas o Industrial, Eléctrica o Electrónica.",
+              "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial, Eléctrica o Electrónica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0883",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Título de abogada/o y estudiante de posgrado (especialización, maestría o doctorado) de la Facultad de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Título de abogada/o y estudiante de posgrado (especialización, maestría o doctorado) de la Facultad de Derecho",
+              "texto_original": "Título de abogada/o y estudiante de posgrado (especialización, maestría o doctorado) de la Facultad de Derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0882",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del programa de Maestría en Psicología de la línea de profundización en psicología clínica de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular del programa de Maestría en Psicología de la línea de profundización en psicología clínica de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante regular del programa de Maestría en Psicología de la línea de profundización en psicología clínica de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0881",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del programa de Maestría en Psicología de la línea de profundización en psicología clínica de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular del programa de Maestría en Psicología de la línea de profundización en psicología clínica de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante regular del programa de Maestría en Psicología de la línea de profundización en psicología clínica de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0880",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del programa de Maestría en Psicología de la línea de profundización en psicología clínica de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante regular del programa de Maestría en Psicología de la línea de profundización en psicología clínica de la Universidad Nacional de Colombia",
+              "texto_original": "Ser estudiante regular del programa de Maestría en Psicología de la línea de profundización en psicología clínica de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0879",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Cine y TV",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Cine y TV",
+              "texto_original": "Estudiante de Cine y TV"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0878",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Agronómica",
+              "texto_original": "Estudiante de Ingeniería Agronómica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0877",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener habilidades de comunicación efectiva y orientada al servicio. Capacidad para desarrollar trabajo en equipo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener habilidades de comunicación efectiva y orientada al servicio. Capacidad para desarrollar trabajo en equipo.",
+              "texto_original": "Tener habilidades de comunicación efectiva y orientada al servicio. Capacidad para desarrollar trabajo en equipo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0876",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado Ingeniería de Sistemas y computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado Ingeniería de Sistemas y computación",
+              "texto_original": "Estudiante de pregrado Ingeniería de Sistemas y computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0875",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Farmacia",
+              "texto_original": "Estudiante de pregrado en Farmacia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0874",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia Tener un Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 4.0. Ser estudiante regular del programa de Maestría en Psicología de la línea de profundización en psicología clínica de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de la Universidad Nacional de Colombia Tener un Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 4.0. Ser estudiante regular del programa de Maestría en Psicología de la línea de profundización en psicología clínica de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de posgrado de la Universidad Nacional de Colombia Tener un Promedio Aritmético Ponderado Acumulado - P.A.P.A. igual o superior a 4.0. Ser estudiante regular del programa de Maestría en Psicología de la línea de profundización en psicología clínica de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
