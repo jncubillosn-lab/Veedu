@@ -1,0 +1,497 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0075",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante con disponibilidad para viajar a Barranca de Lebrija",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con disponibilidad para viajar a Barranca de Lebrija",
+              "texto_original": "con disponibilidad para viajar a Barranca de Lebrija"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0074",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Ciencias Económicas con al menos dos semestres cursados.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias Económicas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con al menos dos semestres cursados",
+              "texto_original": "con al menos dos semestres cursados"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0073",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con P.A.P.A mayor o igual a 3.0",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A mayor o igual a 3.0",
+              "texto_original": "con P.A.P.A mayor o igual a 3.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0072",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes de Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0071",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa de Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0070",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Ciencias Económicas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0069",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Arquitectura o Diseño industrial o Cine y televisión 0 Diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura",
+            "Diseño Industrial",
+            "Cine y Televisión",
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0068",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0067",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Administración de Empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0066",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Estudios Sociales de la Ciencia y/o de la Maestría en Medio Ambiente y Desarrollo, de segundo semestre en adelante.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Estudios Sociales de la Ciencia",
+              "texto_original": "Maestría en Estudios Sociales de la Ciencia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de segundo semestre en adelante",
+              "texto_original": "de segundo semestre en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0065",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "A. Estudiantes de posgrado en Artes, Ciencias Agrarias, Ciencias Económicas, Ciencias Humanas o Ingeniería que hayan culminado su pregrado en la Universidad Nacional.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrado en Artes, Ciencias Agrarias, Ciencias Económicas, Ciencias Humanas o Ingeniería",
+              "texto_original": "en Artes, Ciencias Agrarias, Ciencias Económicas, Ciencias Humanas o Ingeniería"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que hayan culminado su pregrado en la Universidad Nacional",
+              "texto_original": "que hayan culminado su pregrado en la Universidad Nacional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0064",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ciencias de la Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0063",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Medicina Veterinaria y de Zootecnia de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de la Facultad de Medicina Veterinaria y de Zootecnia",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina Veterinaria y de Zootecnia"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0062",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0061",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0060",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Medicina Veterinaria y de Zootecnia, con al menos primer semestre cursado y aprobado.",
+          "abierto_a_todos": "Estudiante de pregrado de la Facultad de Medicina Veterinaria y de Zootecnia",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina Veterinaria y de Zootecnia"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "con al menos primer semestre cursado y aprobado",
+              "texto_original": "con al menos primer semestre cursado y aprobado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0059",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales o de otras Facultades de la Universidad Nacional de Colombia que haya cursado y aprobado el Programa Curricular Ciencia Política en la Universidad Nacional.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "o de otras Facultades de la Universidad Nacional de Colombia",
+              "texto_original": "o de otras Facultades de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado y aprobado el Programa Curricular Ciencia Política",
+              "texto_original": "que haya cursado y aprobado el Programa Curricular Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0058",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en estadística o ciencias de la computación (título obtenido máximo 4 años atrás)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística",
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "título obtenido máximo 4 años atrás",
+              "texto_original": "título obtenido máximo 4 años atrás"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0057",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas.",
+          "abierto_a_todos": "Estudiante activo/a de pregrado de la Facultad de Ciencias Humanas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0056",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la maestría de Ingeniería Ambiental de la Facultad de Ingeniería. Porcentaje de avance de la carrera superior al 20%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría de Ingeniería Ambiental",
+              "texto_original": "maestría de Ingeniería Ambiental"
+            },
+            {
+              "tipo": "avance",
+              "valor": "superior al 20%",
+              "texto_original": "Porcentaje de avance de la carrera superior al 20%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0055",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante activo de los posgrados en estudios de género",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrados en estudios de género",
+              "texto_original": "posgrados en estudios de género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0054",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0053",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Haber cursado mínimo el 40% de avance de un pregrado en la Universidad Nacional de Colombia - Tener habilidades de comunicación efectiva y orientada al servicio.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 40% de avance de un pregrado",
+              "texto_original": "Haber cursado mínimo el 40% de avance de un pregrado"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades de comunicación efectiva y orientada al servicio",
+              "texto_original": "Tener habilidades de comunicación efectiva y orientada al servicio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0052",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado de Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado de Ingeniería Química",
+              "texto_original": "Doctorado de Ingeniería Química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0051",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Educación Artística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Educación Artística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
