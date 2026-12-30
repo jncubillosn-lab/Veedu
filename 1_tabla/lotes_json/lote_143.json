@@ -1,0 +1,571 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1403",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": "Estudiante",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1402",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría de la sede Bogotá de las Facultades de Ciencias Humanas, Ciencias Económicas, Derecho, Ciencias políticas y sociales, Enfermería, o estudiante de Maestría en Salud Pública.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Ciencias Económicas",
+            "Facultad de Derecho, Ciencias Políticas y Sociales",
+            "Facultad de Enfermería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Salud Pública",
+              "texto_original": "estudiante de Maestría en Salud Pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1401",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ciencias Humanas o Artes con aprobación del 70% del pregrado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Humanas o Artes",
+              "texto_original": "Ciencias Humanas o Artes"
+            },
+            {
+              "tipo": "avance",
+              "valor": "aprobación del 70% del pregrado",
+              "texto_original": "con aprobación del 70% del pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1400",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) del posgrado en Maestría en Ingenieria – Ingenieria de sistemas y computación de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingenieria – Ingenieria de sistemas y computación",
+              "texto_original": "Maestría en Ingenieria – Ingenieria de sistemas y computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1399",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil INGLÉS (2 estudiantes): - Ser estudiante activo de pregrado en Filología e Idiomas - Inglés o de un programa de posgrado afín, con dominio del idioma inglés en un nivel mínimo de C1, acreditado mediante certificado o reporte de horas de aprendizaje. La Coordinación Académica verificará y avalará los soportes presentados. - Se valorará positivamente a quienes hayan realizado movilidad académica en países de habla inglesa o cuenten con experiencia en actividades afines dentro de la universidad. Contar con disponibilidad de tiempo para un total de veinte (20) horas semanales, incluyendo sábados, según las necesidades específicas del Programa. - Demostrar cualidades como autonomía, liderazgo, responsabilidad y buenas relaciones interpersonales. - Poseer habilidades en el uso de herramientas ofimáticas (Excel, Word, PowerPoint) y plataformas en la nube (Google Drive, Formularios de Google, Canva, Genially, entre otras), así como en la gestión de contenidos académicos, el manejo de grupos y la comunicación efectiva en entornos académicos. - Disponibilidad en las siguientes franjas horarias (hasta completar un máximo de 20 horas) entre septiembre y noviembre de 2025: - Lunes a sábado 7:00 a 9:00 a. m. - Martes a viernes 11:00 a 1:00 p. m. - Lunes a jueves 2:00 a 4:00 p. m. - Lunes a jueves 4:00 a 6:00 p. m. - Lunes a jueves 6:00 a 8:00 p. m. y sábados de 7:00 a 11:00 a. m.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filología e Idiomas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Perfil INGLÉS (2 estudiantes)",
+              "texto_original": "Perfil INGLÉS (2 estudiantes)"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "dominio del idioma inglés en un nivel mínimo de C1",
+              "texto_original": "con dominio del idioma inglés en un nivel mínimo de C1"
+            },
+            {
+              "tipo": "otro",
+              "valor": "veinte (20) horas semanales",
+              "texto_original": "Contar con disponibilidad de tiempo para un total de veinte (20) horas semanales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1398",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia del programa de ingeniería sistemas y computación sede Bogotá con un avance superior al 75% de su carrera",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ingeniería sistemas y computación",
+              "texto_original": "del programa de ingeniería sistemas y computación"
+            },
+            {
+              "tipo": "avance",
+              "valor": "superior al 75% de su carrera",
+              "texto_original": "con un avance superior al 75% de su carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1397",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1396",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero electrónico de formación, magister en ingeniería electrónica y estudiante activo del Doctorado en Ingeniería Mecánica y Mecatrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero electrónico de formación",
+              "texto_original": "Ingeniero electrónico de formación"
+            },
+            {
+              "tipo": "otro",
+              "valor": "magister en ingeniería electrónica",
+              "texto_original": "magister en ingeniería electrónica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Ingeniería Mecánica y Mecatrónica",
+              "texto_original": "estudiante activo del Doctorado en Ingeniería Mecánica y Mecatrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1395",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) del posgrado en Maestría en estudios sociales de la ciencia de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en estudios sociales de la ciencia",
+              "texto_original": "Maestría en estudios sociales de la ciencia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1394",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en ingeniería industrial con tarjeta profesional vigente Estudiante de Maestría en Ingeniería industrial con el 50 % aprobado de carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "tarjeta profesional vigente",
+              "texto_original": "con tarjeta profesional vigente"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería industrial",
+              "texto_original": "Estudiante de Maestría en Ingeniería industrial"
+            },
+            {
+              "tipo": "avance",
+              "valor": "el 50 % aprobado de carrera",
+              "texto_original": "con el 50 % aprobado de carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1393",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Eléctrica o Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1392",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de sistemas",
+              "texto_original": "Estudiante de pregrado en Ingeniería de sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1391",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1390",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1389",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Ingeniería Ambiental, Maestría en Meteorología, Maestría en Ingeniería Química, Doctorado en Estudios Ambientales, Doctorado en Ingeniería Química.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería Ambiental",
+              "texto_original": "Maestría en Ingeniería Ambiental"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Meteorología",
+              "texto_original": "Maestría en Meteorología"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería Química",
+              "texto_original": "Maestría en Ingeniería Química"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Estudios Ambientales",
+              "texto_original": "Doctorado en Estudios Ambientales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Ingeniería Química",
+              "texto_original": "Doctorado en Ingeniería Química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1388",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Química.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1387",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante de pregrado de Ciencia Política que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Ciencia Política. - Para los estudiantes de doble titulación, ser egresado(a) del programa de pregrado en Ciencias Políticas de la Facultad a partir del primer período de 2019. - Haber cursado y aprobado las asignaturas: Métodos Cuantitativos, Cualitativos, Diseño de Investigación y teorías del poder del plan de estudios del Programa Curricular de Ciencia Política, con una nota mínima de 3.8 en cada una. - Manejo de herramientas informáticas. - Competencias en la elaboración y comprensión de textos académicos. - Interés en apoyar el proceso de mejoramiento de otros(as) estudiantes en el campo académico. - Puntualidad en el cumplimiento de los compromisos adquiridos con el Programa. - Disposición para trabajar en equipo. - Contar con disponibilidad de tiempo todos los viernes de 2 a 4 pm (este requisito es indispensable y se verificará de acuerdo con el horario de clases. No se aceptarán solapes entre esta franja de tiempo y otras actividades). - Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 70% del plan de estudios, o de otras Facultades en la modalidad de doble titulación cuyo primer programa curricular haya sido Derecho. - Para los estudiantes de doble titulación, ser egresado(a) del programa de pregrado en Derecho de la Facultad a partir del primer período de 2019.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política",
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como mínimo el 70% del plan de estudios",
+              "texto_original": "que haya cursado y aprobado como mínimo el 70% del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Métodos Cuantitativos, Cualitativos, Diseño de Investigación y teorías del poder",
+              "texto_original": "Haber cursado y aprobado las asignaturas: Métodos Cuantitativos, Cualitativos, Diseño de Investigación y teorías del poder"
+            },
+            {
+              "tipo": "otro",
+              "valor": "nota mínima de 3.8 en cada una",
+              "texto_original": "con una nota mínima de 3.8 en cada una"
+            },
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de tiempo todos los viernes de 2 a 4 pm",
+              "texto_original": "Contar con disponibilidad de tiempo todos los viernes de 2 a 4 pm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1386",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser miembro del semillero de Nuevas Tecnologías de Separación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "semillero de Nuevas Tecnologías de Separación",
+              "texto_original": "miembro del semillero de Nuevas Tecnologías de Separación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1385",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales o de otras Facultades de la Universidad Nacional de Colombia que haya cursado y aprobado un Programa Curricular de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa Curricular de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales",
+              "texto_original": "un Programa Curricular de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1384",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales que haya cursado y aprobado como mínimo el 70% del plan de estudios del respectivo programa curricular, o de otras Facultades en la modalidad de doble titulación cuyo primer Programa haya sido de la Facultad de Derecho, Ciencias Políticas y Sociales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como mínimo el 70% del plan de estudios del respectivo programa curricular",
+              "texto_original": "que haya cursado y aprobado como mínimo el 70% del plan de estudios del respectivo programa curricular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1383",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Ambiental con estudios de posgrado en modalidad de maestría o especialización en Sistemas de información geográfica, Percepción remota o afines.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Ambiental"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrado en modalidad de maestría o especialización en Sistemas de información geográfica, Percepción remota o afines",
+              "texto_original": "con estudios de posgrado en modalidad de maestría o especialización en Sistemas de información geográfica, Percepción remota o afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1382",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Lingüística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1381",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Trabajo Social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1380",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Ingeniería Mecánica o Ingeniería Mecatrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1379",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en áreas relacionadas con la Estadística, Matemáticas o la Psicometría",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "áreas relacionadas con la Estadística, Matemáticas o la Psicometría",
+              "texto_original": "en áreas relacionadas con la Estadística, Matemáticas o la Psicometría"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
