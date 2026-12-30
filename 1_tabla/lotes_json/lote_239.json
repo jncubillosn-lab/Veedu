@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1703",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de administraciòn de empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de administraciòn de empresas",
+              "texto_original": "Estudiante del programa de administraciòn de empresas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1702",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante con al menos el 50% de avance en derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante con al menos el 50% de avance en derecho",
+              "texto_original": "Estudiante con al menos el 50% de avance en derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1701",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión, que haya cursado la asignatura Dirección de Arte y Dirección de Actores I Que haya participado en actividades relacionadas sobre la elaboración de inventario y atención de la Bodega de Arte",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular de Cine y Televisión, que haya cursado la asignatura Dirección de Arte y Dirección de Actores I Que haya participado en actividades relacionadas sobre la elaboración de inventario y atención de la Bodega de Arte",
+              "texto_original": "Estudiante del programa curricular de Cine y Televisión, que haya cursado la asignatura Dirección de Arte y Dirección de Actores I Que haya participado en actividades relacionadas sobre la elaboración de inventario y atención de la Bodega de Arte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1700",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1699",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales. Programas: Derecho ó Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales. Programas: Derecho ó Ciencia Política",
+              "texto_original": "Estudiante de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales. Programas: Derecho ó Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1698",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería Sede Bogotá de la Universidad Nacional de Colombia con un avance superior al 70% a al fecha de cierre de la convacatoria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería Sede Bogotá de la Universidad Nacional de Colombia con un avance superior al 70% a al fecha de cierre de la convacatoria",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería Sede Bogotá de la Universidad Nacional de Colombia con un avance superior al 70% a al fecha de cierre de la convacatoria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1697",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería Sede Bogotá de la Universidad Nacional de Colombia con un avance superior al 70% a al fecha de cierre de la convocatoria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería Sede Bogotá de la Universidad Nacional de Colombia con un avance superior al 70% a al fecha de cierre de la convocatoria",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería Sede Bogotá de la Universidad Nacional de Colombia con un avance superior al 70% a al fecha de cierre de la convocatoria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1696",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "TENER LA CALIDAD DE ESTUDIANTE DE PREGRADO DE LA FACULTAD DE ARTES DE LA UNIVERSIDAD NACIONAL DE COLOMBIA.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "TENER LA CALIDAD DE ESTUDIANTE DE PREGRADO DE LA FACULTAD DE ARTES DE LA UNIVERSIDAD NACIONAL DE COLOMBIA.",
+              "texto_original": "TENER LA CALIDAD DE ESTUDIANTE DE PREGRADO DE LA FACULTAD DE ARTES DE LA UNIVERSIDAD NACIONAL DE COLOMBIA."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1695",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pregrado en Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Pregrado en Ingeniería Química",
+              "texto_original": "Pregrado en Ingeniería Química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1694",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de Diseño Gráfico",
+              "texto_original": "Estudiante del programa de Diseño Gráfico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1693",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa de Cine y Televisión",
+              "texto_original": "Estudiante activo del programa de Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1692",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa Curricular Maestría en odontología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa Curricular Maestría en odontología",
+              "texto_original": "Estudiante del programa Curricular Maestría en odontología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1691",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Cine y Televisión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del programa de Cine y Televisión.",
+              "texto_original": "Estudiante activo del programa de Cine y Televisión."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1690",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en arquitectura",
+              "texto_original": "Estudiante de pregrado en arquitectura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1689",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Fonoaudiología de la Facultad de Medicina de la Sede Bogotá de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del programa de Fonoaudiología de la Facultad de Medicina de la Sede Bogotá de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de pregrado del programa de Fonoaudiología de la Facultad de Medicina de la Sede Bogotá de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1688",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería de la Sede Bogotá de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1687",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en economía o administración",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en economía o administración",
+              "texto_original": "Estudiante de pregrado en economía o administración"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1686",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería industrial, economía o administración de empresa",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ingeniería industrial, economía o administración de empresa",
+              "texto_original": "Estudiante de pregrado en ingeniería industrial, economía o administración de empresa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1685",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Cine y televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de Cine y televisión",
+              "texto_original": "Estudiante de la carrera de Cine y televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1684",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas de la Sede Bogotá de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ciencias Humanas de la Sede Bogotá de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas de la Sede Bogotá de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1683",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas de la Sede Bogotá de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ciencias Humanas de la Sede Bogotá de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas de la Sede Bogotá de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1682",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de pregrado de Antropología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "-Estudiante de pregrado de Antropología.",
+              "texto_original": "-Estudiante de pregrado de Antropología."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1681",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia. ADENDA 2024-C1681-1 del 15/08/2024 Por la cual se modifica el siguiente ítem ● Haber sido admitido(a) bajo la modalidad PEAMA - SUMAPAZ. y estar en etapa de Movilidad\"",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia. ADENDA 2024-C1681-1 del 15/08/2024 Por la cual se modifica el siguiente ítem ● Haber sido admitido(a) bajo la modalidad PEAMA - SUMAPAZ. y estar en etapa de Movilidad\"",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia. ADENDA 2024-C1681-1 del 15/08/2024 Por la cual se modifica el siguiente ítem ● Haber sido admitido(a) bajo la modalidad PEAMA - SUMAPAZ. y estar en etapa de Movilidad\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1680",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la carrera de Ingeniería Civil de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado de la carrera de Ingeniería Civil de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante activo de pregrado de la carrera de Ingeniería Civil de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1679",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia. ● Haber sido admitido al programa Jóvenes a la U, en la línea de admisión especial PEAMA- Sumapaz de Jóvenes a la U y estar en etapa inicial en el Nodo Nazareth.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia. ● Haber sido admitido al programa Jóvenes a la U, en la línea de admisión especial PEAMA- Sumapaz de Jóvenes a la U y estar en etapa inicial en el Nodo Nazareth.",
+              "texto_original": "Tener la calidad de estudiante de pregrado de la Universidad Nacional de Colombia. ● Haber sido admitido al programa Jóvenes a la U, en la línea de admisión especial PEAMA- Sumapaz de Jóvenes a la U y estar en etapa inicial en el Nodo Nazareth."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
