@@ -1,0 +1,512 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0726",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado Ingeniería de Sistemas con 50% de avance en plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Estudiante de pregrado Ingeniería de Sistemas"
+            },
+            {
+              "tipo": "avance",
+              "valor": "50% de avance en plan de estudios",
+              "texto_original": "con 50% de avance en plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0725",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de cualquier programa curricular",
+          "abierto_a_todos": "Estudiante de cualquier programa curricular",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0724",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Civil Agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería Civil Agrícola",
+              "texto_original": "Ingeniería Civil Agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0723",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la sede Bogotá, preferiblemente, perteneciente a un programa de admisión especial, con mínimo del 30% de avance en su plan de estudios, • Estudiantes de admisión especial. (6) • Estudiantes de admisión regular. (2) Si no llegan postulaciones de estudiantes con admisión especial se completará el cupo requerido con estudiantes con admisión regular.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 30% de avance en su plan de estudios",
+              "texto_original": "con mínimo del 30% de avance en su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente, perteneciente a un programa de admisión especial",
+              "texto_original": "preferiblemente, perteneciente a un programa de admisión especial"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "Estudiantes de admisión especial. (6)",
+              "texto_original": "Estudiantes de admisión especial. (6)"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "Estudiantes de admisión regular. (2)",
+              "texto_original": "Estudiantes de admisión regular. (2)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "se completará el cupo requerido con estudiantes con admisión regular",
+              "texto_original": "se completará el cupo requerido con estudiantes con admisión regular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0722",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de pregrado de la Sede Bogotá, con un porcentaje de avance mínimo del 40%; Preferiblemente de un programa de admisión especial.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un porcentaje de avance mínimo del 40%",
+              "texto_original": "con un porcentaje de avance mínimo del 40%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Preferiblemente de un programa de admisión especial",
+              "texto_original": "Preferiblemente de un programa de admisión especial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0721",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "NOTA: APLICA PARA PROSGRADO Y PREGRADO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "APLICA PARA PROSGRADO Y PREGRADO",
+              "texto_original": "APLICA PARA PROSGRADO Y PREGRADO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0720",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa curricular en Fisioterapia, Fonoaudiología o Terapia ocupacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Fisioterapia",
+            "Fonoaudiología",
+            "Terapia Ocupacional"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0719",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Pertenecer al Programa de filología e idiomas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filología e Idiomas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0718",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Estudios de Género",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Estudios de Género",
+              "texto_original": "la Maestría en Estudios de Género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0717",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa curricular en Trabajo Social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0716",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Eléctrica y/o Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0715",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de Ingeniería industrial, administración de empresas, contaduría pública o Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial",
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0714",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0713",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "estudiante de 11° semestre de medicina veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de 11° semestre",
+              "texto_original": "de 11° semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0712",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado inscrito en alguno de los siguientes programas: Ciencias Agrarias, Gestión y desarrollo rural, Geomática, Ciencia y tecnología de alimentos, Agroecología o programas afines, con conocimientos sobre el proceso de edición y publicación de artículos científicos en inglés.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Agrarias, Gestión y desarrollo rural, Geomática, Ciencia y tecnología de alimentos, Agroecología o programas afines",
+              "texto_original": "Ciencias Agrarias, Gestión y desarrollo rural, Geomática, Ciencia y tecnología de alimentos, Agroecología o programas afines"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos sobre el proceso de edición y publicación de artículos científicos en inglés",
+              "texto_original": "con conocimientos sobre el proceso de edición y publicación de artículos científicos en inglés"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0711",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado del programa Maestría en Ingeniería - Ingeniería Química de la sede Bogotá de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería - Ingeniería Química",
+              "texto_original": "Maestría en Ingeniería - Ingeniería Química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0710",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa Contaduría Pública de la sede Bogotá de la Universidad Nacional de Colombia, con un avance igual o superior al 90% de su programa",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con un avance igual o superior al 90% de su programa",
+              "texto_original": "con un avance igual o superior al 90% de su programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0709",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0708",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0707",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería electrónica ó mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0706",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0705",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de administración de empresas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0704",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería eléctrica con un porcentaje de avance entre el 50% y 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con un porcentaje de avance entre el 50% y 70%",
+              "texto_original": "con un porcentaje de avance entre el 50% y 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0703",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ciencias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias",
+              "texto_original": "Ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0702",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "AREA DEL LENGUAJE - TERAPIA DEL LENGUAJE- LINGUISTICA Y AFINES",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "AREA DEL LENGUAJE - TERAPIA DEL LENGUAJE",
+              "texto_original": "AREA DEL LENGUAJE - TERAPIA DEL LENGUAJE"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
