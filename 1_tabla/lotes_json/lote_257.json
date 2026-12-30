@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C1250",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ingeniería Mecánica o Materiales.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en Ingeniería Mecánica o Materiales.",
+              "texto_original": "Estudiante de posgrado en Ingeniería Mecánica o Materiales."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1249",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas, carrera Psicología que este cursando como opción de grado la especialización en pedagogía del Diseño",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ciencias Humanas, carrera Psicología que este cursando como opción de grado la especialización en pedagogía del Diseño",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas, carrera Psicología que este cursando como opción de grado la especialización en pedagogía del Diseño"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1248",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Electrónica",
+              "texto_original": "Estudiante de pregrado de Ingeniería Electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1247",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Ingeniería Civil.",
+              "texto_original": "Estudiante de pregrado de Ingeniería Civil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1246",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de las facultades de medicina, veterinaria y zootecnia, ciencias humanas, ingeniería, ciencias económicas, ciencias y ciencias agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado de las facultades de medicina, veterinaria y zootecnia, ciencias humanas, ingeniería, ciencias económicas, ciencias y ciencias agrarias",
+              "texto_original": "Estudiante activo de pregrado de las facultades de medicina, veterinaria y zootecnia, ciencias humanas, ingeniería, ciencias económicas, ciencias y ciencias agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1245",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Economía",
+              "texto_original": "Estudiante de Economía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1244",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del programa de enfermería",
+              "texto_original": "Estudiante de pregrado del programa de enfermería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1243",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de contaduría publica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del programa de contaduría publica",
+              "texto_original": "Estudiante de pregrado del programa de contaduría publica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1242",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de la Facultad de Ciencias Humanas del programa de Trabajo Social.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado de la Facultad de Ciencias Humanas del programa de Trabajo Social.",
+              "texto_original": "Estudiantes de pregrado de la Facultad de Ciencias Humanas del programa de Trabajo Social."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1241",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del programa de derecho.",
+              "texto_original": "Estudiante de pregrado del programa de derecho."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1240",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de ingeniería industrial, economía o administración.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del programa de ingeniería industrial, economía o administración.",
+              "texto_original": "Estudiante de pregrado del programa de ingeniería industrial, economía o administración."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1239",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Medicina de mínimo 8 semestre",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Medicina de mínimo 8 semestre",
+              "texto_original": "Estudiante de Medicina de mínimo 8 semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1238",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado del programa de maestría en Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado del programa de maestría en Ingeniería de Sistemas y Computación",
+              "texto_original": "Estudiante de posgrado del programa de maestría en Ingeniería de Sistemas y Computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1237",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Contaduría Pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de Contaduría Pública",
+              "texto_original": "Estudiante de Pregrado de Contaduría Pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1236",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia. Que haya cursado mínimo el 60% de los créditos correspondientes al plan de estudios de la carrera de Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de la Universidad Nacional de Colombia. Que haya cursado mínimo el 60% de los créditos correspondientes al plan de estudios de la carrera de Farmacia",
+              "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia. Que haya cursado mínimo el 60% de los créditos correspondientes al plan de estudios de la carrera de Farmacia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1235",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Nutrición y Dietética.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del programa de Nutrición y Dietética.",
+              "texto_original": "Estudiante de pregrado del programa de Nutrición y Dietética."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1234",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado CIENCIAS -QUÍMICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Doctorado CIENCIAS -QUÍMICA",
+              "texto_original": "Estudiante de Doctorado CIENCIAS -QUÍMICA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1233",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante vigente de las carreras de Ingeniería química o Ingeniería agrícola",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante vigente de las carreras de Ingeniería química o Ingeniería agrícola",
+              "texto_original": "Estudiante vigente de las carreras de Ingeniería química o Ingeniería agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1232",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de Sistemas o Industrial.",
+              "texto_original": "Estudiante de Ingeniería de Sistemas o Industrial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1231",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Posgrado de Ortodoncia y Ortopedia Maxilar",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del Posgrado de Ortodoncia y Ortopedia Maxilar",
+              "texto_original": "Estudiante del Posgrado de Ortodoncia y Ortopedia Maxilar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1230",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado la materia Construcciones de mediana complejidad y deseable haber cursado la materia Especificaciones y cantidades en pregrado de Arquitectura de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado la materia Construcciones de mediana complejidad y deseable haber cursado la materia Especificaciones y cantidades en pregrado de Arquitectura de la Universidad Nacional de Colombia.",
+              "texto_original": "Haber cursado la materia Construcciones de mediana complejidad y deseable haber cursado la materia Especificaciones y cantidades en pregrado de Arquitectura de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1229",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de: Biología, Ingeniería Química, Química y/o Farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de: Biología, Ingeniería Química, Química y/o Farmacia",
+              "texto_original": "Estudiante de: Biología, Ingeniería Química, Química y/o Farmacia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1228",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en administración de empresas o contaduría pública.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en administración de empresas o contaduría pública.",
+              "texto_original": "Estudiante de pregrado en administración de empresas o contaduría pública."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1227",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante ACTIVX del programa de Ingeniería Agronómica, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante ACTIVX del programa de Ingeniería Agronómica, sede Bogotá.",
+              "texto_original": "Estudiante ACTIVX del programa de Ingeniería Agronómica, sede Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C1226",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Industrial o pregrado en Administración de Empresas de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería Industrial o pregrado en Administración de Empresas de la Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de pregrado en Ingeniería Industrial o pregrado en Administración de Empresas de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
