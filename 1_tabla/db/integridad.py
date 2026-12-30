@@ -246,6 +246,18 @@ def misma_fecha(escrita: str | None, guardada: str | None) -> bool:
     return abs(datetime.fromisoformat(escrita) - datetime.fromisoformat(guardada)) <= timedelta(minutes=1)
 
 
+def conservar_hora_de_celda(registro: Registro, guardada: str | None) -> None:
+    """El texto visible puede omitir una hora que sí está en el valor de la celda, y `respaldo` solo guarda el texto.
+
+    Si la base tiene, para ese mismo día, una hora distinta de 00:00 y de 23:59, se conserva. Un 00:00 se reporta.
+    """
+    supuesta = [a for a in registro.anomalias if a[0] == "hora_supuesta_fin_de_dia"]
+    if (supuesta and guardada and guardada[:10] == registro.datos["fecha_cierre"][:10]
+            and guardada[11:] not in ("00:00", "23:59")):
+        registro.datos["fecha_cierre"] = guardada
+        registro.anomalias = [a for a in registro.anomalias if a not in supuesta]
+
+
 def recalcular(con: sqlite3.Connection, carpeta_lotes: pathlib.Path) -> list[str]:
     """Repite la carga en una base temporal, desde `respaldo` y lotes_json, y devuelve las diferencias.
 
@@ -280,10 +292,11 @@ def recalcular(con: sqlite3.Connection, carpeta_lotes: pathlib.Path) -> list[str
             for registro in combinar([x for x in registros if isinstance(x, Registro)]):
                 if registro.numero not in lotes:
                     continue
+                guardadas = con.execute("SELECT fecha_publicacion, fecha_cierre FROM convocatorias WHERE numero = ?",
+                                        (registro.numero,)).fetchone()
+                conservar_hora_de_celda(registro, guardadas[1])
                 insertar(nueva, registro, lotes[registro.numero])
-                for campo, valor in zip(("fecha_publicacion", "fecha_cierre"), con.execute(
-                        "SELECT fecha_publicacion, fecha_cierre FROM convocatorias WHERE numero = ?",
-                        (registro.numero,)).fetchone()):
+                for campo, valor in zip(("fecha_publicacion", "fecha_cierre"), guardadas):
                     if misma_fecha(registro.datos.get(campo), valor):
                         nueva.execute(f"UPDATE convocatorias SET {campo} = ? WHERE numero = ?", (valor, registro.numero))
                 if registro.numero in perfiles and celdas_programa(nueva, registro.numero):

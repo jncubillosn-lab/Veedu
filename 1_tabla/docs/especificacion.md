@@ -58,7 +58,7 @@ Los enlaces se copian además como `<campo>_enlace`.
 4. **Orden:** de la convocatoria más reciente a la más antigua.
 5. **Lotes de 25:** un lote queda `abierto` al cargarse y `cerrado` cuando sus convocatorias tienen perfiles, completos o etiquetados. No se carga otro mientras haya uno abierto.
 6. **Sin juicios:** se registra lo escrito.
-7. **Fechas:** una fecha inexistente, sin año, o a más de un año del año del número queda vacía, con anomalía.
+7. **Fechas:** una fecha inexistente, sin año, o a más de un año del año del número queda vacía, con anomalía. Una fecha de cierre sin hora en la fuente se guarda con la hora `23:59` de ese día, con anomalía `hora_supuesta_fin_de_dia` y el texto original.
 8. **Departamentos y unidades** que ordenan gasto sin nombrar una facultad: van en `nivel_gasto`.
 9. **Ninguna convocatoria se rechaza.** Si está publicada en la tabla, está en la base, con todo lo disponible y validado.
    - Un dato que el texto no respalda no se carga; queda en la anomalía `dato_descartado`.

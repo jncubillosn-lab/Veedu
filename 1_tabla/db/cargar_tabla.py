@@ -193,6 +193,11 @@ def normalizar_fecha(texto: str | None) -> str | None:
     return _fecha(anio_n, mes, dia, str(hora[0]), str(hora[1]))
 
 
+def hora_escrita(texto: str | None) -> bool:
+    """True si el texto visible de la celda trae una hora, aunque sea ambigua."""
+    return _tiempo(clave(texto)) is not None
+
+
 def fecha_de_serial(numero: float, con_hora: bool) -> str:
     """Valor numérico de fecha de Google Sheets (días desde 1899-12-30)."""
     # Se redondea al segundo y se trunca al minuto: 23:59:59 queda 23:59, no 00:00 del día siguiente.
@@ -337,6 +342,12 @@ def construir_registro(hoja: str, fila: int, celdas_fila: list[Celda]) -> Regist
             valor = None
         elif valor is None and limpiar(celda.texto):
             r.anomalias.append(("fecha_no_normalizada", f"{campo}: '{limpiar(celda.texto)}'"))
+        if (campo == "fecha_cierre" and valor and not hora_escrita(celda.texto)
+                and (len(valor) == 10 or valor.endswith("T00:00"))):
+            # Cierre sin hora en la fuente: termina al final de ese día. La medianoche de un valor
+            # numérico sin hora no es una hora de la fuente.
+            valor = f"{valor[:10]}T23:59"
+            r.anomalias.append(("hora_supuesta_fin_de_dia", f"{campo}: '{limpiar(celda.texto)}' -> {valor}"))
         r.datos[campo] = valor
     publicacion, cierre = r.datos["fecha_publicacion"], r.datos["fecha_cierre"]
     if publicacion and cierre and cierre[:10] < publicacion:
