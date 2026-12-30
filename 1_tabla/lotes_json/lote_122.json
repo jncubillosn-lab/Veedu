@@ -1,0 +1,639 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1929",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Formación en Ingeniería Civil - Cursos de Mecánica de Rocas y Túneles",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Cursos de Mecánica de Rocas y Túneles",
+              "texto_original": "Cursos de Mecánica de Rocas y Túneles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1928",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        },
+        {
+          "orden": 2,
+          "texto_original": "Haber cursado y aprobado las asignaturas: Petrografía Ígnea (con nota igual o mayor a 4.0), Petrografía Metamórfica (con nota igual o mayor a 4.0) y Campo III (con nota igual o mayor a 4.0).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Petrografía Ígnea (con nota igual o mayor a 4.0)",
+              "texto_original": "Petrografía Ígnea (con nota igual o mayor a 4.0)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Petrografía Metamórfica (con nota igual o mayor a 4.0)",
+              "texto_original": "Petrografía Metamórfica (con nota igual o mayor a 4.0)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Campo III (con nota igual o mayor a 4.0)",
+              "texto_original": "Campo III (con nota igual o mayor a 4.0)"
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "texto_original": "Promedio igual o mayor a 4.0.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Promedio igual o mayor a 4.0",
+              "texto_original": "Promedio igual o mayor a 4.0"
+            }
+          ]
+        },
+        {
+          "orden": 4,
+          "texto_original": "Disponibilidad de tiempo en los horarios en los cuales se desarrollan los laboratorios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Disponibilidad de tiempo en los horarios en los cuales se desarrollan los laboratorios",
+              "texto_original": "Disponibilidad de tiempo en los horarios en los cuales se desarrollan los laboratorios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1927",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudante de Química.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudante de Química",
+              "texto_original": "Estudante de Química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1926",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Sede Palmira, con al menos 50% de avance en su plan de estudio",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [
+            "Palmira"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "al menos 50%",
+              "texto_original": "con al menos 50% de avance en su plan de estudio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1925",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Sede Medellín, con al menos 60% de avance en su plan de estudio",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "al menos 60%",
+              "texto_original": "con al menos 60% de avance en su plan de estudio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1924",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Sede Manizales, con al menos 60% de avance en su plan de estudio",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [
+            "Manizales"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "al menos 60%",
+              "texto_original": "con al menos 60% de avance en su plan de estudio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1923",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Sede La Paz, con al menos 30% de avance en su plan de estudio",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [
+            "La Paz"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "al menos 30%",
+              "texto_original": "con al menos 30% de avance en su plan de estudio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1922",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Sede Bogotá, con al menos 60% de avance en su programa curricular",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "al menos 60%",
+              "texto_original": "con al menos 60% de avance en su programa curricular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1921",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería.",
+          "abierto_a_todos": "Estudiante de Pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en Ingeniería",
+              "texto_original": "en Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1920",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del Programa Curricular Pregrado en Historia - Facultad de Ciencias Humanas de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Pregrado en Historia",
+              "texto_original": "Pregrado en Historia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1919",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la Facultad de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1918",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Cine y Televisión",
+              "texto_original": "Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1917",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las Facultades de: Ciencias Humanas; Derecho, Ciencias Políticas y Sociales, Ingeniería o Artes.",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Derecho, Ciencias Políticas y Sociales",
+            "Facultad de Ingeniería",
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1916",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado en Psicología.",
+          "abierto_a_todos": "Ser estudiante activo de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1915",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1914",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa de Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1913",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1912",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ciencias Humanas de la carrera de sociología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Humanas",
+              "texto_original": "de Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1911",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado del Departamento de Trabajo Social o Psicología",
+          "abierto_a_todos": "Ser estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social",
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Departamento de Trabajo Social o Psicología",
+              "texto_original": "del Departamento de Trabajo Social o Psicología"
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "texto_original": "Haber cursado mínimo el 60% del plan de estudio",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 60%",
+              "texto_original": "Haber cursado mínimo el 60% del plan de estudio"
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "texto_original": "Tener disponibilidad 8:00 am a 5:00 pm",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad 8:00 am a 5:00 pm",
+              "texto_original": "Tener disponibilidad 8:00 am a 5:00 pm"
+            }
+          ]
+        },
+        {
+          "orden": 4,
+          "texto_original": "Que estén cursando o haya cursado la práctica de área de familia en trabajo social o que estén cursando practica en psicología educativa o participen en el semillero de psicología aplicada a la educación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que estén cursando o haya cursado la práctica de área de familia en trabajo social",
+              "texto_original": "Que estén cursando o haya cursado la práctica de área de familia en trabajo social"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que estén cursando practica en psicología educativa o participen en el semillero de psicología aplicada a la educación",
+              "texto_original": "o que estén cursando practica en psicología educativa o participen en el semillero de psicología aplicada a la educación."
+            }
+          ]
+        },
+        {
+          "orden": 5,
+          "texto_original": "Conocimiento en el manejo de la suite de office, diferentes herramientas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "Conocimiento en el manejo de la suite de office, diferentes herramientas",
+              "texto_original": "Conocimiento en el manejo de la suite de office, diferentes herramientas."
+            }
+          ]
+        },
+        {
+          "orden": 6,
+          "texto_original": "Con disponibilidad de 15 horas semanales de lunes a sábado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Con disponibilidad de 15 horas semanales de lunes a sábado",
+              "texto_original": "Con disponibilidad de 15 horas semanales de lunes a sábado."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1910",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1909",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ciencias, estudiante del programa de estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias",
+              "texto_original": "Ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1908",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Fisioterapia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Fisioterapia",
+              "texto_original": "Fisioterapia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1907",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Derecho, Ciencia Política o Ciencias Humanas",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Humanas",
+              "texto_original": "Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1906",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Lingüística o un área relacionada con el lenguaje",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "un área relacionada con el lenguaje",
+              "texto_original": "un área relacionada con el lenguaje"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1905",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Derecho, Ciencia Política o Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Humanas",
+              "texto_original": "Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
