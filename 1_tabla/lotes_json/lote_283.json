@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0598",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de quinta matricula en adelante de Derecho con experiencia o interes en los sistemas de derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de quinta matricula en adelante de Derecho con experiencia o interes en los sistemas de derecho",
+              "texto_original": "Estudiante de quinta matricula en adelante de Derecho con experiencia o interes en los sistemas de derecho"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0597",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1.Estudiantes activos de los programas curriculares de Estudios literarios, lingüística o español y filología clásica de la Facultad de Ciencias Humanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "1.Estudiantes activos de los programas curriculares de Estudios literarios, lingüística o español y filología clásica de la Facultad de Ciencias Humanas.",
+              "texto_original": "1.Estudiantes activos de los programas curriculares de Estudios literarios, lingüística o español y filología clásica de la Facultad de Ciencias Humanas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0596",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del Programa de Psicología Conocimientos en Programación en Python y R.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del Programa de Psicología Conocimientos en Programación en Python y R.",
+              "texto_original": "Estudiante de pregrado del Programa de Psicología Conocimientos en Programación en Python y R."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0595",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Derecho (Especialización, Maestría o Doctorado). Matriculado en un programa como: Derecho Constitucional, Derechos Humanos y Derecho Administrativo).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado en Derecho (Especialización, Maestría o Doctorado). Matriculado en un programa como: Derecho Constitucional, Derechos Humanos y Derecho Administrativo).",
+              "texto_original": "Estudiante de posgrado en Derecho (Especialización, Maestría o Doctorado). Matriculado en un programa como: Derecho Constitucional, Derechos Humanos y Derecho Administrativo)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0594",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1.Estudiantes activos de los programas curriculares de Psicología, Estudios literarios, lingüística y filología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "1.Estudiantes activos de los programas curriculares de Psicología, Estudios literarios, lingüística y filología.",
+              "texto_original": "1.Estudiantes activos de los programas curriculares de Psicología, Estudios literarios, lingüística y filología."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0593",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del programa de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante activo del programa de Cine y Televisión",
+              "texto_original": "Ser estudiante activo del programa de Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0592",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de sistemas e informática, Ciencias de la Computación y/o afines.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería de sistemas e informática, Ciencias de la Computación y/o afines.",
+              "texto_original": "Estudiante de Ingeniería de sistemas e informática, Ciencias de la Computación y/o afines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0591",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculado en el pregrado en Derecho en 2024-1",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante matriculado en el pregrado en Derecho en 2024-1",
+              "texto_original": "Estudiante matriculado en el pregrado en Derecho en 2024-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0590",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de Filosofía o Sociología con un avance en el plan de estudios mínimo del 60%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado de Filosofía o Sociología con un avance en el plan de estudios mínimo del 60%",
+              "texto_original": "Estudiante del pregrado de Filosofía o Sociología con un avance en el plan de estudios mínimo del 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0589",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Administración de Empresas, Contaduría Pública o Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Administración de Empresas, Contaduría Pública o Economía",
+              "texto_original": "Estudiante de Administración de Empresas, Contaduría Pública o Economía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0588",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DE PREGRADO EN DERECHO: Que haya cursado bienes mercantiles (deseable ya haber cursado consultorio jurídico 1). ESTUDIANTE DE POSGRADO EN DERECHO: Especialización o Maestría en Derecho Privado, Procesal, Administrativo, o Biociencias en Derecho, o Doctorado en derecho, o posgrados afines.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE DE PREGRADO EN DERECHO: Que haya cursado bienes mercantiles (deseable ya haber cursado consultorio jurídico 1). ESTUDIANTE DE POSGRADO EN DERECHO: Especialización o Maestría en Derecho Privado, Procesal, Administrativo, o Biociencias en Derecho, o Doctorado en derecho, o posgrados afines.",
+              "texto_original": "ESTUDIANTE DE PREGRADO EN DERECHO: Que haya cursado bienes mercantiles (deseable ya haber cursado consultorio jurídico 1). ESTUDIANTE DE POSGRADO EN DERECHO: Especialización o Maestría en Derecho Privado, Procesal, Administrativo, o Biociencias en Derecho, o Doctorado en derecho, o posgrados afines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0587",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de enfermería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado del programa de enfermería",
+              "texto_original": "Estudiante de pregrado del programa de enfermería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0586",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular Maestría en Psicología (profundización en Psicología Clínica)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular Maestría en Psicología (profundización en Psicología Clínica)",
+              "texto_original": "Estudiante del programa curricular Maestría en Psicología (profundización en Psicología Clínica)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0585",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Especialización en Instituciones Jurídico Procesales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Especialización en Instituciones Jurídico Procesales",
+              "texto_original": "Estudiante de la Especialización en Instituciones Jurídico Procesales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0584",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Enfermería de 8va matrícula en adelante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Enfermería de 8va matrícula en adelante",
+              "texto_original": "Estudiante de Enfermería de 8va matrícula en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0583",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de la Universidad Nacional de Colombia.",
+              "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0582",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber realizado el curso de protección Radiológica de la Maestría en Física Médica de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber realizado el curso de protección Radiológica de la Maestría en Física Médica de la Universidad Nacional de Colombia",
+              "texto_original": "Haber realizado el curso de protección Radiológica de la Maestría en Física Médica de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0581",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingenieria De Sistemas, Mecatronica ó Electronica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingenieria De Sistemas, Mecatronica ó Electronica",
+              "texto_original": "Ingenieria De Sistemas, Mecatronica ó Electronica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0580",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de noveno semestre del pregrado de Odontología Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de noveno semestre del pregrado de Odontología Universidad Nacional de Colombia.",
+              "texto_original": "Estudiante de noveno semestre del pregrado de Odontología Universidad Nacional de Colombia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0579",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ciencia Política",
+              "texto_original": "Estudiante de pregrado en Ciencia Política"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0578",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de ingeniería eléctrica o electrónica",
+              "texto_original": "Estudiante de pregrado de ingeniería eléctrica o electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0577",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado con mínimo el 60% de avance en los programas de Ingeniería de Sistemas y Computación, Ciencias de la Computación, Diseño Gráfico, o estudiantes de posgrado que sean egresados de pregrado en alguno de los programas mencionados en este ítem.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado con mínimo el 60% de avance en los programas de Ingeniería de Sistemas y Computación, Ciencias de la Computación, Diseño Gráfico, o estudiantes de posgrado que sean egresados de pregrado en alguno de los programas mencionados en este ítem.",
+              "texto_original": "Estudiantes de pregrado con mínimo el 60% de avance en los programas de Ingeniería de Sistemas y Computación, Ciencias de la Computación, Diseño Gráfico, o estudiantes de posgrado que sean egresados de pregrado en alguno de los programas mencionados en este ítem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0576",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Doctorado en Ingeniería Civil",
+              "texto_original": "Estudiante de Doctorado en Ingeniería Civil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0575",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de pregrado de Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular de pregrado de Ingeniería Química",
+              "texto_original": "Estudiante del programa curricular de pregrado de Ingeniería Química"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0574",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de pregrado de Ingeniería Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa curricular de pregrado de Ingeniería Química",
+              "texto_original": "Estudiante del programa curricular de pregrado de Ingeniería Química"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
