@@ -1,0 +1,534 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1278",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de uno de los programas de Doctorado ofertados por el Departamento de Ingeniería Química y Ambiental.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "programas de Doctorado ofertados por el Departamento de Ingeniería Química y Ambiental",
+              "texto_original": "programas de Doctorado ofertados por el Departamento de Ingeniería Química y Ambiental"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1277",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado de administración de empresas, contaduría o ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "contaduría o ingeniería",
+              "texto_original": "contaduría o ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1276",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1275",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1274",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Fonoaudiología con avance igual o superior al 60 % en el programa académico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Fonoaudiología",
+              "texto_original": "Fonoaudiología"
+            },
+            {
+              "tipo": "avance",
+              "valor": "igual o superior al 60 % en el programa académico",
+              "texto_original": "con avance igual o superior al 60 % en el programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1273",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la Facultad de Ciencias Humanas o Facultad de Derecho de la Sede Bogotá, de tercer (3) semestre en adelante y con disponibilidad de tiempo para una misma jornada durante toda la semana, incluidos algunos fines de semana según programación. Horarios requeridos: 08:00 a 12:00 horas (1 estudiante) o 13:00 a 17:00 horas (1 estudiante)",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de tercer (3) semestre en adelante",
+              "texto_original": "de tercer (3) semestre en adelante"
+            },
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de tiempo para una misma jornada durante toda la semana, incluidos algunos fines de semana según programación",
+              "texto_original": "con disponibilidad de tiempo para una misma jornada durante toda la semana, incluidos algunos fines de semana según programación"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Horarios requeridos: 08:00 a 12:00 horas (1 estudiante) o 13:00 a 17:00 horas (1 estudiante)",
+              "texto_original": "Horarios requeridos: 08:00 a 12:00 horas (1 estudiante) o 13:00 a 17:00 horas (1 estudiante)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1272",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1271",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado del programa curricular de Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1270",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "MEDICINA VETERINARIA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1269",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de los posgrados en estudios de género",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrados en estudios de género",
+              "texto_original": "los posgrados en estudios de género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1268",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de cualquier programa de pregrado de la Sede Bogotá",
+          "abierto_a_todos": "Estudiante de cualquier programa de pregrado de la Sede Bogotá",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1267",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de la maestría en psicología, linea de investigación psicología social y tener un avance académico superior al 50%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en psicología, linea de investigación psicología social",
+              "texto_original": "la maestría en psicología, linea de investigación psicología social"
+            },
+            {
+              "tipo": "avance",
+              "valor": "un avance académico superior al 50%",
+              "texto_original": "tener un avance académico superior al 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1266",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1265",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Tener calidad de estudiante de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1264",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener un avance de carrera de mínimo 20% o segunda matrícula de la Facultad de Derecho, Ciencias Políticas y Sociales de la Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo 20%",
+              "texto_original": "un avance de carrera de mínimo 20%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "segunda matrícula",
+              "texto_original": "segunda matrícula"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1263",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener un avance de carrera de mínimo 20% o segunda matrícula de la Facultad de Derecho, Ciencias Políticas y Sociales de la Sede Tumaco",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Tumaco"
+          ],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo 20%",
+              "texto_original": "un avance de carrera de mínimo 20%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "segunda matrícula",
+              "texto_original": "segunda matrícula"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1262",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Ser estudiante activo de pregrado provenidente de comunidad etnica o campesina de cualquier carrera un avance del 30% del plan de estudios",
+          "abierto_a_todos": "de cualquier carrera",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "un avance del 30% del plan de estudios",
+              "texto_original": "un avance del 30% del plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "comunidad etnica o campesina",
+              "texto_original": "provenidente de comunidad etnica o campesina"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1261",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Derecho que haya cursado y aprobado como mínimo el 40% del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "como mínimo el 40% del plan de estudios",
+              "texto_original": "que haya cursado y aprobado como mínimo el 40% del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1260",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Programa de Posgrado de Psicología con un avance en el posgrado superior o igual al 50% y P.A.P.A superior o igual a 4.0.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa de Posgrado de Psicología",
+              "texto_original": "Estudiante Programa de Posgrado de Psicología"
+            },
+            {
+              "tipo": "avance",
+              "valor": "superior o igual al 50%",
+              "texto_original": "con un avance en el posgrado superior o igual al 50%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A superior o igual a 4.0",
+              "texto_original": "P.A.P.A superior o igual a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1259",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a de pregrado perteneciente a los programas de Estudios Literarios o Español y Filología Clásica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Español y Filología Clásica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudios Literarios",
+              "texto_original": "Estudios Literarios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1258",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo programa de pregrado en Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1257",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Maestría de Economía, o Estadística, o Matemáticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría de Economía, o Estadística, o Matemáticas",
+              "texto_original": "Maestría de Economía, o Estadística, o Matemáticas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1256",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Historia, con un avance del 80% y un promedio P.A.P.A igual o mayor a 4.3",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "80%",
+              "texto_original": "con un avance del 80%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "promedio P.A.P.A igual o mayor a 4.3",
+              "texto_original": "un promedio P.A.P.A igual o mayor a 4.3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1255",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1254",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ciencia Política con avance superior al 80% de la carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 80% de la carrera",
+              "texto_original": "con avance superior al 80% de la carrera"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
