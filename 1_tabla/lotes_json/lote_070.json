@@ -1,0 +1,462 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0725",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes activos de pregrado en Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0724",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de bióloga enfocada(o) en ecología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "bióloga enfocada(o) en ecología",
+              "texto_original": "bióloga enfocada(o) en ecología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0723",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Arquitectura ó Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura",
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0722",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Arquitectura ó Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura",
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0721",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0720",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0719",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0718",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "químico estudiante de maestría en ciencias - química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias - Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "químico",
+              "texto_original": "químico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0717",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en química con un avance superior o igual al 65%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior o igual al 65%",
+              "texto_original": "con un avance superior o igual al 65%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0716",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "FACULTAD DE CIENCIAS HUMANAS",
+          "abierto_a_todos": "FACULTAD DE CIENCIAS HUMANAS",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0715",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en ciencias - Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias - Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0714",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0713",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de artes plasticas y visuales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas y Visuales"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0712",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo/a, preferiblemente de la Maestría en Medio Ambiente y Desarrollo o de programas afines a Ciencias Ambientales, Geografía, Sociología, Antropología, Educación, Ingeniería Ambiental o áreas relacionadas.",
+          "abierto_a_todos": "Estudiante activo/a",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente de la Maestría en Medio Ambiente y Desarrollo o de programas afines a Ciencias Ambientales, Geografía, Sociología, Antropología, Educación, Ingeniería Ambiental o áreas relacionadas",
+              "texto_original": "preferiblemente de la Maestría en Medio Ambiente y Desarrollo o de programas afines a Ciencias Ambientales, Geografía, Sociología, Antropología, Educación, Ingeniería Ambiental o áreas relacionadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0711",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0710",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de doctorado en biotecnología o afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Doctorado en Biotecnología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "o afines",
+              "texto_original": "o afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0709",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0708",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de farmacia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0707",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Nutrición y Dietética que haya cursado y aprobado la asignatura Práctica en servicios de alimentación y nutrición.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado y aprobado la asignatura Práctica en servicios de alimentación y nutrición",
+              "texto_original": "que haya cursado y aprobado la asignatura Práctica en servicios de alimentación y nutrición"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0706",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Nutrición y Dietética que haya cursado y aprobado la asignatura Práctica en servicios de alimentación y nutrición.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado y aprobado la asignatura Práctica en servicios de alimentación y nutrición",
+              "texto_original": "que haya cursado y aprobado la asignatura Práctica en servicios de alimentación y nutrición"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0705",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Ingeniería del programa Ingeniería Industrial con porcentaje de avance mínimo del 50%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 50%",
+              "texto_original": "con porcentaje de avance mínimo del 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0704",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular= Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular",
+              "texto_original": "Área de formación o programa curricular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0703",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Estudios Literarios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estudios Literarios"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0702",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de alguno de los programas de posgrado de la Facultad de Derecho, Ciencias Políticas y Sociales.",
+          "abierto_a_todos": "Estudiante activo de alguno de los programas de posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0701",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería en sistemas o afín al desarrollo de software",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ingeniería en sistemas o afín al desarrollo de software",
+              "texto_original": "ingeniería en sistemas o afín al desarrollo de software"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
