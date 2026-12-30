@@ -1,0 +1,533 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C2104",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en la facultad de Derecho - Posgrado en la Facultad de Ingeniería o ciencias humanas",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Derecho",
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ciencias humanas",
+              "texto_original": "ciencias humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2103",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Facultad de Ciencias Económicas.",
+          "abierto_a_todos": "Estudiante activo de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2102",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier programa curricular",
+          "abierto_a_todos": "Estudiante de pregrado de cualquier programa curricular",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2101",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniera agronómica de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniera agronómica",
+              "texto_original": "Ingeniera agronómica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2100",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante en estado activo y haber ingresado por el Programa Especial de Admisión y Movilidad Académica (PEAMA) de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Ser estudiante en estado activo",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "haber ingresado por el Programa Especial de Admisión y Movilidad Académica (PEAMA)",
+              "texto_original": "haber ingresado por el Programa Especial de Admisión y Movilidad Académica (PEAMA)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2099",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante en estado activo y haber ingresado por el Programa Especial de Admisión y Movilidad Académica (PEAMA) de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Ser estudiante en estado activo",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "haber ingresado por el Programa Especial de Admisión y Movilidad Académica (PEAMA)",
+              "texto_original": "haber ingresado por el Programa Especial de Admisión y Movilidad Académica (PEAMA)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2098",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante en estado activo y haber ingresado por el Programa Especial de Admisión y Movilidad Académica (PEAMA) de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Ser estudiante en estado activo",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "haber ingresado por el Programa Especial de Admisión y Movilidad Académica (PEAMA)",
+              "texto_original": "haber ingresado por el Programa Especial de Admisión y Movilidad Académica (PEAMA)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2097",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante en estado activo y haber ingresado por el Programa Especial de Admisión y Movilidad Académica (PEAMA) de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Ser estudiante en estado activo",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "haber ingresado por el Programa Especial de Admisión y Movilidad Académica (PEAMA)",
+              "texto_original": "haber ingresado por el Programa Especial de Admisión y Movilidad Académica (PEAMA)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2096",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa curricular de geología, de mínimo octavo semestre.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de mínimo octavo semestre",
+              "texto_original": "de mínimo octavo semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2095",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica ó Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Electrónica",
+              "texto_original": "Electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2094",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa curricular de geología, de mínimo octavo semestre.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de mínimo octavo semestre",
+              "texto_original": "de mínimo octavo semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2093",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de maestría en Ciencias - Geofísica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "maestría en Ciencias - Geofísica",
+              "texto_original": "maestría en Ciencias - Geofísica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2092",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2091",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo y matriculado con habilidades de base en danzas latinoamericanas.",
+          "abierto_a_todos": "Estudiante activo y matriculado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades de base en danzas latinoamericanas",
+              "texto_original": "con habilidades de base en danzas latinoamericanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2090",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2089",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2088",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Se requiere un estudiante de pregrado en economía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "un estudiante",
+              "texto_original": "un estudiante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2087",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes de Diseño Gráfico o Diseño Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Gráfico",
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2086",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        },
+        {
+          "orden": 2,
+          "texto_original": "Haber cursado y aprobado las asignaturas: Petrografía Ígnea (con nota igual o mayor a 4.0), Petrografía Metamórfica (con nota igual o mayor a 4.0) y Campo III (con nota igual o mayor a 4.0).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Petrografía Ígnea (con nota igual o mayor a 4.0)",
+              "texto_original": "Petrografía Ígnea (con nota igual o mayor a 4.0)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Petrografía Metamórfica (con nota igual o mayor a 4.0)",
+              "texto_original": "Petrografía Metamórfica (con nota igual o mayor a 4.0)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Campo III (con nota igual o mayor a 4.0)",
+              "texto_original": "Campo III (con nota igual o mayor a 4.0)"
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "texto_original": "Promedio igual o mayor a 4.0.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Promedio igual o mayor a 4.0",
+              "texto_original": "Promedio igual o mayor a 4.0"
+            }
+          ]
+        },
+        {
+          "orden": 4,
+          "texto_original": "Disponibilidad de tiempo en los horarios en los cuales se desarrollan los laboratorios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Disponibilidad de tiempo en los horarios en los cuales se desarrollan los laboratorios",
+              "texto_original": "Disponibilidad de tiempo en los horarios en los cuales se desarrollan los laboratorios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2085",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa curricular de geología, de mínimo octavo semestre en adelante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de mínimo octavo semestre en adelante",
+              "texto_original": "de mínimo octavo semestre en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2084",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Ingeniería – Estructuras",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ingeniería – Estructuras",
+              "texto_original": "Maestría en Ingeniería – Estructuras"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2083",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Civil",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2082",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2081",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Educación Artística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Educación Artística",
+              "texto_original": "Maestría en Educación Artística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2080",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
