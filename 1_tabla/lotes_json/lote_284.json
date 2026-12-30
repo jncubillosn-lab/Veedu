@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0573",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de cualquier programa",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de cualquier programa",
+              "texto_original": "Estudiante de pregrado de cualquier programa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0572",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Estudios Literarios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Estudios Literarios",
+              "texto_original": "Estudiante de pregrado de Estudios Literarios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0571",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado Ingeniería Electrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado Ingeniería Electrónica.",
+              "texto_original": "Estudiante de pregrado Ingeniería Electrónica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0570",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en algún área de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en algún área de la Facultad de Ciencias Humanas",
+              "texto_original": "Estudiante de pregrado en algún área de la Facultad de Ciencias Humanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0569",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Estudios Literarios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Estudios Literarios",
+              "texto_original": "Estudiante de pregrado de Estudios Literarios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0568",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado Ingeniería Electrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado Ingeniería Electrónica.",
+              "texto_original": "Estudiante de pregrado Ingeniería Electrónica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0567",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE ACTIVO - FACULTAD DE INGENIERÍA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ESTUDIANTE ACTIVO - FACULTAD DE INGENIERÍA",
+              "texto_original": "ESTUDIANTE ACTIVO - FACULTAD DE INGENIERÍA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0566",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Geografía con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Geografía con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación.",
+              "texto_original": "Estudiante de pregrado en Geografía con disponibilidad de tiempo, deseos de aprender, alta responsabilidad, propositivo y habilidad para la innovación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0565",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en biotecnología de cuarto semestre",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en biotecnología de cuarto semestre",
+              "texto_original": "Estudiante de Maestría en biotecnología de cuarto semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0564",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado en Derecho que tengan un porcentaje de avance en la carrera del 60% o superior.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de pregrado en Derecho que tengan un porcentaje de avance en la carrera del 60% o superior.",
+              "texto_original": "Estudiantes de pregrado en Derecho que tengan un porcentaje de avance en la carrera del 60% o superior."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0563",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Avance igual o mayor al 70% del total de la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Avance igual o mayor al 70% del total de la carrera.",
+              "texto_original": "Avance igual o mayor al 70% del total de la carrera."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0562",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado en Derecho Y Ciencia Politica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Pregrado en Derecho Y Ciencia Politica",
+              "texto_original": "Estudiantes de Pregrado en Derecho Y Ciencia Politica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0561",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de cualquiera de los pregrados de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de cualquiera de los pregrados de la Facultad de Artes",
+              "texto_original": "Estudiante de cualquiera de los pregrados de la Facultad de Artes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0560",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Derecho.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Derecho.",
+              "texto_original": "Estudiante de pregrado en Derecho."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0559",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Enfermería, Odontología o Medicina Veterinaria con conocimientos en la gestión de residuos peligrosos especialmente residuos infecciosos y cultura ambiental. a. El estudiante de Enfermería debe tener un avance superior al 40% de su plan de estudios y haber cursado y aprobado como mínimo las asignaturas: Prácticas y habilidades básicas para el cuidado; Prácticas y habilidades avanzadas para el cuidado. Se asignará puntaje adicional si ha cursado otras asignaturas que impliquen práctica hospitalaria. b. El estudiante de Odontología debe tener un avance superior al 60% de su plan de estudios. Se asignará puntaje adicional si ha cursado otras asignaturas que impliquen práctica hospitalaria. c. El estudiante de Veterinaria debe haber cursado y aprobado la asignatura de Salud Pública. Se asignará puntaje adicional ha realizado voluntaria en la Unidad de Rescate y Rehabilitación de Animales Silvestres URRAS.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Enfermería, Odontología o Medicina Veterinaria con conocimientos en la gestión de residuos peligrosos especialmente residuos infecciosos y cultura ambiental. a. El estudiante de Enfermería debe tener un avance superior al 40% de su plan de estudios y haber cursado y aprobado como mínimo las asignaturas: Prácticas y habilidades básicas para el cuidado; Prácticas y habilidades avanzadas para el cuidado. Se asignará puntaje adicional si ha cursado otras asignaturas que impliquen práctica hospitalaria. b. El estudiante de Odontología debe tener un avance superior al 60% de su plan de estudios. Se asignará puntaje adicional si ha cursado otras asignaturas que impliquen práctica hospitalaria. c. El estudiante de Veterinaria debe haber cursado y aprobado la asignatura de Salud Pública. Se asignará puntaje adicional ha realizado voluntaria en la Unidad de Rescate y Rehabilitación de Animales Silvestres URRAS.",
+              "texto_original": "Estudiante de Pregrado en Enfermería, Odontología o Medicina Veterinaria con conocimientos en la gestión de residuos peligrosos especialmente residuos infecciosos y cultura ambiental. a. El estudiante de Enfermería debe tener un avance superior al 40% de su plan de estudios y haber cursado y aprobado como mínimo las asignaturas: Prácticas y habilidades básicas para el cuidado; Prácticas y habilidades avanzadas para el cuidado. Se asignará puntaje adicional si ha cursado otras asignaturas que impliquen práctica hospitalaria. b. El estudiante de Odontología debe tener un avance superior al 60% de su plan de estudios. Se asignará puntaje adicional si ha cursado otras asignaturas que impliquen práctica hospitalaria. c. El estudiante de Veterinaria debe haber cursado y aprobado la asignatura de Salud Pública. Se asignará puntaje adicional ha realizado voluntaria en la Unidad de Rescate y Rehabilitación de Animales Silvestres URRAS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0558",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes del programa de pregrado \"Cine y Televisión\" o \"Diseño Gráfico\".",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes del programa de pregrado \"Cine y Televisión\" o \"Diseño Gráfico\".",
+              "texto_original": "Estudiantes del programa de pregrado \"Cine y Televisión\" o \"Diseño Gráfico\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0557",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la Facultad de Ingeniería.",
+              "texto_original": "Estudiante de la Facultad de Ingeniería."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0556",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante con conocimientos básicos en el área de teoría del trabajo, relaciones laborales y formas de vinculación para apoyo de la asignatura Teoría del trabajo y regulaciones jurídicas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante con conocimientos básicos en el área de teoría del trabajo, relaciones laborales y formas de vinculación para apoyo de la asignatura Teoría del trabajo y regulaciones jurídicas.",
+              "texto_original": "Estudiante con conocimientos básicos en el área de teoría del trabajo, relaciones laborales y formas de vinculación para apoyo de la asignatura Teoría del trabajo y regulaciones jurídicas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0555",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de Psicología, Educación o Estudios Culturales de la Facultad de Ciencias Humanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de Psicología, Educación o Estudios Culturales de la Facultad de Ciencias Humanas.",
+              "texto_original": "Estudiante de posgrado de Psicología, Educación o Estudios Culturales de la Facultad de Ciencias Humanas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0554",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de la Facultad de Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante pregrado de la Facultad de Ciencias Económicas",
+              "texto_original": "Estudiante pregrado de la Facultad de Ciencias Económicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0553",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia en carreras relacionadas con el lenguaje, lingüística, licenciatura en español y filología clásica, filología e idiomas o literatura, con un porcentaje de avance de carrera entre el 50 % y el 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia en carreras relacionadas con el lenguaje, lingüística, licenciatura en español y filología clásica, filología e idiomas o literatura, con un porcentaje de avance de carrera entre el 50 % y el 80%",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia en carreras relacionadas con el lenguaje, lingüística, licenciatura en español y filología clásica, filología e idiomas o literatura, con un porcentaje de avance de carrera entre el 50 % y el 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0552",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del estudiante de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo del estudiante de Ingeniería Agronómica",
+              "texto_original": "Estudiante activo del estudiante de Ingeniería Agronómica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0551",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante recién admitido a la maestría en Ciencias – Química, en modalidad de investigación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante recién admitido a la maestría en Ciencias – Química, en modalidad de investigación",
+              "texto_original": "Estudiante recién admitido a la maestría en Ciencias – Química, en modalidad de investigación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0550",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado de Psicología, Educación o Estudios Culturales de la Facultad de Ciencias Humanas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado de Psicología, Educación o Estudios Culturales de la Facultad de Ciencias Humanas.",
+              "texto_original": "Estudiante de posgrado de Psicología, Educación o Estudios Culturales de la Facultad de Ciencias Humanas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0549",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado en los programas de la Facultad de Ciencias Agrarias o la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de pregrado en los programas de la Facultad de Ciencias Agrarias o la Facultad de Artes",
+              "texto_original": "Estudiante activo de pregrado en los programas de la Facultad de Ciencias Agrarias o la Facultad de Artes"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
