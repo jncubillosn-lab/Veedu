@@ -1,0 +1,512 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2460",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de administración de empresas o contaduría pública.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2459",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Tener la calidad de estudiante de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2458",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Sede Manizales, con al menos 50% de avance en su plan de estudio",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Sede Manizales",
+              "texto_original": "Estudiante de pregrado de Sede Manizales"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con al menos 50% de avance en su plan de estudio",
+              "texto_original": "con al menos 50% de avance en su plan de estudio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2457",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2456",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Trabajo Social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2455",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "● Ser estudiante de pregrado de las Facultades de: Ciencias Humanas; Derecho, Ciencias Políticas y Sociales o Ingeniería, con un porcentaje de avance de carrera igual o superior al 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de pregrado de las Facultades de: Ciencias Humanas; Derecho, Ciencias Políticas y Sociales o Ingeniería",
+              "texto_original": "Ser estudiante de pregrado de las Facultades de: Ciencias Humanas; Derecho, Ciencias Políticas y Sociales o Ingeniería"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un porcentaje de avance de carrera igual o superior al 70%",
+              "texto_original": "con un porcentaje de avance de carrera igual o superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2454",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Sede Bogotá, con al menos 50% de avance en su programa curricular",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de Sede Bogotá",
+              "texto_original": "Estudiante de pregrado de Sede Bogotá"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con al menos 50% de avance en su programa curricular",
+              "texto_original": "con al menos 50% de avance en su programa curricular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2453",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes activos de pregrado del programa de Ingeniería Industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2452",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Administración de Empresas, Contaduría Pública o Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2451",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Administración de Empresas, Contaduría Pública o Economía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2450",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Artes plásticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2449",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de la carrera de Filología e idioma-alemán con 60% de avance del plan curricular",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante de la carrera de Filología e idioma-alemán",
+              "texto_original": "Ser estudiante de la carrera de Filología e idioma-alemán"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con 60% de avance del plan curricular",
+              "texto_original": "con 60% de avance del plan curricular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2448",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de zootecnia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2447",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2446",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de psicología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2445",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 3 - Finanzas: ● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Finanzas”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Perfil 3 - Finanzas",
+              "texto_original": "Perfil 3 - Finanzas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado",
+              "texto_original": "Estudiante de pregrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura “Finanzas”",
+              "texto_original": "Haber cursado y aprobado la asignatura “Finanzas”"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico",
+              "texto_original": "Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener disponibilidad para realizar actividades presenciales de 6 horas semanales",
+              "texto_original": "Tener disponibilidad para realizar actividades presenciales de 6 horas semanales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Responsabilidad y puntualidad para desarrollar las actividades asignadas",
+              "texto_original": "Responsabilidad y puntualidad para desarrollar las actividades asignadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2444",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia en carreras relacionadas con el lenguaje, lingüística, licenciatura en español y filología clásicas, filología e idiomas o literatura. Puede estar cursando doble titulación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Universidad Nacional de Colombia en carreras relacionadas con el lenguaje, lingüística, licenciatura en español y filología clásicas, filología e idiomas o literatura",
+              "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia en carreras relacionadas con el lenguaje, lingüística, licenciatura en español y filología clásicas, filología e idiomas o literatura"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Puede estar cursando doble titulación",
+              "texto_original": "Puede estar cursando doble titulación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2443",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular en Arquitectura",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2442",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del pregrado en Física de la Universidad Nacional de Colombia, que haya aprobado el curso Relatividad y que tenga al menos el 80% de avance en la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Física"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya aprobado el curso Relatividad",
+              "texto_original": "que haya aprobado el curso Relatividad"
+            },
+            {
+              "tipo": "avance",
+              "valor": "que tenga al menos el 80% de avance en la carrera",
+              "texto_original": "que tenga al menos el 80% de avance en la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2441",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Electríca o Electrónica - Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingeniería Electríca o Electrónica",
+              "texto_original": "Estudiante de Ingeniería Electríca o Electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2440",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2439",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante PEAMA de la Sede Tumaco en movilidad en la Sede Bogotá - Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Tumaco",
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ser estudiante PEAMA",
+              "texto_original": "Ser estudiante PEAMA"
+            },
+            {
+              "tipo": "otro",
+              "valor": "en movilidad en la Sede Bogotá - Universidad Nacional de Colombia",
+              "texto_original": "en movilidad en la Sede Bogotá - Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2438",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado en el programa curricular de Artes Plásticas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2437",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa Académico Sociología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2436",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
