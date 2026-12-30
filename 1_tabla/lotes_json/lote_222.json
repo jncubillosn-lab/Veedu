@@ -1,0 +1,691 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2132",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de enfermería con un porcentaje de avance de carrera entre el 60% y el 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de enfermería",
+              "texto_original": "Estudiante de pregrado de enfermería"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un porcentaje de avance de carrera entre el 60% y el 80%",
+              "texto_original": "con un porcentaje de avance de carrera entre el 60% y el 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2131",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Inmunología con título en Bioquímica o campos afines Conocimiento en inmunología, biología celular y técnicas de clonación molecular conocimientos específicos en diseño de constructos de ADN y rutas de procesamiento antigénico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Inmunología con título en Bioquímica o campos afines",
+              "texto_original": "Estudiante de Maestría en Inmunología con título en Bioquímica o campos afines"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento en inmunología, biología celular y técnicas de clonación molecular",
+              "texto_original": "Conocimiento en inmunología, biología celular y técnicas de clonación molecular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "conocimientos específicos en diseño de constructos de ADN y rutas de procesamiento antigénico",
+              "texto_original": "conocimientos específicos en diseño de constructos de ADN y rutas de procesamiento antigénico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2130",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes que este cursando la carrera de Artes Plásticas Porcentaje de avance igual o superior a 50%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Artes Plásticas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la",
+              "texto_original": "Estudiante de la"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que este cursando la carrera de",
+              "texto_original": "que este cursando la carrera de"
+            },
+            {
+              "tipo": "avance",
+              "valor": "Porcentaje de avance igual o superior a 50%",
+              "texto_original": "Porcentaje de avance igual o superior a 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2129",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingenieria Mecatrónica, Mecánica o Electrónica. Con conocimientos en impresión 3D y manejo de kits de electrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de ingenieria Mecatrónica, Mecánica o Electrónica",
+              "texto_original": "Estudiante de ingenieria Mecatrónica, Mecánica o Electrónica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Con conocimientos en impresión 3D y manejo de kits de electrónica",
+              "texto_original": "Con conocimientos en impresión 3D y manejo de kits de electrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2128",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de posgrado del IEPRI o de la Facultad de Derecho, Ciencias Políticas y Sociales -Conocimiento en tratamiento de información y análisis de bases de datos -Experiencia en procesos de investigación sobre temas de construcción de paz y conflictos -Experiencia en la construcción de textos académicos producto de resultado investigativos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de posgrado del IEPRI o de la Facultad de Derecho, Ciencias Políticas y Sociales",
+              "texto_original": "Estudiante de posgrado del IEPRI o de la Facultad de Derecho, Ciencias Políticas y Sociales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Conocimiento en tratamiento de información y análisis de bases de datos",
+              "texto_original": "Conocimiento en tratamiento de información y análisis de bases de datos"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Experiencia en procesos de investigación sobre temas de construcción de paz y conflictos",
+              "texto_original": "Experiencia en procesos de investigación sobre temas de construcción de paz y conflictos"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Experiencia en la construcción de textos académicos producto de resultado investigativos",
+              "texto_original": "Experiencia en la construcción de textos académicos producto de resultado investigativos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2127",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener excelente manejo de grupo, fluidez verbal y conocimiento alto en los siguientes temas: Oferta de programas curriculares, proceso de admisión pregrado, historia, generalidades, posicionamiento y ventajas de estudiar de la Universidad Nacional de Colombia - Sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener excelente manejo de grupo, fluidez verbal y conocimiento alto en los siguientes temas: Oferta de programas curriculares, proceso de admisión pregrado, historia, generalidades, posicionamiento y ventajas de estudiar de la Universidad Nacional de Colombia",
+              "texto_original": "Tener excelente manejo de grupo, fluidez verbal y conocimiento alto en los siguientes temas: Oferta de programas curriculares, proceso de admisión pregrado, historia, generalidades, posicionamiento y ventajas de estudiar de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2126",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la maestria de Diseño, que este cursando al menos el segundo semestre",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrado de la maestria de Diseño",
+              "texto_original": "Estudiante de Posgrado de la maestria de Diseño"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que este cursando al menos el segundo semestre",
+              "texto_original": "que este cursando al menos el segundo semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2125",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ADENDA 2024-C2125-1 DEL 1/10/2024 Por la cual se modifica el ítem 1 del perfil requerido: Estudiante de pregrado de la Facultad de Ingeniería - Civil Sede Bogotá de la Universidad Nacional de Colombia con un avance igual o superior al 80%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ADENDA 2024-C2125-1 DEL 1/10/2024 Por la cual se modifica el ítem 1 del perfil requerido",
+              "texto_original": "ADENDA 2024-C2125-1 DEL 1/10/2024 Por la cual se modifica el ítem 1 del perfil requerido"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado de la Facultad de Ingeniería - Civil Sede Bogotá de la Universidad Nacional de Colombia con un avance igual o superior al 80%",
+              "texto_original": "Estudiante de pregrado de la Facultad de Ingeniería - Civil Sede Bogotá de la Universidad Nacional de Colombia con un avance igual o superior al 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2124",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de la facultad de Ingeniería - Industrial sede Bogotá de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de la facultad de Ingeniería - Industrial sede Bogotá de la Universidad Nacional de Colombia",
+              "texto_original": "Estudiante de Pregrado de la facultad de Ingeniería - Industrial sede Bogotá de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2123",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado en Física",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrado en Física",
+              "texto_original": "Estudiante de Posgrado en Física"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2122",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería de sistemas, ingeniería química o electrónica con menos del 40% de avance en la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de ingeniería de sistemas",
+              "texto_original": "Estudiante de ingeniería de sistemas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "ingeniería química o electrónica",
+              "texto_original": "ingeniería química o electrónica"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con menos del 40% de avance en la carrera",
+              "texto_original": "con menos del 40% de avance en la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2121",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de Formación o programa curricular del área de Farmacia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de Formación o programa curricular del área de Farmacia.",
+              "texto_original": "Área de Formación o programa curricular del área de Farmacia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2120",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa de Química",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del Programa de",
+              "texto_original": "Estudiante del Programa de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2119",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Requisitos generales (Acuerdo CSU 024/2022 Art. 2) a. Tener la calidad de estudiante de la Universidad Nacional de Colombia. b. Si las actividades a desarrollar están relacionadas con investigación, extensión, bienestar universitario o de gestión administrativa el estudiante deberá tener un Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 3.0. para estudiantes de pregrado, e igual o superior a 4.0 para estudiantes de posgrado. c. No ostentar la calidad de monitor académico o becario, salvo para aquellos estudiantes que obtuvieron la beca de posgrado por la distinción de Grado de Honor de la Universidad Nacional de Colombia. d. No tener calidad de funcionario público (administrativo o docente de planta) de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Requisitos generales (Acuerdo CSU 024/2022 Art. 2)",
+              "texto_original": "Requisitos generales (Acuerdo CSU 024/2022 Art. 2)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de la Universidad Nacional de Colombia",
+              "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Si las actividades a desarrollar están relacionadas con investigación, extensión, bienestar universitario o de gestión administrativa el estudiante deberá tener un Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 3.0. para estudiantes de pregrado, e igual o superior a 4.0 para estudiantes de posgrado",
+              "texto_original": "Si las actividades a desarrollar están relacionadas con investigación, extensión, bienestar universitario o de gestión administrativa el estudiante deberá tener un Promedio Aritmético Ponderado Acumulado P.A.P.A. igual o superior a 3.0. para estudiantes de pregrado, e igual o superior a 4.0 para estudiantes de posgrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "No ostentar la calidad de monitor académico o becario, salvo para aquellos estudiantes que obtuvieron la beca de posgrado por la distinción de Grado de Honor de la Universidad Nacional de Colombia",
+              "texto_original": "No ostentar la calidad de monitor académico o becario, salvo para aquellos estudiantes que obtuvieron la beca de posgrado por la distinción de Grado de Honor de la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "No tener calidad de funcionario público (administrativo o docente de planta) de la Universidad Nacional de Colombia",
+              "texto_original": "No tener calidad de funcionario público (administrativo o docente de planta) de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2118",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Activo de Pregrado en cualquier programa de la Uiniversidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Activo de Pregrado en cualquier programa de la Uiniversidad Nacional de Colombia",
+              "texto_original": "Estudiante Activo de Pregrado en cualquier programa de la Uiniversidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2117",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Fonoaudología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Fonoaudología",
+              "texto_original": "Estudiante de Fonoaudología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2116",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingenieria de Sistema y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingenieria de Sistema y Computación",
+              "texto_original": "Estudiante de Ingenieria de Sistema y Computación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2115",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingenieria de Sistema y Computación o Ingenieria Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingenieria de Sistema y Computación o Ingenieria Mecatrónica",
+              "texto_original": "Estudiante de Ingenieria de Sistema y Computación o Ingenieria Mecatrónica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2114",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener conocimiento de los métodos de caracterización de celdas de combustible. Tener conocimiento de las medidas de seguridad necesarias del uso del hidrógeno. Pertenecer al programa curricular de Ingeniería Química con avance superior al 60%. Tener disponibilidad de tiempo en los horarios requeridos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener conocimiento de los métodos de caracterización de celdas de combustible",
+              "texto_original": "Tener conocimiento de los métodos de caracterización de celdas de combustible"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener conocimiento de las medidas de seguridad necesarias del uso del hidrógeno",
+              "texto_original": "Tener conocimiento de las medidas de seguridad necesarias del uso del hidrógeno"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Pertenecer al programa curricular de Ingeniería Química con avance superior al 60%",
+              "texto_original": "Pertenecer al programa curricular de Ingeniería Química con avance superior al 60%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener disponibilidad de tiempo en los horarios requeridos",
+              "texto_original": "Tener disponibilidad de tiempo en los horarios requeridos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2113",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrados en Estudio Feministas y de Género",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Posgrados en Estudio Feministas y de Género",
+              "texto_original": "Estudiante de Posgrados en Estudio Feministas y de Género"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2112",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Perfil 1 – Programación Orientada a Objetos (4): ● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Programación Orientada a Objetos”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "4",
+              "texto_original": "Perfil 1 – Programación Orientada a Objetos (4):"
+            },
+            {
+              "tipo": "otro",
+              "valor": "● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Programación Orientada a Objetos”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas.",
+              "texto_original": "● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Programación Orientada a Objetos”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas."
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "texto_original": "Perfil 2 – Programación de Computadores (4): ● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Programación de Computadores”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "4",
+              "texto_original": "Perfil 2 – Programación de Computadores (4):"
+            },
+            {
+              "tipo": "otro",
+              "valor": "● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Programación de Computadores”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas.",
+              "texto_original": "● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Programación de Computadores”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas."
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "texto_original": "Perfil 3 - Finanzas (2): ● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Finanzas”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "2",
+              "texto_original": "Perfil 3 - Finanzas (2):"
+            },
+            {
+              "tipo": "otro",
+              "valor": "● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Finanzas”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas.",
+              "texto_original": "● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Finanzas”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas."
+            }
+          ]
+        },
+        {
+          "orden": 4,
+          "texto_original": "Perfil 4 – Ingeniería Económica (2): ● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Ingeniería Económica”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "2",
+              "texto_original": "Perfil 4 – Ingeniería Económica (2):"
+            },
+            {
+              "tipo": "otro",
+              "valor": "● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Ingeniería Económica”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas.",
+              "texto_original": "● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Ingeniería Económica”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2111",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Economia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de",
+              "texto_original": "Estudiante de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2110",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Diseño Gráfico.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de",
+              "texto_original": "Estudiante de Pregrado de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2109",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Ingenieria Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado de",
+              "texto_original": "Estudiante de Pregrado de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2108",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingenieria de Sistemas.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Ingenieria de Sistemas.",
+              "texto_original": "Estudiante de Ingenieria de Sistemas."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
