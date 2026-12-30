@@ -171,10 +171,38 @@ El producto es la transcripción. Normalizar, interpretar o cruzar los datos es 
 Es el segundo de los cinco espacios y extrae la segunda de las tres fuentes. El proyecto completo y su relación con los demás espacios están en la sección 0.
 
 ## 1.3 Límites
-- Se trabaja solo dentro de `2_pdf_convocatoria/`.
+- Se trabaja solo dentro de `2_pdf_convocatoria/` y en su rama. El detalle está en la sección 1.4.
 - La base de este espacio es nueva y propia, independiente de la de `1_tabla/`. Solo comparten identificadores.
 - Solo vale lo que se ve en la página. Son PDF de lectura humana: lo que no se ve no es válido.
 - Sin costos adicionales al plan de Claude: ninguna API de pago.
+
+## 1.4 Límites en GitHub
+Rigen siempre, también durante el trabajo autónomo. Ninguna aprobación general, como "apruebo todo", los levanta: cambiar uno requiere que Javier lo ordene nombrando el archivo, la carpeta o la rama.
+
+| Elemento | Leer | Modificar |
+|---|---|---|
+| Carpeta `2_pdf_convocatoria/` en la rama `2-pdf-convocatoria` | Sí | Solo con orden directa. Durante las pruebas de la sección 14, no |
+| `1_tabla/`, `3_pdf_resultados/`, `4_base_transcripcion/`, `5_base_optimizada/` | Sí | **No** |
+| Archivos de la raíz: `CLAUDE.md`, `README.md`, `.gitignore`, `db/`, `docs/`, `.github/` | Sí | **No** |
+| Ramas `main`, `espacios-de-trabajo` y `esqueleto-base-datos` | Sí | **No** |
+| Otros repositorios de Javier | No | **No** |
+
+**Está prohibido**
+1. Crear, editar, mover, renombrar o borrar archivos fuera de `2_pdf_convocatoria/`.
+2. Subir cambios a una rama distinta de `2-pdf-convocatoria`.
+3. Unir ramas, o abrir, cerrar o aprobar solicitudes de cambio.
+4. Reescribir o borrar historial, forzar una subida, y borrar o renombrar ramas.
+5. Cambiar la configuración del repositorio: visibilidad, accesos, rama por defecto, automatizaciones y bloqueos.
+6. Ejecutar los programas de otros espacios que escriben en sus bases.
+
+**Comprobación obligatoria antes de cada subida.** Este comando lista lo que se tocó fuera de la carpeta. Debe responder `Dentro del alcance`:
+
+```bash
+git fetch origin
+{ git log --name-only --format= origin/main..HEAD; git diff --name-only HEAD; git ls-files --others --exclude-standard --full-name "$(git rev-parse --show-toplevel)"; } | grep . | grep -v '^2_pdf_convocatoria/' || echo "Dentro del alcance"
+```
+
+Si aparece cualquier archivo, **no se sube nada**: se detiene y se informa a Javier cuál es y cómo llegó ahí.
 
 ---
 
@@ -1075,7 +1103,7 @@ Debe responder `43 pasan; 0 fallan []`. No necesita ningún PDF, motor de OCR ni
 
 ## 12.5 Primer mensaje para la sesión nueva
 
-> Trabajas solo en `2_pdf_convocatoria/`, en la rama `2-pdf-convocatoria`; no toques las otras áreas. Lee completo `2_pdf_convocatoria/DOCUMENTO_DE_MIGRACION.md`. Donde difiera del `CLAUDE.md` de la raíz, manda ese documento. La base `transcripcion_pdf_convocatoria.sqlite` está vacía y así se queda.
+> Trabajas solo en `2_pdf_convocatoria/`, en la rama `2-pdf-convocatoria`; no toques las otras áreas, la raíz ni las demás ramas. Lee completo `2_pdf_convocatoria/DOCUMENTO_DE_MIGRACION.md`; los límites en GitHub de su sección 1.4 no se levantan con ninguna aprobación general. Donde difiera del `CLAUDE.md` de la raíz, manda ese documento. La base `transcripcion_pdf_convocatoria.sqlite` está vacía y así se queda.
 >
 > Tu tarea es la sección 14: preparar las herramientas elegidas y correr las pruebas de rendimiento, individuales y en combinación, con un mismo paquete de 20 convocatorias al azar. No definas rutas.
 >
@@ -1155,7 +1183,7 @@ La sesión nueva copia esta tabla en su primer mensaje. Javier responde una sola
 **Lo que no se autoriza con este bloque**
 - Escribir en `transcripcion_pdf_convocatoria.sqlite` o en cualquier otra base.
 - Subir algo al repositorio.
-- Tocar otras áreas de trabajo.
+- Salir de los límites en GitHub de la sección 1.4.
 - Descargar otros PDF o instalar otras herramientas.
 - Modificar la hoja de cálculo o los archivos de Drive.
 
