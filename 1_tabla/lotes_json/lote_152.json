@@ -1,0 +1,535 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1178",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de medicina veterinaria, zootecnia o biología, con interés en investigación con animales y que se encuentre cursando los últimos semestres de la carrera (noveno semestre en adelante).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria",
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "zootecnia",
+              "texto_original": "zootecnia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con interés en investigación con animales",
+              "texto_original": "con interés en investigación con animales"
+            },
+            {
+              "tipo": "avance",
+              "valor": "noveno semestre en adelante",
+              "texto_original": "noveno semestre en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1177",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia en carreras relacionadas con el lenguaje, lingüística, licenciatura en español y filología clásicas, filología e idiomas o literatura. Puede estar cursando doble titulación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística",
+            "Filología e Idiomas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "relacionadas con el lenguaje",
+              "texto_original": "carreras relacionadas con el lenguaje"
+            },
+            {
+              "tipo": "otro",
+              "valor": "licenciatura en español y filología clásicas",
+              "texto_original": "licenciatura en español y filología clásicas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "literatura",
+              "texto_original": "literatura"
+            },
+            {
+              "tipo": "otro",
+              "valor": "doble titulación",
+              "texto_original": "Puede estar cursando doble titulación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1176",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Fisioterapia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Fisioterapia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1175",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa curricular de Administración de Empresas de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1174",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de la Facultad de Ciencias Humanas del programa de Sociología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1173",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en un programa académico orientado hacia el lenguaje: Lingüística, Licenciatura en español y filología clásica, Fonoaudiología, con mínimo el 70% de avance en plan de estudios o puede estar haciendo doble titulación.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Lingüística"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Licenciatura en español y filología clásica",
+              "texto_original": "Licenciatura en español y filología clásica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Fonoaudiología",
+              "texto_original": "Fonoaudiología"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 70% de avance en plan de estudios",
+              "texto_original": "con mínimo el 70% de avance en plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "doble titulación",
+              "texto_original": "puede estar haciendo doble titulación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1172",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1171",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de la Sede Bogotá con avance de carrera entre el 15% y el 66% inclusive",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "entre el 15% y el 66% inclusive",
+              "texto_original": "avance de carrera entre el 15% y el 66% inclusive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1170",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Administración de empresas, contaduría pública o economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Administración de empresas, contaduría pública",
+              "texto_original": "Administración de empresas, contaduría pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1169",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de pregrado de sociología de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [
+            "Sociología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1168",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Se requiere un estudiante de pregrado en economía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1167",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de ingeniería mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1166",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1165",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular Diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1164",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1163",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes / Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes",
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1162",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1161",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Filología e idiomas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filología e Idiomas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1160",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1159",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado de la Facultad de Medicina Veterinaria y de Zootecnia que esté cursando mínimo tercer semestre de su posgrado y que ya haya cursado las actividades académicas Seminario de Investigación I y II",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina Veterinaria y de Zootecnia"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo tercer semestre de su posgrado",
+              "texto_original": "que esté cursando mínimo tercer semestre de su posgrado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Seminario de Investigación I y II",
+              "texto_original": "ya haya cursado las actividades académicas Seminario de Investigación I y II"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1158",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "a) Estar matriculado en uno de los programas de pregrado de la Facultad de Derecho, Ciencias Políticas y Sociales de la Sede Bogotá, de acuerdo con lo reportado en el sistema SIA para el periodo 2025-1S.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Derecho, Ciencias Políticas y Sociales"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "reportado en el sistema SIA para el periodo 2025-1S",
+              "texto_original": "de acuerdo con lo reportado en el sistema SIA para el periodo 2025-1S"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1157",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Ingeniería civil, con conocimientos en Estructuras Hidráulicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos en Estructuras Hidráulicas",
+              "texto_original": "con conocimientos en Estructuras Hidráulicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1156",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Elèctrica o Electrónica de semestre 7 en adelante",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Elèctrica o Electrónica",
+              "texto_original": "Estudiante de Elèctrica o Electrónica"
+            },
+            {
+              "tipo": "avance",
+              "valor": "semestre 7 en adelante",
+              "texto_original": "de semestre 7 en adelante"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1155",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Eléctrica que haya curdado la asignatura Laboratorio de conversión electromagnética",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Eléctrica",
+              "texto_original": "Estudiante de Eléctrica"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Laboratorio de conversión electromagnética",
+              "texto_original": "haya curdado la asignatura Laboratorio de conversión electromagnética"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1154",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería electrónica o áreas a fines que haya cursado y aprobado la asignatura electrónica Análoga I",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "áreas a fines",
+              "texto_original": "áreas a fines"
+            },
+            {
+              "tipo": "otro",
+              "valor": "electrónica Análoga I",
+              "texto_original": "la asignatura electrónica Análoga I"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
