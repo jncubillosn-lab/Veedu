@@ -1,0 +1,504 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C0673",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante matriculado en el Pregrado de Derecho para el periodo académico 2024-1S",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante matriculado en el Pregrado de Derecho para el periodo académico 2024-1S",
+              "texto_original": "Estudiante matriculado en el Pregrado de Derecho para el periodo académico 2024-1S"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0672",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de Pregrado de Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de Pregrado de Medicina Veterinaria",
+              "texto_original": "Estudiante activo de Pregrado de Medicina Veterinaria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0671",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Arquitectura que haya cursado al menos el 90% de los créditos del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Arquitectura que haya cursado al menos el 90% de los créditos del plan de estudios",
+              "texto_original": "Estudiante de pregrado en Arquitectura que haya cursado al menos el 90% de los créditos del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0670",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Activo del programa curricular de contaduría pública que haya cursado al menos el 70% de los créditos del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Activo del programa curricular de contaduría pública que haya cursado al menos el 70% de los créditos del plan de estudios",
+              "texto_original": "Estudiante Activo del programa curricular de contaduría pública que haya cursado al menos el 70% de los créditos del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0669",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en lenguas extranjeras que haya cursado al menos el 70% de los créditos del plan de estudios",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en lenguas extranjeras que haya cursado al menos el 70% de los créditos del plan de estudios",
+              "texto_original": "Estudiante de pregrado en lenguas extranjeras que haya cursado al menos el 70% de los créditos del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0668",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería Agronómica, con un avance de carrera mínimo del 80%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Pregrado en Ingeniería Agronómica, con un avance de carrera mínimo del 80%",
+              "texto_original": "Estudiante de Pregrado en Ingeniería Agronómica, con un avance de carrera mínimo del 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0667",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Civil de la Universidad Nacional de Colombia, Sede Bogotá con mínimo octavo semestre cursado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Ingeniería Civil de la Universidad Nacional de Colombia, Sede Bogotá con mínimo octavo semestre cursado.",
+              "texto_original": "Estudiante de pregrado en Ingeniería Civil de la Universidad Nacional de Colombia, Sede Bogotá con mínimo octavo semestre cursado."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0666",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en diseño gráfico de la Universidad Nacional de Colombia, Sede Bogotá con mínimo sexto semestre cursado.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en diseño gráfico de la Universidad Nacional de Colombia, Sede Bogotá con mínimo sexto semestre cursado.",
+              "texto_original": "Estudiante de pregrado en diseño gráfico de la Universidad Nacional de Colombia, Sede Bogotá con mínimo sexto semestre cursado."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0665",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en ingeniería eléctrica",
+              "texto_original": "Estudiante de pregrado en ingeniería eléctrica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0664",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Doctorado en Ciencias Agrarias - Área genética y Fitomejoramiento",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Doctorado en Ciencias Agrarias - Área genética y Fitomejoramiento",
+              "texto_original": "Estudiante de Doctorado en Ciencias Agrarias - Área genética y Fitomejoramiento"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0663",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Geografía con un avance de al menos el 60% de la carrera",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en Geografía con un avance de al menos el 60% de la carrera",
+              "texto_original": "Estudiante de pregrado en Geografía con un avance de al menos el 60% de la carrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0662",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en geografía con un avance de al menos el 60% de la carrera.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado en geografía con un avance de al menos el 60% de la carrera.",
+              "texto_original": "Estudiante de pregrado en geografía con un avance de al menos el 60% de la carrera."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0661",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de postgrado en un programa de posgrado en Enfermería y/o áreas a fines a Ciencias Humanas (maestría-doctorado) (maestría-doctorado)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Tener la calidad de estudiante de postgrado en un programa de posgrado en Enfermería y/o áreas a fines a Ciencias Humanas (maestría-doctorado) (maestría-doctorado)",
+              "texto_original": "Tener la calidad de estudiante de postgrado en un programa de posgrado en Enfermería y/o áreas a fines a Ciencias Humanas (maestría-doctorado) (maestría-doctorado)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0660",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de cualquier área del conocimiento con un avance en el programa académico de 80%; con dominio en el lenguaje de programación R, manipulación de datos en R Markdown y en la automatización de informes. Habilidades en paquetes como dplyr y tidyr. Conocimiento en ggplot2 para crear visualizaciones personalizadas y en paquetes estadísticos como stats.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de cualquier área del conocimiento con un avance en el programa académico de 80%; con dominio en el lenguaje de programación R, manipulación de datos en R Markdown y en la automatización de informes. Habilidades en paquetes como dplyr y tidyr. Conocimiento en ggplot2 para crear visualizaciones personalizadas y en paquetes estadísticos como stats.",
+              "texto_original": "Estudiante de cualquier área del conocimiento con un avance en el programa académico de 80%; con dominio en el lenguaje de programación R, manipulación de datos en R Markdown y en la automatización de informes. Habilidades en paquetes como dplyr y tidyr. Conocimiento en ggplot2 para crear visualizaciones personalizadas y en paquetes estadísticos como stats."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0659",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Durante el periodo lectivo el Estudiante Auxiliar debe mantener la calidad de estudiante e inscrita al menos la carga mínima exigida por el Estatuto Estudiantil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Durante el periodo lectivo el Estudiante Auxiliar debe mantener la calidad de estudiante e inscrita al menos la carga mínima exigida por el Estatuto Estudiantil.",
+              "texto_original": "Durante el periodo lectivo el Estudiante Auxiliar debe mantener la calidad de estudiante e inscrita al menos la carga mínima exigida por el Estatuto Estudiantil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0658",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Conservación del Patrimonio Cultural Inmueble",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Conservación del Patrimonio Cultural Inmueble",
+              "texto_original": "Estudiante de Maestría en Conservación del Patrimonio Cultural Inmueble"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0657",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Avance de carrera igual o mayor a 40%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Avance de carrera igual o mayor a 40%.",
+              "texto_original": "Avance de carrera igual o mayor a 40%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0656",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Ingeniería Civil o de Posgrado en Ingeniería Civil - Recursos Hidráulicos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de Ingeniería Civil o de Posgrado en Ingeniería Civil - Recursos Hidráulicos",
+              "texto_original": "Estudiante del programa de Ingeniería Civil o de Posgrado en Ingeniería Civil - Recursos Hidráulicos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0655",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa Curricular de Contaduría Pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa Curricular de Contaduría Pública",
+              "texto_original": "Programa Curricular de Contaduría Pública"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0654",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Nutrición y Dietética que haya cursado y aprobado la asignatura Gerencia de servicios de alimentación y nutrición.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Nutrición y Dietética que haya cursado y aprobado la asignatura Gerencia de servicios de alimentación y nutrición.",
+              "texto_original": "Estudiante de Nutrición y Dietética que haya cursado y aprobado la asignatura Gerencia de servicios de alimentación y nutrición."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0653",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de arquitectura.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del programa de arquitectura.",
+              "texto_original": "Estudiante del programa de arquitectura."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0652",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de PREGRADO en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia sede Bogotá, con más del 60% de los créditos académicos aprobados.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de PREGRADO en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia sede Bogotá, con más del 60% de los créditos académicos aprobados.",
+              "texto_original": "Estudiante activo de PREGRADO en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia sede Bogotá, con más del 60% de los créditos académicos aprobados."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0651",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de POSGRADO en Ciencias - Biología, Línea Biología Marina de la Sede Caribe, con el 30% de los créditos académicos aprobados.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de POSGRADO en Ciencias - Biología, Línea Biología Marina de la Sede Caribe, con el 30% de los créditos académicos aprobados.",
+              "texto_original": "Estudiante activo de POSGRADO en Ciencias - Biología, Línea Biología Marina de la Sede Caribe, con el 30% de los créditos académicos aprobados."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0650",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Zootecnia o Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Zootecnia o Medicina Veterinaria",
+              "texto_original": "Estudiante de Zootecnia o Medicina Veterinaria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C0649",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estar matriculado en la maestría en ingeniería - Recursos Hidráulicos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estar matriculado en la maestría en ingeniería - Recursos Hidráulicos.",
+              "texto_original": "Estar matriculado en la maestría en ingeniería - Recursos Hidráulicos."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
