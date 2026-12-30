@@ -1,2 +1,2 @@
-# La base del piloto sí se sube: es parte del punto de corte.
-!piloto_2026-C2451/base.sqlite
+# La base de este espacio sí se sube: solo la estructura, sin datos.
+!base_datos.sqlite

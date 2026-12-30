@@ -9,7 +9,18 @@
 
 Es la referencia para continuar el trabajo sin el chat anterior. Reúne el fin del espacio, las normas, las decisiones vigentes, las fuentes, la base de datos, el método, los resultados y lo que sigue. Los anexos traen el código completo, idéntico al de los archivos del repositorio.
 
-**Qué no se pudo recuperar:** el texto exacto de la instrucción que se le dio a Haiku para leer las hojas en el piloto. Se conservan lo que recibió, lo que respondió y las reglas de esa lectura (sección 7.4), pero la frase literal no quedó guardada en ningún archivo.
+**Qué no se pudo recuperar:** el texto exacto de la instrucción que se le dio a Haiku para leer las hojas en la prueba. Se conservan lo que recibió, lo que respondió y las reglas de esa lectura (sección 7.4), pero la frase literal no quedó guardada en ningún archivo.
+
+## Estado de los datos
+
+| Elemento | Estado |
+|---|---|
+| Estructura de la base de datos | **Cerrada** |
+| Datos en la base | **Ninguno.** No se ha transcrito ninguna convocatoria de forma oficial |
+| Método de lectura | **En prueba. Ningún proceso está validado** |
+| Pruebas hechas | Sirvieron para desarrollar. Sus lecturas no son datos del proyecto y no están en el repositorio |
+
+Las secciones 8 y 9 resumen resultados de **pruebas**. Hablan de cómo se comportan las herramientas, no de convocatorias, y no deben cargarse a la base.
 
 ### Contenido
 1. Fin y alcance
@@ -19,8 +30,8 @@ Es la referencia para continuar el trabajo sin el chat anterior. Reúne el fin d
 5. Qué se transcribe: el formato base
 6. Base de datos
 7. Método de lectura
-8. Resultados del piloto 2026-C2451
-9. Motores evaluados y consumo de Haiku
+8. Prueba del método con un documento (no oficial)
+9. Prueba de motores y consumo de Haiku (no oficial)
 10. Estado: qué está hecho, qué está abierto y qué no se ha verificado
 11. Trabajo que sigue
 12. Cómo arrancar en Claude Code
@@ -175,7 +186,12 @@ No se modificó ese archivo porque está fuera de este espacio y rige también a
 19. Se mide en un piloto cuántas incidencias produce la comparación estricta.
 20. EasyOCR reemplazó a la versión anterior de RapidOCR porque esta no tenía ñ ni varias tildes. Javier precisó después que esa imperfección **no descarta** una herramienta: sirve toda la que se pueda ejecutar y aporte en algunos casos.
 
-## 3.5 Última instrucción sobre el método
+## 3.5 Sobre los datos
+21. La estructura de la base es un proceso cerrado.
+22. La base permanece **vacía de datos** hasta que Javier confirme un proceso validado.
+23. Al repositorio no se suben lecturas de prueba, simulaciones ni nada que pueda confundirse con datos reales.
+
+## 3.6 Última instrucción sobre el método
 Mensaje de Javier del 30 de diciembre de 2026, que orienta lo que sigue:
 
 > "lo que pasa es lo siguiente el metodo actual es muy tonto, pues los archivos que son faciles de leer tienen una carga alta pues tienen una validacion exesiva con herramientas ya especializadas pero para los que son scaneados no tenemos nada diferente a ti con tu gasto en haiku por lo cual quedamos con una unica fuente, por lo que te propongo algo ordena todas las herramientas disponibles no nos importa el tema de las ñ o que no sean perfectas para todos los casos desde que se puedan ejecutar y aporten valor para algunos casos nos sirven ya con ese catalogo de herramientas vamos a generar una rutas de trabajo, entre esas herramientas tambien mide que impacto tienen en tu consumo, si elevan tu consumo o lo reducen"
@@ -209,7 +225,7 @@ El catálogo y la medición están en la sección 9. Las rutas de trabajo están
 
 | Archivo | Uso | SHA-256 |
 |---|---|---|
-| `2026-C2451.pdf` | Muestra digital completa. Es la del piloto y la evaluación | `476191d3bad3a2659a86a2fde89c8aa6aab86acffac4238a317f0c7e030f8801` |
+| `2026-C2451.pdf` | Muestra digital completa. Es la que se usó en las pruebas | `476191d3bad3a2659a86a2fde89c8aa6aab86acffac4238a317f0c7e030f8801` |
 | `2026-C2451_blanco.pdf` (primera entrega) | Formato sin contenido | `c976ea3129df15c6a98f507ebd07e5b8f634e21c82bd4a89a9e26d868f0da0da` |
 | `2026-C2451_blanco.pdf` (segunda entrega) | Formato sin contenido; con ella se probó la detección de cuadros | `2b353d0352c2d9e6be82f3e3943ab04e2be0e9a5a6b5678a6efc3f1ae5d6df9c` |
 | `2026-C2451_blanco_page-0001.pdf` | Formato en blanco, solo como imagen | `535bcbb214787adead30353b83c77e26ad36be7bc7f16d8f500a2a1fab833280` |
@@ -232,7 +248,7 @@ La fuente de enlaces sigue siendo la hoja de cálculo. Usar esta base en su luga
 
 | Se requiere | Para qué | Estado |
 |---|---|---|
-| `2026-C2451.pdf` | Repetir el piloto y probar motores | Lo tiene Javier |
+| `2026-C2451.pdf` | Repetir la prueba del método y de los motores | Lo tiene Javier |
 | Varios PDF escaneados reales | Diseñar y medir la ruta de escaneados. Todo lo medido hasta ahora es simulado | No se tiene ninguno |
 | Autorización para descargar PDF de Drive | Hacer el piloto de 25 documentos | No se ha dado |
 | Lista de la columna D con enlace, hoja y fila | Registrar los documentos en orden, de más reciente a más antiguo | Ubicada, no extraída como archivo |
@@ -280,13 +296,13 @@ El formato tiene 22 cabeceras. Los cuadros fijos y de opciones siempre están; l
 
 **Otros textos fijos:** logo, encabezado, pie de página, dos párrafos de datos personales y el texto impreso de la cabecera 8. Su contenido completo está en el Anexo A.
 
-Al abrir un documento se crean **31 cuadros**: 19 de los tipos fijo y opciones, y 12 variables que empiezan en 1. La muestra 2026-C2451 terminó con 38.
+Al abrir un documento se crean **31 cuadros**: 19 de los tipos fijo y opciones, y 12 variables que empiezan en 1.
 
 ---
 
 # 6. Base de datos
 
-**Motor:** SQLite. **Esquema:** `esqueleto_base_datos.sql` (Anexo A). Tiene 10 tablas, 3 vistas, 1 índice y 39 reglas automáticas.
+**Motor:** SQLite. **Esquema:** `esqueleto_base_datos.sql` (Anexo A). **Base creada con ese esquema:** `base_datos.sqlite`, sin datos. Tiene 10 tablas, 3 vistas, 1 índice y 39 reglas automáticas.
 
 En **cada conexión** hay que activar:
 
@@ -296,6 +312,21 @@ PRAGMA recursive_triggers = ON;
 ```
 
 Sin ellas, parte de las protecciones no actúa.
+
+## 6.0 Contenido actual de `base_datos.sqlite`
+
+| Tabla | Filas | Qué es |
+|---|---|---|
+| `cabeceras` | 22 | Estructura: formato base |
+| `opciones` | 10 | Estructura: formato base |
+| `textos_fijos` | 5 | Estructura: formato base |
+| `lotes` | 0 | Datos |
+| `documentos` | 0 | Datos |
+| `transcripcion` | 0 | Datos |
+| `lecturas` | 0 | Control |
+| `correcciones` | 0 | Control |
+| `validaciones` | 0 | Control |
+| `incidencias` | 0 | Control |
 
 ## 6.1 Tablas
 
@@ -454,7 +485,7 @@ La clave es documento, cabecera y cuadro. Un cuadro solo está `leido` si tiene 
 
 # 7. Método de lectura
 
-Este es el método construido y probado. Javier señaló que carga demasiado los documentos fáciles y deja a los escaneados con una sola fuente (sección 3.5), así que es el punto de partida para definir las rutas, no el definitivo.
+**En prueba, sin validar.** Este es el método construido hasta ahora. Javier señaló que carga demasiado los documentos fáciles y deja a los escaneados con una sola fuente (sección 3.6), así que es el punto de partida para definir las rutas, no el definitivo.
 
 ## 7.1 Pasos
 1. **Página a imagen.** `recorte.py` convierte cada página a 300 puntos por pulgada con pypdfium2. Usa solo lo visible.
@@ -477,7 +508,7 @@ Las lee un detector propio, no el OCR. Junto a Tesseract se mide la tinta dentro
 - **Qué no recibe:** ningún texto conocido, ni la lectura de los otros motores.
 - **Qué devuelve:** `haiku_crudo.json`, con el número del recorte como clave y el texto literal como valor. Un recorte ilegible se devuelve como `NO_LEIDO`.
 - **Casillas:** ☒ o ☐. Si la casilla y la opción están en el mismo recorte, devuelve las dos.
-- **Relectura en el piloto:** los recortes 32 (pie de página) y 72 (párrafo 2 de datos personales) se leyeron una segunda vez. Las respuestas están en `haiku_correccion.json` y ya forman parte de `haiku_crudo.json`.
+- **Relectura en la prueba:** los recortes 32 (pie de página) y 72 (párrafo 2 de datos personales) se leyeron una segunda vez. 
 - **La instrucción literal que recibió no se conserva.** Hay que redactarla de nuevo con estas reglas y dejarla en el espacio.
 
 ## 7.5 Órdenes de los programas
@@ -489,7 +520,7 @@ python lectura.py hojas  DOCUMENTO.pdf salida    # hojas para Haiku
 python lectura.py cargar DOCUMENTO.pdf salida    # carga la base y escribe comparacion.md
 ```
 
-**Comportamiento que hay que conocer:** `cargar` crea en la carpeta de salida una base para ese solo documento y, si ya existe una, la reemplaza. Todavía no hay un programa que acumule varios documentos en una base única.
+**Comportamiento que hay que conocer:** `cargar` crea en la carpeta de salida una base para ese solo documento y, si ya existe una, la reemplaza. Esa base es de prueba y no se sube al repositorio ni se copia a `base_datos.sqlite`. Todavía no hay un programa que acumule varios documentos en una base única.
 
 ## 7.6 Errores encontrados y corregidos
 | Qué falló | Qué quedó afectado | Corrección |
@@ -500,31 +531,24 @@ python lectura.py cargar DOCUMENTO.pdf salida    # carga la base y escribe compa
 
 ---
 
-# 8. Resultados del piloto 2026-C2451
+# 8. Prueba del método con un documento (no oficial)
 
-Es el único documento leído completo.
+Se leyó completa una sola muestra para probar los programas. **No es una transcripción oficial**: sus lecturas no están en el repositorio ni en la base.
 
-| Medida | Resultado |
+| Medida | Resultado de la prueba |
 |---|---|
 | Cabeceras ubicadas | 22 de 22 |
 | Cuadros | 38 |
 | Coinciden las tres lecturas | 21 |
 | Coinciden dos | 14. En los 14, la distinta fue EasyOCR |
 | No coincide ninguna | 3 |
-| Estado del documento | `detenido` |
 
 **Textos de verificación acertados:** Tesseract 18 de 19, EasyOCR 16 de 19 y Haiku 19 de 19.
 
 **Tiempos:** Tesseract 15,7 segundos y EasyOCR 72,5 segundos, ambos con calibración.
 
-## 8.1 Cuadros pendientes
-En los tres, la lectura de Haiku es la que coincide con la capa de texto del PDF, usada solo como comprobación.
-
-| Cuadro | Por qué difieren |
-|---|---|
-| 8.1 Requisitos generales | Tesseract y EasyOCR fallan en signos y letras del texto largo |
-| 16.1 Términos para la presentación | El correo: Tesseract `dircur_fobogWWunal.edu.co`, EasyOCR `dircur_fobog@unaledu.co`, Haiku `dircur_fobog@unal.edu.co` |
-| 20.1 Responsable | El correo: Tesseract `apforeron(unal.edu.co`, EasyOCR `apforeron@unaLeduco;`, Haiku `apforeron@unal.edu.co` |
+## 8.1 Dónde fallaron las lecturas
+Los tres cuadros sin coincidencia fueron el texto largo de requisitos y dos que contienen correos electrónicos. Tesseract y EasyOCR confunden la arroba y los puntos de los correos. En los tres, la lectura de Haiku fue la que coincidió con la capa de texto del PDF, usada solo como comprobación.
 
 ## 8.2 Incidencias de la comparación estricta
 
@@ -536,14 +560,11 @@ En los tres, la lectura de Haiku es la que coincide con la capa de texto del PDF
 
 Son 38 incidencias abiertas en un documento limpio. A ese ritmo, un lote de 25 dejaría cerca de 950. Es una proyección a partir de un solo documento.
 
-## 8.3 La base del piloto
-Está en `piloto_2026-C2451/base.sqlite`: 1 documento, 38 cuadros, 114 lecturas, 111 validaciones, 39 incidencias y ninguna corrección.
-
-**Es una base de prueba, no la base definitiva.** Su `archivo` es `2026-C2451`, sin el identificador de Drive que exige el supuesto 2, porque el PDF se entregó directamente en el chat. La base definitiva se crea desde `esqueleto_base_datos.sql`.
-
 ---
 
-# 9. Motores evaluados y consumo de Haiku
+# 9. Prueba de motores y consumo de Haiku (no oficial)
+
+**Los dos escaneos son simulados:** se fabricaron degradando la muestra digital. Las cifras comparan herramientas y no describen ningún PDF escaneado real.
 
 El informe completo es `informe_motores_ocr.md`. Lo esencial para decidir las rutas:
 
@@ -597,11 +618,13 @@ Cuando estas parejas coincidieron, siempre acertaron.
 
 # 10. Estado
 
-## 10.1 Hecho y verificado
-- Esquema de la base: 43 pruebas con datos sintéticos, todas aprobadas.
-- Programas de lectura: leen la muestra completa.
-- Piloto: la base se vuelve a generar idéntica desde los archivos del repositorio.
-- Evaluación de 10 motores: la calificación se repite idéntica desde el repositorio.
+## 10.1 Cerrado y en prueba
+- **Estructura de la base.** El esquema pasa 43 pruebas. Los registros de esas pruebas son inventados, existen solo en memoria mientras corren y no tocan `base_datos.sqlite`.
+
+**Desarrollado y en prueba, sin validar:**
+
+- Programas de lectura: leyeron completa una muestra digital.
+- Comparación de 10 motores: con esa misma muestra y dos escaneos simulados.
 
 ## 10.2 Preguntas abiertas para Javier
 1. **¿Bastan dos lecturas iguales para dar por bueno un cuadro?** Se propuso que sí, registrando la diferencia de la tercera como resuelta. No hubo respuesta. Hoy `cargar.py` transcribe con dos, pero la diferencia impide cerrar el documento.
@@ -637,7 +660,8 @@ Ninguno de estos puntos está ordenado, salvo donde se indica. Cada uno espera o
 4. **Medir el consumo de Haiku en Claude Code**, incluida la agrupación de recortes de varios documentos.
 5. **Ajustar el cierre** según las respuestas a las preguntas 1 y 2 de la sección 10.2.
 6. **Programa de lotes** que registre los documentos en orden y acumule en una sola base.
-7. **Piloto de 25 documentos.** La medición de incidencias en un piloto está aprobada; la descarga de los PDF no.
+7. **Validar el proceso.** Hasta que Javier lo confirme, nada entra a la base.
+8. **Piloto de 25 documentos.** La medición de incidencias en un piloto está aprobada; la descarga de los PDF no.
 
 ---
 
@@ -683,17 +707,9 @@ python pruebas/pruebas_base_datos.py
 
 Debe responder `43 pasan; 0 fallan []`. No necesita ningún PDF, motor de OCR ni paquete adicional.
 
-Con `2026-C2451.pdf` a mano, y con pypdfium2, OpenCV y NumPy instalados, se puede repetir la calificación de motores:
-
-```bash
-# Windows (PowerShell):  $env:PDF_MUESTRA = "C:\ruta\2026-C2451.pdf"
-# Linux:                 export PDF_MUESTRA=/ruta/2026-C2451.pdf
-python evaluacion_motores/calificar.py
-```
-
 ## 12.5 Primer mensaje para la sesión nueva
 
-> Trabajas solo en `2_pdf_convocatoria/`, en la rama `2-pdf-convocatoria`. Lee completo `2_pdf_convocatoria/DOCUMENTO_DE_MIGRACION.md`: contiene las normas, las decisiones vigentes, la base de datos y el estado del trabajo. Donde difiera del `CLAUDE.md` de la raíz, manda ese documento. No ejecutes, instales ni modifiques nada todavía. Cuando termines, dime qué entendiste del punto en que quedamos y qué necesitas de mí.
+> Trabajas solo en `2_pdf_convocatoria/`, en la rama `2-pdf-convocatoria`. Lee completo `2_pdf_convocatoria/DOCUMENTO_DE_MIGRACION.md`: contiene las normas, las decisiones vigentes, la base de datos y el estado del trabajo. La estructura de la base está cerrada y la base está vacía: no cargues datos ni subas resultados de pruebas hasta que yo confirme un proceso validado. Donde difiera del `CLAUDE.md` de la raíz, manda ese documento. No ejecutes, instales ni modifiques nada todavía. Cuando termines, dime qué entendiste del punto en que quedamos y qué necesitas de mí.
 
 ---
 
@@ -706,28 +722,16 @@ Todos están en `2_pdf_convocatoria/`.
 | `README.md` | Entrada al espacio |
 | `DOCUMENTO_DE_MIGRACION.md` | Este documento |
 | `esqueleto_base_datos.sql` | Esquema, formato base y sentencias de carga |
-| `recorte.py` | Página a imagen y ubicación de cuadros |
-| `lectura.py` | Asignación a cabeceras, OCR, calibración, casillas y hojas para Haiku |
-| `cargar.py` | Comparación de lecturas, carga en la base y reporte |
-| `HERRAMIENTAS.md` | Herramientas del método construido, con licencias y límites |
-| `informe_motores_ocr.md` | Evaluación de los motores, corregida |
-| `.gitignore` | Permite subir la base del piloto |
-| `pruebas/pruebas_base_datos.py` | Las 43 pruebas del esquema |
-| `piloto_2026-C2451/base.sqlite` | Base del piloto |
-| `piloto_2026-C2451/comparacion.md` | Cada cuadro con su transcripción y las lecturas que difieren |
-| `piloto_2026-C2451/tesseract.json`, `easyocr.json`, `haiku_crudo.json` | Las tres lecturas originales |
-| `piloto_2026-C2451/haiku_correccion.json`, `hoja_correccion.png` | Relectura de los recortes 32 y 72 |
-| `piloto_2026-C2451/indice.json` | A qué cuadro corresponde cada recorte |
-| `piloto_2026-C2451/hoja1.png` a `hoja6.png` | Hojas que leyó Haiku |
-| `evaluacion_motores/comun.py` | Recortes, degradación simulada y texto de referencia |
-| `evaluacion_motores/correr.py` | Corre un motor sobre las tres versiones |
-| `evaluacion_motores/calificar.py` | Califica y compara motores |
-| `evaluacion_motores/calificacion.txt` | Resultado completo de la calificación |
-| `evaluacion_motores/resultados/` | Las lecturas completas de los 10 motores, un archivo JSON por motor |
+| `base_datos.sqlite` | Base creada con ese esquema. Solo estructura, sin datos |
+| `recorte.py` | Página a imagen y ubicación de cuadros. En prueba |
+| `lectura.py` | Asignación a cabeceras, OCR, calibración, casillas y hojas para Haiku. En prueba |
+| `cargar.py` | Comparación de lecturas y reporte. En prueba |
+| `HERRAMIENTAS.md` | Herramientas del método en prueba, con licencias y límites |
+| `informe_motores_ocr.md` | Resultado de la prueba de motores |
+| `.gitignore` | Permite subir `base_datos.sqlite` |
+| `pruebas/pruebas_base_datos.py` | Las 43 pruebas del esquema. Corren en memoria |
 
-**Cambio al subirlos:** en las pruebas y en los programas de evaluación se reemplazaron las rutas fijas del chat por rutas relativas y variables de entorno. Se volvieron a ejecutar las pruebas y la calificación, con el mismo resultado; `correr.py` no se volvió a ejecutar completo.
-
-**Qué quedó fuera:** los PDF y la hoja de cálculo de Javier (sección 4.3), el video, los pesos de los motores y las versiones intermedias del esquema.
+**Qué no está, a propósito:** lecturas y base de la prueba, escaneos simulados y los programas que los fabricaban, los PDF y la hoja de cálculo de Javier (sección 4.3), el video y los pesos de los motores.
 
 ---
 

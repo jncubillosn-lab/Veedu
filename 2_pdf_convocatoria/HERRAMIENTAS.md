@@ -1,5 +1,7 @@
 # Herramientas de 2_pdf_convocatoria
 
+**Método en prueba, sin validar.** Lo que producen estos programas no es dato oficial y no se carga a `base_datos.sqlite`.
+
 Todas son libres y corren en el equipo, salvo la lectura de visión con Haiku, que usa el plan de Claude.
 
 | Herramienta | Para qué | Licencia |

@@ -8,6 +8,11 @@ PDF de publicación de cada convocatoria.
 
 Transcripción literal de cada cuadro del formato en una base de datos SQLite, con el texto original que respalda cada dato.
 
+## Estado
+
+- `base_datos.sqlite`: estructura cerrada, **sin datos**.
+- Método de lectura: en prueba. Ningún proceso está validado, así que nada entra todavía a la base.
+
 ## Por dónde empezar
 
 `DOCUMENTO_DE_MIGRACION.md`: fin, normas, decisiones vigentes, fuentes, base de datos, método, resultados y trabajo que sigue. Su sección 13 lista todos los archivos.

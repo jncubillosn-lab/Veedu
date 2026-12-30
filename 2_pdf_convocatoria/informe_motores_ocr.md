@@ -1,4 +1,6 @@
-# Informe: motores de lectura de PDF por imagen
+# Informe: prueba de motores de lectura de PDF por imagen
+
+> **Resultado de pruebas, no oficial.** Compara herramientas sobre una sola muestra. Los dos escaneos son **simulados**: se fabricaron degradando la página digital. Ninguna cifra describe un PDF escaneado real, y ninguna lectura de esta prueba está en la base ni en el repositorio.
 
 Versión corregida el 30 de diciembre de 2026. Las correcciones frente a la primera versión están al final.
 
@@ -15,7 +17,7 @@ Versión corregida el 30 de diciembre de 2026. Las correcciones frente a la prim
 
 ## 2. Resultados
 
-| Motor | Digital | Escaneo bueno | Escaneo malo | Segundos (digital) |
+| Motor | Digital | Escaneo bueno simulado | Escaneo malo simulado | Segundos (digital) |
 |---|---|---|---|---|
 | Tesseract 5.3.4, español | 60 de 64 | 60 de 64 | 34 de 64 | 6,6 |
 | RapidOCR 3.10.1 (modelos PP-OCRv6) | 57 | 51 | 34 | 127,8 |
@@ -45,8 +47,6 @@ Recortes que acierta al menos un motor: 62 en digital, 63 en escaneo bueno y 38 
 | OnnxTR, crnn_vgg16_bn | 12 | 6 | 3 | 0 | 0 |
 | RapidOCR 1.2.3 | 9 | 5 | 1 | 0 | 0 |
 
-El detalle de las tres versiones está en `evaluacion_motores/calificacion.txt` y cada lectura completa en `evaluacion_motores/resultados/`.
-
 ### Lo que dice cada motor
 - **Tesseract** es el más preciso y rápido del conjunto. Su punto débil son los correos y enlaces.
 - **RapidOCR 3.10.1** es el que mejor lee correos y enlaces (3 de 4 en digital y en escaneo bueno) e iguala a Tesseract en el escaneo malo. Es unas 19 veces más lento.
@@ -60,20 +60,20 @@ El detalle de las tres versiones está en `evaluacion_motores/calificacion.txt` 
 | Pareja | Versión | Coinciden | De ellos, correctos | Quedan sin acuerdo |
 |---|---|---|---|---|
 | Tesseract y RapidOCR 3.10.1 | Digital | 55 | 55 | 9 |
-| Tesseract y RapidOCR 3.10.1 | Escaneo bueno | 48 | 48 | 16 |
-| Tesseract y RapidOCR 3.10.1 | Escaneo malo | 30 | 30 | 34 |
+| Tesseract y RapidOCR 3.10.1 | Escaneo bueno simulado | 48 | 48 | 16 |
+| Tesseract y RapidOCR 3.10.1 | Escaneo malo simulado | 30 | 30 | 34 |
 | Tesseract y EasyOCR | Digital | 43 | 43 | 21 |
-| Tesseract y EasyOCR | Escaneo bueno | 39 | 39 | 25 |
-| Tesseract y EasyOCR | Escaneo malo | 3 | 3 | 61 |
+| Tesseract y EasyOCR | Escaneo bueno simulado | 39 | 39 | 25 |
+| Tesseract y EasyOCR | Escaneo malo simulado | 3 | 3 | 61 |
 | Tesseract y CuneiForm | Digital | 48 | 48 | 16 |
-| Tesseract y CuneiForm | Escaneo bueno | 6 | 6 | 58 |
-| Tesseract y CuneiForm | Escaneo malo | 0 | 0 | 64 |
+| Tesseract y CuneiForm | Escaneo bueno simulado | 6 | 6 | 58 |
+| Tesseract y CuneiForm | Escaneo malo simulado | 0 | 0 | 64 |
 
 En estas tres parejas no hubo ningún acuerdo equivocado. Es un solo documento: apoya la idea, no la demuestra. Las dos variantes de OnnxTR sí coinciden en errores (21 veces en escaneo bueno y 24 en escaneo malo), porque comparten la misma carencia de letras. Tesseract y OnnxTR parseq coincidieron en un error en escaneo malo.
 
 ## 4. Efecto en el consumo de Haiku
 
-Medido en el piloto, con Haiku ejecutado como agente auxiliar del chat:
+Medido en la prueba del método, con Haiku ejecutado como agente auxiliar del chat:
 
 | Llamada | Recortes | Tokens |
 |---|---|---|
@@ -123,7 +123,7 @@ La tarjeta GTX 650 Ti de 2 GB no sirve para estos modelos, así que correrían e
 
 ## 8. Correcciones frente a la primera versión
 1. Decía que Surya, PaddleOCR-VL, GLM-OCR y DeepSeek-OCR incumplían la regla de un solo modelo. Es falso: esa regla se refiere a los modelos de Claude.
-2. Decía que no se habían medido los tokens de Haiku. Sí estaban medidos desde el piloto.
+2. Decía que no se habían medido los tokens de Haiku. Sí estaban medidos en la prueba del método.
 3. Decía que RapidOCR 3.10.1 leía las 32 cabeceras y opciones en digital. Lee 30.
 4. Describía mal los 8 recortes no calificados: son casillas.
 5. Decía que Calamari usó el modelo 1.0. Usó el de la entrega 2.1 de `calamari_models`.
