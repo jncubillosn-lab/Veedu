@@ -1,0 +1,502 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C2204",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Administración de Empresas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2203",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Trabajo Social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2202",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería eléctrica con al menos 40% de avance.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "al menos 40%",
+              "texto_original": "con al menos 40% de avance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2201",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de cualquier programa de la UNAL Sede Bogotá",
+          "abierto_a_todos": "Estudiantes de pregrado de cualquier programa",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2200",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Medicina",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Medicina"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2199",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Doctorado en Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Ciencias Agrarias",
+              "texto_original": "Doctorado en Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2198",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2197",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Doctorado en Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Ciencias Agrarias",
+              "texto_original": "Doctorado en Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2196",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE DEL PREGRADO DE INGENIERIA AGRONOMICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2195",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiantes de ingeniería mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2194",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Materiales y Procesos",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Materiales y Procesos",
+              "texto_original": "Maestría en Materiales y Procesos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2193",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de doctorado",
+          "abierto_a_todos": "Estudiante de doctorado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2192",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de posgrado de la Facultad de Ciencias Económicas.",
+          "abierto_a_todos": "Tener la calidad de estudiante de posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2191",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería de Sistemas y Computación",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2190",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ÚLTIMO SEMESTRE - MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "ÚLTIMO SEMESTRE",
+              "texto_original": "ÚLTIMO SEMESTRE"
+            },
+            {
+              "tipo": "otro",
+              "valor": "MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA",
+              "texto_original": "MAESTRÍA EN EPIDEMIOLOGÍA CLÍNICA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2189",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Programa Curricular: Estadística, Matematicas, Ingenieria de sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Estadística",
+            "Matemáticas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingenieria de sistemas",
+              "texto_original": "Ingenieria de sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2188",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Trabajo Social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2187",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería eléctrica, electrónica, mecánica, mecatrónica, odontología o medicina de la sede de Bogotá de la Universidad Nacional de Colombia, con un avance mínimo al 60% de su programa académico",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Mecánica",
+            "Ingeniería Mecatrónica",
+            "Odontología",
+            "Medicina"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "electrónica",
+              "texto_original": "electrónica"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo al 60%",
+              "texto_original": "con un avance mínimo al 60% de su programa académico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2186",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado el programa de Cine y Tv o Diseño Gráfico de la Facultad de Artes Sede Bogotá y con un avance del plan de estudios mínimo del 70%",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Cine y Tv",
+              "texto_original": "Cine y Tv"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 70%",
+              "texto_original": "con un avance del plan de estudios mínimo del 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2185",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Electrónica, Eléctrica o Mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica",
+            "Ingeniería Eléctrica",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2184",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en fisioterapia, terapia ocupacional o nutrición y dietética.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Terapia Ocupacional",
+            "Nutrición y Dietética"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "fisioterapia",
+              "texto_original": "fisioterapia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2183",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de la Universidad Nacional de Colombia en Ingeniería Agronómica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2182",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Administración de empresas, contaduría pública o economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2181",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de antropología, con avance superior al 90%, y de biología, con un avance superior al 30%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología",
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 90%",
+              "texto_original": "con avance superior al 90%"
+            },
+            {
+              "tipo": "avance",
+              "valor": "superior al 30%",
+              "texto_original": "con un avance superior al 30%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2180",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de programas relacionadas con ingenierías en la sede Orinoquía, admitido a través del Programa Especial de Admisión y Movilidad Académica PEAMA de la Sede Orinoquía",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Orinoquía"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "programas relacionadas con ingenierías",
+              "texto_original": "programas relacionadas con ingenierías"
+            },
+            {
+              "tipo": "otro",
+              "valor": "admitido a través del Programa Especial de Admisión y Movilidad Académica PEAMA",
+              "texto_original": "admitido a través del Programa Especial de Admisión y Movilidad Académica PEAMA"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
