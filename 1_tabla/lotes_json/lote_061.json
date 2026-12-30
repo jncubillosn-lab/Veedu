@@ -1,0 +1,556 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C0950",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de pregrado de ingeniería mecatrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0949",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa de posgrado de la Sede Bogotá.",
+          "abierto_a_todos": "Estudiantes de cualquier programa de posgrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0948",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa de pregrado de la Sede Bogotá.",
+          "abierto_a_todos": "Estudiantes de cualquier programa de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0947",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0946",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del departamento de Ligüistíca.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ligüistíca",
+              "texto_original": "Ligüistíca"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0945",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo del departamento de Geografía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0944",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo, de la Maestría en Soberanía y Seguridad Alimentaria y Nutricional o de la Maestría en Medio Ambiente y Desarrollo, mínimo que esté cursando segundo semestre",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Soberanía y Seguridad Alimentaria y Nutricional",
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "mínimo que esté cursando segundo semestre",
+              "texto_original": "mínimo que esté cursando segundo semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0943",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Ingeniería industrial.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0942",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado con competencias en el diseño, desarrollo y mantenimiento de páginas web, preferiblemente con experiencia en la Universidad Nacional de Colombia. Debe estar debidamente matriculado y contar con disponibilidad de tiempo para asistir a reuniones presenciales durante el periodo de vinculación. Asimismo, se requiere que demuestre capacidad para el trabajo en equipo y cuente con habilidades de comunicación efectiva.",
+          "abierto_a_todos": "Estudiante de posgrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "competencias en el diseño, desarrollo y mantenimiento de páginas web",
+              "texto_original": "con competencias en el diseño, desarrollo y mantenimiento de páginas web"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente con experiencia en la Universidad Nacional de Colombia",
+              "texto_original": "preferiblemente con experiencia en la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de tiempo para asistir a reuniones presenciales durante el periodo de vinculación",
+              "texto_original": "contar con disponibilidad de tiempo para asistir a reuniones presenciales durante el periodo de vinculación"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "capacidad para el trabajo en equipo",
+              "texto_original": "demuestre capacidad para el trabajo en equipo"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades de comunicación efectiva",
+              "texto_original": "habilidades de comunicación efectiva"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0941",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con competencias en el diseño, desarrollo y mantenimiento de páginas web, preferiblemente con experiencia en la Universidad Nacional de Colombia. Debe estar debidamente matriculado y contar con disponibilidad de tiempo para asistir a reuniones presenciales durante el periodo de vinculación. Asimismo, se requiere que demuestre capacidad para el trabajo en equipo y cuente con habilidades de comunicación efectiva.",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "habilidad",
+              "valor": "competencias en el diseño, desarrollo y mantenimiento de páginas web",
+              "texto_original": "con competencias en el diseño, desarrollo y mantenimiento de páginas web"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente con experiencia en la Universidad Nacional de Colombia",
+              "texto_original": "preferiblemente con experiencia en la Universidad Nacional de Colombia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de tiempo para asistir a reuniones presenciales durante el periodo de vinculación",
+              "texto_original": "contar con disponibilidad de tiempo para asistir a reuniones presenciales durante el periodo de vinculación"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "capacidad para el trabajo en equipo",
+              "texto_original": "demuestre capacidad para el trabajo en equipo"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "habilidades de comunicación efectiva",
+              "texto_original": "habilidades de comunicación efectiva"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0940",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de cualquier maestría o doctorado que esté directamente relacionado con ciencias y/o sistemas ambientales",
+          "abierto_a_todos": "Estudiante de cualquier maestría o doctorado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que esté directamente relacionado con ciencias y/o sistemas ambientales",
+              "texto_original": "que esté directamente relacionado con ciencias y/o sistemas ambientales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0939",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Diseño Gráfico o de la Facultad de Artes con un 80% de avance en su carrera y un promedio superior a 3,0",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "80% de avance en su carrera",
+              "texto_original": "con un 80% de avance en su carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "promedio superior a 3,0",
+              "texto_original": "un promedio superior a 3,0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0938",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Filosofía de la Universidad Nacional",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filosofía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0937",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de sexto semestre de Odontología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Odontología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "sexto semestre",
+              "texto_original": "sexto semestre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0936",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Posgrado en Ingeniería de Biosistemas con conocimientos en gestión integral del agua en la agricultura, específicamente en el componente de fisiología vegetal, climatología, y sistemas de riego.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Posgrado en Ingeniería de Biosistemas",
+              "texto_original": "Posgrado en Ingeniería de Biosistemas"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimientos en gestión integral del agua en la agricultura, específicamente en el componente de fisiología vegetal, climatología, y sistemas de riego",
+              "texto_original": "con conocimientos en gestión integral del agua en la agricultura, específicamente en el componente de fisiología vegetal, climatología, y sistemas de riego"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0935",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Maestría en Medio Ambiente y Desarrollo o Estudios del Caribe.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudios del Caribe",
+              "texto_original": "Estudios del Caribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0934",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en ingenieria eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0933",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Posgrado con avance de >30% PAPA superior a 4,0 Que hayan cursado (o estén cursando) asignaturas del campo de ESCT, tecnología y sociedad, filosofía de la ciencias o afines. Proactividad y buenas relaciones sociales, capacidad de trabajo en equipo Tener disponibilidad de tiempo completo durante la semana de vinculación",
+          "abierto_a_todos": "Posgrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de >30%",
+              "texto_original": "con avance de >30%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "PAPA superior a 4,0",
+              "texto_original": "PAPA superior a 4,0"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "que hayan cursado (o estén cursando) asignaturas del campo de ESCT, tecnología y sociedad, filosofía de la ciencias o afines",
+              "texto_original": "Que hayan cursado (o estén cursando) asignaturas del campo de ESCT, tecnología y sociedad, filosofía de la ciencias o afines"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Proactividad y buenas relaciones sociales, capacidad de trabajo en equipo",
+              "texto_original": "Proactividad y buenas relaciones sociales, capacidad de trabajo en equipo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener disponibilidad de tiempo completo durante la semana de vinculación",
+              "texto_original": "Tener disponibilidad de tiempo completo durante la semana de vinculación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0932",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado con avance de >75% PAPA superior a 3.0 Que hayan cursado (o estén cursando) asignaturas del campo de ESCT, tecnología y sociedad, filosofía de la ciencias o afines. Adjuntar soporte Proactividad y buenas relaciones sociales, capacidad de trabajo en equipo",
+          "abierto_a_todos": "Estudiante de Pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de >75%",
+              "texto_original": "con avance de >75%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "PAPA superior a 3.0",
+              "texto_original": "PAPA superior a 3.0"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "que hayan cursado (o estén cursando) asignaturas del campo de ESCT, tecnología y sociedad, filosofía de la ciencias o afines",
+              "texto_original": "Que hayan cursado (o estén cursando) asignaturas del campo de ESCT, tecnología y sociedad, filosofía de la ciencias o afines"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Adjuntar soporte",
+              "texto_original": "Adjuntar soporte"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Proactividad y buenas relaciones sociales, capacidad de trabajo en equipo",
+              "texto_original": "Proactividad y buenas relaciones sociales, capacidad de trabajo en equipo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0931",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Ser estudiante de pregrado de Administración de Empresas de la Universidad Nacional de Colombia, sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0930",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniero civil graduado",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniero civil graduado",
+              "texto_original": "Ingeniero civil graduado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0929",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería eléctrica o electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0928",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0927",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C0926",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de biología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
