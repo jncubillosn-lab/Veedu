@@ -1,0 +1,532 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C2129",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ARQUITECTURA - X SEMESTRE",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "X SEMESTRE",
+              "texto_original": "X SEMESTRE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2128",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Agrícola sede Medellín",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería Agrícola",
+              "texto_original": "Ingeniería Agrícola"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2127",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2126",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Ambiental Sede Medellín",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería Ambiental",
+              "texto_original": "Ingeniería Ambiental"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2125",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Enfermería o Farmacia de la Sede Medellín",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Farmacia",
+              "texto_original": "Farmacia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2124",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2123",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Universidad Nacional de Colombia, de últimos semestres de Ingeniería Industrial, Administración de Empresas, Ingeniería de Sistemas y Computación, Ciencias Políticas, con conocimiento básico en sistemas de gestión de calidad y diseño, documentación e implementación de procesos y diseño y mejora de métodos de trabajo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial",
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "de últimos semestres",
+              "texto_original": "de últimos semestres"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas y Computación",
+              "texto_original": "Ingeniería de Sistemas y Computación"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Políticas",
+              "texto_original": "Ciencias Políticas"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "conocimiento básico en sistemas de gestión de calidad y diseño, documentación e implementación de procesos y diseño y mejora de métodos de trabajo",
+              "texto_original": "con conocimiento básico en sistemas de gestión de calidad y diseño, documentación e implementación de procesos y diseño y mejora de métodos de trabajo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2122",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería Física sede Medellín",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Medellín"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería Física",
+              "texto_original": "Ingeniería Física"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2121",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Facultad de Artes",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2120",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de artes plásticas y visuales",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "artes plásticas y visuales",
+              "texto_original": "artes plásticas y visuales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2119",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante posgrado de la facultad de Ciencias Económicas",
+          "abierto_a_todos": "Estudiante posgrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2118",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa de Cine y Televisión",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Cine y Televisión",
+              "texto_original": "Cine y Televisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2117",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Administración de empresas, contaduría pública o economía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas",
+            "Contaduría Pública",
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2116",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado en Derecho o Ciencia Política que hayan cursado al menos el 50% de su programa, preferiblemente beneficiarios de programas especiales de admisión.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Ciencia Política"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "al menos el 50%",
+              "texto_original": "que hayan cursado al menos el 50% de su programa"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente beneficiarios de programas especiales de admisión",
+              "texto_original": "preferiblemente beneficiarios de programas especiales de admisión"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2115",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de pregrado en Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2114",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa curricular de geología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2113",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Ingeniería de Sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2112",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Universidad Nacional de Colombia preferiblemente de últimos semestres, de Geografía, Arquitectura, Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geografía",
+            "Arquitectura",
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente de últimos semestres",
+              "texto_original": "preferiblemente de últimos semestres"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2111",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de Estudiante de Medicina Veterinaria de la Universidad Nacional de Colombia- Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2110",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas y Computación o Ingeniería Mecatrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación",
+            "Ingeniería Mecatrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2109",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2108",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "[Perfil 1] - Programación Orientada a Objetos (3) ● Estudiante de pregrado. ● Haber cursado y aprobado la asignatura “Programación Orientada a Objetos”. ● Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico. ● Tener disponibilidad para realizar actividades presenciales de 6 horas semanales. ● Responsabilidad y puntualidad para desarrollar las actividades asignadas.",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programación Orientada a Objetos (3)",
+              "texto_original": "Programación Orientada a Objetos (3)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura “Programación Orientada a Objetos”",
+              "texto_original": "Haber cursado y aprobado la asignatura “Programación Orientada a Objetos”"
+            },
+            {
+              "tipo": "avance",
+              "valor": "por lo menos el 50% de los créditos de su programa académico",
+              "texto_original": "Haber cursado y aprobado por lo menos el 50% de los créditos de su programa académico"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener disponibilidad para realizar actividades presenciales de 6 horas semanales",
+              "texto_original": "Tener disponibilidad para realizar actividades presenciales de 6 horas semanales"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Responsabilidad y puntualidad para desarrollar las actividades asignadas",
+              "texto_original": "Responsabilidad y puntualidad para desarrollar las actividades asignadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2107",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ciencias Agrarias, énfasis en fitopatología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrado en Ciencias Agrarias",
+              "texto_original": "posgrado en Ciencias Agrarias"
+            },
+            {
+              "tipo": "otro",
+              "valor": "énfasis en fitopatología",
+              "texto_original": "énfasis en fitopatología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2106",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser un estudiante activo del programa de economía.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C2105",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Programa Curricular de Doctorado en Historia de la Facultad de Ciencias Humanas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Doctorado en Historia",
+              "texto_original": "Doctorado en Historia"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
