@@ -113,36 +113,90 @@ def _mes(texto: str) -> int | None:
     return int(texto) if texto.isdigit() else MESES.get(clave(texto)[:3])
 
 
+MES_RE = r"([a-z]{3,})"
+
+
+def _tiempo(texto: str) -> tuple[int, int] | None | str:
+    """Hora de un texto ya en minúsculas y sin tildes. None si no hay hora, "?" si es ambigua o inválida."""
+    horas = list(re.finditer(r"(?<![\d:])(\d{1,2})\s*h?\s*:\s*(\d{2})(?::\d{2})?\s*"
+                             r"(a\.?\s*m\.?|p\.?\s*m\.?|m\b|hrs\b|horas\b)?", texto))
+    sueltas = list(re.finditer(r"(?<![\d:])(\d{1,2})\s*(a\.?\s*m\.?|p\.?\s*m\.?|m\.?)(?![a-z\d])", texto))
+    marcas = [(m.start(), m.end(), int(m.group(1)), int(m.group(2)), m.group(3)) for m in horas]
+    marcas += [(m.start(), m.end(), int(m.group(1)), 0, m.group(2)) for m in sueltas
+               if not any(h[0] <= m.start() < h[1] for h in marcas)]
+    if not marcas:
+        return None
+    if len(marcas) > 1:
+        return "?"
+    _, _, h, minuto, sufijo = marcas[0]
+    if minuto > 59:
+        return "?"
+    if sufijo:
+        sufijo = sufijo.replace(" ", "").replace(".", "")
+        if sufijo[0] in "ap":
+            if h > 12 or h == 0:
+                return "?"
+            if sufijo[0] == "a":
+                h = 0 if h == 12 else h
+            else:
+                h = h if h == 12 else h + 12
+        elif sufijo == "m" and (h > 12 or h == 0):      # "m" suelto: mediodía (12:00m, 12 m)
+            return "?"
+        # "horas" y "hrs" ya son de 24 horas
+    if h > 23:
+        return "?"
+    return h, minuto
+
+
 def normalizar_fecha(texto: str | None) -> str | None:
-    """Fechas de la tabla a ISO 8601. Devuelve None si no las reconoce o no existen."""
-    t = limpiar(texto)
-    t = re.sub(r"^(lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo),?\s+", "", t, flags=re.I)
-    t = re.sub(r"^fecha:\s*", "", t, flags=re.I)
-    mes_txt = r"([A-Za-zÁÉÍÓÚáéíóú]+|\d{1,2})"
-    ampm = r"(?:\s*([aApP])\.?\s*[mM]\.?)?"
-    hora = r"(?:\s+(\d{1,2}):(\d{2})(?::\d{2})?" + ampm + r")?$"
+    """Fechas de la tabla a ISO 8601. Devuelve None si no las reconoce, no existen o son ambiguas.
+
+    Acepta fecha numérica (dd/mm/aaaa, dd-mm-aa), con mes escrito (15 de febrero de 2024, febrero 12 de 2024,
+    12-feb-2024) y hora opcional (9:00 a.m., 17h:00, 12 m, 23:55 HRS). No inventa año ni mes.
+    """
+    t = clave(texto)
+    t = re.sub(r"^(lunes|martes|miercoles|jueves|viernes|sabado|domingo),?\s+", "", t)
+    t = re.sub(r"^fecha:\s*", "", t)
+    if not t or not re.search(r"\d", t):
+        return None
+
+    fecha = None
     patrones = (
-        r"^(\d{1,2})-([A-Za-zÁÉÍÓÚáéíóú]+)-(\d{4}|\d{2})$",                       # 17-dic-2026, 6-feb-24
-        r"^(\d{1,2})\s*/\s*" + mes_txt + r"\s*/\s*(\d{4})" + hora,                 # 20/1/2027 4:00 p. m.
-        r"^(\d{1,2})\s*-\s*(\d{1,2})\s*-\s*(\d{4})$",                              # 01-02-2024
-        r"^(\d{1,2})\s+de\s+([A-Za-zÁÉÍÓÚáéíóú]+)\s+de\s+(\d{4})"
-        r"(?:\s+a\s+las\s+(\d{1,2}):(\d{2})" + ampm + r")?$",                      # 20 de febrero de 2024 a las 10:00 AM
+        (r"(\d{1,2})\s*(?:de\s+)?" + MES_RE + r"\.?\s*(?:de\s+|del\s+|,\s*)?(\d{4})", "dmy"),
+        (MES_RE + r"\s+(\d{1,2})\s*(?:de\s+)?(?:del?\s+)?(\d{4})", "mdy"),
+        (r"(\d{1,2})\s*[/-]\s*(\d{1,2})\s*[/-]\s*(\d{4}|\d{2})(?!\d)", "dmy_num"),
+        (r"(\d{1,2})\s*[/-]\s*" + MES_RE + r"\s*[/-]\s*(\d{4}|\d{2})(?!\d)", "dmy_txt"),
     )
-    for patron in patrones:
-        m = re.match(patron, t, flags=re.I)
-        if not m:
-            continue
-        dia, mes, anio = m.group(1), _mes(m.group(2)), m.group(3)
-        if mes is None:
-            return None
-        anio_n = int(anio) + (2000 if len(anio) == 2 else 0)
-        return _fecha(anio_n, mes, int(dia), *m.groups()[3:])
-    return None
+    hallazgos = []
+    for patron, forma in patrones:
+        for m in re.finditer(patron, t):
+            hallazgos.append((m, forma))
+    if len(hallazgos) != 1:
+        return None
+    m, forma = hallazgos[0]
+    if forma in ("dmy", "dmy_txt"):
+        dia, mes, anio = int(m.group(1)), _mes(m.group(2)), m.group(3)
+    elif forma == "mdy":
+        mes, dia, anio = _mes(m.group(1)), int(m.group(2)), m.group(3)
+    else:
+        dia, mes, anio = int(m.group(1)), int(m.group(2)), m.group(3)
+    if mes is None:
+        return None
+    anio_n = int(anio) + (2000 if len(anio) == 2 else 0)
+
+    resto = t[:m.start()] + " " + t[m.end():]
+    hora = _tiempo(resto)
+    if hora == "?":
+        return None
+    if hora is None:
+        return _fecha(anio_n, mes, dia)
+    return _fecha(anio_n, mes, dia, str(hora[0]), str(hora[1]))
 
 
 def fecha_de_serial(numero: float, con_hora: bool) -> str:
     """Valor numérico de fecha de Google Sheets (días desde 1899-12-30)."""
-    momento = datetime(1899, 12, 30) + timedelta(minutes=round(numero * 1440))
+    # Se redondea al segundo y se trunca al minuto: 23:59:59 queda 23:59, no 00:00 del día siguiente.
+    momento = datetime(1899, 12, 30) + timedelta(seconds=round(numero * 86400) // 60 * 60)
     return momento.isoformat(timespec="minutes") if con_hora else momento.date().isoformat()
 
 
