@@ -1,0 +1,681 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2024-C2385",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Medicina",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Medicina"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2384",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante activo de pregrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Ser estudiante activo de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2383",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la Universidad Nacional de Colombia de Diseño Gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de la Universidad Nacional de Colombia de",
+              "texto_original": "Estudiante activo de la Universidad Nacional de Colombia de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2382",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregadro en Farmacia con un avance superior al 70% de su programa académico en la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregadro en",
+              "texto_original": "Estudiante de pregadro en"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con un avance superior al 70% de su programa académico",
+              "texto_original": "con un avance superior al 70% de su programa académico"
+            },
+            {
+              "tipo": "otro",
+              "valor": "en la Universidad Nacional de Colombia",
+              "texto_original": "en la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2381",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes activos de cualquier carrera de pregrado de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiantes activos de cualquier carrera de pregrado de la Universidad Nacional de Colombia",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2380",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de pregrado de la Facultad de Artes.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado",
+              "texto_original": "Estudiante de pregrado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2379",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "​Estudiante de fonoaudiología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de fonoaudiología.",
+              "texto_original": "Estudiante de fonoaudiología."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2378",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geología. Promedio igual o superior a 3.9. Haber cursado y aprobado las asignaturas: Petrografía Ígnea; Petrografía Metamórfica; Sedimentología; Paleontología; Estratigrafia.Disponibilidad de tiempo en los horarios en los cuales se desarrollan los laboratorios (viernes de 7:00 a.m. a 1:00 p.m.).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Promedio igual o superior a 3.9",
+              "texto_original": "Promedio igual o superior a 3.9"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado las asignaturas: Petrografía Ígnea; Petrografía Metamórfica; Sedimentología; Paleontología; Estratigrafia",
+              "texto_original": "Haber cursado y aprobado las asignaturas: Petrografía Ígnea; Petrografía Metamórfica; Sedimentología; Paleontología; Estratigrafia"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Disponibilidad de tiempo en los horarios en los cuales se desarrollan los laboratorios (viernes de 7:00 a.m. a 1:00 p.m.)",
+              "texto_original": "Disponibilidad de tiempo en los horarios en los cuales se desarrollan los laboratorios (viernes de 7:00 a.m. a 1:00 p.m.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2377",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Estudiante del pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, sede Bogotá, con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 80%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante del pregrado en",
+              "texto_original": "Estudiante del pregrado en"
+            },
+            {
+              "tipo": "otro",
+              "valor": "de la Universidad Nacional de Colombia, sede Bogotá",
+              "texto_original": "de la Universidad Nacional de Colombia, sede Bogotá"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 80%",
+              "texto_original": "con porcentaje de avance del plan de estudios (cursado y aprobado) igual o superior del 80%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2376",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de la Universidad Nacional",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2375",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geología. Haber cursado y aprobado las asignaturas: Petrografía Ígnea; Petrografía Metamórfica; Sedimentología, todas con nota igual o mayor a 4.0.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado las asignaturas: Petrografía Ígnea; Petrografía Metamórfica; Sedimentología",
+              "texto_original": "Haber cursado y aprobado las asignaturas: Petrografía Ígnea; Petrografía Metamórfica; Sedimentología"
+            },
+            {
+              "tipo": "avance",
+              "valor": "todas con nota igual o mayor a 4.0",
+              "texto_original": "todas con nota igual o mayor a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2374",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geología. Haber cursado y aprobado las asignaturas: Petrografía Ígnea (con nota igual o mayor a 4.2), Petrografía Metamórfica (con nota igual o mayor a 4.0) y Campo III (con nota igual o mayor a 4.2). Promedio igual o superior a 4.2. Disponibilidad de tiempo en los horarios en los cuales se desarrollan los laboratorios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado las asignaturas: Petrografía Ígnea (con nota igual o mayor a 4.2), Petrografía Metamórfica (con nota igual o mayor a 4.0) y Campo III (con nota igual o mayor a 4.2)",
+              "texto_original": "Haber cursado y aprobado las asignaturas: Petrografía Ígnea (con nota igual o mayor a 4.2), Petrografía Metamórfica (con nota igual o mayor a 4.0) y Campo III (con nota igual o mayor a 4.2)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Promedio igual o superior a 4.2",
+              "texto_original": "Promedio igual o superior a 4.2"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Disponibilidad de tiempo en los horarios en los cuales se desarrollan los laboratorios",
+              "texto_original": "Disponibilidad de tiempo en los horarios en los cuales se desarrollan los laboratorios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2373",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de postgrado de cualquiera de las Facultades de: Arte, Ciencias, Ciencias Humanas, Derecho, Ciencias Políticas y Sociales. Pueden también postularse estudiantes activos de posgrados de la Facultad de Ciencias Agrarias que estén cursando Maestría en Gestión y Desarrollo Rural y/o de los Doctorados en Agroecología y Ciencias Agrarias.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante activo de postgrado de cualquiera de las Facultades de: Arte, Ciencias, Ciencias Humanas, Derecho, Ciencias Políticas y Sociales",
+              "texto_original": "Estudiante activo de postgrado de cualquiera de las Facultades de: Arte, Ciencias, Ciencias Humanas, Derecho, Ciencias Políticas y Sociales"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Pueden también postularse estudiantes activos de posgrados de la Facultad de Ciencias Agrarias que estén cursando Maestría en Gestión y Desarrollo Rural y/o de los Doctorados en Agroecología y Ciencias Agrarias",
+              "texto_original": "Pueden también postularse estudiantes activos de posgrados de la Facultad de Ciencias Agrarias que estén cursando Maestría en Gestión y Desarrollo Rural y/o de los Doctorados en Agroecología y Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2372",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo del programa de Geología, Quinto semestre o superior, Haber cursado y aprobado la asignatura Geología Estructural, Disponibilidad de tiempo en los horarios en los cuales se desarrollan los laboratorios (miércoles todo el día).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Quinto semestre o superior",
+              "texto_original": "Quinto semestre o superior"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Haber cursado y aprobado la asignatura Geología Estructural",
+              "texto_original": "Haber cursado y aprobado la asignatura Geología Estructural"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Disponibilidad de tiempo en los horarios en los cuales se desarrollan los laboratorios (miércoles todo el día)",
+              "texto_original": "Disponibilidad de tiempo en los horarios en los cuales se desarrollan los laboratorios (miércoles todo el día)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2371",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Haber cursado mínimo el 60% de la carrera, preferiblemente del Pregrado de Arquitectura.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "Haber cursado mínimo el 60% de la carrera",
+              "texto_original": "Haber cursado mínimo el 60% de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente del Pregrado de",
+              "texto_original": "preferiblemente del Pregrado de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2370",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "\"Estudiante de Maestría en Ingeniería Química o Maestría en Ingeniería Ambiental de la sede Bogotá (matriculado en el 2024-02) *El estimulo económico por los 15 días de vinculación es de $1.040.000*\"",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de Maestría en Ingeniería Química o Maestría en Ingeniería Ambiental de la sede Bogotá",
+              "texto_original": "Estudiante de Maestría en Ingeniería Química o Maestría en Ingeniería Ambiental de la sede Bogotá"
+            },
+            {
+              "tipo": "otro",
+              "valor": "matriculado en el 2024-02",
+              "texto_original": "matriculado en el 2024-02"
+            },
+            {
+              "tipo": "otro",
+              "valor": "El estimulo económico por los 15 días de vinculación es de $1.040.000",
+              "texto_original": "El estimulo económico por los 15 días de vinculación es de $1.040.000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2369",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de últimos semestres de Ingeniería civil que haya completado el 80% de los créditos del plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de últimos semestres",
+              "texto_original": "Estudiante de últimos semestres"
+            },
+            {
+              "tipo": "avance",
+              "valor": "que haya completado el 80% de los créditos del plan de estudios",
+              "texto_original": "que haya completado el 80% de los créditos del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2368",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de últimos semestres de Ingeniería civil que haya completado el 80% de los créditos del plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de últimos semestres",
+              "texto_original": "Estudiante de últimos semestres"
+            },
+            {
+              "tipo": "avance",
+              "valor": "que haya completado el 80% de los créditos del plan de estudios",
+              "texto_original": "que haya completado el 80% de los créditos del plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2367",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en química (2519), que haya aprobado los laboratorios de ultimos semestres del programa de Química o en defecto deberá estar cursando los laboratorios en el semestre 2024-2",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Química"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "(2519)",
+              "texto_original": "(2519)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya aprobado los laboratorios de ultimos semestres del programa de Química o en defecto deberá estar cursando los laboratorios en el semestre 2024-2",
+              "texto_original": "que haya aprobado los laboratorios de ultimos semestres del programa de Química o en defecto deberá estar cursando los laboratorios en el semestre 2024-2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2366",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado con 80% de avance de carrera y promedio por encima de 4.0. Experiencia temas de divulgación en la facultad de Ciencias y manejo de redes sociales, transmisiones en vivo. Habilidad en la redacción de textos comunicativos.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de pregrado",
+              "texto_original": "Estudiante de pregrado"
+            },
+            {
+              "tipo": "avance",
+              "valor": "con 80% de avance de carrera",
+              "texto_original": "con 80% de avance de carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "promedio por encima de 4.0",
+              "texto_original": "promedio por encima de 4.0"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Experiencia temas de divulgación en la facultad de Ciencias y manejo de redes sociales, transmisiones en vivo",
+              "texto_original": "Experiencia temas de divulgación en la facultad de Ciencias y manejo de redes sociales, transmisiones en vivo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Habilidad en la redacción de textos comunicativos",
+              "texto_original": "Habilidad en la redacción de textos comunicativos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2365",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Biología que haya cursado y aprobado al menos el 20% de su carrera. Tener habilidades comunicativas y de redacción. Manejo de tecnologías de la información y herramientas básicas para apoyo en Museo, disponibilidad de tiempo.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado y aprobado al menos el 20% de su carrera",
+              "texto_original": "que haya cursado y aprobado al menos el 20% de su carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Tener habilidades comunicativas y de redacción",
+              "texto_original": "Tener habilidades comunicativas y de redacción"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Manejo de tecnologías de la información y herramientas básicas para apoyo en Museo, disponibilidad de tiempo",
+              "texto_original": "Manejo de tecnologías de la información y herramientas básicas para apoyo en Museo, disponibilidad de tiempo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2364",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la carrera de Geología y / o Biología, que haya cursado el 80% de la carrera, con habilidades comunicativas, de redacción y con conocimiento del manejo de tecnologías de la información y herramientas comunicativas, para el apoyo en la labor de divulgación en eventos en los que participa el Museo y la actualización de las redes sociales del museo, disponibilidad de tiempo de 10 horas a la semana y con posibilidad de viajar a Villa de Leyva en cronograma acordado para participar en eventos del Museo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Geología",
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de la carrera de",
+              "texto_original": "Estudiante de la carrera de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "y / o",
+              "texto_original": "y / o"
+            },
+            {
+              "tipo": "avance",
+              "valor": "que haya cursado el 80% de la carrera",
+              "texto_original": "que haya cursado el 80% de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con habilidades comunicativas, de redacción y con conocimiento del manejo de tecnologías de la información y herramientas comunicativas, para el apoyo en la labor de divulgación en eventos en los que participa el Museo y la actualización de las redes sociales del museo",
+              "texto_original": "con habilidades comunicativas, de redacción y con conocimiento del manejo de tecnologías de la información y herramientas comunicativas, para el apoyo en la labor de divulgación en eventos en los que participa el Museo y la actualización de las redes sociales del museo"
+            },
+            {
+              "tipo": "otro",
+              "valor": "disponibilidad de tiempo de 10 horas a la semana y con posibilidad de viajar a Villa de Leyva en cronograma acordado para participar en eventos del Museo",
+              "texto_original": "disponibilidad de tiempo de 10 horas a la semana y con posibilidad de viajar a Villa de Leyva en cronograma acordado para participar en eventos del Museo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2363",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado de cualquier programa de la Facultad de Ciencias que haya cursado el 50% de la carrera y tenga una P.A.P.A igual o superior a 3,5",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiantes de Pregrado de cualquier programa",
+              "texto_original": "Estudiantes de Pregrado de cualquier programa"
+            },
+            {
+              "tipo": "avance",
+              "valor": "que haya cursado el 50% de la carrera",
+              "texto_original": "que haya cursado el 50% de la carrera"
+            },
+            {
+              "tipo": "otro",
+              "valor": "tenga una P.A.P.A igual o superior a 3,5",
+              "texto_original": "tenga una P.A.P.A igual o superior a 3,5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2362",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de las carreras de Física o Biología de la Facultad de Ciencias, que haya cursado alguna de las asignaturas que oferta el Observatorio Astronómico Nacional, que tenga experiencia en conferencias divulgativas de astronomía y ciencia, en particular de la historia de la astronomía en nuestro país, con disponibilidad de al menos una mañana por semana.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [
+            "Física",
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Estudiante de las carreras de",
+              "texto_original": "Estudiante de las carreras de"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que haya cursado alguna de las asignaturas que oferta el Observatorio Astronómico Nacional",
+              "texto_original": "que haya cursado alguna de las asignaturas que oferta el Observatorio Astronómico Nacional"
+            },
+            {
+              "tipo": "otro",
+              "valor": "que tenga experiencia en conferencias divulgativas de astronomía y ciencia, en particular de la historia de la astronomía en nuestro país",
+              "texto_original": "que tenga experiencia en conferencias divulgativas de astronomía y ciencia, en particular de la historia de la astronomía en nuestro país"
+            },
+            {
+              "tipo": "otro",
+              "valor": "con disponibilidad de al menos una mañana por semana",
+              "texto_original": "con disponibilidad de al menos una mañana por semana"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2024-C2361",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería agronómica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
