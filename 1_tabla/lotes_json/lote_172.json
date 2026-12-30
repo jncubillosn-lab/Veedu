@@ -1,0 +1,556 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C0676",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa curricular de Diseño Industrial con mínimo el 90% de avance en su plan de estudios, o que esté cursando doble titulación con algún programa curricular de la Facultad de Artes que tenga experiencia en acompañamiento académico y/o programas de formación pedagógico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Diseño Industrial"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con mínimo el 90% de avance en su plan de estudios",
+              "texto_original": "con mínimo el 90% de avance en su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "doble titulación con algún programa curricular de la Facultad de Artes que tenga experiencia en acompañamiento académico y/o programas de formación pedagógico",
+              "texto_original": "doble titulación con algún programa curricular de la Facultad de Artes que tenga experiencia en acompañamiento académico y/o programas de formación pedagógico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0675",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Enfermería sede Bogotá.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Enfermería"
+          ],
+          "carreras": [
+            "Enfermería"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0674",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Demostrar formación académica en áreas relacionadas con el curso.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Demostrar formación académica en áreas relacionadas con el curso",
+              "texto_original": "Demostrar formación académica en áreas relacionadas con el curso"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0673",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Demostrar formación académica en áreas relacionadas con el curso.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Demostrar formación académica en áreas relacionadas con el curso",
+              "texto_original": "Demostrar formación académica en áreas relacionadas con el curso"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0672",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado o posgrado de la sede Bogotá con el 60% de avance en su plan de estudios.",
+          "abierto_a_todos": "Estudiante activo de pregrado o posgrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con el 60% de avance en su plan de estudios",
+              "texto_original": "con el 60% de avance en su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0671",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante regular del programa Curricular de Psicología o de estadística, de la Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología",
+            "Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0670",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la sede Bogotá con el 50% de avance en su plan de estudios.",
+          "abierto_a_todos": "Estudiante activo de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con el 50% de avance en su plan de estudios",
+              "texto_original": "con el 50% de avance en su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0669",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Número de estudiantes a vincular: Doce (12) con posibilidad de vincular 2 estudiantes adicionales según necesidad del programa y para fortalecer el acompañamientos en otros espacios como la CRU (Corporación de Residencias Universitarias) Para todos los perfiles: a. Habilidades, gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje. b. Disposición para trabajar en equipo, para aprender con otros, demostrando autonomía y responsabilidad frente a su propio proceso de aprendizaje para brindar acompañamiento académico a sus pares estudiantes. c. Puntualidad en el cumplimiento de los horarios y compromisos adquiridos con el Programa GEA, el programa de formación de la EPT y la Universidad. Perfil 1º: 3 (TRES) estudiantes de los programas curriculares de Derecho, Ciencia Política o Filosofía con mínimo el 50% de avance en su plan de estudios, para acompañar el componente de Comunicación Oral del área de Habilidades Comunicativas del programa.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho",
+            "Ciencia Política",
+            "Filosofía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "Doce (12) con posibilidad de vincular 2 estudiantes adicionales",
+              "texto_original": "Número de estudiantes a vincular: Doce (12) con posibilidad de vincular 2 estudiantes adicionales"
+            },
+            {
+              "tipo": "cupos",
+              "valor": "3 (TRES) estudiantes",
+              "texto_original": "3 (TRES) estudiantes"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 50% de avance en su plan de estudios",
+              "texto_original": "con mínimo el 50% de avance en su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "para acompañar el componente de Comunicación Oral del área de Habilidades Comunicativas del programa",
+              "texto_original": "para acompañar el componente de Comunicación Oral del área de Habilidades Comunicativas del programa"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Habilidades, gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje",
+              "texto_original": "Habilidades, gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Disposición para trabajar en equipo, para aprender con otros, demostrando autonomía y responsabilidad frente a su propio proceso de aprendizaje para brindar acompañamiento académico a sus pares estudiantes",
+              "texto_original": "Disposición para trabajar en equipo, para aprender con otros, demostrando autonomía y responsabilidad frente a su propio proceso de aprendizaje para brindar acompañamiento académico a sus pares estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Puntualidad en el cumplimiento de los horarios y compromisos adquiridos con el Programa GEA, el programa de formación de la EPT y la Universidad",
+              "texto_original": "Puntualidad en el cumplimiento de los horarios y compromisos adquiridos con el Programa GEA, el programa de formación de la EPT y la Universidad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0668",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del Grupo de Investigación de Seguridad y Defensa",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Grupo de Investigación de Seguridad y Defensa",
+              "texto_original": "Grupo de Investigación de Seguridad y Defensa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0667",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "a. Estudiantes de pregrado de la Sede Bogotá, con mínimo el 40% de avance en su plan de estudios para apoyar las actividades de comunicación y difusión de los programas de Acompañamiento Académico de la Sede Bogotá que ofrecen sus servicios en la Sala Central de Informática.",
+          "abierto_a_todos": "Estudiantes de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "con mínimo el 40% de avance en su plan de estudios",
+              "texto_original": "con mínimo el 40% de avance en su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "para apoyar las actividades de comunicación y difusión de los programas de Acompañamiento Académico de la Sede Bogotá que ofrecen sus servicios en la Sala Central de Informática",
+              "texto_original": "para apoyar las actividades de comunicación y difusión de los programas de Acompañamiento Académico de la Sede Bogotá que ofrecen sus servicios en la Sala Central de Informática"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0666",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Para todos los perfiles: A. Habilidades, gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje. B. Disposición para trabajar en equipo, para aprender con otros, demostrando autonomía y responsabilidad frente a su propio proceso de aprendizaje para brindar acompañamiento académico a sus pares estudiantes. C. Puntualidad en el cumplimiento de los horarios y compromisos adquiridos con el Programa GEA, el programa de formación de la EPT y la Universidad. Perfil 1º: 12 (DOCE) estudiantes de los programas curriculares de Matemáticas, Física, Ciencias de la Computación o cualquier programa de la Facultad de Ingeniería; con mínimo el 50% de avance en su plan de estudios, que hayan cursado y aprobado satisfactoriamente las asignaturas a apoyar, Cálculo Diferencial, Cálculo Integral y Álgebra Lineal.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas",
+            "Física",
+            "Ciencias de la Computación"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "cupos",
+              "valor": "12 (DOCE) estudiantes",
+              "texto_original": "12 (DOCE) estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "cualquier programa de la Facultad de Ingeniería",
+              "texto_original": "cualquier programa de la Facultad de Ingeniería"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo el 50% de avance en su plan de estudios",
+              "texto_original": "con mínimo el 50% de avance en su plan de estudios"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Cálculo Diferencial, Cálculo Integral y Álgebra Lineal",
+              "texto_original": "Cálculo Diferencial, Cálculo Integral y Álgebra Lineal"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Habilidades, gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje",
+              "texto_original": "Habilidades, gusto y disposición para acompañar a otros estudiantes en su proceso de aprendizaje"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Disposición para trabajar en equipo, para aprender con otros, demostrando autonomía y responsabilidad frente a su propio proceso de aprendizaje para brindar acompañamiento académico a sus pares estudiantes",
+              "texto_original": "Disposición para trabajar en equipo, para aprender con otros, demostrando autonomía y responsabilidad frente a su propio proceso de aprendizaje para brindar acompañamiento académico a sus pares estudiantes"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Puntualidad en el cumplimiento de los horarios y compromisos adquiridos con el Programa GEA, el programa de formación de la EPT y la Universidad",
+              "texto_original": "Puntualidad en el cumplimiento de los horarios y compromisos adquiridos con el Programa GEA, el programa de formación de la EPT y la Universidad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0665",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "(i) estudiante de pregrado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0664",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes del pregrado de Ciencia Política y Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política",
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0663",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Contaduría Pública de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0662",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "facultades de Ciencias Económicas o Ciencias",
+              "texto_original": "las facultades de Ciencias Económicas o Ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0661",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0660",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0659",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0658",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería de Sistemas y Computación"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0657",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería",
+              "texto_original": "Estudiante de Pregrado en Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0656",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Artes de la Universidad Nacional de Colombia, preferiblemente diseño.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "preferiblemente diseño",
+              "texto_original": "preferiblemente diseño"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0655",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de las facultades de Ciencias Económicas o Ciencias de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "facultades de Ciencias Económicas o Ciencias",
+              "texto_original": "las facultades de Ciencias Económicas o Ciencias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0654",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "1. Estudiante de pregrado de la Facultad de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Facultad de Ingeniería",
+              "texto_original": "la Facultad de Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0653",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado de la Carrera de Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C0652",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del programa de pregrado de Ciencia Política",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
