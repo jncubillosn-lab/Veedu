@@ -1,0 +1,522 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C1200",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería industrial",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1199",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: Programa de Trabajo Social, Sociología o Antropología, Facultad de Ciencias Humanas o Programa de Artes Plásticas y Diseño Gráfico de la Facultad de Arte.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas",
+            "Facultad de Artes"
+          ],
+          "carreras": [
+            "Trabajo Social",
+            "Sociología",
+            "Antropología",
+            "Artes Plásticas",
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular",
+              "texto_original": "Área de formación o programa curricular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1198",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias Económicas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1197",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Maestría en Estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1196",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de economía con avance del 95%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "del 95%",
+              "texto_original": "con avance del 95%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1195",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Administración de empresas con avance del 88%",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Administración de Empresas"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "del 88%",
+              "texto_original": "con avance del 88%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1194",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ciencias Humanas, Sociales o Económicas (Sociología, Economía, Ciencia Política, Derecho, Agronomía, Contaduría Pública)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología",
+            "Economía",
+            "Ciencia Política",
+            "Derecho",
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ciencias Humanas, Sociales o Económicas",
+              "texto_original": "Ciencias Humanas, Sociales o Económicas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Agronomía",
+              "texto_original": "Agronomía"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1193",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de la Maestría en Medio Ambiente y Desarrollo",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1192",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Economía o Contaduría Pública",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Economía",
+            "Contaduría Pública"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1191",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de pregrado de cualquier programa curricular, con avance superior al 50%",
+          "abierto_a_todos": "Estudiantes de pregrado de cualquier programa curricular",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 50%",
+              "texto_original": "con avance superior al 50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1190",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "ESTUDIANTE PREGRADO MÍNIMO 7 SEMESTRE",
+          "abierto_a_todos": "ESTUDIANTE PREGRADO",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "MÍNIMO 7 SEMESTRE",
+              "texto_original": "MÍNIMO 7 SEMESTRE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1189",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Sociología o Trabajo Social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Sociología",
+            "Trabajo Social"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1188",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la facultad de Artes de la Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante de pregrado de la facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1187",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "(i) estudiante de pregrado en Derecho;",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1186",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "(i) estudiante de pregrado en Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1185",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Área de formación o programa curricular: estudiante del doctorado en Administración.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Área de formación o programa curricular",
+              "texto_original": "Área de formación o programa curricular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "doctorado en Administración",
+              "texto_original": "estudiante del doctorado en Administración"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1184",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de alguno de los programas curriculares de la Facultad de Ciencias Económicas con un P.A.P.A. igual o superior a 3.5 y que tenga un avance mínimo del 40% en el plan de estudios",
+          "abierto_a_todos": "Estudiante de alguno de los programas curriculares de la Facultad de Ciencias Económicas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. igual o superior a 3.5",
+              "texto_original": "con un P.A.P.A. igual o superior a 3.5"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 40% en el plan de estudios",
+              "texto_original": "que tenga un avance mínimo del 40% en el plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1183",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de alguno de los programas curriculares de la Facultad de Ciencias Económicas con un P.A.P.A. igual o superior a 3.5 y que tenga un avance mínimo del 50% en el plan de estudios",
+          "abierto_a_todos": "Estudiante de alguno de los programas curriculares de la Facultad de Ciencias Económicas",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Económicas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A. igual o superior a 3.5",
+              "texto_original": "con un P.A.P.A. igual o superior a 3.5"
+            },
+            {
+              "tipo": "avance",
+              "valor": "mínimo del 50% en el plan de estudios",
+              "texto_original": "que tenga un avance mínimo del 50% en el plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1182",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de Cine y Televisión que haya cursado y aprobado el 60% de las asignaturas de su plan de estudios.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Cine y Televisión"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "el 60% de las asignaturas de su plan de estudios",
+              "texto_original": "que haya cursado y aprobado el 60% de las asignaturas de su plan de estudios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1181",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del área de la salud del Programa de Admisión Especial con Enfoque Territorial (PAET)",
+          "abierto_a_todos": "Estudiante de pregrado del área de la salud",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Programa de Admisión Especial con Enfoque Territorial (PAET)",
+              "texto_original": "Programa de Admisión Especial con Enfoque Territorial (PAET)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1180",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de séptima matrícula en delante de los programas de: arquitectura, geografía o afines.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Arquitectura",
+            "Geografía"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "séptima matrícula en delante",
+              "texto_original": "séptima matrícula en delante"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o afines",
+              "texto_original": "o afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1179",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de quinta matrícula en delante de los programas de: Trabajo Social, Ciencia Política, Sociología, Antropología o afines.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social",
+            "Ciencia Política",
+            "Sociología",
+            "Antropología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "quinta matrícula en delante",
+              "texto_original": "quinta matrícula en delante"
+            },
+            {
+              "tipo": "otro",
+              "valor": "o afines",
+              "texto_original": "o afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1178",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en Ingeniería eléctrica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ingeniería Eléctrica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1177",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante del programa académico de Ingeniería Electrónica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1176",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "-Estudiante de la Facultad de Artes / Facultad de Ciencias Humanas",
+          "abierto_a_todos": "-Estudiante de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes",
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
