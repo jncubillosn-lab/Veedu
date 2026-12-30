@@ -1,0 +1,494 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2025-C1754",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del pregrado de Ciencia Política la Universidad Nacional de Colombia, sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ciencia Política"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1753",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Agronómica. Estudiante de posgrado Maestría en Ciencias Agrarias- Línea Entomología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Maestría en Ciencias Agrarias- Línea Entomología",
+              "texto_original": "Estudiante de posgrado Maestría en Ciencias Agrarias- Línea Entomología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1752",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrado en Ciencias Agrarias (Maestría) que se encuentre mínimo en segunda matrícula (anexar reporte de SIA).",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "posgrado en Ciencias Agrarias (Maestría)",
+              "texto_original": "posgrado en Ciencias Agrarias (Maestría)"
+            },
+            {
+              "tipo": "otro",
+              "valor": "mínimo en segunda matrícula",
+              "texto_original": "que se encuentre mínimo en segunda matrícula"
+            },
+            {
+              "tipo": "otro",
+              "valor": "anexar reporte de SIA",
+              "texto_original": "anexar reporte de SIA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1751",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería de Sistemas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería de Sistemas",
+              "texto_original": "Ingeniería de Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1750",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ingeniería Mecánica",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Mecánica"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1749",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas con avance de carrera del 70%.",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "del 70%",
+              "texto_original": "con avance de carrera del 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1748",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Activo del pregrado en filosofía",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Filosofía"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1747",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Facultad de Ciencias Humanas con avance de carrera del 60%.",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ciencias Humanas"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "del 60%",
+              "texto_original": "con avance de carrera del 60%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1746",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del Pregrado en Trabajo Social y haber cursado el 70% de la carrera de Trabajo Social",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "el 70% de la carrera",
+              "texto_original": "haber cursado el 70% de la carrera de Trabajo Social"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1745",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de los Programas de Nutrición y Dietética, Ingeniería Agrícola, Ingeniería Agronómica, Sociología, Trabajo Social, Biología o Antropología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Nutrición y Dietética",
+            "Ingeniería Agrícola",
+            "Ingeniería Agronómica",
+            "Sociología",
+            "Trabajo Social",
+            "Biología",
+            "Antropología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1744",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de ingeniería Agroindustrial de la sede Palmira",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Palmira"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agroindustrial"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1743",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de biología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1742",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de ingeniería agronómica o biología.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica",
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1741",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1740",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado en Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en Ingeniería",
+              "texto_original": "en Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1739",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de Pregrado en Ciencias Agrarias",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "en Ciencias Agrarias",
+              "texto_original": "en Ciencias Agrarias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1738",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Facultad de Odontología, Universidad Nacional de Colombia",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Odontología"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1737",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Tener la calidad de estudiante de Pregrado de la Facultad de Ingeniería. Porcentaje de avance de la carrera superior al 70%.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior al 70%",
+              "texto_original": "Porcentaje de avance de la carrera superior al 70%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1736",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante Pregrado de Psicología con un avance en el posgrado superior o igual al 50% y P.A.P.A superior o igual a 4.0.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "superior o igual al 50%",
+              "texto_original": "con un avance en el posgrado superior o igual al 50%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "P.A.P.A superior o igual a 4.0",
+              "texto_original": "P.A.P.A superior o igual a 4.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1735",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Biología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1734",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "programa Derecho PAE Tumaco",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Tumaco"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "PAE Tumaco",
+              "texto_original": "PAE Tumaco"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1733",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de la Universidad Nacional de Colombia UNAL",
+          "abierto_a_todos": "Estudiante de pregrado",
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1732",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante pregrado de Ingeniería Química de la Facultad de Ingeniería.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [
+            "Facultad de Ingeniería"
+          ],
+          "carreras": [
+            "Ingeniería Química"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1731",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Admitido/a a la Especialización en Animación 2025-2S",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Admitido/a a la Especialización en Animación 2025-2S",
+              "texto_original": "Admitido/a a la Especialización en Animación 2025-2S"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2025-C1730",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de la sede Bogotá Universidad Nacional de Colombia",
+          "abierto_a_todos": "Estudiante activo",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    }
+  ]
+}
