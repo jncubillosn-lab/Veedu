@@ -1,0 +1,498 @@
+{
+  "convocatorias": [
+    {
+      "numero": "2026-C1050",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Linguística o Español y Filología Clásica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Español y Filología Clásica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Linguística",
+              "texto_original": "Linguística"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1049",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Pregrado de Ingeniería",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Pregrado de Ingeniería",
+              "texto_original": "Estudiante de Pregrado de Ingeniería"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1048",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Persona natural con formación profesional graduado en Biología, Microbiología, Agronomía y/o áreas afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Biología"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Persona natural con formación profesional graduado",
+              "texto_original": "Persona natural con formación profesional graduado"
+            },
+            {
+              "tipo": "otro",
+              "valor": "Microbiología, Agronomía y/o áreas afines",
+              "texto_original": "Microbiología, Agronomía y/o áreas afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1047",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier posgrado de la Sede Bogotá con mínimo 5% de avance en su programa curricular y que sean egresados de un programa de pregrado de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Estudiantes de cualquier posgrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "mínimo 5% de avance en su programa curricular",
+              "texto_original": "con mínimo 5% de avance en su programa curricular"
+            },
+            {
+              "tipo": "otro",
+              "valor": "egresados de un programa de pregrado de la Universidad Nacional de Colombia",
+              "texto_original": "que sean egresados de un programa de pregrado de la Universidad Nacional de Colombia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1046",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Música con avance de >75% PAPA superior a 4,0 Participación en grupo musical de Chirimía (constancia)",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Música"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "de >75%",
+              "texto_original": "con avance de >75%"
+            },
+            {
+              "tipo": "otro",
+              "valor": "PAPA superior a 4,0",
+              "texto_original": "PAPA superior a 4,0"
+            },
+            {
+              "tipo": "habilidad",
+              "valor": "Participación en grupo musical de Chirimía (constancia)",
+              "texto_original": "Participación en grupo musical de Chirimía (constancia)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1045",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante del pregrado en historia de la Universidad Nacional de Colombia, Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Historia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1044",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado del programa de Ingeniería Civil.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Civil"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1043",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en estadística",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Estadística"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1042",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de maestría en Ciencias Económicas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias Económicas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1041",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en diseño gráfico",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Diseño Gráfico"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1040",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado de los programas de Ingeniería Eléctrica, Ingeniería Sistemas o Ingeniería Electrónica.",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Eléctrica",
+            "Ingeniería Electrónica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Ingeniería Sistemas",
+              "texto_original": "Ingeniería Sistemas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1039",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de posgrados de la Facultad de Artes de la Universidad Nacional de Colombia.",
+          "abierto_a_todos": "Estudiante de posgrados de la Facultad de Artes",
+          "sedes": [],
+          "facultades": [
+            "Facultad de Artes"
+          ],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1038",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo de pregrado del programa de Matemáticas",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Matemáticas"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1037",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes de cualquier programa curricular de pregrado de la Sede Bogotá:",
+          "abierto_a_todos": "Estudiantes de cualquier programa curricular de pregrado",
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1036",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Ser estudiante de pregrado del Departamento de Trabajo Social o Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Trabajo Social",
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1035",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Derecho",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Derecho"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1034",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería industrial, sistemas, economía, estadística, física o carreras afines",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Industrial",
+            "Economía",
+            "Estadística",
+            "Física"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "sistemas",
+              "texto_original": "sistemas"
+            },
+            {
+              "tipo": "otro",
+              "valor": "carreras afines",
+              "texto_original": "carreras afines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1033",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante activo(a) del pregrado en Farmacia de la Facultad de Ciencias de la Universidad Nacional de Colombia - Sede Bogotá",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Bogotá"
+          ],
+          "facultades": [
+            "Facultad de Ciencias"
+          ],
+          "carreras": [
+            "Farmacia"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1032",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de pregrado en Psicología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Psicología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1031",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "a. Estudiante de MAESTRÍA EN CIENCIAS - BIOTECNOLOGÍA",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Ciencias - Biotecnología"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1030",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "a. Estudiante de MAESTRÍA EN MEDIO AMBIENTE Y DESARROLLO",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Maestría en Medio Ambiente y Desarrollo"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1029",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiantes del programa de Música",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Música"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1028",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Zootecnia ó Medicina Veterinaria",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [
+            "Zootecnia",
+            "Medicina Veterinaria"
+          ],
+          "datos_adicionales": []
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1027",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "- Título de Pregrado en Ingeniería. - Estudiante Activo de Maestría Biotecnología",
+          "abierto_a_todos": null,
+          "sedes": [],
+          "facultades": [],
+          "carreras": [],
+          "datos_adicionales": [
+            {
+              "tipo": "otro",
+              "valor": "Título de Pregrado en Ingeniería",
+              "texto_original": "Título de Pregrado en Ingeniería."
+            },
+            {
+              "tipo": "otro",
+              "valor": "Estudiante Activo de Maestría Biotecnología",
+              "texto_original": "Estudiante Activo de Maestría Biotecnología"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "2026-C1026",
+      "perfiles": [
+        {
+          "orden": 1,
+          "texto_original": "Estudiante de Ingeniería Agronómica matriculado en la sede Palmira, con un porcentaje de avance en su plan de estudios superior al 60%.",
+          "abierto_a_todos": null,
+          "sedes": [
+            "Palmira"
+          ],
+          "facultades": [],
+          "carreras": [
+            "Ingeniería Agronómica"
+          ],
+          "datos_adicionales": [
+            {
+              "tipo": "avance",
+              "valor": "porcentaje de avance en su plan de estudios superior al 60%",
+              "texto_original": "con un porcentaje de avance en su plan de estudios superior al 60%"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
