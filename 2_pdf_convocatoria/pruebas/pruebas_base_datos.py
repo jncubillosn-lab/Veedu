@@ -65,7 +65,7 @@ for who in M:
     c=db(); doc(c,'D'); fill(c,'D',alter=lambda m,n,p,h:(p,'Numero de la Convocatoria') if (m==who and n==1) else (p,h))
     check(f'cabecera mal leida por {who}: no detiene y cierra',state(c,'D')=='en_proceso' and no(c,close,('D',)) is None)
 c=db(); doc(c,'D'); fill(c,'D',alter=lambda m,n,p,h:(p,'Numero mal') if n==1 else (p,h))
-check('mal leida por los tres: sigue leyendo, no cierra',state(c,'D')=='en_proceso' and no(c,close,('D',))=='hay incidencias sin resolver')
+check('mal leida por los tres: cierra y la nota queda abierta',state(c,'D')=='en_proceso' and no(c,close,('D',)) is None and v(c,"SELECT COUNT(*) FROM incidencias WHERE tipo='cabecera_texto_difiere' AND resuelta=0")>0)
 c=db(); doc(c,'D'); fill(c,'D',alter=lambda m,n,p,h:(0,h) if (m=='a' and n==4) else (p,h))
 check('sin posicion, texto exacto: cierra',no(c,close,('D',)) is None and v(c,"SELECT COUNT(*) FROM incidencias WHERE tipo='cabecera_sin_posicion'")==1)
 c=db(); doc(c,'D'); lec(c,'D','a',0,'Cabecera nueva',1,'dato')

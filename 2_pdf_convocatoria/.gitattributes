@@ -1,0 +1,2 @@
+# v1.0 está congelada por su huella: si Git le cambia los saltos de línea, el programa se niega a leer.
+v1.0/** -text

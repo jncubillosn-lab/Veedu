@@ -1,22 +1,29 @@
-# Extractor de información del PDF de publicación de convocatoria
+# Transcripción del PDF de convocatoria
 
-## Entrada
+Este espacio toma el PDF de publicación de cada convocatoria de Estudiantes Auxiliares de la Universidad Nacional de Colombia, Sede Bogotá, y guarda en una base SQLite lo que dice cada cuadro del formulario, palabra por palabra. Normalizar, interpretar o cruzar esos datos es otro trabajo.
 
-PDF de publicación de cada convocatoria.
+## Estado al 1 de enero de 2027
 
-## Salida
+- **Programa:** v1.0, congelado. Es el estándar del trabajo.
+- **Trabajo hecho:** lotes 4, 5 y 6, con 600 PDF, de 2026-C2451 a 2026-C1852. Los 600 están cerrados y no queda nada por aclarar.
+- **Sigue:** el lote 7, cuando se ordene. La lista completa tiene 7.660 PDF.
+- **Sin comprobar:** ninguna persona ha calificado los 600 PDF uno por uno; se revisaron los 50 que dejaron notas. Tampoco ha aparecido un PDF escaneado real.
 
-Transcripción literal de cada cuadro del formato en una base de datos SQLite, con el texto original que respalda cada dato.
+## Qué hay aquí
 
-## Estado
+| Archivo | Contenido |
+|---|---|
+| `CLAUDE.md` | Normas vigentes de este espacio |
+| `METODO.md` | Cómo lee v1.0, herramientas, instalación y uso |
+| `BASE_DE_DATOS.md` | El formulario y la estructura de la base |
+| `REGISTRO.md` | Resultados del trabajo real, decisiones y novedades abiertas |
+| `v1.0/` | El programa, las reglas con que quedó congelado y los 10 recortes de control |
+| `esqueleto_base_datos.sql` | La estructura que crea la base |
+| `transcripcion_pdf_convocatoria.sqlite` | La base vacía, creada con esa estructura |
+| `pruebas/pruebas_base_datos.py` | 48 pruebas de la estructura. Corren en memoria, con datos inventados |
 
-- `transcripcion_pdf_convocatoria.sqlite`: la única base de este espacio. Guarda la transcripción literal del PDF de convocatoria. Estructura cerrada, **sin datos**. Es independiente de `1_tabla/db/convocatorias.sqlite`.
-- Método de lectura: en prueba. Ningún proceso está validado, así que nada entra todavía a la base.
+## Qué no está
 
-## Por dónde empezar
-
-`DOCUMENTO_DE_MIGRACION.md`: contexto general del proyecto, fin, normas, decisiones vigentes, fuentes, base de datos, método, resultados y trabajo ordenado. La arquitectura de la base está en su sección 6. Las instrucciones para preparar las herramientas y correr las pruebas de rendimiento están en su sección 14. Su sección 13 lista todos los archivos.
-
-## Reglas
-
-Las de `DOCUMENTO_DE_MIGRACION.md`, sección 2. Donde difieran del `CLAUDE.md` de la raíz, mandan en este espacio.
+- **La base con las convocatorias leídas, las lecturas y las imágenes:** traen nombres, correos y teléfonos, y este repositorio es público.
+- **Los PDF y las listas de los lotes:** están en el equipo de trabajo.
+- **Lo que se probó y se descartó:** queda en el historial de Git y en el equipo.

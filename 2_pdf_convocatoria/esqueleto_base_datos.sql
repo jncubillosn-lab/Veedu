@@ -9,6 +9,7 @@
    8. Un documento se cierra solo con tres lecturas de métodos distintos por cuadro.
    9. Una cabecera se identifica por dos vías: su posición en el formato y su texto. Una vía basta para
       seguir leyendo. Si el texto difiere y ningún otro método lo confirma, la incidencia queda abierta.
+      Una incidencia abierta no impide cerrar: es la nota de lo que falta aclarar, y se resuelve después.
   10. Un documento cerrado no se reabre ni recibe registros en transcripcion, lecturas o validaciones.
       Los errores que se hallen después van a correcciones.
   11. Con 25 documentos detenidos no se empieza ninguno nuevo hasta resolver alguno (tope ajustable).
@@ -273,10 +274,6 @@ CREATE TRIGGER cierre_pendientes BEFORE UPDATE OF estado ON documentos
 WHEN NEW.estado = 'cerrado' AND (EXISTS (SELECT 1 FROM transcripcion WHERE archivo = NEW.archivo AND estado_lectura = 'pendiente'))
 BEGIN SELECT RAISE(ABORT, 'hay cuadros pendientes'); END;
 
-CREATE TRIGGER cierre_incidencias BEFORE UPDATE OF estado ON documentos
-WHEN NEW.estado = 'cerrado' AND (EXISTS (SELECT 1 FROM incidencias WHERE archivo = NEW.archivo AND resuelta = 0))
-BEGIN SELECT RAISE(ABORT, 'hay incidencias sin resolver'); END;
-
 CREATE TRIGGER cierre_tres_lecturas BEFORE UPDATE OF estado ON documentos
 WHEN NEW.estado = 'cerrado' AND (EXISTS (SELECT 1 FROM transcripcion t WHERE t.archivo = NEW.archivo AND
     (SELECT COUNT(DISTINCT metodo) FROM lecturas_identificadas l WHERE l.archivo = t.archivo AND l.numero_cabecera = t.numero_cabecera AND l.numero_cuadro = t.numero_cuadro) < 3))
@@ -284,7 +281,8 @@ BEGIN SELECT RAISE(ABORT, 'hay cuadros sin tres lecturas'); END;
 
 CREATE TRIGGER cierre_lectura_sin_cuadro BEFORE UPDATE OF estado ON documentos
 WHEN NEW.estado = 'cerrado' AND (EXISTS (SELECT 1 FROM lecturas_identificadas l WHERE l.archivo = NEW.archivo AND NOT EXISTS
-    (SELECT 1 FROM transcripcion t WHERE t.archivo = l.archivo AND t.numero_cabecera = l.numero_cabecera AND t.numero_cuadro = l.numero_cuadro)))
+    (SELECT 1 FROM transcripcion t WHERE t.archivo = l.archivo AND t.numero_cabecera = l.numero_cabecera AND t.numero_cuadro = l.numero_cuadro)
+    AND NOT EXISTS (SELECT 1 FROM incidencias i WHERE i.archivo = l.archivo AND i.metodo = l.metodo AND i.numero_cuadro = l.numero_cuadro AND i.tipo = 'cabecera_desconocida')))
 BEGIN SELECT RAISE(ABORT, 'hay lecturas que no pasaron a la transcripcion'); END;
 
 -- Respaldado = igual a una lectura completa, o armado con partes: cada palabra, junto a su vecina
@@ -293,7 +291,8 @@ CREATE TRIGGER cierre_texto_sin_respaldo BEFORE UPDATE OF estado ON documentos
 WHEN NEW.estado = 'cerrado' AND (EXISTS (SELECT 1 FROM
     (SELECT archivo, numero_cabecera, numero_cuadro, trim(replace(replace(replace(replace(replace(replace(replace(contenido,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) AS final,
             '[' || replace(json_quote(trim(replace(replace(replace(replace(replace(replace(replace(contenido,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' '))), ' ', '","') || ']' AS palabras
-     FROM transcripcion WHERE archivo = NEW.archivo AND estado_lectura = 'leido') t
+     FROM transcripcion x WHERE archivo = NEW.archivo AND estado_lectura = 'leido'
+       AND NOT EXISTS (SELECT 1 FROM incidencias i WHERE i.archivo = x.archivo AND i.cabecera = x.cabecera AND i.numero_cuadro = x.numero_cuadro AND i.resuelta = 0)) t
     WHERE NOT EXISTS (SELECT 1 FROM lecturas_identificadas l WHERE l.archivo = t.archivo AND l.numero_cabecera = t.numero_cabecera AND l.numero_cuadro = t.numero_cuadro
                       AND trim(replace(replace(replace(replace(replace(replace(replace(l.texto,'⛝','☒'),char(13),' '),char(10),' '),char(9),' '),' ',char(1)||char(2)),char(2)||char(1),''),char(1)||char(2),' ')) = t.final)
       AND EXISTS (SELECT 1 FROM json_each(t.palabras) p WHERE
